@@ -1,0 +1,1276 @@
+{
+'use strict';
+/* ================= Utilities ================= */
+const $ = (s, r = document) => r.querySelector(s);
+const $$ = (s, r = document) => [...r.querySelectorAll(s)];
+const ESC = { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' };
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ESC[c]);
+const typo = s => String(s ?? '').replace(/[ \t]+([;:!?»])/g, ' $1').replace(/«[ \t]+/g, '« ');
+const rich = s => esc(typo(s)).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').replace(/\*(.+?)\*/g, '<i>$1</i>');
+const norm = s => String(s ?? '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[’ʼ`]/g, "'").replace(/\s+/g, ' ').trim();
+const slug = s => norm(s).replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '').slice(0, 80) || 'x';
+const pad = n => String(n).padStart(2, '0');
+const ymd = (d = new Date()) => `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}`;
+const dayIdx = (d = new Date()) => Math.floor(Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()) / 864e5);
+const TODAY = () => dayIdx();
+const frDate = (s, opt = { weekday: 'long', day: 'numeric', month: 'long' }) => { const [y, m, d] = String(s).split('-').map(Number); return new Date(y, (m || 1) - 1, d || 1).toLocaleDateString('fr-FR', opt); };
+const shuffle = a => { a = [...a]; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+const pick = a => a[Math.floor(Math.random() * a.length)];
+const clone = o => JSON.parse(JSON.stringify(o));
+const safeUrl = u => /^https:\/\//i.test(String(u || '')) ? String(u) : null;
+const stripArt = s => String(s || '').replace(/^(un|une|des|le|la|les)\s+/i, '').replace(/^l['’]/i, '').trim();
+const stripSe = s => String(s || '').replace(/^(se|s['’])\s*/i, '').trim();
+const LS = {
+  get(k, d) { try { const v = localStorage.getItem('carnet:' + k); return v == null ? d : JSON.parse(v); } catch { return d; } },
+  set(k, v) { try { localStorage.setItem('carnet:' + k, JSON.stringify(v)); } catch { } },
+};
+const PWA = !!window.CARNET_PWA;
+const use = n => (window.claude && typeof window.claude.use === 'function') ? Promise.resolve(window.claude.use(n)).catch(() => null) : Promise.resolve(null);
+const ico = {
+  speak: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9.5v5h4l5 4v-13l-5 4z"/><path d="M16.5 9a4 4 0 0 1 0 6M19 6.5a7.5 7.5 0 0 1 0 11"/></svg>',
+  stop: '<svg viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="6" width="12" height="12" rx="2"/></svg>',
+  close: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>',
+  plus: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>',
+  check: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>',
+  gear: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg>',
+  minus: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M5 12h14"/></svg>',
+};
+let toastT;
+function toast(msg) { const t = $('#toast'); t.textContent = msg; t.hidden = false; clearTimeout(toastT); toastT = setTimeout(() => { t.hidden = true; }, 2600); }
+
+/* ================= State ================= */
+const defState = () => ({ settings: { dir: 'both', newPerDay: 15, fs: 19, rate: 0.9 }, grammar: {}, stats: { days: {} }, read: {}, upd: 0 });
+const S = {
+  decks: [], deckById: {}, lessons: [], lessonById: {}, stories: [], news: [], newsDb: [],
+  words: LS.get('words', {}),
+  state: (() => { const s = Object.assign(defState(), LS.get('state', {})); s.settings = Object.assign(defState().settings, s.settings); s.stats = Object.assign({ days: {} }, s.stats); return s; })(),
+  texts: LS.get('texts', []),
+  db: null, uid: null, sample: null, tts: null, cloud: 'local', loaded: false,
+  tab: 'aujourdhui', lire: 'actu', mots: 'mes', storyTheme: 'tous', newsDate: null, q: '', sort: 'recent',
+};
+const liveWords = () => Object.values(S.words).filter(w => w && !w.deleted);
+document.documentElement.style.setProperty('--fs', S.state.settings.fs + 'px');
+
+/* ---- persistence: localStorage first, db when signed in ---- */
+const dirty = new Set(LS.get('dirty', []));
+const persistDirty = () => LS.set('dirty', [...dirty]);
+function saveWord(w) { w.upd = Date.now(); S.words[w.id] = w; LS.set('words', S.words); dirty.add(w.id); persistDirty(); pushWord(w.id); updateBadge(); }
+const writing = {};
+function wordsCol() { return S.db.doc('data/users/' + S.uid + '/carnet').collection('words'); }
+async function pushWord(id) {
+  if (!S.db || !S.uid) return;
+  if (writing[id]) { writing[id].again = true; return; }
+  writing[id] = { again: false };
+  try {
+    do { writing[id].again = false; const w = S.words[id]; if (w) await wordsCol().doc(id).set(clone(w)); } while (writing[id].again);
+    dirty.delete(id); persistDirty();
+  } catch (e) { if (e && e.code === 'quota_exceeded') toast('Stockage plein : supprime des mots anciens.'); }
+  finally { delete writing[id]; }
+}
+function flushDirty() { for (const id of [...dirty]) pushWord(id); }
+let stT, stBusy = false, stAgain = false;
+function saveState() { S.state.upd = Date.now(); LS.set('state', S.state); clearTimeout(stT); stT = setTimeout(pushState, 2000); }
+async function pushState() {
+  if (!S.db || !S.uid) return;
+  if (stBusy) { stAgain = true; return; }
+  stBusy = true;
+  try { do { stAgain = false; await S.db.doc('data/users/' + S.uid + '/state').set(clone(S.state)); } while (stAgain); } catch { }
+  finally { stBusy = false; }
+}
+let txT;
+function saveTexts() {
+  S.texts = S.texts.slice(0, 40); LS.set('texts', S.texts); clearTimeout(txT);
+  txT = setTimeout(async () => {
+    if (!S.db || !S.uid) return;
+    const items = []; let size = 0;
+    for (const t of S.texts) { const n = JSON.stringify(t).length; if (size + n > 200000) break; items.push(t); size += n; }
+    try { await S.db.doc('data/users/' + S.uid + '/texts').set({ items: clone(items), upd: Date.now() }); } catch { }
+  }, 1500);
+}
+function touch(n = 1) { const d = ymd(); S.state.stats.days[d] = (S.state.stats.days[d] || 0) + n; const keys = Object.keys(S.state.stats.days).sort(); while (keys.length > 120) delete S.state.stats.days[keys.shift()]; saveState(); }
+function streak() {
+  const days = S.state.stats.days; let n = 0; const d = new Date();
+  if (!days[ymd(d)]) d.setDate(d.getDate() - 1);
+  while (days[ymd(d)]) { n++; d.setDate(d.getDate() - 1); }
+  return n;
+}
+function mergeState(r) {
+  const L = S.state;
+  for (const [k, v] of Object.entries(r.grammar || {})) { const l = L.grammar[k] || {}; L.grammar[k] = { best: Math.max(v.best || 0, l.best || 0), tries: Math.max(v.tries || 0, l.tries || 0), last: Math.max(v.last || 0, l.last || 0) }; }
+  Object.assign(L.read, r.read || {});
+  for (const [d, n] of Object.entries((r.stats && r.stats.days) || {})) L.stats.days[d] = Math.max(n, L.stats.days[d] || 0);
+  if ((r.upd || 0) > (L.upd || 0)) { L.settings = Object.assign(L.settings, r.settings || {}); document.documentElement.style.setProperty('--fs', L.settings.fs + 'px'); }
+}
+
+/* ================= Cloud (db, user, sample, tts) ================= */
+function setSync(k) { S.cloud = k; const el = $('#sync'); if (PWA) { el.hidden = true; return; } el.className = 'sync ' + (k === 'ok' ? 'ok' : k === 'off' ? 'off' : ''); el.title = k === 'ok' ? 'Synchronisé avec ton compte' : k === 'off' ? 'Hors ligne : sauvegarde locale' : 'Sauvegarde locale (non connectée)'; }
+async function initCloud() {
+  if (PWA) { initLocal(); return; }
+  use('sample').then(s => { S.sample = s; if (s) softRefresh(); });
+  use('tts').then(t => { S.tts = t; if (t) softRefresh(); });
+  const [db, user] = await Promise.all([use('db'), use('user')]);
+  if (!db) { setSync('local'); return; }
+  S.db = db;
+  // shared news written daily by Claude
+  try {
+    db.collection('news').orderBy('date', 'desc').limit(120).onSnapshot(snap => {
+      S.newsDb = snap.docs.map(d => d.data()).filter(n => n && n.id && n.title && n.body);
+      mergeNews(); if (S.loaded) softRefresh();
+    }, () => { });
+  } catch { }
+  const uid = user ? await user.id().catch(() => null) : null;
+  if (!uid) { setSync('local'); return; }
+  S.uid = uid;
+  const timer = setTimeout(() => setSync('off'), 10000);
+  try {
+    wordsCol().onSnapshot(snap => {
+      if (snap.metadata.fromCache && snap.empty) return;
+      if (!snap.metadata.fromCache) { clearTimeout(timer); setSync('ok'); }
+      let changed = false; const seen = new Set();
+      for (const d of snap.docs) {
+        const r = d.data(); seen.add(d.id); const l = S.words[d.id];
+        if (!l || (r.upd || 0) > (l.upd || 0)) { S.words[d.id] = clone(r); changed = true; }
+        else if ((l.upd || 0) > (r.upd || 0)) dirty.add(d.id);
+      }
+      if (!snap.metadata.fromCache) for (const id of Object.keys(S.words)) if (!seen.has(id)) dirty.add(id);
+      LS.set('words', S.words); persistDirty(); flushDirty();
+      if (changed && S.loaded) { updateBadge(); softRefresh(); }
+    }, () => { clearTimeout(timer); setSync('off'); });
+    S.db.doc('data/users/' + uid + '/state').onSnapshot(snap => {
+      if (!snap.exists) { if (!snap.metadata.fromCache) pushState(); return; }
+      const r = snap.data(); const before = JSON.stringify(S.state);
+      mergeState(r); LS.set('state', S.state);
+      if (JSON.stringify(S.state) !== before && S.loaded) softRefresh();
+      const merged = clone(S.state); delete merged.upd; const rr = clone(r); delete rr.upd;
+      if (!snap.metadata.fromCache && JSON.stringify(merged) !== JSON.stringify(rr)) { clearTimeout(stT); stT = setTimeout(pushState, 1500); }
+    }, () => { });
+    S.db.doc('data/users/' + uid + '/texts').onSnapshot(snap => {
+      if (!snap.exists) return;
+      const items = (snap.data().items || []); const ids = new Set(S.texts.map(t => t.id)); let ch = false;
+      for (const it of items) if (!ids.has(it.id)) { S.texts.push(it); ch = true; }
+      if (ch) { S.texts.sort((a, b) => (b.created || 0) - (a.created || 0)); LS.set('texts', S.texts); if (S.loaded) softRefresh(); }
+    }, () => { });
+  } catch { setSync('local'); }
+}
+function softRefresh() {
+  const v = $('#view'); const ae = document.activeElement;
+  const busy = $$('#view textarea, #view #pTitle').some(e => e.value) || (v.contains(ae) && ae.matches('input,textarea,select') && ae.id !== 'q');
+  if ($('#page').hidden && $('#sheet').hidden && !busy) refresh(); else updateBadge();
+}
+
+/* ================= Standalone app (PWA): this device's storage and voice; no paid service ================= */
+const backupJSON = () => JSON.stringify({ app: 'carnet', v: 1, words: S.words, state: S.state, texts: S.texts });
+
+/* history entries for pages and the lookup sheet, so the phone's back gesture closes them.
+   A close followed at once by an open (next story, settings from the sheet) reuses the entry. */
+let histLayers = 0, skipPop = 0, pendPop = 0, popT = 0;
+function pushLayer() { if (!PWA) return; if (pendPop) { pendPop--; return; } history.pushState({ carnet: 1 }, ''); histLayers++; }
+function popLayer() { if (!PWA || histLayers - pendPop <= 0) return; pendPop++; clearTimeout(popT); popT = setTimeout(flushPops, 0); }
+function flushPops() { const n = pendPop; pendPop = 0; if (!n) return; histLayers -= n; skipPop++; history.go(-n); }
+function resetLayers() { histLayers = 0; pendPop = 0; clearTimeout(popT); }
+if (PWA) window.addEventListener('popstate', () => {
+  if (skipPop) { skipPop--; return; }
+  if (!histLayers) return;
+  histLayers--;
+  if (!$('#sheet').hidden) closeSheet(true); else if (PAGES.length) closePage(true);
+});
+
+function initLocal() {
+  setSync('local');
+  try { if (navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(() => { }); } catch { }
+  S.tts = webTTS();
+  S.sample = null;
+  if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => { });
+  window.addEventListener('beforeinstallprompt', e => { e.preventDefault(); S.installEvt = e; });
+  window.addEventListener('appinstalled', () => { S.installEvt = null; });
+  // back from the background: new day → reload; after a few hours → fetch today's news
+  const loadedDay = ymd(); let loadedAt = Date.now();
+  document.addEventListener('visibilitychange', () => {
+    if (document.visibilityState !== 'visible') return;
+    if (ymd() !== loadedDay) { if (!PAGES.length && $('#sheet').hidden) location.reload(); return; }
+    if (Date.now() - loadedAt > 3 * 3600e3) { loadedAt = Date.now(); loadData().then(() => softRefresh()).catch(() => { }); }
+  });
+}
+
+/* the phone's own French voice (Web Speech API), same interface as Claude's tts */
+function webTTS() {
+  const ss = window.speechSynthesis;
+  if (!ss || typeof SpeechSynthesisUtterance === 'undefined') return null;
+  let voice = null;
+  const pick = () => {
+    const vs = (ss.getVoices && ss.getVoices()) || [];
+    const fr = vs.filter(v => /^fr[-_]FR/i.test(v.lang));
+    voice = fr.find(v => /premium|enhanced|natural|neural|google/i.test(v.name)) || fr.find(v => v.localService) || fr[0] || vs.find(v => /^fr/i.test(v.lang)) || null;
+  };
+  pick(); try { ss.addEventListener('voiceschanged', pick); } catch { }
+  const subs = new Set(); let gen = 0;
+  // long utterances get cut on some phones: speak sentence by sentence
+  const chunks = t => (String(t || '').match(/[^.!?…;]+[.!?…;]*[»”")\s]*/g) || []).reduce((a, x) => { if (a.length && (a[a.length - 1] + x).length < 220) a[a.length - 1] += x; else a.push(x); return a; }, []).map(x => x.trim()).filter(Boolean);
+  return {
+    speak(text, opts = {}) {
+      try { ss.cancel(); } catch { }
+      const my = ++gen;
+      const lines = (Array.isArray(text) ? text : [text]).map(l => typeof l === 'string' ? { text: l } : (l || {}));
+      const q = []; for (const l of lines) chunks(l.text).forEach((c, k) => q.push({ text: c, id: k === 0 ? l.id : null }));
+      return new Promise(res => {
+        const next = () => {
+          if (my !== gen || !q.length) return res();
+          const L = q.shift(); const u = new SpeechSynthesisUtterance(L.text);
+          u.lang = 'fr-FR'; if (voice) u.voice = voice; u.rate = Math.max(0.5, Math.min(1.5, +opts.rate || 1));
+          if (L.id) u.onstart = () => subs.forEach(f => { try { f({ id: L.id }); } catch { } });
+          u.onend = next; u.onerror = () => (my === gen ? next() : res());
+          ss.speak(u);
+        };
+        next();
+      });
+    },
+    stop() { gen++; try { ss.cancel(); } catch { } },
+    onLine(f) { subs.add(f); return () => subs.delete(f); },
+  };
+}
+
+/* ---- Wiktionnaire: free lookup when Claude is not set up ---- */
+const WK = new Map();
+const WK_POS = { nom: 'n.', verbe: 'v.', adjectif: 'adj.', adverbe: 'adv.', 'locution nominale': 'loc. nom.', 'locution verbale': 'loc. v.', 'locution adverbiale': 'loc. adv.', 'locution adjectivale': 'loc. adj.', 'locution prépositive': 'loc. prép.', 'locution conjonctive': 'loc. conj.', 'locution-phrase': 'expr.', 'locution interjective': 'interj.', préposition: 'prép.', conjonction: 'conj.', pronom: 'pron.', interjection: 'interj.', 'nom propre': 'n. pr.', 'adjectif numéral': 'adj.', 'pronom personnel': 'pron.' };
+function wkClean(x) {
+  let t = String(x || '').replace(/<ref[\s\S]*?(<\/ref>|\/>)/g, '').replace(/<[^>]+>/g, '');
+  t = t.replace(/\{\{(?:lien|l|lien-ancre)\|([^|{}]+)[^{}]*\}\}/g, '$1')
+    .replace(/\{\{w\|([^|{}]+)(?:\|([^|{}]+))?[^{}]*\}\}/g, (m, a, b) => b || a)
+    .replace(/\{\{(?:term|term_lien)\|([^|{}]+)[^{}]*\}\}/g, '($1)')
+    .replace(/\{\{([^|{}]+)\|fr\}\}/g, (m, a) => /^(m|f|mf|n|pron|réf|ébauche-déf|e|er|ère|exemple)$/.test(a) ? '' : `(${a})`);
+  for (let i = 0; i < 3; i++) t = t.replace(/\{\{[^{}]*\}\}/g, '');
+  return t.replace(/\[\[(?:[^\]|]*\|)?([^\]]+)\]\]/g, '$1').replace(/'''?/g, '').replace(/\(\s*\)/g, '').replace(/\s+([,.;:])/g, '$1').replace(/\s+/g, ' ').trim();
+}
+function wkParse(src, title) {
+  const parts = String(src || '').split(/^==\s*\{\{langue\|fr\}\}\s*==\s*$/m); if (parts.length < 2) return null;
+  const fr = parts[1].split(/^==\s*\{\{langue\|/m)[0];
+  const out = { title, entries: [], es: [], lemmaOf: null, form: '' };
+  for (const sec of fr.split(/^(?====[^=])/m)) {
+    const h = /^===\s*\{\{S\|([^|}]+)\|fr([^}]*)\}\}/.exec(sec); if (!h) continue;
+    const pos = h[1].trim(); if (!(pos in WK_POS) && !/^(locution|nom|verbe|adjectif|adverbe|pronom)/.test(pos)) continue;
+    const head = sec.split('\n').find(l => /^'''/.test(l)) || '';
+    const g = /\{\{mf\}\}|\{\{mf \?\}\}/.test(head) ? 'mf' : /\{\{m\}\}/.test(head) ? 'm' : /\{\{f\}\}/.test(head) ? 'f' : '';
+    const defsRaw = sec.split('\n').filter(l => /^#(?![*:#])/.test(l));
+    const defs = defsRaw.map(l => wkClean(l.replace(/^#\s*/, ''))).filter(d => d.length > 1).slice(0, 4);
+    if (/flexion/.test(h[2])) {
+      if (!out.lemmaOf && defsRaw[0]) { const ls = [...defsRaw[0].matchAll(/\[\[([^\]|#]+)(?:[|#][^\]]*)?\]\]/g)].map(m => m[1]); out.lemmaOf = ls[ls.length - 1] || null; out.form = defs[0] || ''; }
+      continue;
+    }
+    if (!defs.length) continue;
+    for (const m of sec.matchAll(/\{\{T\|es\}\}\s*:([^\n]*)/g)) for (const tr of m[1].matchAll(/\{\{trad[^|{}]*\|es\|([^|{}]+)/g)) { const v = tr[1].trim(); if (v && !out.es.includes(v)) out.es.push(v); }
+    out.entries.push({ pos, g, defs });
+  }
+  out.es = out.es.slice(0, 6);
+  return out.entries.length || out.lemmaOf ? out : null;
+}
+async function wkFetch(page, signal) {
+  const u = `https://fr.wiktionary.org/w/api.php?action=parse&page=${encodeURIComponent(page)}&prop=wikitext&format=json&formatversion=2&redirects=1&origin=*`;
+  const r = await fetch(u, { signal }); if (!r.ok) throw new Error('wiktionnaire ' + r.status);
+  const j = await r.json(); if (!j || !j.parse) return null;
+  return wkParse(j.parse.wikitext, j.parse.title);
+}
+async function wiktLookup(text, signal) {
+  const k = norm(text); if (WK.has(k)) return WK.get(k);
+  const t = String(text).trim().replace(/’/g, "'");
+  const el = x => x.replace(/^(l|d|j|m|t|s|n|c|qu|jusqu|lorsqu|puisqu)'/i, '');
+  const cands = [...new Set([t, t.toLowerCase(), el(t), el(t.toLowerCase())].flatMap(x => [x, x.replace(/'/g, '’')]))].filter(Boolean);
+  let res = null;
+  for (const c of cands) { res = await wkFetch(c, signal); if (res) break; }
+  if (res && !res.entries.length && res.lemmaOf) {
+    const base = await wkFetch(res.lemmaOf, signal);
+    res = base ? Object.assign(base, { form: res.form || `forme de ${res.lemmaOf}` }) : null;
+  } else if (res && res.entries.length && res.lemmaOf && res.form) res.form = 'Aussi : ' + res.form.charAt(0).toLowerCase() + res.form.slice(1);
+  WK.set(k, res);
+  return res;
+}
+const wkPos = e => e.pos === 'nom' && e.g ? (e.g === 'mf' ? 'n.m. et f.' : `n.${e.g}.`) : (WK_POS[e.pos] || e.pos);
+function wkLemma(r) { const e = r.entries[0]; return e && e.pos === 'nom' && (e.g === 'm' || e.g === 'f') && !/\s/.test(r.title) ? (e.g === 'm' ? 'un ' : 'une ') + r.title : r.title; }
+async function runWikt() {
+  const o = LK; if (!o || S.sample) return;
+  o.wk = null; const ctl = new AbortController(); o.ctl = ctl; const tm = setTimeout(() => ctl.abort(), 9000);
+  try { const res = await wiktLookup(o.text, ctl.signal); if (LK !== o) return; o.wk = { res }; }
+  catch { if (LK !== o) return; o.wk = { err: true }; }
+  finally { clearTimeout(tm); }
+  keepInputs(renderLookup);
+}
+function wkHtml() {
+  const o = LK;
+  if (!o.wk) return `<h4>Wiktionnaire</h4><p class="think">Recherche dans le Wiktionnaire…</p>`;
+  if (o.wk.err) return `<h4>Wiktionnaire</h4><p class="muted small">Wiktionnaire injoignable (pas de connexion ?). Tes paquets et les dictionnaires ci-dessous restent là.</p>`;
+  const r = o.wk.res;
+  if (!r) return `<h4>Wiktionnaire</h4><p class="muted small">Pas d’article pour « ${esc(o.text)} ». Essaie la forme de base (infinitif, singulier) ou les dictionnaires ci-dessous.</p>`;
+  return `<h4>Wiktionnaire</h4>
+    <div><span class="lk-main">${esc(wkLemma(r))}</span> <span class="pos">${esc(wkPos(r.entries[0]))}</span></div>
+    ${r.es.length ? `<div class="lk-es" style="margin:2px 0 6px">${esc(r.es.join(' · '))}</div>` : `<div class="tiny muted" style="margin:2px 0 6px">Pas de traduction espagnole sur le Wiktionnaire : regarde WordReference ci-dessous.</div>`}
+    ${r.form ? `<div class="tiny muted">${esc(r.form)}</div>` : ''}
+    ${r.entries.slice(0, 2).map((e, i) => `${i ? `<div class="pos" style="margin-top:6px">${esc(wkPos(e))}</div>` : ''}<ol class="wk">${e.defs.slice(0, 3).map(d => `<li>${esc(d)}</li>`).join('')}</ol>`).join('')}`;
+}
+
+/* ---- settings of the standalone app ---- */
+async function saveBackupFile() {
+  const name = `carnet-${ymd()}.json`, data = backupJSON();
+  try {
+    const f = new File([data], name, { type: 'application/json' });
+    if (navigator.canShare && navigator.canShare({ files: [f] })) { await navigator.share({ files: [f], title: 'Sauvegarde du Carnet' }); return; }
+  } catch (e) { if (e && e.name === 'AbortError') return; }
+  const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([data], { type: 'application/json' })); a.download = name;
+  document.body.appendChild(a); a.click(); setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 1000);
+}
+function pwaSettingsHtml() {
+  const standalone = matchMedia('(display-mode: standalone)').matches || navigator.standalone === true;
+  const ios = /iphone|ipad|ipod/i.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+  return standalone ? '' : `<h2>Installer l’app</h2>${S.installEvt ? '<p class="muted small">Ajoute le Carnet à tes applications : il s’ouvre en plein écran et marche sans connexion.</p><div class="row"><button class="btn primary" id="sInstall">Installer</button></div>' : ios ? '<p class="muted small">Dans Safari, touche le bouton Partager, puis « Sur l’écran d’accueil ». Le Carnet s’ouvrira comme une app, en plein écran, et marchera sans connexion.</p>' : '<p class="muted small">Dans Chrome, ouvre le menu ⋮ puis « Installer l’application » ou « Ajouter à l’écran d’accueil ».</p>'}`;
+}
+function bindPwaSettings(root) {
+  const reopen = () => showPage();
+  $('#sInstall', root)?.addEventListener('click', async () => { const e = S.installEvt; if (!e) return; e.prompt(); try { await e.userChoice; } catch { } S.installEvt = null; reopen(); });
+}
+
+/* sample helpers */
+const SAMPLE_ERR = { not_granted: 'Claude n’est pas autorisé sur cette page.', sampling_disabled: 'Claude n’est pas disponible pour ce compte.', rate_limited: 'Trop de demandes : réessaie dans un moment.', session_expired: 'Reconnecte-toi à Claude.', refused: 'Claude a refusé cette demande.', invalid_json: 'Réponse illisible : réessaie.', upstream_error: 'Connexion interrompue : réessaie.' };
+const sampleErr = e => SAMPLE_ERR[e && e.code] || 'Claude ne répond pas pour l’instant.';
+function hideClaudeIfDenied(e) { if (e && ['not_granted', 'sampling_disabled', 'not_declared', 'capability_disabled', 'capability_removed'].includes(e.code)) S.sample = null; }
+
+/* tts */
+let speakingBtn = null;
+async function speak(text, btn, opts = {}) {
+  if (!S.tts) return;
+  if (speakingBtn === btn && btn) { try { S.tts.stop(); } catch { } return; }
+  try {
+    if (speakingBtn) speakingBtn.classList.remove('on');
+    speakingBtn = btn || null; if (btn) btn.classList.add('on');
+    await S.tts.speak(Array.isArray(text) ? text : String(text).slice(0, 1900), Object.assign({ language: 'fr-FR', rate: S.state.settings.rate }, opts));
+  } catch (e) { if (e && e.code === 'not_granted') { S.tts = null; toast('Lecture audio désactivée.'); } }
+  finally { if (btn) btn.classList.remove('on'); if (speakingBtn === btn) speakingBtn = null; }
+}
+const speakBtn = (attr = '') => S.tts ? `<button class="iconbtn" ${attr} aria-label="Écouter">${ico.speak}</button>` : '';
+
+/* ================= Data loading ================= */
+async function loadJSON(p) { const r = await fetch(p, { cache: 'no-cache' }); if (!r.ok) throw new Error(p + ' ' + r.status); return r.json(); }
+async function loadData() {
+  let m;
+  try { m = await loadJSON('data/manifest.json'); } catch { m = { decks: [], grammar: [], stories: [], news: [] }; }
+  const get = (dir, files) => Promise.all((files || []).map(f => loadJSON(`data/${dir}/${f}`).catch(() => null)));
+  const [decks, gram, stories, news] = await Promise.all([get('decks', m.decks), get('grammar', m.grammar), get('stories', m.stories), get('news', m.news)]);
+  S.decks = decks.filter(Boolean).filter(d => Array.isArray(d.cards));
+  S.deckById = Object.fromEntries(S.decks.map(d => [d.id, d]));
+  S.lessons = gram.filter(Boolean).flatMap(g => g.lessons || []).filter(l => l && l.id);
+  S.lessonById = Object.fromEntries(S.lessons.map(l => [l.id, l]));
+  S.stories = stories.filter(Boolean).flatMap(s => s.stories || []).filter(s => s && s.id && s.text);
+  S.newsFiles = news.filter(Boolean).flatMap(n => n.items || []);
+  mergeNews(); buildLexicon();
+}
+function mergeNews() {
+  const by = {};
+  for (const n of [...(S.newsFiles || []), ...S.newsDb]) if (n && n.id) by[n.id] = n;
+  S.news = Object.values(by).sort((a, b) => (b.date || '').localeCompare(a.date || '') || (a.order || 0) - (b.order || 0));
+  corpus = null;
+}
+
+/* ---- lexicon from thematic decks (offline lookup) ---- */
+let LEX = new Map();
+function lexKeys(fr) {
+  const k = new Set(); const base = norm(fr); k.add(base);
+  const a = norm(stripArt(fr)); k.add(a); k.add(norm(stripSe(a)));
+  return [...k].filter(Boolean);
+}
+function buildLexicon() {
+  LEX = new Map();
+  const add = (key, entry) => { if (!key) return; if (!LEX.has(key)) LEX.set(key, []); const arr = LEX.get(key); if (!arr.some(e => e.fr === entry.fr)) arr.push(entry); };
+  for (const d of S.decks) for (const c of d.cards) {
+    const e = { fr: c.fr, es: c.es, pos: c.pos, note: c.note, deck: d.id, deckTitle: d.title, card: c };
+    for (const k of lexKeys(c.fr)) add(k, e);
+    const m = /\[([^\]]+)\]/.exec(c.ex_fr || ''); if (m) add(norm(m[1]), e);
+  }
+}
+function lexFind(text) {
+  const n = norm(text).replace(/^(l|d|j|m|n|s|t|c|qu|jusqu|lorsqu|puisqu)'/, '');
+  const tries = [norm(text), n, n.replace(/s$/, ''), n.replace(/x$/, ''), n.replace(/e?s$/, '')];
+  const out = []; const seen = new Set();
+  for (const t of tries) for (const e of (LEX.get(t) || [])) if (!seen.has(e.fr)) { seen.add(e.fr); out.push(e); }
+  for (const w of liveWords()) for (const k of lexKeys(w.fr)) if (tries.includes(k) && !seen.has(w.fr)) { seen.add(w.fr); out.unshift({ fr: w.fr, es: w.es, pos: w.pos, note: w.note, mine: true }); }
+  return out.slice(0, 4);
+}
+
+/* ---- corpus of sentences (other contexts) ---- */
+let corpus = null;
+function splitSentences(t) { return String(t || '').replace(/\s+/g, ' ').match(/[^.!?…]+(?:[.!?…]+[»”")]*|$)/g)?.map(s => s.trim()).filter(s => s.length > 12) || []; }
+function buildCorpus() {
+  corpus = [];
+  for (const n of S.news) for (const s of splitSentences(n.body)) corpus.push({ s, src: n.title, kind: 'Actu' });
+  for (const st of S.stories) for (const s of splitSentences(st.text)) corpus.push({ s, src: st.title, kind: 'Récit' });
+  for (const t of S.texts) for (const s of splitSentences(t.text)) corpus.push({ s, src: t.title, kind: t.kind === 'story' ? 'Mon récit' : 'Mon texte' });
+  for (const d of S.decks) for (const c of d.cards) if (c.ex_fr) corpus.push({ s: c.ex_fr.replace(/[\[\]]/g, ''), src: d.title, kind: 'Paquet' });
+  for (const l of S.lessons) for (const b of (l.blocks || [])) if (b.ex) for (const e of b.ex) corpus.push({ s: String(e.fr || '').replace(/\*/g, ''), src: l.title, kind: 'Grammaire' });
+  for (const c of corpus) c.n = norm(c.s);
+}
+function concordance(forms, exclude) {
+  if (!corpus) buildCorpus();
+  const pats = [...new Set(forms.filter(f => f && f.length >= 2))].map(f => {
+    const e = f.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+    return new RegExp(`(^|[^a-z0-9])${e}(?=$|[^a-z0-9])`);
+  });
+  if (!pats.length) return [];
+  const ex = norm(exclude || ''); const out = []; const seen = new Set();
+  for (const c of corpus) {
+    if (out.length >= 6) break;
+    if (c.n === ex || seen.has(c.n)) continue;
+    if (pats.some(p => p.test(c.n))) { out.push(c); seen.add(c.n); }
+  }
+  return out;
+}
+function formsFor(text, lemma, pos) {
+  const f = [norm(text)];
+  if (lemma) {
+    const l = norm(stripSe(stripArt(lemma))); f.push(l);
+    if (/^n\./.test(pos || '') || /adj/.test(pos || '')) f.push(l + 's', l + 'x', l + 'e', l + 'es');
+    if (/^v|verb/.test(pos || '') && /(er|ir|re)$/.test(l) && l.length > 4) {
+      const st = l.slice(0, -2);
+      ['e', 'es', 'ent', 'ons', 'ez', 'é', 'ée', 'és', 'ées', 'ait', 'aient', 'ais', 'era', 'erait', 'ant', 'i', 'it', 'is', 'u', 'ue', 'us', 'ra', 'rait', 'issent', 'issait'].forEach(x => f.push(st + x));
+    }
+  }
+  return f;
+}
+
+/* ================= Tokenizer for tappable texts ================= */
+const TOKEN_RE = /aujourd['’]hui|quelqu['’]une?s?|presqu['’]îles?|(?:jusqu|lorsqu|puisqu|quoiqu|qu|[ldjmnstc])['’](?=[A-Za-zÀ-ÖØ-öø-ÿŒœÆæ])|[A-Za-zÀ-ÖØ-öø-ÿŒœÆæ0-9]+(?:[-‐][A-Za-zÀ-ÖØ-öø-ÿŒœÆæ0-9]+)*/gi;
+function knownForms() {
+  const set = new Set();
+  for (const w of liveWords()) { if (/\s/.test(stripSe(stripArt(w.fr)))) continue; set.add(norm(stripSe(stripArt(w.fr)))); for (const e of (w.ex || [])) { const m = /\[([^\]]+)\]/.exec(e.fr || ''); if (m && !/\s/.test(m[1])) set.add(norm(m[1])); } }
+  return set;
+}
+/** Build tappable HTML for paragraphs; registers tokens into reader context R. */
+function tokenize(R, text, pIdx, known) {
+  text = typo(text);
+  const sents = []; const sre = /[^.!?…]+(?:[.!?…]+[»”")  ]*|$)/g; let sm;
+  while ((sm = sre.exec(text)) && sm[0]) { sents.push([sm.index, sm.index + sm[0].length]); if (sm.index + sm[0].length >= text.length) break; }
+  const sentOf = off => { for (let i = 0; i < sents.length; i++) if (off < sents[i][1]) return i; return sents.length - 1; };
+  let html = '', last = 0, m; TOKEN_RE.lastIndex = 0;
+  while ((m = TOKEN_RE.exec(text))) {
+    html += esc(text.slice(last, m.index));
+    const i = R.tokens.length; const s = sentOf(m.index);
+    R.tokens.push({ w: m[0], p: pIdx, a: m.index, b: m.index + m[0].length, s, sa: sents[s] ? sents[s][0] : 0, sb: sents[s] ? sents[s][1] : text.length });
+    const k = known.has(norm(m[0])) ? ' known' : '';
+    html += `<span class="w${k}" data-i="${i}">${esc(m[0])}</span>`;
+    last = m.index + m[0].length;
+  }
+  html += esc(text.slice(last));
+  R.paras[pIdx] = text;
+  return html;
+}
+
+/* ================= Router & tabs ================= */
+const TABS = ['aujourdhui', 'lire', 'mots', 'grammaire'];
+function route() {
+  const h = location.hash.replace('#', '');
+  S.tab = TABS.includes(h) ? h : 'aujourdhui';
+  for (const a of $$('.tabs a')) a.setAttribute('aria-current', a.dataset.tab === S.tab ? 'page' : 'false');
+  closePages(); closeSheet(true); refresh(); window.scrollTo(0, 0);
+}
+function refresh() {
+  if (!S.loaded) return;
+  const v = $('#view');
+  if (S.tab === 'aujourdhui') renderToday(v);
+  else if (S.tab === 'lire') renderLire(v);
+  else if (S.tab === 'mots') renderMots(v);
+  else renderGram(v);
+  updateBadge();
+}
+function updateBadge() { const n = dueCount().total; const b = $('#badge'); b.hidden = !n; b.textContent = n > 99 ? '99+' : n; }
+
+/* ---- full-screen pages (stack) ---- */
+const PAGES = [];
+function openPage(title, render) { PAGES.push({ title, render }); pushLayer(); showPage(); }
+function showPage() {
+  const top = PAGES[PAGES.length - 1]; const pg = $('#page');
+  if (!top) { pg.hidden = true; document.body.style.overflow = ''; refresh(); return; }
+  pg.hidden = false; document.body.style.overflow = 'hidden';
+  $('#ptitle').textContent = top.title; $('#ptools').innerHTML = '';
+  const body = $('#pbody'); body.innerHTML = '<div class="wrap"></div>'; body.scrollTop = 0;
+  top.render(body.firstChild, $('#ptools'));
+}
+function closePage(fromPop) { if (fromPop !== true && PAGES.length) popLayer(); const p = PAGES.pop(); if (p && p.cleanup) p.cleanup(); if (S.tts) try { S.tts.stop(); } catch { } showPage(); }
+function closePages() { resetLayers(); while (PAGES.length) { const p = PAGES.pop(); if (p.cleanup) p.cleanup(); } $('#page').hidden = true; document.body.style.overflow = ''; }
+$('#back').addEventListener('click', closePage);
+document.addEventListener('keydown', e => {
+  if (e.key === 'Escape') { if (!$('#sheet').hidden) closeSheet(); else if (PAGES.length) closePage(); }
+});
+
+/* ================= SRS (SM-2, Anki-like) ================= */
+const DIRS = () => S.state.settings.dir === 'both' ? ['f', 'r'] : [S.state.settings.dir];
+function cardState(w, d) { return (w.srs && w.srs[d]) || null; }
+function isNew(w, d) { const c = cardState(w, d); return !c || !c.reps && !c.last; }
+function srsNext(c, g) {
+  const t = TODAY(); const n = Object.assign({ ivl: 0, ease: 2.5, reps: 0, lapses: 0 }, c || {});
+  if (g === 0) { n.lapses++; n.reps = 0; n.ivl = 0; n.ease = Math.max(1.3, n.ease - 0.2); n.due = t; }
+  else if (g === 1) { n.ivl = n.reps ? Math.max(1, Math.round(n.ivl * 1.2)) : 1; n.ease = Math.max(1.3, n.ease - 0.15); n.reps++; n.due = t + n.ivl; }
+  else if (g === 2) { n.ivl = n.reps === 0 ? 1 : n.reps === 1 ? 3 : Math.max(n.ivl + 1, Math.round(n.ivl * n.ease)); n.reps++; n.due = t + n.ivl; }
+  else { n.ivl = n.reps === 0 ? 4 : Math.max(n.ivl + 2, Math.round(n.ivl * n.ease * 1.3)); n.ease += 0.15; n.reps++; n.due = t + n.ivl; }
+  n.last = t; if (!n.first) n.first = t; return n;
+}
+const ivlLabel = d => d <= 0 ? '< 1 j' : d < 30 ? d + ' j' : d < 365 ? Math.round(d / 30) + ' mois' : (d / 365).toFixed(1).replace('.0', '') + ' an';
+function introducedToday() { const t = TODAY(); let n = 0; for (const w of liveWords()) for (const d of ['f', 'r']) { const c = cardState(w, d); if (c && c.first === t) n++; } return n; }
+function dueCount() {
+  const t = TODAY(); let due = 0, fresh = 0;
+  for (const w of liveWords()) for (const d of DIRS()) {
+    if (isNew(w, d)) { if (d === 'r' && DIRS().length === 2 && isNew(w, 'f')) continue; fresh++; }
+    else if (cardState(w, d).due <= t) due++;
+  }
+  const newLeft = Math.max(0, S.state.settings.newPerDay - introducedToday());
+  return { due, fresh: Math.min(fresh, newLeft), total: due + Math.min(fresh, newLeft) };
+}
+function buildQueue(onlyIds) {
+  const t = TODAY(); const due = [], fresh = [];
+  for (const w of liveWords()) {
+    if (onlyIds && !onlyIds.has(w.id)) continue;
+    for (const d of DIRS()) {
+      if (isNew(w, d)) { if (d === 'r' && DIRS().length === 2 && isNew(w, 'f')) continue; fresh.push({ id: w.id, d }); }
+      else if (cardState(w, d).due <= t) due.push({ id: w.id, d, due: cardState(w, d).due });
+    }
+  }
+  fresh.sort((a, b) => (S.words[a.id].added || 0) - (S.words[b.id].added || 0));
+  const newLeft = onlyIds ? fresh.length : Math.max(0, S.state.settings.newPerDay - introducedToday());
+  const q = shuffle(due).concat(fresh.slice(0, newLeft));
+  // interleave new cards among reviews
+  const rev = q.filter(c => !isNew(S.words[c.id], c.d)), nw = q.filter(c => isNew(S.words[c.id], c.d));
+  const out = []; while (rev.length || nw.length) { if (rev.length) out.push(rev.shift()); if (rev.length) out.push(rev.shift()); if (nw.length) out.push(nw.shift()); }
+  return out;
+}
+
+/* ================= Words ================= */
+function wordId(fr) { return 'w_' + slug(stripArt(fr) || fr); }
+function addWord(o, quiet) {
+  const id = o.id || wordId(o.fr);
+  const ex = (o.ex || []).filter(e => e && e.fr);
+  const ex0 = S.words[id];
+  if (ex0 && !ex0.deleted) {
+    const w = clone(ex0); let ch = false;
+    for (const e of ex) if (!w.ex.some(x => norm(x.fr) === norm(e.fr))) { w.ex.unshift(e); ch = true; }
+    w.ex = w.ex.slice(0, 6);
+    if (!w.es && o.es) { w.es = o.es; ch = true; }
+    if (ch) saveWord(w);
+    if (!quiet) toast(ch ? 'Déjà dans tes mots : contexte ajouté' : 'Déjà dans tes mots');
+    return w;
+  }
+  const w = { id, fr: o.fr.trim(), es: (o.es || '').trim(), pos: o.pos || '', note: o.note || '', ex: ex.slice(0, 6), deck: o.deck || null, added: Date.now(), srs: {} };
+  saveWord(w); touch();
+  if (!quiet) toast('Ajouté à « Mes mots »');
+  return w;
+}
+const cardEx = (c, deckId) => c.ex_fr ? Object.assign({ fr: c.ex_fr, es: c.ex_es || '', src: S.deckById[deckId]?.title || '' }, Array.isArray(c.wrong) && c.wrong.length >= 3 ? { wrong: c.wrong.slice(0, 3).map(String) } : {}) : null;
+function cardToWord(c, deckId) { const e = cardEx(c, deckId); return { fr: c.fr, es: c.es, pos: c.pos, note: c.note, ex: e ? [e] : [], deck: deckId }; }
+const hasWord = fr => { const w = S.words[wordId(fr)]; return !!(w && !w.deleted); };
+const markBr = s => esc(typo(s)).replace(/\[([^\]]+)\]/g, '<mark>$1</mark>');
+const blankQ = s => esc(typo(s)).replace(/(\S*)___(\S*)/, '<span class="nw">$1<span class="blank">___</span>$2</span>');
+const blankBr = s => esc(typo(s)).replace(/\[([^\]]+)\]/g, '<span class="blank">___</span>');
+
+/* ================= TODAY ================= */
+function renderToday(v) {
+  const dc = dueCount(); const words = liveWords(); const st = streak();
+  const lastDate = S.news[0]?.date; const top = S.news.filter(n => n.date === lastDate).slice(0, 3);
+  const unread = S.stories.filter(s => !S.state.read['story:' + s.id]);
+  const pool = unread.length ? unread : S.stories;
+  const story = pool.length ? pool[TODAY() % pool.length] : null;
+  const gDone = Object.keys(S.state.grammar).length;
+  v.innerHTML = `
+  <div class="hero">
+    <div class="kicker">${esc(frDate(ymd()))}</div>
+    ${words.length ? `<div class="big">${dc.total}<small>${dc.total === 1 ? 'carte à réviser' : 'cartes à réviser'}</small></div>
+    <p class="lead">${dc.due} à revoir · ${dc.fresh} nouvelles · ${words.length} mots dans ton carnet${st ? ` · série de ${st} jour${st > 1 ? 's' : ''}` : ''}</p>
+    <div class="row" style="margin-top:14px"><button class="btn primary" id="goRev" ${dc.total ? '' : 'disabled'}>Réviser</button><button class="btn" id="goQuiz" ${words.length >= 4 ? '' : 'disabled'}>Mettre en pratique</button></div>`
+    : `<h1 style="font-size:26px">Ton carnet est vide pour l’instant</h1><p class="lead">Lis un article ou un récit et touche un mot pour le chercher et l’ajouter, ou pioche dans un paquet thématique (escalade, maths, politique…).</p><div class="row" style="margin-top:14px"><button class="btn primary" id="goDecks">Voir les paquets</button></div>`}
+  </div>
+  <h2>À la une${lastDate ? ` <span class="muted small" style="font-weight:500">· ${esc(frDate(lastDate, { day: 'numeric', month: 'long' }))}</span>` : ''}</h2>
+  <div class="card" style="padding:4px 16px">${top.length ? top.map(n => newsItem(n)).join('') : '<p class="muted">Pas encore d’articles.</p>'}</div>
+  ${story ? `<h2>Le récit du jour</h2>
+  <div class="card"><div class="row"><span class="tag">${esc(themeLabel(story.theme))}</span><span class="tag ${story.level === 'C1' ? 'red' : 'green'}">${esc(story.level || 'B2')}</span></div>
+    <h3 style="font:600 22px/1.2 var(--read);margin:10px 0 6px">${esc(story.title)}</h3>
+    <p class="muted" style="margin:0 0 12px;font-family:var(--read)">${esc(typo(String(story.text).slice(0, 120)))}…</p>
+    <div class="row"><button class="btn primary small" data-story="${esc(story.id)}">Lire</button><button class="btn small ghost" id="rndStory">Un autre au hasard</button></div></div>` : ''}
+  <h2>Grammaire express</h2>
+  <div class="card"><p style="margin:0 0 12px">10 questions tirées des leçons B2–C1, en priorité celles que tu maîtrises le moins.</p>
+    <div class="row"><button class="btn primary small" id="goDrill" ${S.lessons.length ? '' : 'disabled'}>Commencer</button><span class="muted small">${gDone} leçon${gDone > 1 ? 's' : ''} travaillée${gDone > 1 ? 's' : ''} sur ${S.lessons.length}</span></div></div>`;
+  bindCommon(v);
+  $('#goRev', v)?.addEventListener('click', () => startReview());
+  $('#goQuiz', v)?.addEventListener('click', () => startQuiz());
+  $('#goDecks', v)?.addEventListener('click', () => { S.mots = 'paquets'; location.hash = '#mots'; });
+  $('#goDrill', v)?.addEventListener('click', () => startDrill());
+  $('#rndStory', v)?.addEventListener('click', () => { const s = pick(pool); if (s) openStory(s); });
+}
+function bindCommon(root) {
+  for (const b of $$('[data-news]', root)) b.addEventListener('click', () => { const n = S.news.find(x => x.id === b.dataset.news); if (n) openNews(n); });
+  for (const b of $$('[data-story]', root)) b.addEventListener('click', () => { const s = S.stories.find(x => x.id === b.dataset.story); if (s) openStory(s); });
+  for (const b of $$('[data-text]', root)) b.addEventListener('click', () => { const t = S.texts.find(x => x.id === b.dataset.text); if (t) openText(t); });
+}
+function newsItem(n) {
+  const read = S.state.read['news:' + n.id];
+  return `<button class="item${read ? ' read' : ''}" data-news="${esc(n.id)}"><div class="m" style="margin:0 0 4px"><span class="tag${n.cat === 'France' ? ' red' : ''}">${esc(n.cat || 'Actu')}</span>${n.kind === 'breve' && n.source ? `<span>${esc(n.source)}</span>` : ''}${read ? '<span>lu</span>' : ''}</div><div class="t">${esc(typo(n.title))}</div><div class="s">${esc(typo(n.chapo || (n.kind === 'breve' ? n.body : '') || ''))}</div></button>`;
+}
+const THEMES = { tous: 'Tous', escalade: 'Escalade', labo: 'Labo', train: 'Train', paris: 'Paris', voyage: 'Voyage', societe: 'Société', absurde: 'Absurde', quotidien: 'Quotidien' };
+const themeLabel = t => THEMES[t] || (t ? t[0].toUpperCase() + t.slice(1) : 'Récit');
+
+/* ================= LIRE ================= */
+function renderLire(v) {
+  const seg = `<div class="seg" role="group" aria-label="Type de lecture">${[['actu', 'Actu'], ['recits', 'Récits'], ['coller', 'Mes textes']].map(([k, l]) => `<button data-seg="${k}" aria-pressed="${S.lire === k}">${l}</button>`).join('')}</div>`;
+  let body = '';
+  if (S.lire === 'actu') {
+    const dates = [...new Set(S.news.map(n => n.date))].slice(0, 10);
+    if (!S.newsDate || !dates.includes(S.newsDate)) S.newsDate = dates[0];
+    const list = S.news.filter(n => n.date === S.newsDate);
+    body = `<h1>Actualité</h1><p class="lead">${PWA ? 'Les titres du jour de la presse française (Le Monde, franceinfo, France 24, Le Figaro), mis à jour matin et soir.' : 'Une revue de presse écrite chaque matin pour toi, à partir des médias français et internationaux.'} Touche n’importe quel mot pendant ta lecture.</p>
+      <div class="chips" style="margin-top:14px">${dates.map(d => `<button class="chip" data-date="${esc(d)}" aria-pressed="${d === S.newsDate}">${esc(frDate(d, { weekday: 'short', day: 'numeric', month: 'short' }))}</button>`).join('')}</div>
+      <div class="card" style="padding:4px 16px">${list.length ? list.map(newsItem).join('') : '<p class="muted">Aucun article.</p>'}</div>`;
+  } else if (S.lire === 'recits') {
+    const themes = ['tous', ...new Set(S.stories.map(s => s.theme))];
+    const mine = S.texts.filter(t => t.kind === 'story');
+    const list = S.stories.filter(s => S.storyTheme === 'tous' || s.theme === S.storyTheme);
+    body = `<h1>Récits en 100 mots</h1><p class="lead">Des micro-fictions avec une chute, à lire entre deux stations.</p>
+      <div class="chips" style="margin-top:14px">${themes.map(t => `<button class="chip" data-theme="${esc(t)}" aria-pressed="${t === S.storyTheme}">${esc(themeLabel(t))}</button>`).join('')}</div>
+      ${S.sample ? `<div class="card" style="margin-bottom:12px"><h3>Inventer une histoire</h3><p class="muted small" style="margin:4px 0 10px">Claude écrit un récit inédit sur le thème choisi${liveWords().length >= 3 ? ', avec quelques mots de ton carnet' : ''}.</p>
+        <div class="row"><select id="genTheme" style="width:auto;flex:1">${Object.entries(THEMES).filter(([k]) => k !== 'tous').map(([k, l]) => `<option value="${k}"${k === (S.storyTheme === 'tous' ? 'escalade' : S.storyTheme) ? ' selected' : ''}>${l}</option>`).join('')}</select><button class="btn primary" id="genStory">Écrire</button></div><p id="genMsg" class="hint" hidden></p></div>` : ''}
+      ${mine.length ? `<div class="card" style="padding:4px 16px;margin-bottom:12px">${mine.slice(0, 8).map(t => `<button class="item" data-text="${esc(t.id)}"><div class="m" style="margin:0 0 4px"><span class="tag green">Inventé pour toi</span><span>${esc(themeLabel(t.theme))}</span></div><div class="t">${esc(t.title)}</div></button>`).join('')}</div>` : ''}
+      <div class="card" style="padding:4px 16px">${list.map(s => { const read = S.state.read['story:' + s.id]; return `<button class="item${read ? ' read' : ''}" data-story="${esc(s.id)}"><div class="m" style="margin:0 0 4px"><span class="tag">${esc(themeLabel(s.theme))}</span><span class="tag ${s.level === 'C1' ? 'red' : 'green'}">${esc(s.level || 'B2')}</span>${read ? '<span>lu</span>' : ''}</div><div class="t">${esc(typo(s.title))}</div><div class="s">${esc(typo(String(s.text).slice(0, 140)))}</div></button>`; }).join('') || '<p class="muted">Aucun récit.</p>'}</div>`;
+  } else {
+    const pasted = S.texts.filter(t => t.kind !== 'story');
+    body = `<h1>Mes textes</h1><p class="lead">Colle un article, un mail du labo, un message… et lis-le avec les mêmes outils.</p>
+      <div class="card" style="margin-top:14px"><div class="field"><label for="pTitle">Titre</label><input type="text" id="pTitle" placeholder="Ex. : Article sur la réforme"></div>
+      <div class="field"><label for="pText">Texte en français</label><textarea id="pText" placeholder="Colle ton texte ici"></textarea></div>
+      <div class="row end"><button class="btn primary" id="pGo">Lire ce texte</button></div></div>
+      ${pasted.length ? `<h2>Déjà collés</h2><div class="card" style="padding:4px 16px">${pasted.map(t => `<button class="item" data-text="${esc(t.id)}"><div class="t">${esc(t.title)}</div><div class="s">${esc(String(t.text).slice(0, 120))}</div></button>`).join('')}</div>` : ''}`;
+  }
+  v.innerHTML = seg + body;
+  for (const b of $$('[data-seg]', v)) b.addEventListener('click', () => { S.lire = b.dataset.seg; refresh(); });
+  for (const b of $$('[data-date]', v)) b.addEventListener('click', () => { S.newsDate = b.dataset.date; refresh(); });
+  for (const b of $$('[data-theme]', v)) b.addEventListener('click', () => { S.storyTheme = b.dataset.theme; refresh(); });
+  bindCommon(v);
+  $('#pGo', v)?.addEventListener('click', () => {
+    const text = $('#pText').value.trim(); if (text.length < 3) { toast('Colle d’abord un texte.'); return; }
+    const t = { id: 't' + Date.now().toString(36), kind: 'paste', title: $('#pTitle').value.trim() || text.slice(0, 40) + '…', text: text.slice(0, 20000), created: Date.now() };
+    S.texts.unshift(t); saveTexts(); corpus = null; openText(t);
+  });
+  $('#genStory', v)?.addEventListener('click', () => genStory($('#genTheme').value));
+}
+async function genStory(theme) {
+  const btn = $('#genStory'), msg = $('#genMsg'); if (!S.sample) return;
+  btn.disabled = true; msg.hidden = false; msg.textContent = 'Claude écrit ton histoire…';
+  const mine = shuffle(liveWords()).slice(0, 5).map(w => w.fr);
+  const prompt = `Écris une micro-fiction ORIGINALE en français de France (100 à 140 mots) dans l'esprit du concours chilien « Santiago en 100 palabras » : une scène du quotidien, des détails concrets, une chute finale surprenante et drôle ou touchante.
+Lecteur : un doctorant en mathématiques hispanophone (niveau B2–C1) qui vit en Île-de-France, grimpe et prend le RER.
+Thème : ${THEMES[theme] || theme}.
+Le texte doit être riche en noms concrets et en verbes précis du quotidien.${mine.length >= 3 ? ` Utilise naturellement au moins trois de ces mots qu'il apprend : ${mine.join(', ')}.` : ''}
+Réponds UNIQUEMENT avec un objet JSON : {"title": "titre court", "text": "le texte (paragraphes séparés par \\n\\n)", "glossary": [{"fr": "nom avec un/une ou verbe à l'infinitif", "es": "traducción al español"}]} — 6 à 8 entrées de glossaire, toutes présentes dans le texte.`;
+  try {
+    const r = await S.sample.json(prompt, { cache: false });
+    if (!r || !r.text) throw { code: 'invalid_json' };
+    const t = { id: 's' + Date.now().toString(36), kind: 'story', theme, title: String(r.title || 'Sans titre'), text: String(r.text), glossary: Array.isArray(r.glossary) ? r.glossary.filter(g => g && g.fr).map(g => ({ fr: String(g.fr), es: String(g.es || '') })) : [], created: Date.now() };
+    S.texts.unshift(t); saveTexts(); corpus = null; msg.hidden = true; openText(t);
+  } catch (e) { hideClaudeIfDenied(e); msg.textContent = sampleErr(e); }
+  finally { btn.disabled = false; }
+}
+
+/* ---- reader ---- */
+function markRead(k) { const r = S.state.read; r[k] = Date.now(); const ks = Object.keys(r); if (ks.length > 900) ks.sort((a, b) => r[a] - r[b]).slice(0, ks.length - 800).forEach(x => delete r[x]); saveState(); }
+function openNews(n) {
+  markRead('news:' + n.id); touch();
+  openReader({
+    title: n.title, kicker: n.cat, meta: [frDate(n.date, { weekday: 'long', day: 'numeric', month: 'long' }), [...new Set((n.sources || []).map(s => s.name).filter(Boolean))].slice(0, 3).join(', ')].filter(Boolean),
+    chapo: n.chapo, paras: String(n.body || '').split(/\n\s*\n/), vocab: n.vocab, sources: n.sources, src: n.title, breve: n.kind === 'breve',
+  });
+}
+function openStory(s) {
+  markRead('story:' + s.id); touch();
+  openReader({ title: s.title, kicker: themeLabel(s.theme), meta: [s.level || 'B2', wc(s.text) + ' mots'], paras: String(s.text).split(/\n\s*\n/), vocab: s.glossary, vocabTitle: 'Glossaire', src: s.title, next: () => { const pool = S.stories.filter(x => !S.state.read['story:' + x.id] && x.id !== s.id); return pool.length ? pick(pool) : null; } });
+}
+function openText(t) {
+  touch();
+  openReader({ title: t.title, kicker: t.kind === 'story' ? 'Inventé pour toi' : 'Mon texte', meta: [wc(t.text) + ' mots'], paras: String(t.text).split(/\n\s*\n|\n/).filter(p => p.trim()), vocab: t.glossary, vocabTitle: 'Glossaire', src: t.title, textId: t.id });
+}
+const wc = s => (String(s).match(/[A-Za-zÀ-ÿœŒ]+/g) || []).length;
+function openReader(doc) {
+  const R = { tokens: [], paras: [], doc, sel: null };
+  openPage(doc.kicker || 'Lecture', (root, tools) => {
+    const known = knownForms(); let pi = 0;
+    const paras = doc.paras.filter(p => p.trim());
+    const bodyHtml = paras.map(p => `<p data-p="${pi}">${tokenize(R, p.trim(), pi++, known)}</p>`).join('');
+    const vocab = (doc.vocab || []).filter(x => x && x.fr);
+    root.innerHTML = `<article class="reader">
+      ${doc.kicker ? `<div class="kicker">${esc(doc.kicker)}</div>` : ''}<h1>${esc(typo(doc.title))}</h1>
+      ${doc.chapo ? `<p class="chapo">${esc(typo(doc.chapo))}</p>` : ''}
+      <div class="meta">${(doc.meta || []).map(m => `<span>${esc(m)}</span>`).join('<span>·</span>')}</div>
+      <div class="body" id="rbody">${bodyHtml}</div>
+      ${vocab.length ? `<h2>${esc(doc.vocabTitle || 'Vocabulaire')}</h2><div class="vocab card" style="padding:4px 14px">${vocab.map((x, i) => `<div class="v"><div><b>${esc(x.fr)}</b><div class="muted small">${esc(x.es || '')}</div></div><button class="iconbtn${hasWord(x.fr) ? ' on' : ''}" data-v="${i}" aria-label="Ajouter ${esc(x.fr)}">${hasWord(x.fr) ? ico.check : ico.plus}</button></div>`).join('')}</div>` : ''}
+      ${doc.breve && safeUrl(doc.sources?.[0]?.url) ? `<div class="row" style="margin-top:18px"><a class="btn" href="${esc(safeUrl(doc.sources[0].url))}" target="_blank" rel="noopener">Lire l’article complet ↗</a></div><p class="hint">Titre et résumé publiés par ${esc(doc.sources[0].name || 'le journal')} dans son flux d’actualités. L’article complet est sur son site, parfois réservé aux abonnés.</p>` : ''}
+      ${!doc.breve && (doc.sources || []).length ? `<h2>Sources</h2><div class="sources">${doc.sources.map(s => safeUrl(s.url) ? `<a href="${esc(safeUrl(s.url))}" target="_blank" rel="noopener">${esc(s.name || s.url)} ↗</a>` : '').join('')}</div><p class="hint">Articles rédigés par Claude à partir de ces sources ; lis l’original pour aller plus loin.</p>` : ''}
+      <p class="hint">Astuce : touche un mot pour le chercher, puis élargis la sélection avec « + » pour une expression. Les mots soulignés en pointillés sont déjà dans ton carnet.</p>
+      ${doc.next ? `<div class="row" style="margin-top:18px"><button class="btn" id="nextStory">Récit suivant</button></div>` : ''}
+      ${doc.textId ? `<div class="row" style="margin-top:18px"><button class="btn ghost small" id="delText" style="color:var(--red)">Supprimer ce texte</button></div>` : ''}
+    </article>`;
+    // tools: font size + listen
+    tools.innerHTML = `<button class="iconbtn" id="fsDown" aria-label="Texte plus petit" style="font-weight:700">A−</button><button class="iconbtn" id="fsUp" aria-label="Texte plus grand" style="font-weight:700;font-size:19px">A+</button>${S.tts ? `<button class="iconbtn" id="listen" aria-label="Écouter le texte">${ico.speak}</button>` : ''}`;
+    $('#fsDown', tools).onclick = () => setFs(-1); $('#fsUp', tools).onclick = () => setFs(1);
+    $('#listen', tools)?.addEventListener('click', e => listenAll(R, paras, e.currentTarget, root));
+    root.addEventListener('click', e => {
+      const w = e.target.closest('.w'); if (w) { selectTok(R, +w.dataset.i, +w.dataset.i, root); return; }
+      const v = e.target.closest('[data-v]'); if (v) { const x = vocab[+v.dataset.v]; const sentence = findSentence(R, x.fr); addWord({ fr: x.fr, es: x.es, ex: sentence ? [{ fr: sentence, src: doc.src }] : [] }); v.classList.add('on'); v.innerHTML = ico.check; }
+    });
+    root.addEventListener('mouseup', () => { const s = String(window.getSelection() || '').trim(); if (s && s.length > 1 && s.length < 80 && /\s/.test(s)) { const node = window.getSelection().anchorNode?.parentElement?.closest('.w'); openLookup({ text: s, sentence: node ? sentenceOf(R, +node.dataset.i) : '', src: doc.src, R: null }); } });
+    $('#nextStory', root)?.addEventListener('click', () => { const n = doc.next(); if (n) { closePage(); openStory(n); } else toast('Tu as tout lu !'); });
+    $('#delText', root)?.addEventListener('click', () => { S.texts = S.texts.filter(t => t.id !== doc.textId); saveTexts(); corpus = null; closePage(); });
+  });
+}
+function setFs(d) { const s = S.state.settings; s.fs = Math.max(15, Math.min(26, s.fs + d)); document.documentElement.style.setProperty('--fs', s.fs + 'px'); saveState(); }
+function listenAll(R, paras, btn, root) {
+  if (!S.tts) return;
+  if (btn.classList.contains('on')) { try { S.tts.stop(); } catch { } btn.classList.remove('on'); return; }
+  btn.classList.add('on');
+  const lines = paras.map((p, i) => ({ text: p.slice(0, 1900), id: 'p' + i, language: 'fr-FR' }));
+  let off = null; try { off = S.tts.onLine(({ id }) => { $$('#rbody p', root).forEach(p => p.classList.toggle('speaking', 'p' + p.dataset.p === id)); }); } catch { }
+  S.tts.speak(lines, { rate: S.state.settings.rate }).catch(() => { }).finally(() => { btn.classList.remove('on'); $$('#rbody p.speaking', root).forEach(p => p.classList.remove('speaking')); if (typeof off === 'function') off(); });
+}
+function sentenceOf(R, i) { const t = R.tokens[i]; if (!t) return ''; return R.paras[t.p].slice(t.sa, t.sb).trim(); }
+function bracketed(R, a, b) {
+  const ta = R.tokens[a], tb = R.tokens[b]; const p = R.paras[ta.p];
+  const s0 = ta.sa, s1 = Math.max(ta.sb, tb.sb);
+  return (p.slice(s0, ta.a) + '[' + p.slice(ta.a, tb.b) + ']' + p.slice(tb.b, s1)).trim();
+}
+function findSentence(R, fr) {
+  const target = stripSe(stripArt(fr)).toLowerCase().replace(/[’']/g, "'");
+  if (target.length > 2) for (let p = 0; p < R.paras.length; p++) {
+    const txt = R.paras[p]; const i = txt.toLowerCase().replace(/[’']/g, "'").indexOf(target);
+    if (i < 0) continue;
+    const tok = R.tokens.find(t => t.p === p && t.sa <= i && i < t.sb);
+    const sa = tok ? tok.sa : 0, sb = tok ? tok.sb : txt.length;
+    return (txt.slice(sa, i) + '[' + txt.slice(i, i + target.length) + ']' + txt.slice(i + target.length, sb)).trim();
+  }
+  const isVerb = /^(se |s['’])/i.test(fr) || /(er|ir|re)$/i.test(target);
+  const forms = formsFor(fr, fr, isVerb ? 'v.' : 'n.');
+  for (let i = 0; i < R.tokens.length; i++) if (forms.includes(norm(R.tokens[i].w))) return bracketed(R, i, i);
+  return '';
+}
+function selectTok(R, a, b, root) {
+  const ta = R.tokens[a], tb = R.tokens[b]; if (!ta || !tb || ta.p !== tb.p) return;
+  R.sel = { a, b };
+  $$('.w.sel', root).forEach(e => e.classList.remove('sel'));
+  for (let i = a; i <= b; i++) root.querySelector(`.w[data-i="${i}"]`)?.classList.add('sel');
+  const text = R.paras[ta.p].slice(ta.a, tb.b);
+  openLookup({ text, sentence: sentenceOf(R, a), ctx: bracketed(R, a, b), src: R.doc.src, R, root });
+}
+
+/* ================= Lookup sheet ================= */
+let LK = null;
+function closeSheet(fromPop) { if (fromPop !== true && !$('#sheet').hidden) popLayer(); if (LK && LK.ctl) LK.ctl.abort(); LK = null; $('#sheet').hidden = true; $$('.w.sel').forEach(e => e.classList.remove('sel')); }
+$('#sheet').addEventListener('click', e => { if (e.target.id === 'sheet') closeSheet(); });
+const DICTS = [
+  ['WordReference', w => `https://www.wordreference.com/fres/${encodeURIComponent(w)}`],
+  ['Reverso Context', w => `https://context.reverso.net/traduccion/frances-espanol/${encodeURIComponent(w)}`],
+  ['Linguee', w => `https://www.linguee.es/espanol-frances/search?query=${encodeURIComponent(w)}`],
+  ['Larousse', w => `https://www.larousse.fr/dictionnaires/francais/${encodeURIComponent(w)}`],
+  ['CNRTL', w => `https://www.cnrtl.fr/definition/${encodeURIComponent(w)}`],
+  ['Wiktionnaire', w => `https://fr.wiktionary.org/wiki/${encodeURIComponent(w)}`],
+];
+const deeplUrl = s => `https://www.deepl.com/translator#fr/es/${encodeURIComponent(s.replace(/\//g, '\\/'))}`;
+function openLookup(o) {
+  if (LK && LK.ctl) LK.ctl.abort();
+  LK = Object.assign({ ai: null, ctl: null }, o);
+  const sh = $('#sheet'); if (sh.hidden) pushLayer(); sh.hidden = false;
+  renderLookup();
+  if (S.sample) runAI(); else if (PWA) runWikt();
+}
+function renderLookup() {
+  const o = LK; const body = $('#sheetBody');
+  const lex = lexFind(o.text);
+  const ai = o.ai;
+  const wk = o.wk && o.wk.res;
+  const lemma = ai && ai.lemma ? String(ai.lemma) : (lex[0] ? lex[0].fr : wk ? wkLemma(wk) : o.text);
+  const dictWord = stripArt(lemma) || o.text;
+  const conc = concordance(formsFor(o.text, ai?.lemma || lex[0]?.fr, ai?.pos || lex[0]?.pos), o.sentence);
+  const es0 = (ai && ai.es) || (lex[0] && lex[0].es) || (wk && wk.es[0]) || '';
+  body.innerHTML = `
+    <div class="lk-head"><input type="text" id="lkText" value="${esc(o.text)}" aria-label="Mot ou expression" autocomplete="off" autocapitalize="off" spellcheck="false">${speakBtn('id="lkSpeak"')}<button class="iconbtn" id="lkClose" aria-label="Fermer">${ico.close}</button></div>
+    ${o.R ? `<div class="row" style="margin:8px 0 2px"><button class="btn small" id="lkL" aria-label="Ajouter le mot précédent">‹ + mot</button><button class="btn small" id="lkR" aria-label="Ajouter le mot suivant">mot + ›</button>${o.R.sel && o.R.sel.b > o.R.sel.a ? `<button class="btn small ghost" id="lkReset">Un seul mot</button>` : ''}</div>` : ''}
+    ${o.sentence ? `<div class="ex muted" style="margin:10px 0 2px">${o.ctx ? markBr(o.ctx) : esc(typo(o.sentence))}</div>` : ''}
+    <div class="lk-sec" id="lkAI">${aiHtml()}</div>
+    ${lex.length ? `<div class="lk-sec"><h4>Dans tes paquets</h4>${lex.map(e => `<div style="margin:4px 0"><span class="lk-main">${esc(e.fr)}</span> <span class="pos">${esc(e.pos || '')}</span> — <span class="lk-es">${esc(e.es || '')}</span>${e.note ? `<div class="muted small">${esc(e.note)}</div>` : ''}${e.deckTitle ? `<div class="tiny muted">${esc(e.deckTitle)}</div>` : e.mine ? '<div class="tiny muted">Dans ton carnet</div>' : ''}</div>`).join('')}</div>` : ''}
+    <div class="lk-sec"><h4>Ajouter à mes mots</h4>
+      <div class="row"><input type="text" id="lkFr" value="${esc(lemma)}" aria-label="Forme à apprendre" style="flex:1 1 150px"><input type="text" id="lkEs" value="${esc(es0)}" placeholder="traducción" aria-label="Traduction" style="flex:1 1 150px"></div>
+      <div class="row" style="margin-top:10px"><button class="btn primary" id="lkAdd">${hasWord(lemma) ? 'Déjà dans le carnet · ajouter ce contexte' : 'Ajouter à mes mots'}</button></div></div>
+    ${conc.length ? `<div class="lk-sec"><h4>Ailleurs dans tes lectures</h4>${conc.map(c => `<div class="ex">${hlForms(c.s, formsFor(o.text, ai?.lemma || lex[0]?.fr, ai?.pos || lex[0]?.pos))}<span class="es">${esc(c.kind)} · ${esc(c.src)}</span></div>`).join('')}</div>` : ''}
+    <div class="lk-sec"><h4>Dictionnaires et contextes</h4><div class="dicts">${DICTS.map(([n, f]) => `<a href="${esc(f(dictWord))}" target="_blank" rel="noopener">${n}</a>`).join('')}${o.sentence ? `<a href="${esc(deeplUrl(o.sentence))}" target="_blank" rel="noopener">Phrase sur DeepL</a>` : ''}</div></div>`;
+  const tx = $('#lkText');
+  tx.addEventListener('change', () => { const v = tx.value.trim(); if (v && v !== LK.text) { LK.text = v; LK.ai = null; LK.ctx = LK.sentence && LK.sentence.toLowerCase().includes(v.toLowerCase()) ? LK.sentence.replace(new RegExp(v.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), 'i'), m => '[' + m + ']') : null; renderLookup(); if (S.sample) runAI(); else if (PWA) runWikt(); } });
+  $('#lkClose').onclick = closeSheet;
+  $('#lkSpeak')?.addEventListener('click', e => speak(LK.text, e.currentTarget));
+  if (o.R) {
+    const R = o.R, sel = R.sel;
+    $('#lkL').onclick = () => { if (sel.a > 0 && R.tokens[sel.a - 1].p === R.tokens[sel.a].p) selectTok(R, sel.a - 1, sel.b, o.root); };
+    $('#lkR').onclick = () => { if (sel.b < R.tokens.length - 1 && R.tokens[sel.b + 1].p === R.tokens[sel.b].p) selectTok(R, sel.a, sel.b + 1, o.root); };
+    $('#lkReset')?.addEventListener('click', () => selectTok(R, sel.a, sel.a, o.root));
+  }
+  $('#lkAdd').onclick = () => {
+    const fr = $('#lkFr').value.trim(); const es = $('#lkEs').value.trim(); if (!fr) return;
+    const ctx = LK.ctx || (LK.sentence ? LK.sentence : '');
+    const exs = ctx ? [{ fr: ctx, src: LK.src || '' }] : [];
+    const card = lex.find(e => e.card && norm(stripArt(e.fr)) === norm(stripArt(fr)));
+    if (card) { const ce = cardEx(card.card, card.deck); if (ce) exs.push(ce); }
+    addWord({ fr, es, pos: (ai && ai.pos) || (card && card.pos) || (lex[0] && lex[0].pos) || (wk && wk.entries[0] ? wkPos(wk.entries[0]) : ''), note: ai && ai.sense ? String(ai.sense) : (card?.note || lex[0]?.note || ''), ex: exs, deck: card ? card.deck : null });
+    if (o.root) for (const t of o.root.querySelectorAll('.w.sel')) t.classList.add('known');
+    closeSheet();
+  };
+  for (const id of ['#lkFr', '#lkEs']) $(id)?.addEventListener('input', e => { e.target.dataset.touched = 1; });
+  $('#lkRetry')?.addEventListener('click', runAI);
+}
+function hlForms(s, forms) {
+  let h = esc(typo(s)); const nf = forms.filter(Boolean);
+  // highlight by scanning words
+  return h.replace(/[A-Za-zÀ-ÖØ-öø-ÿŒœ'’-]+/g, m => nf.includes(norm(m)) ? `<mark>${m}</mark>` : m);
+}
+function aiHtml() {
+  const o = LK;
+  if (!S.sample && PWA) return wkHtml();
+  if (!S.sample) return `<h4>Traduction</h4><p class="muted small">La traduction en contexte par Claude n’est pas disponible ici : utilise les paquets et les dictionnaires ci-dessous.</p>`;
+  if (o.err) return `<h4>Claude</h4><p class="muted small">${esc(o.err)}</p><button class="btn small" id="lkRetry">Réessayer</button>`;
+  if (!o.ai) return `<h4>En contexte</h4><p class="think">Claude cherche le sens dans cette phrase…</p>`;
+  const a = o.ai;
+  return `<h4>En contexte</h4>
+    <div><span class="lk-main">${esc(a.lemma || o.text)}</span> <span class="pos">${esc(a.pos || '')}${a.register && a.register !== 'courant' ? ' · ' + esc(a.register) : ''}</span></div>
+    <div class="lk-es" style="margin:2px 0 6px">${esc(a.es || '')}</div>
+    ${a.sense ? `<div class="small">${esc(a.sense)}</div>` : ''}
+    ${a.form ? `<div class="tiny muted" style="margin-top:4px">${esc(a.form)}</div>` : ''}
+    ${(a.alt || []).length ? `<div class="small muted" style="margin-top:6px">Autres sens : ${esc(a.alt.join(' · '))}</div>` : ''}
+    ${(a.examples || []).length ? `<div style="margin-top:8px">${a.examples.map(e => `<div class="ex">${hlForms(e.fr || '', formsFor(o.text, a.lemma, a.pos))}<span class="es">${esc(e.es || '')}</span></div>`).join('')}</div>` : ''}
+    ${(a.expr || []).length ? `<div style="margin-top:8px"><div class="tiny muted" style="font-weight:700">Expressions</div>${a.expr.map(e => `<div class="small" style="margin:3px 0"><b style="font-family:var(--read)">${esc(e.fr || '')}</b> — ${esc(e.es || '')}</div>`).join('')}</div>` : ''}`;
+}
+async function runAI() {
+  const o = LK; if (!o || !S.sample) return;
+  o.err = null; o.ai = null; const ctl = new AbortController(); o.ctl = ctl;
+  const sentence = (o.sentence || '').slice(0, 600);
+  const prompt = `Tu es un dictionnaire bilingue français→espagnol (espagnol latino-américain, compréhensible au Chili) pour un apprenant hispanophone de niveau B2 qui vit en France (doctorant en mathématiques, grimpeur).
+Expression sélectionnée : «${o.text.slice(0, 160)}»
+${sentence ? `Phrase où elle apparaît : «${sentence}»` : 'Pas de contexte.'}
+Donne le sens DANS CETTE PHRASE. Réponds UNIQUEMENT par un objet JSON :
+{"lemma": "forme de dictionnaire (nom AVEC un/une ; verbe à l'infinitif, avec se si pronominal ; adjectif au masculin singulier ; expression sous sa forme canonique)",
+ "pos": "n.m.|n.f.|n.m.pl.|n.f.pl.|v.|v. pron.|adj.|adv.|loc.|expr.|prép.|conj.",
+ "es": "traduction principale dans ce contexte",
+ "alt": ["0 à 3 autres sens fréquents (en espagnol)"],
+ "sense": "en espagnol, 1 phrase : ce que veut dire le mot ici, nuance ou registre",
+ "form": "si la forme est fléchie : analyse courte en français (ex. « participe passé de se rendre compte »), sinon chaîne vide",
+ "register": "courant|familier|soutenu|technique",
+ "examples": [{"fr": "exemple court et naturel", "es": "traducción"}],
+ "expr": [{"fr": "expression courante avec ce mot", "es": "traducción"}]}
+Trois exemples variés (vie quotidienne, labo/études, sport ou actualité) ; 0 à 3 expressions.`;
+  try {
+    const r = await S.sample.json(prompt, { modelTier: 'quick', signal: ctl.signal, cache: { gcTime: 864e5 } });
+    if (LK !== o) return;
+    if (!r || typeof r !== 'object') throw { code: 'invalid_json' };
+    o.ai = { lemma: String(r.lemma || ''), pos: String(r.pos || ''), es: String(r.es || ''), alt: (Array.isArray(r.alt) ? r.alt : []).map(String).slice(0, 3), sense: String(r.sense || ''), form: String(r.form || ''), register: String(r.register || ''), examples: (Array.isArray(r.examples) ? r.examples : []).filter(e => e && e.fr).slice(0, 3).map(e => ({ fr: String(e.fr), es: String(e.es || '') })), expr: (Array.isArray(r.expr) ? r.expr : []).filter(e => e && e.fr).slice(0, 3).map(e => ({ fr: String(e.fr), es: String(e.es || '') })) };
+    keepInputs(renderLookup);
+  } catch (e) {
+    if (LK !== o || (e && e.code === 'cancelled')) return;
+    hideClaudeIfDenied(e); o.err = sampleErr(e); keepInputs(renderLookup);
+  }
+}
+function keepInputs(fn) {
+  const fr = $('#lkFr'), es = $('#lkEs'); const fv = fr && fr.dataset.touched ? fr.value : null, ev = es && es.dataset.touched ? es.value : null;
+  const sc = $('#sheet .sheet-card').scrollTop; fn();
+  if (fv != null) { $('#lkFr').value = fv; $('#lkFr').dataset.touched = 1; } if (ev != null) { $('#lkEs').value = ev; $('#lkEs').dataset.touched = 1; }
+  $('#sheet .sheet-card').scrollTop = sc;
+}
+
+/* ================= MOTS ================= */
+function renderMots(v) {
+  const words = liveWords(); const dc = dueCount();
+  const seg = `<div class="seg" role="group" aria-label="Vue">${[['mes', 'Mes mots'], ['paquets', 'Paquets thématiques']].map(([k, l]) => `<button data-seg="${k}" aria-pressed="${S.mots === k}">${l}</button>`).join('')}</div>`;
+  let body = '';
+  if (S.mots === 'mes') {
+    const q = norm(S.q); const t = TODAY();
+    let list = words.filter(w => !q || norm(w.fr).includes(q) || norm(w.es).includes(q));
+    const nextDue = w => Math.min(...DIRS().map(d => isNew(w, d) ? -1 : cardState(w, d).due));
+    if (S.sort === 'recent') list.sort((a, b) => (b.added || 0) - (a.added || 0));
+    else if (S.sort === 'due') list.sort((a, b) => nextDue(a) - nextDue(b));
+    else if (S.sort === 'hard') list.sort((a, b) => lapses(b) - lapses(a));
+    else list.sort((a, b) => stripArt(a.fr).localeCompare(stripArt(b.fr), 'fr'));
+    body = `<div class="row" style="justify-content:space-between"><h1>Mes mots</h1><button class="iconbtn" id="settings" aria-label="Réglages">${ico.gear}</button></div>
+      <p class="lead">${words.length} mot${words.length > 1 ? 's' : ''} · ${dc.due} à revoir · ${dc.fresh} nouveaux aujourd’hui</p>
+      <div class="row" style="margin:14px 0 6px"><button class="btn primary" id="rev" ${dc.total ? '' : 'disabled'}>Réviser${dc.total ? ' (' + dc.total + ')' : ''}</button><button class="btn" id="quiz" ${words.length >= 4 ? '' : 'disabled'}>Pratiquer</button>${S.sample ? `<button class="btn" id="write" ${words.length ? '' : 'disabled'}>Écrire</button>` : ''}</div>
+      ${words.length ? `<div class="row" style="margin:14px 0 4px"><input type="search" id="q" placeholder="Chercher (français ou espagnol)" value="${esc(S.q)}" style="flex:1 1 180px"><select id="sort" style="width:auto">${[['recent', 'Récents'], ['due', 'À revoir'], ['hard', 'Difficiles'], ['az', 'A → Z']].map(([k, l]) => `<option value="${k}"${S.sort === k ? ' selected' : ''}>${l}</option>`).join('')}</select></div>
+      <div id="wlist">${list.slice(0, 400).map(w => { const nd = nextDue(w); return `<div class="wordrow" data-w="${esc(w.id)}" tabindex="0" role="button"><div class="fr">${esc(w.fr)} <span class="pos">${esc(w.pos || '')}</span></div><div class="es">${esc(w.es || '—')}</div><div class="due">${nd < 0 ? '<span class="tag green">nouveau</span>' : nd <= t ? '<span class="tag red">à revoir</span>' : 'dans ' + ivlLabel(nd - t)}</div></div>`; }).join('')}</div>`
+      : `<div class="empty" style="margin-top:16px">Aucun mot encore. Touche des mots dans tes lectures, ou ajoute un paquet thématique.<div style="margin-top:12px"><button class="btn primary small" id="toDecks">Voir les paquets</button></div></div>`}`;
+  } else {
+    body = `<h1>Paquets thématiques</h1><p class="lead">Vocabulaire préparé pour ta vie en France : ajoute ce que tu ne connais pas encore à ton carnet.</p>
+      <div class="stack" style="margin-top:16px">${S.decks.map(d => { const n = d.cards.filter(c => hasWord(c.fr)).length; const pct = Math.round(100 * n / Math.max(1, d.cards.length)); return `<button class="card item" data-deck="${esc(d.id)}" style="border:1px solid var(--line)"><div class="row" style="justify-content:space-between;flex-wrap:nowrap"><div class="t" style="font-family:var(--ui);font-weight:700">${esc(d.title)}</div><span class="tiny muted" style="white-space:nowrap">${n}/${d.cards.length}</span></div><div class="s">${esc(d.subtitle || '')}</div><div class="bar" style="width:100%;margin-top:10px"><i style="width:${pct}%"></i></div></button>`; }).join('') || '<p class="muted">Paquets en cours de chargement.</p>'}</div>`;
+  }
+  v.innerHTML = seg + body;
+  for (const b of $$('[data-seg]', v)) b.addEventListener('click', () => { S.mots = b.dataset.seg; refresh(); });
+  $('#rev', v)?.addEventListener('click', () => startReview());
+  $('#quiz', v)?.addEventListener('click', () => startQuiz());
+  $('#write', v)?.addEventListener('click', () => startWrite());
+  $('#toDecks', v)?.addEventListener('click', () => { S.mots = 'paquets'; refresh(); });
+  $('#settings', v)?.addEventListener('click', openSettings);
+  const qi = $('#q', v); if (qi) { qi.addEventListener('input', () => { S.q = qi.value; const pos = qi.selectionStart; refresh(); const n = $('#q'); n.focus(); try { n.setSelectionRange(pos, pos); } catch { } }); }
+  $('#sort', v)?.addEventListener('change', e => { S.sort = e.target.value; refresh(); });
+  for (const r of $$('[data-w]', v)) { const open = () => openWord(S.words[r.dataset.w]); r.addEventListener('click', open); r.addEventListener('keydown', e => { if (e.key === 'Enter') open(); }); }
+  for (const b of $$('[data-deck]', v)) b.addEventListener('click', () => openDeck(S.deckById[b.dataset.deck]));
+}
+const lapses = w => Object.values(w.srs || {}).reduce((s, c) => s + (c.lapses || 0), 0);
+function openWord(w) {
+  if (!w) return;
+  const sh = $('#sheet'); sh.hidden = false; LK = null;
+  const t = TODAY();
+  const st = DIRS().map(d => { const c = cardState(w, d); return `${d === 'f' ? 'FR → ES' : 'ES → FR'} : ${!c || isNew(w, d) ? 'nouveau' : c.due <= t ? 'à revoir' : 'dans ' + ivlLabel(c.due - t)}${c && c.lapses ? ` · ${c.lapses} oubli${c.lapses > 1 ? 's' : ''}` : ''}`; }).join('<br>');
+  $('#sheetBody').innerHTML = `
+    <div class="lk-head"><div class="lk-main grow" style="font-size:22px">${esc(w.fr)} <span class="pos">${esc(w.pos || '')}</span></div>${speakBtn('id="wSpeak"')}<button class="iconbtn" id="wClose" aria-label="Fermer">${ico.close}</button></div>
+    <div class="field"><label for="wFr">Français</label><input type="text" id="wFr" value="${esc(w.fr)}"></div>
+    <div class="field"><label for="wEs">Espagnol</label><input type="text" id="wEs" value="${esc(w.es || '')}"></div>
+    <div class="field"><label for="wNote">Note</label><input type="text" id="wNote" value="${esc(w.note || '')}"></div>
+    ${(w.ex || []).length ? `<div class="lk-sec"><h4>Contextes</h4>${w.ex.map(e => `<div class="ex">${markBr(e.fr)}${e.es ? `<span class="es">${esc(e.es)}</span>` : ''}${e.src ? `<span class="es tiny">${esc(e.src)}</span>` : ''}</div>`).join('')}</div>` : ''}
+    <div class="lk-sec"><h4>Révision</h4><div class="small muted">${st}</div></div>
+    <div class="lk-sec"><h4>Dictionnaires</h4><div class="dicts">${DICTS.map(([n, f]) => `<a href="${esc(f(stripArt(w.fr)))}" target="_blank" rel="noopener">${n}</a>`).join('')}</div></div>
+    <div class="row" style="margin-top:8px;justify-content:space-between"><button class="btn ghost" id="wDel" style="color:var(--red)">Supprimer</button><button class="btn primary" id="wSave">Enregistrer</button></div>`;
+  $('#wClose').onclick = closeSheet;
+  $('#wSpeak')?.addEventListener('click', e => speak(w.fr, e.currentTarget));
+  $('#wSave').onclick = () => { const n = clone(w); n.fr = $('#wFr').value.trim() || w.fr; n.es = $('#wEs').value.trim(); n.note = $('#wNote').value.trim(); saveWord(n); closeSheet(); refresh(); toast('Enregistré'); };
+  $('#wDel').onclick = () => { const b = $('#wDel'); if (!b.dataset.sure) { b.dataset.sure = 1; b.textContent = 'Confirmer la suppression'; return; } saveWord({ id: w.id, deleted: true }); closeSheet(); refresh(); toast('Mot supprimé'); };
+}
+function openDeck(d) {
+  if (!d) return;
+  openPage(d.title, (root) => {
+    const draw = () => {
+      const notIn = d.cards.filter(c => !hasWord(c.fr));
+      const tags = [...new Set(d.cards.map(c => c.tag).filter(Boolean))];
+      root.innerHTML = `<h1 style="font-size:26px">${esc(d.title)}</h1><p class="lead">${esc(d.subtitle || '')}</p>
+        <div class="row" style="margin:14px 0"><button class="btn primary" id="addAll" ${notIn.length ? '' : 'disabled'}>Tout ajouter (${notIn.length})</button><button class="btn" id="add10" ${notIn.length ? '' : 'disabled'}>10 au hasard</button></div>
+        <p class="hint" style="margin-bottom:8px">Conseil : n’ajoute que les mots que tu ne connais pas — touche « + » sur chaque carte.</p>
+        ${tags.length > 1 ? tags.map(tg => `<h2>${esc(tg)}</h2>${cardsHtml(d.cards.filter(c => c.tag === tg))}`).join('') + cardsHtml(d.cards.filter(c => !c.tag)) : cardsHtml(d.cards)}`;
+      $('#addAll', root).onclick = () => { for (const c of notIn) addWord(cardToWord(c, d.id), true); toast(notIn.length + ' mots ajoutés'); draw(); };
+      $('#add10', root).onclick = () => { const s = shuffle(notIn).slice(0, 10); for (const c of s) addWord(cardToWord(c, d.id), true); toast(s.length + ' mots ajoutés'); draw(); };
+      for (const b of $$('[data-c]', root)) b.addEventListener('click', () => { const c = d.cards.find(x => x.id === b.dataset.c); if (!c) return; if (hasWord(c.fr)) { openWord(S.words[wordId(c.fr)]); return; } addWord(cardToWord(c, d.id)); b.classList.add('on'); b.innerHTML = ico.check; });
+      for (const b of $$('[data-sp]', root)) b.addEventListener('click', e => { const c = d.cards.find(x => x.id === b.dataset.sp); if (c) speak(c.fr, e.currentTarget); });
+    };
+    const cardsHtml = cs => cs.length ? `<div class="card" style="padding:2px 14px">${cs.map(c => `<div class="v" style="display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px;padding:12px 0;border-bottom:1px solid var(--line)"><div><div><b style="font:600 17px var(--read)">${esc(c.fr)}</b> <span class="pos">${esc(c.pos || '')}</span></div><div class="lk-es" style="font-size:15px">${esc(c.es)}</div>${c.ex_fr ? `<div class="ex" style="font-size:14px">${markBr(c.ex_fr)}</div>` : ''}${c.note ? `<div class="tiny muted">${esc(c.note)}</div>` : ''}</div><div style="display:flex;flex-direction:column;gap:2px">${S.tts ? `<button class="iconbtn" data-sp="${esc(c.id)}" aria-label="Écouter">${ico.speak}</button>` : ''}<button class="iconbtn${hasWord(c.fr) ? ' on' : ''}" data-c="${esc(c.id)}" aria-label="Ajouter ${esc(c.fr)}">${hasWord(c.fr) ? ico.check : ico.plus}</button></div></div>`).join('')}</div>` : '';
+    draw();
+  });
+}
+function openSettings() {
+  openPage('Réglages', root => {
+    const s = S.state.settings;
+    root.innerHTML = `<h1 style="font-size:26px">Réglages</h1>
+      <div class="field"><label for="sDir">Sens des cartes</label><select id="sDir"><option value="both"${s.dir === 'both' ? ' selected' : ''}>Les deux (FR → ES puis ES → FR)</option><option value="f"${s.dir === 'f' ? ' selected' : ''}>Français → espagnol</option><option value="r"${s.dir === 'r' ? ' selected' : ''}>Espagnol → français</option></select></div>
+      <div class="field"><label for="sNew">Nouvelles cartes par jour</label><select id="sNew">${[5, 10, 15, 20, 30, 50].map(n => `<option${n === s.newPerDay ? ' selected' : ''}>${n}</option>`).join('')}</select></div>
+      <div class="field"><label for="sRate">Vitesse de lecture audio</label><select id="sRate">${[[0.75, 'Lente'], [0.9, 'Posée'], [1, 'Normale'], [1.15, 'Rapide']].map(([n, l]) => `<option value="${n}"${n === s.rate ? ' selected' : ''}>${l}</option>`).join('')}</select></div>
+      <h2>Sauvegarde</h2>
+      <p class="muted small">${PWA ? 'Ton carnet est enregistré sur cet appareil, sans synchronisation. Garde une sauvegarde de temps en temps ; elle sert aussi à passer tes mots de la version Claude à cette app (Réglages → Copier la sauvegarde, là-bas, puis Importer ici).' : S.cloud === 'ok' ? 'Ton carnet est synchronisé avec ton compte Claude : il te suit sur le téléphone et l’ordinateur.' : 'Ton carnet est enregistré dans ce navigateur. Connecte-toi à Claude pour le synchroniser entre appareils.'}${PWA ? '' : ' Tu peux aussi copier une sauvegarde.'}</p>
+      <div class="row"><button class="btn" id="exp">Copier la sauvegarde</button>${PWA ? '<button class="btn" id="dl">Enregistrer un fichier</button>' : ''}<button class="btn" id="imp">Importer…</button></div>
+      <div id="impBox" hidden style="margin-top:12px"><textarea id="impText" placeholder="Colle ici une sauvegarde (JSON)"></textarea><div class="row end" style="margin-top:8px">${PWA ? '<label class="btn ghost" style="cursor:pointer">Choisir un fichier<input type="file" id="impFile" accept="application/json,.json" hidden></label>' : ''}<button class="btn primary" id="impGo">Importer</button></div></div>
+      <textarea id="expText" hidden readonly style="margin-top:12px"></textarea>
+      ${PWA ? pwaSettingsHtml() : ''}
+      <h2>Statistiques</h2><div class="stat"><div><b>${liveWords().length}</b>mots</div><div><b>${streak()}</b>jours de série</div><div><b>${Object.values(S.state.stats.days).reduce((a, b) => a + b, 0)}</b>activités (120 j)</div></div>`;
+    $('#sDir', root).onchange = e => { s.dir = e.target.value; saveState(); };
+    $('#sNew', root).onchange = e => { s.newPerDay = +e.target.value; saveState(); };
+    $('#sRate', root).onchange = e => { s.rate = +e.target.value; saveState(); };
+    if (PWA) bindPwaSettings(root);
+    $('#dl', root)?.addEventListener('click', () => saveBackupFile());
+    $('#impFile', root)?.addEventListener('change', async e => { const f = e.target.files && e.target.files[0]; if (f) { $('#impText', root).value = await f.text(); toast('Fichier chargé : touche Importer'); } });
+    $('#exp', root).onclick = async () => { const data = backupJSON(); try { await navigator.clipboard.writeText(data); toast('Sauvegarde copiée'); } catch { const t = $('#expText', root); t.hidden = false; t.value = data; t.select(); toast('Copie le texte ci-dessous'); } };
+    $('#imp', root).onclick = () => { $('#impBox', root).hidden = false; };
+    $('#impGo', root).onclick = () => {
+      try { const d = JSON.parse($('#impText', root).value); if (!d || d.app !== 'carnet') throw 0; let n = 0; for (const w of Object.values(d.words || {})) { const l = S.words[w.id]; if (!l || (w.upd || 0) > (l.upd || 0)) { S.words[w.id] = w; dirty.add(w.id); n++; } } LS.set('words', S.words); persistDirty(); flushDirty(); if (d.state) { mergeState(d.state); saveState(); } if (Array.isArray(d.texts)) { const ids = new Set(S.texts.map(t => t.id)); for (const t of d.texts) if (t && t.id && !ids.has(t.id)) S.texts.push(t); S.texts.sort((a, b) => (b.created || 0) - (a.created || 0)); saveTexts(); } toast(n + ' mots importés'); }
+      catch { toast('Sauvegarde illisible'); }
+    };
+  });
+}
+
+/* ---- Review session (flashcards) ---- */
+function startReview(onlyIds) {
+  const q = buildQueue(onlyIds);
+  if (!q.length) { toast('Rien à réviser pour l’instant'); return; }
+  let done = 0, shown = false;
+  openPage('Révision', (root, tools) => {
+    const draw = () => {
+      if (!q.length) { root.innerHTML = `<div class="hero"><div class="kicker">Terminé</div><div class="big">${done}<small>cartes révisées</small></div><p class="lead">Bravo. Reviens demain : les cartes reviendront juste avant que tu les oublies.</p><div class="row" style="margin-top:14px"><button class="btn primary" id="toQuiz">Mettre en pratique</button><button class="btn" id="fin">Fermer</button></div></div>`; $('#fin', root).onclick = closePage; $('#toQuiz', root).onclick = () => { closePage(); startQuiz(); }; return; }
+      const c = q[0]; const w = S.words[c.id]; if (!w || w.deleted) { q.shift(); draw(); return; }
+      const ex = (w.ex || [])[0]; const st = cardState(w, c.d);
+      const prev = [0, 1, 2, 3].map(g => { const n = srsNext(st, g); return g === 0 ? '< 1 min' : ivlLabel(n.ivl); });
+      const front = c.d === 'f'
+        ? `<div class="dirl">Français → espagnol</div><div class="q">${esc(w.fr)}</div><div class="pos" style="margin-top:6px">${esc(w.pos || '')}</div>${ex && !shown ? `<div style="margin-top:12px"><button class="btn small ghost" id="ctx">Voir le contexte</button></div>` : ''}`
+        : `<div class="dirl">Espagnol → français</div><div class="q" style="font-family:var(--ui)">${esc(w.es || '—')}</div><div class="pos" style="margin-top:6px">${esc(w.pos || '')}</div>${ex && !shown ? `<div style="margin-top:12px"><button class="btn small ghost" id="ctx">Indice</button></div>` : ''}`;
+      const back = shown ? (c.d === 'f'
+        ? `<div class="a">${esc(w.es || '—')}</div>`
+        : `<div class="a" style="font-family:var(--read)">${esc(w.fr)}</div>`) +
+        (ex ? `<div class="ex" style="margin-top:14px;text-align:left">${markBr(ex.fr)}${ex.es ? `<span class="es">${esc(ex.es)}</span>` : ''}</div>` : '') +
+        (w.note ? `<div class="tiny muted" style="margin-top:8px;text-align:left">${esc(w.note)}</div>` : '') : '';
+      root.innerHTML = `<div class="progress"><i style="width:${Math.round(100 * done / (done + q.length || 1))}%"></i></div>
+        <div class="card flash" id="fc">${front}<div id="ctxBox"></div>${back}</div>
+        ${shown ? `<div class="grades">${['À revoir', 'Difficile', 'Bien', 'Facile'].map((l, g) => `<button class="g${g}" data-g="${g}">${l}<small>${prev[g]}</small></button>`).join('')}</div>`
+          : `<button class="btn primary" id="show" style="width:100%;margin-top:14px;min-height:56px">Voir la réponse</button>`}
+        <p class="hint" style="text-align:center">${q.length} restante${q.length > 1 ? 's' : ''}${isNew(w, c.d) ? ' · nouvelle carte' : ''}</p>`;
+      tools.innerHTML = speakBtn('id="rSpeak"');
+      $('#rSpeak', tools)?.addEventListener('click', e => speak(shown || c.d === 'f' ? w.fr : '', e.currentTarget));
+      $('#ctx', root)?.addEventListener('click', () => { $('#ctxBox', root).innerHTML = `<div class="ex" style="margin-top:14px;text-align:left">${c.d === 'f' ? markBr(ex.fr) : blankBr(ex.fr)}</div>`; $('#ctx', root).remove(); });
+      $('#show', root)?.addEventListener('click', () => { shown = true; draw(); if (c.d === 'r' && S.tts) speak(w.fr); });
+      for (const b of $$('[data-g]', root)) b.addEventListener('click', () => grade(+b.dataset.g));
+    };
+    const grade = g => {
+      const c = q.shift(); const w = clone(S.words[c.id]); w.srs = w.srs || {};
+      w.srs[c.d] = srsNext(cardState(w, c.d), g); saveWord(w); touch();
+      if (g === 0) q.splice(Math.min(4, q.length), 0, c); else done++;
+      shown = false; draw();
+    };
+    const key = e => { if (!$('#sheet').hidden || PAGES[PAGES.length - 1]?.title !== 'Révision') return; if (e.target.matches('input,textarea,select')) return; if (!shown && (e.key === ' ' || e.key === 'Enter')) { e.preventDefault(); shown = true; draw(); } else if (shown && /^[1-4]$/.test(e.key)) grade(+e.key - 1); };
+    document.addEventListener('keydown', key); PAGES[PAGES.length - 1].cleanup = () => document.removeEventListener('keydown', key);
+    draw();
+  });
+}
+
+/* ---- Practice quiz: choose the right word in context ---- */
+function surfaceOf(w) {
+  const exs = (w.ex || []).filter(e => /\[[^\]]+\]/.test(e.fr || '')); if (!exs.length) return null;
+  const withW = exs.filter(e => Array.isArray(e.wrong) && e.wrong.length >= 3);
+  const e = withW.length && Math.random() < 0.6 ? pick(withW) : pick(exs);
+  return { e, s: /\[([^\]]+)\]/.exec(e.fr)[1] };
+}
+function localQuiz(n = 10) {
+  const words = liveWords(); const withCtx = words.filter(w => surfaceOf(w));
+  const weight = w => 1 + lapses(w) * 2 + (DIRS().some(d => isNew(w, d)) ? 1 : 0) + (DIRS().some(d => { const c = cardState(w, d); return c && c.due <= TODAY(); }) ? 2 : 0);
+  const chosen = shuffle(withCtx).sort((a, b) => weight(b) - weight(a)).slice(0, n * 2);
+  const qs = [];
+  for (const w of shuffle(chosen)) {
+    if (qs.length >= n) break;
+    const sf = surfaceOf(w); let opts = (sf.e.wrong || []).slice(0, 3);
+    if (opts.length < 3) {
+      const same = words.filter(o => o.id !== w.id && (o.pos || '') === (w.pos || '')).map(o => surfaceOf(o)?.s || stripArt(o.fr));
+      const any = words.filter(o => o.id !== w.id).map(o => surfaceOf(o)?.s || stripArt(o.fr));
+      opts = [...new Set([...shuffle(same), ...shuffle(any)])].filter(x => norm(x) !== norm(sf.s)).slice(0, 3);
+    }
+    if (opts.length < 3) continue;
+    qs.push({ id: w.id, q: sf.e.fr.replace(/\[[^\]]+\]/, '___'), answer: sf.s, options: shuffle([sf.s, ...opts]), es: sf.e.es || '', why: `${w.fr} — ${w.es}` });
+  }
+  return qs;
+}
+function startQuiz() {
+  const words = liveWords(); if (words.length < 4) { toast('Ajoute au moins 4 mots'); return; }
+  openPage('Mettre en pratique', (root) => {
+    root.innerHTML = `<h1 style="font-size:26px">Mettre en pratique</h1><p class="lead">Choisis le mot qui complète la phrase. Les erreurs renvoient le mot en révision.</p>
+      <div class="stack" style="margin-top:16px">
+        <button class="card item" id="qLocal" style="border:1px solid var(--line)"><div class="t" style="font-family:var(--ui);font-weight:700">Avec mes contextes</div><div class="s">Les phrases où tu as trouvé tes mots. Immédiat, fonctionne hors connexion.</div></button>
+        ${S.sample ? `<button class="card item" id="qAI" style="border:1px solid var(--line)"><div class="t" style="font-family:var(--ui);font-weight:700">Nouvelles phrases avec Claude</div><div class="s">Claude écrit des phrases inédites autour de tes mots à revoir, avec des pièges bien choisis.</div></button>` : ''}
+      </div><p id="qMsg" class="hint" hidden></p>`;
+    $('#qLocal', root).onclick = () => { const qs = localQuiz(10); if (qs.length < 3) { const m = $('#qMsg', root); m.hidden = false; m.textContent = 'Pas assez de mots avec contexte : ajoute des mots depuis tes lectures ou les paquets.'; return; } runQuiz(root, qs); };
+    $('#qAI', root)?.addEventListener('click', () => aiQuiz(root));
+  });
+}
+async function aiQuiz(root) {
+  const m = $('#qMsg', root); m.hidden = false; m.textContent = 'Claude prépare 10 phrases… (quelques secondes)';
+  $$('.card.item', root).forEach(b => b.disabled = true);
+  const words = liveWords();
+  const weight = w => lapses(w) * 2 + (DIRS().some(d => { const c = cardState(w, d); return c && c.due <= TODAY() + 1; }) ? 3 : 0) + Math.random() * 2;
+  const target = [...words].sort((a, b) => weight(b) - weight(a)).slice(0, 10);
+  const others = shuffle(words.filter(w => !target.includes(w))).slice(0, 20).map(w => w.fr);
+  const prompt = `Tu crées un exercice de vocabulaire (choix multiple) pour un hispanophone de niveau B2 qui vit en France : doctorant en mathématiques, grimpeur, qui parle de politique et de voyages au labo.
+Mots à pratiquer (JSON) : ${JSON.stringify(target.map(w => ({ id: w.id, fr: w.fr, es: w.es, pos: w.pos })))}
+Autres mots qu'il apprend (pour les distracteurs) : ${JSON.stringify(others)}
+Pour CHAQUE mot à pratiquer, écris UNE phrase nouvelle, naturelle et vivante (labo, escalade, train, actualité, vie quotidienne), où le mot apparaît une seule fois sous la forme fléchie qui convient, remplacée par ___ .
+Donne 4 options : la bonne forme + 3 distracteurs de MÊME forme grammaticale (genre, nombre, temps, accord) pour que la grammaire ne trahisse pas la réponse ; plausibles mais clairement faux dans la phrase ; pris de préférence parmi les mots de la liste. Une seule réponse correcte.
+Réponds UNIQUEMENT avec un tableau JSON : [{"id": "id du mot", "q": "phrase avec ___", "answer": "forme correcte", "options": ["a", "b", "c", "d"], "es": "traducción de la frase completa", "why": "en español, 1 frase: por qué es esta palabra"}]`;
+  try {
+    const r = await S.sample.json(prompt, { cache: false });
+    const qs = (Array.isArray(r) ? r : []).filter(x => x && typeof x.q === 'string' && x.q.includes('___') && Array.isArray(x.options) && x.options.length === 4 && x.options.map(String).includes(String(x.answer)))
+      .map(x => ({ id: String(x.id || ''), q: String(x.q), answer: String(x.answer), options: shuffle(x.options.map(String)), es: String(x.es || ''), why: String(x.why || '') }));
+    if (qs.length < 3) throw { code: 'invalid_json' };
+    runQuiz(root, qs);
+  } catch (e) { hideClaudeIfDenied(e); m.textContent = sampleErr(e); $$('.card.item', root).forEach(b => b.disabled = false); }
+}
+function runQuiz(root, qs) {
+  let i = 0, score = 0; const missed = [];
+  const draw = () => {
+    if (i >= qs.length) {
+      root.innerHTML = `<div class="hero"><div class="kicker">Résultat</div><div class="big">${score}<small>/ ${qs.length}</small></div><p class="lead">${missed.length ? 'Les mots ratés reviennent dans tes révisions d’aujourd’hui.' : 'Sans faute !'}</p><div class="row" style="margin-top:14px"><button class="btn primary" id="again">Encore</button><button class="btn" id="fin">Fermer</button></div></div>
+        ${missed.length ? `<h2>À retravailler</h2><div class="card" style="padding:4px 16px">${missed.map(w => `<div class="wordrow" style="cursor:default"><div class="fr">${esc(w.fr)}</div><div class="es">${esc(w.es)}</div></div>`).join('')}</div>` : ''}`;
+      $('#fin', root).onclick = closePage; $('#again', root).onclick = () => { closePage(); startQuiz(); };
+      return;
+    }
+    const x = qs[i];
+    root.innerHTML = `<div class="progress"><i style="width:${Math.round(100 * i / qs.length)}%"></i></div>
+      <div class="kicker">Question ${i + 1} / ${qs.length}</div>
+      <p class="qtext">${blankQ(x.q)}</p>
+      <div class="opts">${x.options.map((o, k) => `<button class="opt" data-k="${k}">${esc(o)}</button>`).join('')}</div><div id="fb"></div>`;
+    for (const b of $$('.opt', root)) b.addEventListener('click', () => {
+      if (root.dataset.answered === String(i)) return; root.dataset.answered = String(i);
+      const chosen = x.options[+b.dataset.k]; const ok = norm(chosen) === norm(x.answer);
+      for (const o of $$('.opt', root)) { o.disabled = true; if (norm(x.options[+o.dataset.k]) === norm(x.answer)) o.classList.add('right'); }
+      if (!ok) b.classList.add('wrong');
+      if (ok) score++;
+      const w = S.words[x.id];
+      if (w && !w.deleted) { if (!ok) { const n = clone(w); n.srs = n.srs || {}; for (const d of DIRS()) if (!isNew(n, d)) n.srs[d] = Object.assign({}, n.srs[d], { due: TODAY() }); saveWord(n); missed.push(n); } }
+      touch();
+      const full = esc(typo(x.q)).replace('___', `<mark>${esc(x.answer)}</mark>`);
+      $('#fb', root).innerHTML = `<div class="fb ${ok ? 'ok' : 'ko'}"><div class="full">${full}</div>${x.es ? `<div class="muted small">${esc(x.es)}</div>` : ''}${x.why ? `<div class="small" style="margin-top:6px">${esc(x.why)}</div>` : ''}</div>
+        <div class="row" style="margin-top:12px">${speakBtn('id="qSpeak"')}<button class="btn primary grow" id="next">${i + 1 < qs.length ? 'Suivante' : 'Voir le résultat'}</button></div>`;
+      $('#qSpeak', root)?.addEventListener('click', e => speak(x.q.replace('___', x.answer), e.currentTarget));
+      $('#next', root).onclick = () => { i++; draw(); }; $('#next', root).focus();
+    });
+  };
+  draw();
+}
+
+/* ---- Writing practice with correction ---- */
+function startWrite() {
+  if (!S.sample) return;
+  const words = liveWords(); if (!words.length) return;
+  let w = pick([...words].sort((a, b) => lapses(b) - lapses(a)).slice(0, 12));
+  openPage('Écrire', (root) => {
+    const draw = (res) => {
+      root.innerHTML = `<div class="kicker">Utilise ce mot dans une phrase</div>
+        <div class="row" style="justify-content:space-between"><div><div class="lk-main" style="font-size:28px">${esc(w.fr)}</div><div class="lk-es">${esc(w.es || '')}</div></div><button class="btn small ghost" id="other">Un autre mot</button></div>
+        <p class="hint">Idée : raconte ta journée, ta dernière séance de grimpe, un débat du labo… Une ou deux phrases suffisent.</p>
+        <div class="field"><label for="wTxt">Ta phrase</label><textarea id="wTxt" style="min-height:110px" placeholder="Écris en français…">${esc(res ? res.text : '')}</textarea></div>
+        <div class="row end"><button class="btn primary" id="check">Corriger</button></div><div id="wRes" style="margin-top:14px"></div>`;
+      $('#other', root).onclick = () => { w = pick(words.filter(x => x.id !== w.id)) || w; draw(); };
+      $('#check', root).onclick = () => check();
+      if (res && res.r) showRes(res.r, res.text);
+    };
+    const showRes = (r, text) => {
+      const box = $('#wRes', root);
+      box.innerHTML = `<div class="fb ${r.correct ? 'ok' : 'ko'}">
+        <div class="kicker" style="color:${r.correct ? 'var(--green)' : 'var(--red)'}">${r.correct ? 'Correct' : 'À corriger'}</div>
+        ${!r.correct && r.corrected ? `<div class="full diff">${diffHtml(text, r.corrected)}</div>` : ''}
+        ${(r.errors || []).map(e => `<div class="small" style="margin:6px 0"><del style="color:var(--red)">${esc(e.wrong || '')}</del> → <b style="color:var(--green)">${esc(e.right || '')}</b><div class="muted">${esc(e.why || '')}</div></div>`).join('')}
+        ${r.natural ? `<div style="margin-top:8px"><div class="tiny muted" style="font-weight:700">Plus naturel</div><div class="full">${esc(typo(r.natural))}</div></div>` : ''}
+        ${r.comment ? `<div class="small" style="margin-top:8px">${esc(r.comment)}</div>` : ''}</div>
+        <div class="row" style="margin-top:12px"><button class="btn" id="keep">Garder la phrase corrigée comme contexte</button></div>`;
+      $('#keep', root).onclick = () => { const s = r.corrected || text; const n = clone(S.words[w.id]); const tgt = stripSe(stripArt(n.fr)).split(' ')[0]; const re = new RegExp(`(${tgt.slice(0, Math.max(3, tgt.length - 2)).replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}[\\wÀ-ÿ'’-]*)`, 'i'); const br = re.test(s) ? s.replace(re, '[$1]') : s; n.ex = [{ fr: br, src: 'Ma phrase' }, ...(n.ex || [])].slice(0, 6); saveWord(n); toast('Contexte ajouté'); };
+    };
+    const check = async () => {
+      const text = $('#wTxt', root).value.trim(); if (text.length < 4) { toast('Écris d’abord une phrase'); return; }
+      const btn = $('#check', root); btn.disabled = true; $('#wRes', root).innerHTML = '<p class="think">Claude corrige…</p>';
+      const prompt = `Tu es un professeur de français langue étrangère bienveillant mais exigeant. L'apprenant est hispanophone (niveau B1 à l'écrit, B2 à l'oral) et doit employer « ${w.fr} » (${w.es}) dans une phrase.
+Sa phrase : «${text.slice(0, 1200)}»
+Corrige TOUTES les erreurs (orthographe, accords, genre, conjugaison, prépositions, ordre des mots, calques de l'espagnol) et vérifie que le mot cible est bien employé.
+Réponds UNIQUEMENT en JSON : {"correct": true ou false, "corrected": "la phrase corrigée avec le minimum de changements (identique si correcte)", "errors": [{"wrong": "extrait fautif", "right": "correction", "why": "explicación breve en español"}], "natural": "une version plus naturelle ou idiomatique si elle apporte quelque chose, sinon chaîne vide", "comment": "una frase de consejo o ánimo, en español"}`;
+      try { const r = await S.sample.json(prompt, { cache: false }); if (!r || typeof r !== 'object') throw { code: 'invalid_json' }; touch(); draw({ text, r: { correct: !!r.correct, corrected: String(r.corrected || ''), errors: (Array.isArray(r.errors) ? r.errors : []).slice(0, 8).map(e => ({ wrong: String(e.wrong || ''), right: String(e.right || ''), why: String(e.why || '') })), natural: String(r.natural || ''), comment: String(r.comment || '') } }); }
+      catch (e) { hideClaudeIfDenied(e); $('#wRes', root).innerHTML = `<p class="muted">${esc(sampleErr(e))}</p>`; btn.disabled = false; }
+    };
+    draw();
+  });
+}
+function diffHtml(a, b) {
+  const A = a.split(/(\s+)/), B = b.split(/(\s+)/); const n = A.length, m = B.length;
+  if (n * m > 40000) return esc(b);
+  const L = Array.from({ length: n + 1 }, () => new Array(m + 1).fill(0));
+  for (let i = n - 1; i >= 0; i--) for (let j = m - 1; j >= 0; j--) L[i][j] = A[i] === B[j] ? L[i + 1][j + 1] + 1 : Math.max(L[i + 1][j], L[i][j + 1]);
+  let i = 0, j = 0, out = '';
+  while (i < n && j < m) { if (A[i] === B[j]) { out += esc(A[i]); i++; j++; } else if (L[i + 1][j] >= L[i][j + 1]) { if (A[i].trim()) out += `<del>${esc(A[i])}</del>`; else out += esc(A[i]); i++; } else { if (B[j].trim()) out += `<ins>${esc(B[j])}</ins>`; else out += esc(B[j]); j++; } }
+  while (i < n) { out += A[i].trim() ? `<del>${esc(A[i])}</del>` : esc(A[i]); i++; }
+  while (j < m) { out += B[j].trim() ? `<ins>${esc(B[j])}</ins>` : esc(B[j]); j++; }
+  return out;
+}
+
+/* ================= GRAMMAIRE ================= */
+function renderGram(v) {
+  const g = S.state.grammar;
+  const levels = ['B2', 'C1'];
+  v.innerHTML = `<h1>Grammaire B2 → C1</h1><p class="lead">Leçons courtes avec contrastes espagnol-français, et exercices corrigés.</p>
+    <div class="row" style="margin:14px 0 4px"><button class="btn primary" id="drill" ${S.lessons.length ? '' : 'disabled'}>Grammaire express (10)</button></div>
+    ${levels.map(lv => { const ls = S.lessons.filter(l => (l.level || 'B2') === lv); return ls.length ? `<h2>Niveau ${lv}</h2><div class="card" style="padding:2px 16px">${ls.map(l => { const p = g[l.id]; return `<button class="item" data-l="${esc(l.id)}"><div class="row" style="flex-wrap:nowrap;justify-content:space-between"><div class="t">${esc(typo(l.title))}</div>${p ? `<div class="bar" title="${p.best}%"><i style="width:${p.best}%"></i></div>` : ''}</div><div class="m"><span>${esc(l.tag || '')}</span><span>${(l.exercises || []).length} exercices</span>${p ? `<span>meilleur score ${p.best} %</span>` : ''}</div></button>`; }).join('')}</div>` : ''; }).join('')}
+    ${S.lessons.length ? '' : '<div class="empty">Leçons en cours de chargement.</div>'}`;
+  $('#drill', v)?.addEventListener('click', () => startDrill());
+  for (const b of $$('[data-l]', v)) b.addEventListener('click', () => openLesson(S.lessonById[b.dataset.l]));
+}
+function blocksHtml(blocks) {
+  return (blocks || []).map(b => {
+    if (b.h) return `<h3>${rich(b.h)}</h3>`;
+    if (b.p) return `<p>${rich(b.p)}</p>`;
+    if (b.ul) return `<ul>${b.ul.map(x => `<li>${rich(x)}</li>`).join('')}</ul>`;
+    if (b.table) return `<div class="scroll"><table>${b.table.map((r, i) => `<tr>${r.map(c => i ? `<td>${rich(c)}</td>` : `<th>${rich(c)}</th>`).join('')}</tr>`).join('')}</table></div>`;
+    if (b.ex) return `<div class="exs">${b.ex.map(e => `<div class="ex">${rich(e.fr)}${e.es ? `<span class="es">${esc(e.es)}</span>` : ''}</div>`).join('')}</div>`;
+    if (b.tip) return `<div class="tip">${rich(b.tip)}</div>`;
+    return '';
+  }).join('');
+}
+function openLesson(l) {
+  if (!l) return;
+  openPage(l.title, root => {
+    root.innerHTML = `<article class="lesson"><div class="row"><span class="tag ${l.level === 'C1' ? 'red' : 'green'}">${esc(l.level || 'B2')}</span>${l.tag ? `<span class="tag">${esc(l.tag)}</span>` : ''}</div>
+      <h1 style="font-size:26px;margin-top:10px">${esc(typo(l.title))}</h1>${l.intro ? `<p class="lead" style="font-family:var(--read)">${rich(l.intro)}</p>` : ''}
+      ${blocksHtml(l.blocks)}</article>
+      <div class="card" style="margin-top:24px"><h3>Exercices</h3><p class="muted small" style="margin:4px 0 12px">${(l.exercises || []).length} questions, corrigées une par une.</p><button class="btn primary" id="go" ${(l.exercises || []).length ? '' : 'disabled'}>Commencer</button></div>`;
+    $('#go', root).onclick = () => runExercises(l.title, (l.exercises || []).map(e => Object.assign({ lesson: l }, e)), l.id);
+  });
+}
+function startDrill() {
+  const g = S.state.grammar;
+  const scored = S.lessons.map(l => ({ l, w: g[l.id] ? (100 - g[l.id].best) / 25 + 0.5 : 2 }));
+  const pool = [];
+  for (const { l, w } of scored) for (const e of (l.exercises || [])) pool.push({ e: Object.assign({ lesson: l }, e), w: w + Math.random() * 2 });
+  const qs = pool.sort((a, b) => b.w - a.w).slice(0, 40); const chosen = shuffle(qs).slice(0, 10).map(x => x.e);
+  if (!chosen.length) return;
+  runExercises('Grammaire express', chosen, null);
+}
+function runExercises(title, list, lessonId) {
+  openPage(title, root => {
+    let i = 0, score = 0;
+    const draw = () => {
+      if (i >= list.length) {
+        const pct = Math.round(100 * score / list.length);
+        if (lessonId) { const p = S.state.grammar[lessonId] || { best: 0, tries: 0 }; S.state.grammar[lessonId] = { best: Math.max(p.best || 0, pct), tries: (p.tries || 0) + 1, last: Date.now() }; saveState(); }
+
+        root.innerHTML = `<div class="hero"><div class="kicker">Résultat</div><div class="big">${score}<small>/ ${list.length}</small></div><p class="lead">${pct >= 85 ? 'Excellent.' : pct >= 60 ? 'Bien : relis les explications des erreurs.' : 'Reprends la leçon puis réessaie.'}</p><div class="row" style="margin-top:14px"><button class="btn primary" id="again">Recommencer</button><button class="btn" id="fin">Fermer</button></div></div>`;
+        $('#fin', root).onclick = closePage; $('#again', root).onclick = () => { i = 0; score = 0; list = shuffle(list); draw(); };
+        return;
+      }
+      const x = list[i];
+      const qHtml = blankQ(x.q);
+      root.innerHTML = `<div class="progress"><i style="width:${Math.round(100 * i / list.length)}%"></i></div>
+        <div class="kicker">${esc(x.lesson.title.length > 50 ? x.lesson.title.slice(0, 48) + '…' : x.lesson.title)} · ${i + 1}/${list.length}</div>
+        <p class="qtext">${qHtml}</p>
+        ${x.type === 'input' ? `<div class="row"><input type="text" id="inp" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Ta réponse" style="flex:1"><button class="btn primary" id="ok">Valider</button></div>`
+          : `<div class="opts">${(x.options || []).map((o, k) => `<button class="opt" data-k="${k}">${esc(o)}</button>`).join('')}</div>`}
+        <div id="fb"></div>`;
+      const answers = x.type === 'input' ? (Array.isArray(x.answer) ? x.answer : [x.answer]).map(String) : [String((x.options || [])[x.answer])];
+      const finish = (ok, given, note) => {
+        if (ok) score++; touch();
+        const full = esc(typo(x.q)).replace('___', `<mark>${esc(answers[0])}</mark>`);
+        $('#fb', root).innerHTML = `<div class="fb ${ok ? 'ok' : 'ko'}"><div class="kicker" style="color:${ok ? 'var(--green)' : 'var(--red)'}">${ok ? 'Juste' : 'Pas tout à fait'}${note ? ' · ' + esc(note) : ''}</div><div class="full">${full}</div>${x.explain ? `<div class="small">${rich(x.explain)}</div>` : ''}<div id="why"></div></div>
+          <div class="row" style="margin-top:12px">${S.sample ? `<button class="btn small" id="whyBtn">Pourquoi ? (Claude)</button>` : ''}<button class="btn primary grow" id="next">${i + 1 < list.length ? 'Suivante' : 'Voir le résultat'}</button></div>`;
+        $('#next', root).onclick = () => { i++; draw(); }; $('#next', root).focus();
+        $('#whyBtn', root)?.addEventListener('click', e => explainWhy(x, answers[0], given, e.currentTarget));
+      };
+      if (x.type === 'input') {
+        const inp = $('#inp', root); inp.focus();
+        const go = () => {
+          if (root.dataset.answered === String(i)) return; const v = inp.value.trim(); if (!v) return; root.dataset.answered = String(i);
+          const nv = v.toLowerCase().replace(/[’']/g, "'").replace(/\s+/g, ' ');
+          const exact = answers.some(a => a.toLowerCase().replace(/[’']/g, "'").replace(/\s+/g, ' ') === nv);
+          const loose = !exact && answers.some(a => norm(a) === norm(v));
+          inp.disabled = true; $('#ok', root).disabled = true;
+          finish(exact || loose, v, loose ? 'attention aux accents' : (!exact ? 'tu as écrit « ' + v + ' »' : ''));
+        };
+        $('#ok', root).onclick = go; inp.addEventListener('keydown', e => { if (e.key === 'Enter') go(); });
+      } else {
+        for (const b of $$('.opt', root)) b.addEventListener('click', () => {
+          if (root.dataset.answered === String(i)) return; root.dataset.answered = String(i);
+          const k = +b.dataset.k; const ok = k === x.answer;
+          for (const o of $$('.opt', root)) { o.disabled = true; if (+o.dataset.k === x.answer) o.classList.add('right'); }
+          if (!ok) b.classList.add('wrong');
+          finish(ok, x.options[k]);
+        });
+      }
+    };
+    draw();
+  });
+}
+async function explainWhy(x, ans, given, btn) {
+  if (!S.sample) return; btn.disabled = true; const box = $('#why');
+  box.innerHTML = '<p class="think small">Claude réfléchit…</p>';
+  const prompt = `Exercice de grammaire française (leçon : « ${x.lesson.title} ») : ${x.q}${x.options ? `\nOptions : ${x.options.join(' / ')}` : ''}
+Bonne réponse : « ${ans} ». Réponse de l'apprenant : « ${given || '—'} ».
+Explique en ESPAGNOL, en 3 à 5 phrases simples, pourquoi la bonne réponse est correcte${given && norm(given) !== norm(ans) ? ' et pourquoi celle de l’apprenant ne convient pas' : ''}, avec la règle à retenir et, si utile, le contraste avec l'espagnol. Texte brut, sans titre.`;
+  try { await S.sample(prompt, { modelTier: 'quick', onText: ({ text }) => { box.innerHTML = `<p class="small" style="margin:10px 0 0;white-space:pre-wrap">${esc(text)}</p>`; } }); }
+  catch (e) { hideClaudeIfDenied(e); box.innerHTML = `<p class="muted small">${esc(sampleErr(e))}</p>`; btn.disabled = false; }
+}
+
+/* ================= Boot ================= */
+$('#today').textContent = frDate(ymd(), { weekday: 'long', day: 'numeric', month: 'long' });
+window.addEventListener('hashchange', route);
+initCloud();
+loadData().then(() => { S.loaded = true; route(); }).catch(() => { $('#view').innerHTML = '<p class="muted">Impossible de charger le contenu. Recharge la page.</p>'; });
+}

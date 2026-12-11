@@ -1,0 +1,15 @@
+# Carnet de français
+
+App web instalable (PWA) para aprender francés: noticias del día, microficciones, vocabulario con repaso espaciado y gramática B2–C1.
+
+- Ábrela en el teléfono y elige **Instalar** (Android, Chrome) o **Compartir → Agregar a inicio** (iPhone, Safari).
+- Funciona sin conexión; las noticias nuevas se descargan cuando hay red.
+- Tus palabras y tu progreso se guardan solo en el teléfono (Réglages → sauvegarde para copiarlos).
+- Todo es gratis: no usa ningún servicio de pago (GitHub Pages, Wiktionnaire y la voz del teléfono).
+
+## Cómo se actualiza
+
+`.github/workflows/carnet.yml` publica el sitio en GitHub Pages cada vez que cambia el repositorio y, dos veces al día (hacia las 5 h y las 16 h, hora de París), agrega las **brèves**: título y resumen de los flujos RSS de Le Monde, franceinfo, France 24 y Le Figaro (`tools/breves.py`), con el enlace al artículo completo. Las brèves se guardan en `data/news/` y se borran después de 21 días (`tools/manifest.py`).
+
+- Primera vez: Settings → Pages → Source: **GitHub Actions**; después Actions → Carnet → **Run workflow**.
+- Si las noticias dejan de llegar: pestaña Actions → Carnet → mira el último registro, o pulsa **Run workflow**.
