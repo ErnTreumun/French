@@ -1,0 +1,58 @@
+# Publie l'app sur GitHub Pages et ajoute les brèves du jour (flux RSS), matin et soir.
+# À régler une seule fois : Settings → Pages → Build and deployment → Source : « GitHub Actions ».
+name: Carnet
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: '17 4 * * *'    # vers 5 h 17 à Paris (6 h 17 en été)
+    - cron: '41 15 * * *'   # vers 16 h 41 à Paris (17 h 41 en été)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: carnet
+  cancel-in-progress: false
+
+jobs:
+  publier:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    environment:
+      name: github-pages
+      url: ${{ steps.deploiement.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Brèves du jour (flux RSS)
+        continue-on-error: true
+        run: python3 tools/breves.py
+
+      - name: Sommaire et ménage des actus de plus de 21 jours
+        run: python3 tools/manifest.py
+
+      - name: Garder les brèves dans le dépôt
+        continue-on-error: true
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A data
+          if ! git diff --cached --quiet; then
+            git commit -m "Brèves du $(TZ=Europe/Paris date +%F)"
+            git pull --rebase || true
+            git push
+          fi
+
+      - uses: actions/configure-pages@v6
+
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: .
+
+      - id: deploiement
+        uses: actions/deploy-pages@v5
