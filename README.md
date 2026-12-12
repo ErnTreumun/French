@@ -1,4 +1,4 @@
-# Carnet de français
+# Bonjour !
 
 App web instalable (PWA) para aprender francés: noticias del día, microficciones, vocabulario con repaso espaciado y gramática B2–C1.
 

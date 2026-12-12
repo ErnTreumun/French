@@ -308,10 +308,10 @@ function wkHtml() {
 
 /* ---- settings of the standalone app ---- */
 async function saveBackupFile() {
-  const name = `carnet-${ymd()}.json`, data = backupJSON();
+  const name = `bonjour-${ymd()}.json`, data = backupJSON();
   try {
     const f = new File([data], name, { type: 'application/json' });
-    if (navigator.canShare && navigator.canShare({ files: [f] })) { await navigator.share({ files: [f], title: 'Sauvegarde du Carnet' }); return; }
+    if (navigator.canShare && navigator.canShare({ files: [f] })) { await navigator.share({ files: [f], title: 'Sauvegarde de Bonjour !' }); return; }
   } catch (e) { if (e && e.name === 'AbortError') return; }
   const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([data], { type: 'application/json' })); a.download = name;
   document.body.appendChild(a); a.click(); setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 1000);
@@ -319,7 +319,7 @@ async function saveBackupFile() {
 function pwaSettingsHtml() {
   const standalone = matchMedia('(display-mode: standalone)').matches || navigator.standalone === true;
   const ios = /iphone|ipad|ipod/i.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
-  return standalone ? '' : `<h2>Installer l’app</h2>${S.installEvt ? '<p class="muted small">Ajoute le Carnet à tes applications : il s’ouvre en plein écran et marche sans connexion.</p><div class="row"><button class="btn primary" id="sInstall">Installer</button></div>' : ios ? '<p class="muted small">Dans Safari, touche le bouton Partager, puis « Sur l’écran d’accueil ». Le Carnet s’ouvrira comme une app, en plein écran, et marchera sans connexion.</p>' : '<p class="muted small">Dans Chrome, ouvre le menu ⋮ puis « Installer l’application » ou « Ajouter à l’écran d’accueil ».</p>'}`;
+  return standalone ? '' : `<h2>Installer l’app</h2>${S.installEvt ? '<p class="muted small">Ajoute Bonjour ! à tes applications : il s’ouvre en plein écran et marche sans connexion.</p><div class="row"><button class="btn primary" id="sInstall">Installer</button></div>' : ios ? '<p class="muted small">Dans Safari, touche le bouton Partager, puis « Sur l’écran d’accueil ». L’app s’ouvrira, en plein écran, et marchera sans connexion.</p>' : '<p class="muted small">Dans Chrome, ouvre le menu ⋮ puis « Installer l’application » ou « Ajouter à l’écran d’accueil ».</p>'}`;
 }
 function bindPwaSettings(root) {
   const reopen = () => showPage();
@@ -584,7 +584,7 @@ function renderToday(v) {
   <div class="card" style="padding:4px 16px">${top.length ? top.map(n => newsItem(n)).join('') : '<p class="muted">Pas encore d’articles.</p>'}</div>
   ${story ? `<h2>Le récit du jour</h2>
   <div class="card"><div class="row"><span class="tag">${esc(themeLabel(story.theme))}</span><span class="tag ${story.level === 'C1' ? 'red' : 'green'}">${esc(story.level || 'B2')}</span></div>
-    <h3 style="font:600 22px/1.2 var(--read);margin:10px 0 6px">${esc(story.title)}</h3>
+    <h3 style="font:600 22px/1.2 var(--read);margin:10px 0 2px">${esc(story.title)}</h3><p class="tiny muted" style="margin:0 0 8px">${esc(byline(story))}</p>
     <p class="muted" style="margin:0 0 12px;font-family:var(--read)">${esc(typo(String(story.text).slice(0, 120)))}…</p>
     <div class="row"><button class="btn primary small" data-story="${esc(story.id)}">Lire</button><button class="btn small ghost" id="rndStory">Un autre au hasard</button></div></div>` : ''}
   <h2>Grammaire express</h2>
@@ -606,8 +606,14 @@ function newsItem(n) {
   const read = S.state.read['news:' + n.id];
   return `<button class="item${read ? ' read' : ''}" data-news="${esc(n.id)}"><div class="m" style="margin:0 0 4px"><span class="tag${n.cat === 'France' ? ' red' : ''}">${esc(n.cat || 'Actu')}</span>${n.kind === 'breve' && n.source ? `<span>${esc(n.source)}</span>` : ''}${read ? '<span>lu</span>' : ''}</div><div class="t">${esc(typo(n.title))}</div><div class="s">${esc(typo(n.chapo || (n.kind === 'breve' ? n.body : '') || ''))}</div></button>`;
 }
-const THEMES = { tous: 'Tous', escalade: 'Escalade', labo: 'Labo', train: 'Train', paris: 'Paris', voyage: 'Voyage', societe: 'Société', absurde: 'Absurde', quotidien: 'Quotidien' };
+const THEMES = { tous: 'Tous', classique: 'Classiques', escalade: 'Escalade', labo: 'Labo', train: 'Train', paris: 'Paris', voyage: 'Voyage', societe: 'Société', absurde: 'Absurde', quotidien: 'Quotidien' };
 const themeLabel = t => THEMES[t] || (t ? t[0].toUpperCase() + t.slice(1) : 'Récit');
+const byline = s => s.author ? `${s.author}${s.year ? ', ' + s.year : ''}` : 'Écrit par Claude';
+function storyCredit(s) {
+  if (!s.author) return '<p class="hint">Micro-fiction écrite par Claude pour cette app. Le glossaire aussi.</p>';
+  const src = s.source && safeUrl(s.source.url) ? ` Source : <a href="${esc(safeUrl(s.source.url))}" target="_blank" rel="noopener">${esc(s.source.name || 'Wikisource')} ↗</a>` : '';
+  return `<p class="hint">Texte de ${esc(s.author)}${s.work ? `, <i>${esc(s.work)}</i>` : ''}${s.year ? ` (${esc(String(s.year))})` : ''}, dans le domaine public.${src} Glossaire préparé par Claude.</p>`;
+}
 
 /* ================= LIRE ================= */
 function renderLire(v) {
@@ -624,12 +630,12 @@ function renderLire(v) {
     const themes = ['tous', ...new Set(S.stories.map(s => s.theme))];
     const mine = S.texts.filter(t => t.kind === 'story');
     const list = S.stories.filter(s => S.storyTheme === 'tous' || s.theme === S.storyTheme);
-    body = `<h1>Récits en 100 mots</h1><p class="lead">Des micro-fictions avec une chute, à lire entre deux stations.</p>
+    body = `<h1>Récits courts</h1><p class="lead">À lire entre deux stations : des textes d’auteurs français (classiques du domaine public) et des micro-fictions écrites par Claude.</p>
       <div class="chips" style="margin-top:14px">${themes.map(t => `<button class="chip" data-theme="${esc(t)}" aria-pressed="${t === S.storyTheme}">${esc(themeLabel(t))}</button>`).join('')}</div>
       ${S.sample ? `<div class="card" style="margin-bottom:12px"><h3>Inventer une histoire</h3><p class="muted small" style="margin:4px 0 10px">Claude écrit un récit inédit sur le thème choisi${liveWords().length >= 3 ? ', avec quelques mots de ton carnet' : ''}.</p>
         <div class="row"><select id="genTheme" style="width:auto;flex:1">${Object.entries(THEMES).filter(([k]) => k !== 'tous').map(([k, l]) => `<option value="${k}"${k === (S.storyTheme === 'tous' ? 'escalade' : S.storyTheme) ? ' selected' : ''}>${l}</option>`).join('')}</select><button class="btn primary" id="genStory">Écrire</button></div><p id="genMsg" class="hint" hidden></p></div>` : ''}
       ${mine.length ? `<div class="card" style="padding:4px 16px;margin-bottom:12px">${mine.slice(0, 8).map(t => `<button class="item" data-text="${esc(t.id)}"><div class="m" style="margin:0 0 4px"><span class="tag green">Inventé pour toi</span><span>${esc(themeLabel(t.theme))}</span></div><div class="t">${esc(t.title)}</div></button>`).join('')}</div>` : ''}
-      <div class="card" style="padding:4px 16px">${list.map(s => { const read = S.state.read['story:' + s.id]; return `<button class="item${read ? ' read' : ''}" data-story="${esc(s.id)}"><div class="m" style="margin:0 0 4px"><span class="tag">${esc(themeLabel(s.theme))}</span><span class="tag ${s.level === 'C1' ? 'red' : 'green'}">${esc(s.level || 'B2')}</span>${read ? '<span>lu</span>' : ''}</div><div class="t">${esc(typo(s.title))}</div><div class="s">${esc(typo(String(s.text).slice(0, 140)))}</div></button>`; }).join('') || '<p class="muted">Aucun récit.</p>'}</div>`;
+      <div class="card" style="padding:4px 16px">${list.map(s => { const read = S.state.read['story:' + s.id]; return `<button class="item${read ? ' read' : ''}" data-story="${esc(s.id)}"><div class="m" style="margin:0 0 4px"><span class="tag">${esc(themeLabel(s.theme))}</span><span class="tag ${s.level === 'C1' ? 'red' : 'green'}">${esc(s.level || 'B2')}</span><span>${esc(byline(s))}</span>${read ? '<span>lu</span>' : ''}</div><div class="t">${esc(typo(s.title))}</div><div class="s">${esc(typo(String(s.text).slice(0, 140)))}</div></button>`; }).join('') || '<p class="muted">Aucun récit.</p>'}</div>`;
   } else {
     const pasted = S.texts.filter(t => t.kind !== 'story');
     body = `<h1>Mes textes</h1><p class="lead">Colle un article, un mail du labo, un message… et lis-le avec les mêmes outils.</p>
@@ -679,7 +685,7 @@ function openNews(n) {
 }
 function openStory(s) {
   markRead('story:' + s.id); touch();
-  openReader({ title: s.title, kicker: themeLabel(s.theme), meta: [s.level || 'B2', wc(s.text) + ' mots'], paras: String(s.text).split(/\n\s*\n/), vocab: s.glossary, vocabTitle: 'Glossaire', src: s.title, next: () => { const pool = S.stories.filter(x => !S.state.read['story:' + x.id] && x.id !== s.id); return pool.length ? pick(pool) : null; } });
+  openReader({ title: s.title, kicker: s.author || themeLabel(s.theme), meta: [s.author ? [s.work, s.year].filter(Boolean).join(', ') : 'Écrit par Claude', s.level || 'B2', wc(s.text) + ' mots'], paras: String(s.text).split(/\n\s*\n/), vocab: s.glossary, vocabTitle: 'Glossaire', src: s.title, credit: storyCredit(s), next: () => { const pool = S.stories.filter(x => !S.state.read['story:' + x.id] && x.id !== s.id); return pool.length ? pick(pool) : null; } });
 }
 function openText(t) {
   touch();
@@ -702,6 +708,7 @@ function openReader(doc) {
       ${doc.breve && safeUrl(doc.sources?.[0]?.url) ? `<div class="row" style="margin-top:18px"><a class="btn" href="${esc(safeUrl(doc.sources[0].url))}" target="_blank" rel="noopener">Lire l’article complet ↗</a></div><p class="hint">Titre et résumé publiés par ${esc(doc.sources[0].name || 'le journal')} dans son flux d’actualités. L’article complet est sur son site, parfois réservé aux abonnés.</p>` : ''}
       ${!doc.breve && (doc.sources || []).length ? `<h2>Sources</h2><div class="sources">${doc.sources.map(s => safeUrl(s.url) ? `<a href="${esc(safeUrl(s.url))}" target="_blank" rel="noopener">${esc(s.name || s.url)} ↗</a>` : '').join('')}</div><p class="hint">Articles rédigés par Claude à partir de ces sources ; lis l’original pour aller plus loin.</p>` : ''}
       <p class="hint">Astuce : touche un mot pour le chercher, puis élargis la sélection avec « + » pour une expression. Les mots soulignés en pointillés sont déjà dans ton carnet.</p>
+      ${doc.credit || ''}
       ${doc.next ? `<div class="row" style="margin-top:18px"><button class="btn" id="nextStory">Récit suivant</button></div>` : ''}
       ${doc.textId ? `<div class="row" style="margin-top:18px"><button class="btn ghost small" id="delText" style="color:var(--red)">Supprimer ce texte</button></div>` : ''}
     </article>`;
@@ -1269,7 +1276,7 @@ Explique en ESPAGNOL, en 3 à 5 phrases simples, pourquoi la bonne réponse est 
 }
 
 /* ================= Boot ================= */
-$('#today').textContent = frDate(ymd(), { weekday: 'long', day: 'numeric', month: 'long' });
+$('#today').innerHTML = `<span class="dl">${esc(frDate(ymd(), { weekday: 'long', day: 'numeric', month: 'long' }))}</span><span class="ds">${esc(frDate(ymd(), { weekday: 'short', day: 'numeric', month: 'short' }))}</span>`;
 window.addEventListener('hashchange', route);
 initCloud();
 loadData().then(() => { S.loaded = true; route(); }).catch(() => { $('#view').innerHTML = '<p class="muted">Impossible de charger le contenu. Recharge la page.</p>'; });

@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="description" content="Carnet de français : actualité, micro-fictions, vocabulaire et grammaire B2–C1 pour hispanophones.">
+<meta name="description" content="Bonjour ! : actualité, micro-fictions, vocabulaire et grammaire B2–C1 pour hispanophones.">
 <meta name="theme-color" content="#fdfdfb" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#10142a" media="(prefers-color-scheme: dark)">
 <link rel="manifest" href="manifest.webmanifest">
@@ -12,8 +12,8 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
-<meta name="apple-mobile-web-app-title" content="Carnet">
-<title>Carnet de français</title>
+<meta name="apple-mobile-web-app-title" content="Bonjour !">
+<title>Bonjour !</title>
 <link rel="stylesheet" href="fonts/fonts.css">
 <style>
 /* VOICE: calm, studious, quick — a pocket notebook for the train, never noisy.
@@ -47,9 +47,10 @@ a{color:var(--blue)}
 .top .wrap{display:flex;align-items:center;gap:12px;min-height:56px;padding-left:60px}
 .brand{font:400 22px/1 var(--hand);color:var(--blue);letter-spacing:.01em;white-space:nowrap}
 .top .date{color:var(--soft);font-size:14px;margin-left:auto;text-align:right}
+.top .date .ds{display:none}@media (max-width:380px){.top .date .dl{display:none}.top .date .ds{display:inline}}
 .sync{width:9px;height:9px;border-radius:50%;background:var(--faint);flex:none}
 .sync.ok{background:var(--green)}.sync.off{background:var(--red)}
-main{padding:18px 0 calc(var(--tabh) + 28px + env(safe-area-inset-bottom))}
+#view{padding-top:18px;padding-bottom:calc(var(--tabh) + 28px + env(safe-area-inset-bottom))}
 h1,h2,h3{margin:0;text-wrap:balance}
 h1{font:800 30px/1.08 var(--ui);letter-spacing:-.01em}
 h2{font:700 20px/1.2 var(--ui);margin:28px 0 10px}
@@ -203,8 +204,8 @@ input:focus,textarea:focus,select:focus{outline:2px solid var(--blue);outline-of
 </style>
 </head>
 <body>
-<header class="top"><div class="wrap"><span class="brand">Carnet</span><span id="sync" class="sync" title="Stockage local"></span><span class="date" id="today"></span></div></header>
-<main id="view" class="wrap" aria-live="polite"><p class="muted">Chargement du carnet…</p></main>
+<header class="top"><div class="wrap"><span class="brand">Bonjour !</span><span id="sync" class="sync" title="Stockage local"></span><span class="date" id="today"></span></div></header>
+<main id="view" class="wrap" aria-live="polite"><p class="muted">Chargement…</p></main>
 <section id="page" class="page" hidden aria-modal="true" role="dialog">
   <div class="pagebar"><div class="wrap"><button id="back" class="iconbtn" aria-label="Retour"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></button><div id="ptitle" class="ttl"></div><div id="ptools" class="row"></div></div></div>
   <div id="pbody" class="pbody"></div>
