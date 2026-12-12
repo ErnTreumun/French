@@ -9,7 +9,7 @@ App web instalable (PWA) para aprender francés: noticias del día, microficcion
 
 ## Cómo se actualiza
 
-`.github/workflows/carnet.yml` publica el sitio en GitHub Pages cada vez que cambia el repositorio y, dos veces al día (hacia las 5 h y las 16 h, hora de París), agrega las **brèves**: título y resumen de los flujos RSS de Le Monde, franceinfo, France 24 y Le Figaro (`tools/breves.py`), con el enlace al artículo completo. Las brèves se guardan en `data/news/` y se borran después de 21 días (`tools/manifest.py`).
+`.github/workflows/carnet.yml` publica el sitio en GitHub Pages cada vez que cambia el repositorio y, dos veces al día (hacia las 5 h y las 16 h, hora de París), agrega las **brèves**: título y resumen de los flujos RSS de Le Monde, France 24, franceinfo y Le Figaro (Francia, y el mundo con África, Asia y las Américas), y de Le Parisien y Sortir à Paris para París (`tools/breves.py`), con el enlace al artículo completo. Las brèves se guardan en `data/news/` y se borran después de 21 días (`tools/manifest.py`).
 
 - Primera vez: Settings → Pages → Source: **GitHub Actions**; después Actions → Carnet → **Run workflow**.
 - Si las noticias dejan de llegar: pestaña Actions → Carnet → mira el último registro, o pulsa **Run workflow**.

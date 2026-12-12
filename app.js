@@ -23,6 +23,7 @@ const stripSe = s => String(s || '').replace(/^(se|s['’])\s*/i, '').trim();
 const LS = {
   get(k, d) { try { const v = localStorage.getItem('carnet:' + k); return v == null ? d : JSON.parse(v); } catch { return d; } },
   set(k, v) { try { localStorage.setItem('carnet:' + k, JSON.stringify(v)); } catch { } },
+  trySet(k, v) { try { localStorage.setItem('carnet:' + k, JSON.stringify(v)); return true; } catch { return false; } },
 };
 const PWA = !!window.CARNET_PWA;
 const use = n => (window.claude && typeof window.claude.use === 'function') ? Promise.resolve(window.claude.use(n)).catch(() => null) : Promise.resolve(null);
@@ -34,16 +35,18 @@ const ico = {
   check: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>',
   gear: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg>',
   minus: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M5 12h14"/></svg>',
+  star: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 3.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.7-5.2 2.7 1-5.8-4.2-4.1 5.8-.8z"/></svg>',
+  starOn: '<svg viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 3.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.7-5.2 2.7 1-5.8-4.2-4.1 5.8-.8z"/></svg>',
 };
 let toastT;
 function toast(msg) { const t = $('#toast'); t.textContent = msg; t.hidden = false; clearTimeout(toastT); toastT = setTimeout(() => { t.hidden = true; }, 2600); }
 
 /* ================= State ================= */
-const defState = () => ({ settings: { dir: 'both', newPerDay: 15, fs: 19, rate: 0.9 }, grammar: {}, stats: { days: {} }, read: {}, upd: 0 });
+const defState = () => ({ settings: { dir: 'both', newPerDay: 15, fs: 19, rate: 0.9 }, grammar: {}, stats: { days: {} }, read: {}, favs: {}, upd: 0 });
 const S = {
-  decks: [], deckById: {}, lessons: [], lessonById: {}, stories: [], news: [], newsDb: [],
+  decks: [], deckById: {}, lessons: [], lessonById: {}, stories: [], news: [], newsDb: [], newsImported: [],
   words: LS.get('words', {}),
-  state: (() => { const s = Object.assign(defState(), LS.get('state', {})); s.settings = Object.assign(defState().settings, s.settings); s.stats = Object.assign({ days: {} }, s.stats); return s; })(),
+  state: (() => { const s = Object.assign(defState(), LS.get('state', {})); s.settings = Object.assign(defState().settings, s.settings); s.stats = Object.assign({ days: {} }, s.stats); if (!s.favs || typeof s.favs !== 'object') s.favs = {}; return s; })(),
   texts: LS.get('texts', []),
   db: null, uid: null, sample: null, tts: null, cloud: 'local', loaded: false,
   tab: 'aujourdhui', lire: 'actu', mots: 'mes', storyTheme: 'tous', newsDate: null, q: '', sort: 'recent',
@@ -98,6 +101,7 @@ function mergeState(r) {
   const L = S.state;
   for (const [k, v] of Object.entries(r.grammar || {})) { const l = L.grammar[k] || {}; L.grammar[k] = { best: Math.max(v.best || 0, l.best || 0), tries: Math.max(v.tries || 0, l.tries || 0), last: Math.max(v.last || 0, l.last || 0) }; }
   Object.assign(L.read, r.read || {});
+  for (const [k, v] of Object.entries(r.favs || {})) { const l = L.favs[k]; if (v && typeof v === 'object' && (!l || (v.t || 0) > (l.t || 0))) L.favs[k] = { on: !!v.on, t: v.t || 0 }; }
   for (const [d, n] of Object.entries((r.stats && r.stats.days) || {})) L.stats.days[d] = Math.max(n, L.stats.days[d] || 0);
   if ((r.upd || 0) > (L.upd || 0)) { L.settings = Object.assign(L.settings, r.settings || {}); document.documentElement.style.setProperty('--fs', L.settings.fs + 'px'); }
 }
@@ -361,10 +365,83 @@ async function loadData() {
   mergeNews(); buildLexicon();
 }
 function mergeNews() {
-  const by = {};
-  for (const n of [...(S.newsFiles || []), ...S.newsDb]) if (n && n.id) by[n.id] = n;
-  S.news = Object.values(by).sort((a, b) => (b.date || '').localeCompare(a.date || '') || (a.order || 0) - (b.order || 0));
+  const by = new Map();
+  for (const n of [...(S.newsFiles || []), ...S.newsImported, ...S.newsDb]) if (n && n.id) by.set(n.id, n);
+  S.news = [...by.values()].sort((a, b) => (b.date || '').localeCompare(a.date || '') || (a.order || 0) - (b.order || 0));
   corpus = null;
+}
+
+/* ---- Claude's articles, carried by copy and paste from the Claude version to the installable app ----
+   The Claude version copies {app:'bonjour-actu', items:[…]}; the app checks every field, keeps 21 days on this device. */
+const BRIDGE = 'bonjour-actu', BRIDGE_DAYS = 7, KEEP_NEWS_DAYS = 21;
+const NEWS_BUDGET = 1500000;   // characters kept on the device for these articles, so the words always have room
+const daysAgo = n => { const d = new Date(); d.setDate(d.getDate() - n); return ymd(d); };
+const CTRL = /[\u0000-\u0008\u000B\u000C\u000E-\u001F\u007F]/g;
+const str = (v, max) => typeof v === 'string' ? v.replace(CTRL, '').slice(0, max) : '';
+function cleanArticle(n) {
+  if (!n || typeof n !== 'object' || n.kind === 'breve') return null;
+  const id = str(n.id, 60), date = str(n.date, 10), title = str(n.title, 300).trim(), body = str(n.body, 15000).trim();
+  if (!/^[\w.-]+$/.test(id) || !/^\d{4}-\d{2}-\d{2}$/.test(date) || date > daysAgo(-1) || !title || body.length < 40) return null;
+  const pairs = (a, k1, k2, n1, n2, max) => (Array.isArray(a) ? a : [])
+    .filter(x => x && typeof x === 'object' && str(x[k1], n1).trim()).slice(0, max)
+    .map(x => ({ [k1]: str(x[k1], n1).trim(), [k2]: str(x[k2], n2).trim() }));
+  const order = Number(n.order);
+  return {
+    id, date, order: Number.isFinite(order) ? Math.max(0, Math.min(99, order)) : 50, cat: str(n.cat, 30).trim() || 'Actu',
+    title, chapo: str(n.chapo, 800).trim(), body, vocab: pairs(n.vocab, 'fr', 'es', 120, 300, 20), sources: pairs(n.sources, 'name', 'url', 100, 600, 10),
+  };
+}
+const bridgeItems = () => { const from = daysAgo(BRIDGE_DAYS); return S.news.filter(n => (n.date || '') >= from).map(cleanArticle).filter(Boolean); };
+const bridgeJSON = items => JSON.stringify({ app: BRIDGE, v: 1, items });
+function loadImported() { const from = daysAgo(KEEP_NEWS_DAYS); const l = LS.get('claudeNews', []); return (Array.isArray(l) ? l : []).map(cleanArticle).filter(n => n && n.date >= from); }
+/* keeps the newest articles within NEWS_BUDGET; returns false if the device refused to store them */
+function saveImported(list) {
+  const from = daysAgo(KEEP_NEWS_DAYS), kept = [];
+  let size = 2;
+  for (const n of list.filter(n => n.date >= from).sort((a, b) => b.date.localeCompare(a.date) || a.order - b.order).slice(0, 250)) {
+    size += JSON.stringify(n).length + 1; if (size > NEWS_BUDGET) break; kept.push(n);
+  }
+  S.newsImported = kept;
+  return LS.trySet('claudeNews', kept);
+}
+/* returns {kept, added, updated, newest, full} or null if the text is not a copy from the Claude version */
+function importArticles(text) {
+  let d; try { d = JSON.parse(String(text || '').trim()); } catch { return null; }
+  if (!d || d.app !== BRIDGE || !Array.isArray(d.items)) return null;
+  const by = new Map(S.newsImported.map(n => [n.id, n])), known = new Set(S.news.map(n => n.id)), from = daysAgo(KEEP_NEWS_DAYS);
+  const changed = new Map();   // id → 'added' | 'updated'
+  let kept = 0;
+  for (const raw of d.items.slice(0, 300)) {
+    const n = cleanArticle(raw); if (!n || n.date < from) continue;
+    kept++;
+    const old = by.get(n.id);
+    if (!old && !known.has(n.id)) changed.set(n.id, 'added');
+    else if (old && JSON.stringify(old) !== JSON.stringify(n) && changed.get(n.id) !== 'added') changed.set(n.id, 'updated');
+    by.set(n.id, n);
+  }
+  const r = { kept, added: 0, updated: 0, newest: '', full: false };
+  if (!changed.size) return r;
+  r.full = !saveImported([...by.values()]); mergeNews();
+  for (const n of S.newsImported) {
+    const c = changed.get(n.id); if (!c) continue;
+    r[c]++; if (n.date > r.newest) r.newest = n.date;
+  }
+  return r;
+}
+async function copyBridge(box) {
+  const items = bridgeItems(); if (!items.length) { toast('Aucun article de Claude ces 7 derniers jours.'); return; }
+  const data = bridgeJSON(items);
+  try { await navigator.clipboard.writeText(data); toast(`${items.length} articles copiés : colle-les dans l’app Bonjour !`); box.hidden = true; }
+  catch { const t = $('textarea', box); box.hidden = false; t.value = data; t.focus(); t.select(); toast('Copie le texte sélectionné (Tout sélectionner → Copier)'); }
+}
+function pasteResult(r) {
+  if (!r) { toast('Ce n’est pas une copie des articles de Claude.'); return false; }
+  const pl = (k, w) => `${k} article${k > 1 ? 's' : ''} ${w}${k > 1 && w === 'ajouté' ? 's' : ''}`;
+  toast(!r.kept ? 'Aucun article récent dans cette copie.'
+    : r.full ? 'La mémoire du téléphone est pleine : ces articles ne resteront pas après la fermeture de l’app.'
+    : [r.added && pl(r.added, 'ajouté'), r.updated && pl(r.updated, 'mis à jour')].filter(Boolean).join(', ') || 'Ces articles étaient déjà là.');
+  if (r.newest) { S.newsDate = r.newest; S.newsDatePicked = true; }
+  return true;
 }
 
 /* ---- lexicon from thematic decks (offline lookup) ---- */
@@ -604,7 +681,7 @@ function bindCommon(root) {
 }
 function newsItem(n) {
   const read = S.state.read['news:' + n.id];
-  return `<button class="item${read ? ' read' : ''}" data-news="${esc(n.id)}"><div class="m" style="margin:0 0 4px"><span class="tag${n.cat === 'France' ? ' red' : ''}">${esc(n.cat || 'Actu')}</span>${n.kind === 'breve' && n.source ? `<span>${esc(n.source)}</span>` : ''}${read ? '<span>lu</span>' : ''}</div><div class="t">${esc(typo(n.title))}</div><div class="s">${esc(typo(n.chapo || (n.kind === 'breve' ? n.body : '') || ''))}</div></button>`;
+  return `<button class="item${read ? ' read' : ''}" data-news="${esc(n.id)}"><div class="m" style="margin:0 0 4px"><span class="tag${n.cat === 'France' ? ' red' : n.cat === 'Paris' ? ' green' : ''}">${esc(n.cat || 'Actu')}</span>${n.kind === 'breve' && n.source ? `<span>${esc(n.source)}</span>` : ''}${read ? '<span>lu</span>' : ''}</div><div class="t">${esc(typo(n.title))}</div><div class="s">${esc(typo(n.chapo || (n.kind === 'breve' ? n.body : '') || ''))}</div></button>`;
 }
 const THEMES = { tous: 'Tous', classique: 'Classiques', escalade: 'Escalade', labo: 'Labo', train: 'Train', paris: 'Paris', voyage: 'Voyage', societe: 'Société', absurde: 'Absurde', quotidien: 'Quotidien' };
 const themeLabel = t => THEMES[t] || (t ? t[0].toUpperCase() + t.slice(1) : 'Récit');
@@ -621,21 +698,27 @@ function renderLire(v) {
   let body = '';
   if (S.lire === 'actu') {
     const dates = [...new Set(S.news.map(n => n.date))].slice(0, 10);
-    if (!S.newsDate || !dates.includes(S.newsDate)) S.newsDate = dates[0];
+    // follow the newest day until the reader picks one (articles from the database can arrive after the first render)
+    if (!S.newsDate || !dates.includes(S.newsDate) || !S.newsDatePicked) S.newsDate = dates[0];
     const list = S.news.filter(n => n.date === S.newsDate);
-    body = `<h1>Actualité</h1><p class="lead">${PWA ? 'Les titres du jour de la presse française (Le Monde, franceinfo, France 24, Le Figaro), mis à jour matin et soir.' : 'Une revue de presse écrite chaque matin pour toi, à partir des médias français et internationaux.'} Touche n’importe quel mot pendant ta lecture.</p>
+    body = `<h1>Actualité</h1><p class="lead">${PWA ? 'Les titres du jour de la presse (Le Monde, France 24, franceinfo, Le Figaro, et pour Paris Le Parisien et Sortir à Paris), mis à jour matin et soir, et les articles de Claude que tu colles ici.' : 'Une revue de presse écrite pour toi du lundi au vendredi, à partir des médias français et internationaux.'} Touche n’importe quel mot pendant ta lecture.</p>
+      ${PWA ? `<div class="row" style="margin-top:12px"><button class="btn small" id="bridgePaste">Coller les articles de Claude</button></div>
+      <div class="card" id="pasteBox" hidden style="margin-top:10px"><p class="small" style="margin:0 0 8px">Dans l’app Claude, ouvre la version Claude de Bonjour&nbsp;! → Actu → «&nbsp;Copier pour Bonjour&nbsp;!&nbsp;». Puis colle ici (appui long → Coller).</p><textarea placeholder="Colle ici les articles copiés"></textarea><div class="row end" style="margin-top:8px"><button class="btn primary small" id="pasteGo">Importer</button></div></div>`
+      : bridgeItems().length ? `<div class="card" style="margin-top:12px"><div class="row" style="justify-content:space-between;align-items:center;gap:10px"><span class="small">Pour lire ces articles dans l’app installée, copie-les puis colle-les là-bas (Actu → «&nbsp;Coller les articles de Claude&nbsp;»).</span><button class="btn small" id="bridgeCopy">Copier pour Bonjour&nbsp;!</button></div>
+      <div id="bridgeBox" hidden><textarea readonly style="margin-top:10px;height:96px"></textarea><p class="hint">Si la copie automatique ne marche pas&nbsp;: touche le texte, «&nbsp;Tout sélectionner&nbsp;», puis «&nbsp;Copier&nbsp;».</p></div></div>` : ''}
       <div class="chips" style="margin-top:14px">${dates.map(d => `<button class="chip" data-date="${esc(d)}" aria-pressed="${d === S.newsDate}">${esc(frDate(d, { weekday: 'short', day: 'numeric', month: 'short' }))}</button>`).join('')}</div>
       <div class="card" style="padding:4px 16px">${list.length ? list.map(newsItem).join('') : '<p class="muted">Aucun article.</p>'}</div>`;
   } else if (S.lire === 'recits') {
-    const themes = ['tous', ...new Set(S.stories.map(s => s.theme))];
+    const favs = S.stories.filter(s => isFav(s.id)).sort((a, b) => S.state.favs['story:' + b.id].t - S.state.favs['story:' + a.id].t);
+    const themes = ['tous', 'favoris', ...new Set(S.stories.map(s => s.theme))];
     const mine = S.texts.filter(t => t.kind === 'story');
-    const list = S.stories.filter(s => S.storyTheme === 'tous' || s.theme === S.storyTheme);
+    const list = S.storyTheme === 'favoris' ? favs : S.stories.filter(s => S.storyTheme === 'tous' || s.theme === S.storyTheme);
     body = `<h1>Récits courts</h1><p class="lead">À lire entre deux stations : des textes d’auteurs français (classiques du domaine public) et des micro-fictions écrites par Claude.</p>
-      <div class="chips" style="margin-top:14px">${themes.map(t => `<button class="chip" data-theme="${esc(t)}" aria-pressed="${t === S.storyTheme}">${esc(themeLabel(t))}</button>`).join('')}</div>
+      <div class="chips" style="margin-top:14px">${themes.map(t => `<button class="chip" data-theme="${esc(t)}" aria-pressed="${t === S.storyTheme}">${t === 'favoris' ? `★ Favoris${favs.length ? ` (${favs.length})` : ''}` : esc(themeLabel(t))}</button>`).join('')}</div>
       ${S.sample ? `<div class="card" style="margin-bottom:12px"><h3>Inventer une histoire</h3><p class="muted small" style="margin:4px 0 10px">Claude écrit un récit inédit sur le thème choisi${liveWords().length >= 3 ? ', avec quelques mots de ton carnet' : ''}.</p>
-        <div class="row"><select id="genTheme" style="width:auto;flex:1">${Object.entries(THEMES).filter(([k]) => k !== 'tous').map(([k, l]) => `<option value="${k}"${k === (S.storyTheme === 'tous' ? 'escalade' : S.storyTheme) ? ' selected' : ''}>${l}</option>`).join('')}</select><button class="btn primary" id="genStory">Écrire</button></div><p id="genMsg" class="hint" hidden></p></div>` : ''}
+        <div class="row"><select id="genTheme" style="width:auto;flex:1">${Object.entries(THEMES).filter(([k]) => k !== 'tous' && k !== 'classique').map(([k, l]) => `<option value="${k}"${k === (THEMES[S.storyTheme] && !['tous', 'classique'].includes(S.storyTheme) ? S.storyTheme : 'escalade') ? ' selected' : ''}>${l}</option>`).join('')}</select><button class="btn primary" id="genStory">Écrire</button></div><p id="genMsg" class="hint" hidden></p></div>` : ''}
       ${mine.length ? `<div class="card" style="padding:4px 16px;margin-bottom:12px">${mine.slice(0, 8).map(t => `<button class="item" data-text="${esc(t.id)}"><div class="m" style="margin:0 0 4px"><span class="tag green">Inventé pour toi</span><span>${esc(themeLabel(t.theme))}</span></div><div class="t">${esc(t.title)}</div></button>`).join('')}</div>` : ''}
-      <div class="card" style="padding:4px 16px">${list.map(s => { const read = S.state.read['story:' + s.id]; return `<button class="item${read ? ' read' : ''}" data-story="${esc(s.id)}"><div class="m" style="margin:0 0 4px"><span class="tag">${esc(themeLabel(s.theme))}</span><span class="tag ${s.level === 'C1' ? 'red' : 'green'}">${esc(s.level || 'B2')}</span><span>${esc(byline(s))}</span>${read ? '<span>lu</span>' : ''}</div><div class="t">${esc(typo(s.title))}</div><div class="s">${esc(typo(String(s.text).slice(0, 140)))}</div></button>`; }).join('') || '<p class="muted">Aucun récit.</p>'}</div>`;
+      <div class="card" style="padding:4px 16px">${list.map(s => { const read = S.state.read['story:' + s.id]; return `<button class="item${read ? ' read' : ''}" data-story="${esc(s.id)}"><div class="m" style="margin:0 0 4px"><span class="tag">${esc(themeLabel(s.theme))}</span><span class="tag ${s.level === 'C1' ? 'red' : 'green'}">${esc(s.level || 'B2')}</span><span>${esc(byline(s))}</span>${read ? '<span>lu</span>' : ''}${isFav(s.id) ? '<span class="fav" aria-label="favori">★</span>' : ''}</div><div class="t">${esc(typo(s.title))}</div><div class="s">${esc(typo(String(s.text).slice(0, 140)))}</div></button>`; }).join('') || `<p class="muted">${S.storyTheme === 'favoris' ? 'Pas encore de favori. En lisant un récit, touche ☆ pour le garder ici.' : 'Aucun récit.'}</p>`}</div>`;
   } else {
     const pasted = S.texts.filter(t => t.kind !== 'story');
     body = `<h1>Mes textes</h1><p class="lead">Colle un article, un mail du labo, un message… et lis-le avec les mêmes outils.</p>
@@ -646,7 +729,18 @@ function renderLire(v) {
   }
   v.innerHTML = seg + body;
   for (const b of $$('[data-seg]', v)) b.addEventListener('click', () => { S.lire = b.dataset.seg; refresh(); });
-  for (const b of $$('[data-date]', v)) b.addEventListener('click', () => { S.newsDate = b.dataset.date; refresh(); });
+  for (const b of $$('[data-date]', v)) b.addEventListener('click', () => { S.newsDate = b.dataset.date; S.newsDatePicked = true; refresh(); });
+  $('#bridgeCopy', v)?.addEventListener('click', () => copyBridge($('#bridgeBox', v)));
+  $('#bridgePaste', v)?.addEventListener('click', async () => {
+    let text = '';
+    try { text = navigator.clipboard && navigator.clipboard.readText ? await navigator.clipboard.readText() : ''; } catch { }
+    if (text && pasteResult(importArticles(text))) { refresh(); return; }
+    const box = $('#pasteBox');   // looked up after the wait: the page may have been redrawn meanwhile
+    if (!box) return;
+    box.hidden = false; $('textarea', box).focus();
+    if (text) toast('Le presse-papiers ne contient pas les articles : colle-les ici.');
+  });
+  $('#pasteGo', v)?.addEventListener('click', () => { if (pasteResult(importArticles($('#pasteBox textarea', v).value))) refresh(); });
   for (const b of $$('[data-theme]', v)) b.addEventListener('click', () => { S.storyTheme = b.dataset.theme; refresh(); });
   bindCommon(v);
   $('#pGo', v)?.addEventListener('click', () => {
@@ -675,6 +769,9 @@ Réponds UNIQUEMENT avec un objet JSON : {"title": "titre court", "text": "le te
 }
 
 /* ---- reader ---- */
+/* favourite récits: {on, t} per story, so that adding and removing both sync by time */
+const isFav = id => !!(S.state.favs['story:' + id] || {}).on;
+function toggleFav(id) { const on = !isFav(id); S.state.favs['story:' + id] = { on, t: Date.now() }; saveState(); return on; }
 function markRead(k) { const r = S.state.read; r[k] = Date.now(); const ks = Object.keys(r); if (ks.length > 900) ks.sort((a, b) => r[a] - r[b]).slice(0, ks.length - 800).forEach(x => delete r[x]); saveState(); }
 function openNews(n) {
   markRead('news:' + n.id); touch();
@@ -685,7 +782,7 @@ function openNews(n) {
 }
 function openStory(s) {
   markRead('story:' + s.id); touch();
-  openReader({ title: s.title, kicker: s.author || themeLabel(s.theme), meta: [s.author ? [s.work, s.year].filter(Boolean).join(', ') : 'Écrit par Claude', s.level || 'B2', wc(s.text) + ' mots'], paras: String(s.text).split(/\n\s*\n/), vocab: s.glossary, vocabTitle: 'Glossaire', src: s.title, credit: storyCredit(s), next: () => { const pool = S.stories.filter(x => !S.state.read['story:' + x.id] && x.id !== s.id); return pool.length ? pick(pool) : null; } });
+  openReader({ title: s.title, kicker: s.author || themeLabel(s.theme), meta: [s.author ? [s.work, s.year].filter(Boolean).join(', ') : 'Écrit par Claude', s.level || 'B2', wc(s.text) + ' mots'], paras: String(s.text).split(/\n\s*\n/), vocab: s.glossary, vocabTitle: 'Glossaire', src: s.title, credit: storyCredit(s), favId: s.id, next: () => { const pool = S.stories.filter(x => !S.state.read['story:' + x.id] && x.id !== s.id); return pool.length ? pick(pool) : null; } });
 }
 function openText(t) {
   touch();
@@ -709,12 +806,22 @@ function openReader(doc) {
       ${!doc.breve && (doc.sources || []).length ? `<h2>Sources</h2><div class="sources">${doc.sources.map(s => safeUrl(s.url) ? `<a href="${esc(safeUrl(s.url))}" target="_blank" rel="noopener">${esc(s.name || s.url)} ↗</a>` : '').join('')}</div><p class="hint">Articles rédigés par Claude à partir de ces sources ; lis l’original pour aller plus loin.</p>` : ''}
       <p class="hint">Astuce : touche un mot pour le chercher, puis élargis la sélection avec « + » pour une expression. Les mots soulignés en pointillés sont déjà dans ton carnet.</p>
       ${doc.credit || ''}
-      ${doc.next ? `<div class="row" style="margin-top:18px"><button class="btn" id="nextStory">Récit suivant</button></div>` : ''}
+      ${doc.next || doc.favId ? `<div class="row" style="margin-top:18px">${doc.favId ? `<button class="btn" id="favBtn" aria-pressed="false"></button>` : ''}${doc.next ? `<button class="btn" id="nextStory">Récit suivant</button>` : ''}</div>` : ''}
       ${doc.textId ? `<div class="row" style="margin-top:18px"><button class="btn ghost small" id="delText" style="color:var(--red)">Supprimer ce texte</button></div>` : ''}
     </article>`;
     // tools: font size + listen
-    tools.innerHTML = `<button class="iconbtn" id="fsDown" aria-label="Texte plus petit" style="font-weight:700">A−</button><button class="iconbtn" id="fsUp" aria-label="Texte plus grand" style="font-weight:700;font-size:19px">A+</button>${S.tts ? `<button class="iconbtn" id="listen" aria-label="Écouter le texte">${ico.speak}</button>` : ''}`;
+    tools.innerHTML = `<button class="iconbtn" id="fsDown" aria-label="Texte plus petit" style="font-weight:700">A−</button><button class="iconbtn" id="fsUp" aria-label="Texte plus grand" style="font-weight:700;font-size:19px">A+</button>${S.tts ? `<button class="iconbtn" id="listen" aria-label="Écouter le texte">${ico.speak}</button>` : ''}${doc.favId ? '<button class="iconbtn fav" id="fav"></button>' : ''}`;
     $('#fsDown', tools).onclick = () => setFs(-1); $('#fsUp', tools).onclick = () => setFs(1);
+    if (doc.favId) {
+      const showFav = () => {
+        const on = isFav(doc.favId), top = $('#fav', tools), bottom = $('#favBtn', root);
+        top.classList.toggle('on', on); top.innerHTML = on ? ico.starOn : ico.star; top.setAttribute('aria-pressed', on);
+        top.setAttribute('aria-label', on ? 'Retirer des favoris' : 'Ajouter aux favoris');
+        bottom.setAttribute('aria-pressed', on); bottom.textContent = on ? '★ Dans tes favoris' : '☆ Ajouter aux favoris';
+      };
+      const flip = () => { const on = toggleFav(doc.favId); showFav(); toast(on ? 'Ajouté à tes favoris : Lire → Récits → ★ Favoris' : 'Retiré de tes favoris'); };
+      $('#fav', tools).onclick = flip; $('#favBtn', root).onclick = flip; showFav();
+    }
     $('#listen', tools)?.addEventListener('click', e => listenAll(R, paras, e.currentTarget, root));
     root.addEventListener('click', e => {
       const w = e.target.closest('.w'); if (w) { selectTok(R, +w.dataset.i, +w.dataset.i, root); return; }
@@ -1278,6 +1385,7 @@ Explique en ESPAGNOL, en 3 à 5 phrases simples, pourquoi la bonne réponse est 
 /* ================= Boot ================= */
 $('#today').innerHTML = `<span class="dl">${esc(frDate(ymd(), { weekday: 'long', day: 'numeric', month: 'long' }))}</span><span class="ds">${esc(frDate(ymd(), { weekday: 'short', day: 'numeric', month: 'short' }))}</span>`;
 window.addEventListener('hashchange', route);
+if (PWA) S.newsImported = loadImported();
 initCloud();
 loadData().then(() => { S.loaded = true; route(); }).catch(() => { $('#view').innerHTML = '<p class="muted">Impossible de charger le contenu. Recharge la page.</p>'; });
 }
