@@ -38,6 +38,24 @@
    "order": 101
   },
   {
+   "id": "b-2026-12-12-d15a4ad4",
+   "date": "2026-12-12",
+   "cat": "Sciences",
+   "kind": "breve",
+   "title": "Sophie Adenot raconte au « Monde » ce qui lui a donné envie de devenir astronaute",
+   "body": "Deux mois après son retour sur Terre, « Le Monde » a rencontré Sophie Adenot. Elle évoque celles et ceux qui l’ont influencée, et ce que représente le fait d’être aujourd’hui une source d’inspiration pour les jeunes générations.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/videos/video/2026/12/12/sophie-adenot-raconte-au-monde-ce-qui-lui-a-donne-envie-de-devenir-astronaute_6821144_1669088.html",
+   "pub": "2026-12-12T10:00:12+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/videos/video/2026/12/12/sophie-adenot-raconte-au-monde-ce-qui-lui-a-donne-envie-de-devenir-astronaute_6821144_1669088.html"
+    }
+   ],
+   "order": 102
+  },
+  {
    "id": "b-2026-12-12-5b81d103",
    "date": "2026-12-12",
    "cat": "France",
@@ -74,6 +92,24 @@
    "order": 104
   },
   {
+   "id": "b-2026-12-12-04014554",
+   "date": "2026-12-12",
+   "cat": "Sciences",
+   "kind": "breve",
+   "title": "Seize à la suite, l’énigme maths du « Monde » nᵒ 123",
+   "body": "Avant de vous attaquer, vous aussi, à l’hypothèse de Riemann, Mickaël Launay vous propose cette semaine de vous confronter aux nombres premiers avec une première épreuve.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/sciences/article/2026/12/12/seize-a-la-suite-l-enigme-maths-du-monde-n-123_6821143_1650684.html",
+   "pub": "2026-12-12T10:00:02+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/sciences/article/2026/12/12/seize-a-la-suite-l-enigme-maths-du-monde-n-123_6821143_1650684.html"
+    }
+   ],
+   "order": 105
+  },
+  {
    "id": "b-2026-12-12-9c2dec96",
    "date": "2026-12-12",
    "cat": "France",
@@ -108,6 +144,24 @@
     }
    ],
    "order": 107
+  },
+  {
+   "id": "b-2026-12-12-c81a7633",
+   "date": "2026-12-12",
+   "cat": "Sciences",
+   "kind": "breve",
+   "title": "« La santé des femmes est un sujet transversal, qui mérite une stratégie interministérielle, pilotée au plus haut niveau de l’Etat »",
+   "body": "Une stratégie nationale doit être définie pour prendre en compte les spécificités de sexe et de genre dans les parcours de soins et la recherche, appellent, dans une tribune au « Monde », des professionnels des secteurs de la santé, de la recherche et de l’associatif.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/idees/article/2026/12/12/la-sante-des-femmes-est-un-sujet-transversal-qui-merite-une-strategie-interministerielle-pilotee-au-plus-haut-niveau-de-l-etat_6821139_3232.html",
+   "pub": "2026-12-12T09:00:11+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/idees/article/2026/12/12/la-sante-des-femmes-est-un-sujet-transversal-qui-merite-une-strategie-interministerielle-pilotee-au-plus-haut-niveau-de-l-etat_6821139_3232.html"
+    }
+   ],
+   "order": 108
   },
   {
    "id": "b-2026-12-12-1e0e7fd6",
@@ -252,6 +306,114 @@
     }
    ],
    "order": 119
+  },
+  {
+   "id": "b-2026-12-12-0d462dd7",
+   "date": "2026-12-12",
+   "cat": "France",
+   "kind": "breve",
+   "title": "De plus en plus critiqué pour ses prises de position, le Syndicat de la magistrature se prépare au pire",
+   "body": "Le syndicat, historiquement à gauche, renouvelle son bureau samedi 12 décembre. S’il recueille encore 25 % à 30 % des voix aux élections professionnelles, son positionnement politique assumé fait l’objet de critiques de plus en plus vives, y compris au sein de la justice, alors que plusieurs candidats à l’élection présidentielle évoquent son interdiction.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/societe/article/2026/12/12/de-plus-en-plus-critique-pour-ses-prises-de-position-le-syndicat-de-la-magistrature-se-prepare-au-pire_6821157_3224.html",
+   "pub": "2026-12-12T12:15:09+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/societe/article/2026/12/12/de-plus-en-plus-critique-pour-ses-prises-de-position-le-syndicat-de-la-magistrature-se-prepare-au-pire_6821157_3224.html"
+    }
+   ],
+   "order": 121
+  },
+  {
+   "id": "b-2026-12-12-ec5ad7d2",
+   "date": "2026-12-12",
+   "cat": "Monde",
+   "kind": "breve",
+   "title": "Olara Otunnu, diplomate ougandais : « L’élection actuelle du secrétaire général de l’ONU est beaucoup plus intense que ce que j’ai pu voir par le passé »",
+   "body": "Fin connaisseur de la machine onusienne, l’ancien ministre des affaires étrangères de l’Ouganda et candidat au poste de secrétaire général de l’ONU décrypte, dans un entretien au « Monde », les rouages de cette élection et alerte sur les risques que les controverses actuelles font peser sur la crédibilité de l’institution.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/afrique/article/2026/12/12/olara-otunnu-diplomate-ougandais-l-election-actuelle-du-secretaire-general-de-l-onu-est-beaucoup-plus-intense-que-ce-que-j-ai-pu-voir-par-le-passe_6821156_3212.html",
+   "pub": "2026-12-12T12:00:03+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/afrique/article/2026/12/12/olara-otunnu-diplomate-ougandais-l-election-actuelle-du-secretaire-general-de-l-onu-est-beaucoup-plus-intense-que-ce-que-j-ai-pu-voir-par-le-passe_6821156_3212.html"
+    }
+   ],
+   "order": 122
+  },
+  {
+   "id": "b-2026-12-12-4be17391",
+   "date": "2026-12-12",
+   "cat": "France",
+   "kind": "breve",
+   "title": "Avec David Lisnard, \"Nous allons transformer l'État\" promet Hervé Novelli, coordinateur du projet présidentiel de David Lisnard",
+   "body": "Le \"cœur du projet\" de David Lisnard pour la présidentielle de 2027 est \"la réforme de la gouvernance du pays\", explique Hervé Novelli, coordinateur du projet présidentiel de David Lisnard et invité du \"8h30 franceinfo\" samedi 12 décembre. Ce projet comporte notamment des suppressions de postes de fonctionnaires, des suppressions de normes inutiles, une simplification du droit du travail, détaille-t-il.",
+   "source": "franceinfo",
+   "url": "https://www.franceinfo.fr/elections/avec-david-lisnard-nous-allons-transformer-l-etat-promet-herve-novelli-coordinateur-du-projet-presidentiel-de-david-lisnard_8326590.html#xtor=RSS-3-%5Bpolitique%5D",
+   "pub": "2026-12-12T12:16:18+01:00",
+   "sources": [
+    {
+     "name": "franceinfo",
+     "url": "https://www.franceinfo.fr/elections/avec-david-lisnard-nous-allons-transformer-l-etat-promet-herve-novelli-coordinateur-du-projet-presidentiel-de-david-lisnard_8326590.html#xtor=RSS-3-%5Bpolitique%5D"
+    }
+   ],
+   "order": 124
+  },
+  {
+   "id": "b-2026-12-12-9267310b",
+   "date": "2026-12-12",
+   "cat": "Monde",
+   "kind": "breve",
+   "title": "Influence néonazie, écrits complotistes, victime de 21 ans : ce que l'on sait de l'attaque devant une mosquée qui a fait un mort et un blessé à Milwaukee aux Etats-Unis",
+   "body": "Les faits se sont déroulés alors qu'une prière collective se déroulait à l'intérieur du bâtiment. Après être descendu de son véhicule, le tireur a \"immédiatement\" ouvert le feu sur le parking du centre, selon le chef de la police.",
+   "source": "franceinfo",
+   "url": "https://www.franceinfo.fr/faits-divers/influence-neonazie-ecrits-complotistes-victime-de-21-ans-ce-que-l-on-sait-de-l-attaque-devant-une-mosquee-qui-a-fait-un-mort-et-un-blesse-aux-etats-unis_8326392.html#xtor=RSS-3-%5Bmonde%5D",
+   "pub": "2026-12-12T12:07:06+01:00",
+   "sources": [
+    {
+     "name": "franceinfo",
+     "url": "https://www.franceinfo.fr/faits-divers/influence-neonazie-ecrits-complotistes-victime-de-21-ans-ce-que-l-on-sait-de-l-attaque-devant-une-mosquee-qui-a-fait-un-mort-et-un-blesse-aux-etats-unis_8326392.html#xtor=RSS-3-%5Bmonde%5D"
+    }
+   ],
+   "order": 125
+  },
+  {
+   "id": "b-2026-12-12-164d5a38",
+   "date": "2026-12-12",
+   "cat": "France",
+   "kind": "breve",
+   "title": "Les dépouilles des ancêtres kali'na et arawak restitués à la Guyane",
+   "body": "Ils sont morts après leur exhibition dans un \"zoo humain\" à Paris en 1892. Après 134 ans d'exil, les dépouilles de six ancêtres kali'na et arawak ont été restituées à la Guyane avec une grande cérémonie à Iracoubo (dans le nord de la Guyane).",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/%C3%A9missions/outre-mer/20261211-les-anc%C3%AAtres-kali-na-et-arawak-restitu%C3%A9s-%C3%A0-la-guyane",
+   "pub": "2026-12-11T15:44:08+00:00",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/fr/%C3%A9missions/outre-mer/20261211-les-anc%C3%AAtres-kali-na-et-arawak-restitu%C3%A9s-%C3%A0-la-guyane"
+    }
+   ],
+   "order": 127
+  },
+  {
+   "id": "b-2026-12-12-8f721bad",
+   "date": "2026-12-12",
+   "cat": "Monde",
+   "kind": "breve",
+   "title": "Après neuf ans d'exil, l'indépendantiste catalan Carles Puigdemont de retour en Espagne",
+   "body": "L'indépendantiste catalan Carles Puigdemont est arrivé samedi à Barcelone, en Espagne, après avoir été définitivement blanchi par la justice espagnole pour son rôle dans la tentative avortée de sécession de la région en 2017. Il était exilé depuis neuf ans en Belgique.",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/europe/20261212-apr%C3%A8s-neuf-ans-exil-ind%C3%A9pendantiste-catalan-carles-puigdemont-de-retour-espagne",
+   "pub": "2026-12-12T09:58:21+00:00",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/fr/europe/20261212-apr%C3%A8s-neuf-ans-exil-ind%C3%A9pendantiste-catalan-carles-puigdemont-de-retour-espagne"
+    }
+   ],
+   "order": 128
   }
  ]
 }
