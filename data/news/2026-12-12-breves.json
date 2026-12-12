@@ -1,0 +1,257 @@
+{
+ "date": "2026-12-12",
+ "items": [
+  {
+   "id": "b-2026-12-12-78720e05",
+   "date": "2026-12-12",
+   "cat": "France",
+   "kind": "breve",
+   "title": "CNews : des appels à manifester dans plusieurs villes pour « débrancher » la chaîne",
+   "body": "Les organisateurs, réunis au sein d’une coalition baptisée « CMort », veulent une manifestation « solennelle, pour honorer les victimes du racisme, mais également festive ». Des rassemblements sont prévus à Paris, Nice, Marseille et Lyon.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/politique/article/2026/12/12/cnews-des-appels-a-manifester-dans-plusieurs-villes-pour-debrancher-la-chaine_6821135_823448.html",
+   "pub": "2026-12-12T08:29:10+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/politique/article/2026/12/12/cnews-des-appels-a-manifester-dans-plusieurs-villes-pour-debrancher-la-chaine_6821135_823448.html"
+    }
+   ],
+   "order": 100
+  },
+  {
+   "id": "b-2026-12-12-1786749e",
+   "date": "2026-12-12",
+   "cat": "Monde",
+   "kind": "breve",
+   "title": "En Serbie, environ 300 blessés admis aux urgences à Belgrade après des déflagrations dans une usine d’explosifs",
+   "body": "L’Institut national de sismologie a enregistré une secousse de magnitude 2,8 à une trentaine de kilomètres au sud-ouest de la capitale, où se trouve l’usine Prva Iskra.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/international/article/2026/12/12/en-serbie-environ-300-blesses-admis-aux-urgences-a-belgrade-apres-des-deflagrations-dans-une-usine-d-explosifs_6821137_3210.html",
+   "pub": "2026-12-12T08:45:37+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/international/article/2026/12/12/en-serbie-environ-300-blesses-admis-aux-urgences-a-belgrade-apres-des-deflagrations-dans-une-usine-d-explosifs_6821137_3210.html"
+    }
+   ],
+   "order": 101
+  },
+  {
+   "id": "b-2026-12-12-5b81d103",
+   "date": "2026-12-12",
+   "cat": "France",
+   "kind": "breve",
+   "title": "Jean-Luc Mélenchon, aux Antilles pour mobiliser en vue de la présidentielle, souhaite bonne chance à Emmanuel Macron \"pour sa tournée d'excuses\"",
+   "body": "Le candidat insoumis avait recueilli 56% des voix en Guadeloupe et 53% en Martinique au premier tour de 2022. Arrivé à Fort-de-France samedi, Il entend notamment convaincre les abstentionnistes, dans des territoires où le sentiment d'être délaissé par l'État est fort.",
+   "source": "franceinfo",
+   "url": "https://www.franceinfo.fr/politique/melenchon/jean-luc-melenchon-aux-antilles-pour-mobiliser-en-vue-de-la-presidentielle-souhaite-bonne-chance-a-emmanuel-macron-pour-sa-tournee-d-excuses_8326326.html#xtor=RSS-3-%5Bpolitique%5D",
+   "pub": "2026-12-12T08:19:08+01:00",
+   "sources": [
+    {
+     "name": "franceinfo",
+     "url": "https://www.franceinfo.fr/politique/melenchon/jean-luc-melenchon-aux-antilles-pour-mobiliser-en-vue-de-la-presidentielle-souhaite-bonne-chance-a-emmanuel-macron-pour-sa-tournee-d-excuses_8326326.html#xtor=RSS-3-%5Bpolitique%5D"
+    }
+   ],
+   "order": 103
+  },
+  {
+   "id": "b-2026-12-12-be4e1ec6",
+   "date": "2026-12-12",
+   "cat": "Monde",
+   "kind": "breve",
+   "title": "L'indépendantiste catalan Carles Puigdemont doit rentrer samedi en Espagne, après neuf années d'exil",
+   "body": "La justice l'a définitivement blanchi fin novembre et a levé le mandat d'arrêt qui le visait, en application d'une loi d'amnistie soutenue par le Premier ministre socialiste sortant, Pedro Sanchez.",
+   "source": "franceinfo",
+   "url": "https://www.franceinfo.fr/monde/espagne/l-independantiste-catalan-carles-puigdemont-doit-rentrer-samedi-en-espagne-apres-neuf-annees-d-exil_8326347.html#xtor=RSS-3-%5Bmonde%5D",
+   "pub": "2026-12-12T08:23:14+01:00",
+   "sources": [
+    {
+     "name": "franceinfo",
+     "url": "https://www.franceinfo.fr/monde/espagne/l-independantiste-catalan-carles-puigdemont-doit-rentrer-samedi-en-espagne-apres-neuf-annees-d-exil_8326347.html#xtor=RSS-3-%5Bmonde%5D"
+    }
+   ],
+   "order": 104
+  },
+  {
+   "id": "b-2026-12-12-9c2dec96",
+   "date": "2026-12-12",
+   "cat": "France",
+   "kind": "breve",
+   "title": "\"Pas à la hauteur\" : aux Antilles, Macron fait son mea culpa et promet de nouveaux moyens",
+   "body": "Emmanuel Macron a entamé vendredi en Martinique sa tournée-bilan aux Antilles, qu'il poursuit samedi en Guadeloupe. Face aux crises persistantes, notamment celles des sargasses et de l'accès à l'eau, le président a reconnu que les résultats de ses deux mandats n'étaient \"pas à la hauteur\" et annoncé de nouvelles mesures, notamment contre le narcotrafic.",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/france/20261212-pas-%C3%A0-la-hauteur-aux-antilles-macron-fait-son-mea-culpa-et-promet-de-nouveaux-moyens",
+   "pub": "2026-12-12T07:00:53+00:00",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/fr/france/20261212-pas-%C3%A0-la-hauteur-aux-antilles-macron-fait-son-mea-culpa-et-promet-de-nouveaux-moyens"
+    }
+   ],
+   "order": 106
+  },
+  {
+   "id": "b-2026-12-12-336fdc97",
+   "date": "2026-12-12",
+   "cat": "Monde",
+   "kind": "breve",
+   "title": "En Serbie, des explosions dans une usine d'explosifs font environ 300 blessés",
+   "body": "De fortes explosions ont retenti dans la nuit de vendredi à samedi dans une usine d'explosifs à Baric, près de la capitale serbe. Environ 300 personnes ont été prises en charge à l'hôpital, tandis que les autorités ont ordonné l'évacuation de la localité.",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/europe/20261212-serbie-explosions-usine-explosifs-environ-300-bless%C3%A9s-belgrade",
+   "pub": "2026-12-12T07:32:31+00:00",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/fr/europe/20261212-serbie-explosions-usine-explosifs-environ-300-bless%C3%A9s-belgrade"
+    }
+   ],
+   "order": 107
+  },
+  {
+   "id": "b-2026-12-12-1e0e7fd6",
+   "date": "2026-12-12",
+   "cat": "France",
+   "kind": "breve",
+   "title": "Entre refus de «compromission» et crainte de «disparaître», les adhérents écologistes se déchirent sur le projet d’une coalition avec LFI",
+   "body": "TÉMOIGNAGES - Les quelque 12.000 adhérents écologistes doivent trancher d’ici dimanche sur la proposition d’une coalition sous la bannière Insoumise à la présidentielle.",
+   "source": "Le Figaro",
+   "url": "https://www.lefigaro.fr/politique/entre-refus-de-compromission-et-crainte-de-disparaitre-les-adherents-ecologistes-se-dechirent-sur-le-projet-d-une-coalition-avec-lfi-20261212",
+   "pub": "2026-12-12T07:00:00+01:00",
+   "sources": [
+    {
+     "name": "Le Figaro",
+     "url": "https://www.lefigaro.fr/politique/entre-refus-de-compromission-et-crainte-de-disparaitre-les-adherents-ecologistes-se-dechirent-sur-le-projet-d-une-coalition-avec-lfi-20261212"
+    }
+   ],
+   "order": 109
+  },
+  {
+   "id": "b-2026-12-12-6a214cfe",
+   "date": "2026-12-12",
+   "cat": "Monde",
+   "kind": "breve",
+   "title": "Qui a tué la primatologue Dian Fossey et pourquoi ? Enquête sur un cold case dans la brume du Rwanda",
+   "body": "Dans la nuit du 26 au 27 décembre 1985, la « sauveuse des gorilles » était assassinée dans son campement par un étudiant et un pisteur, selon la version officielle. Plus de quarante ans après, nous avons rencontré Alan Goodall qui, dans les années 1970, a travaillé auprès de la célèbre scientifique.",
+   "source": "Le Figaro",
+   "url": "https://www.lefigaro.fr/international/qui-a-tue-la-primatologue-dian-fossey-et-pourquoi-enquete-sur-un-cold-case-dans-la-brume-du-rwanda-20261212",
+   "pub": "2026-12-12T08:30:00+01:00",
+   "sources": [
+    {
+     "name": "Le Figaro",
+     "url": "https://www.lefigaro.fr/international/qui-a-tue-la-primatologue-dian-fossey-et-pourquoi-enquete-sur-un-cold-case-dans-la-brume-du-rwanda-20261212"
+    }
+   ],
+   "order": 110
+  },
+  {
+   "id": "b-2026-12-12-df8075b2",
+   "date": "2026-12-12",
+   "cat": "France",
+   "kind": "breve",
+   "title": "Aux Antilles, Emmanuel Macron fait son mea culpa et annonce de nouvelles mesures",
+   "body": "Le chef de l’Etat a invité les acteurs économiques martiniquais à « l’audace » d’une réflexion institutionnelle. Sans le détailler, il a évoqué un système qui ne serait « pas l’autonomie institutionnelle », mais « donnerait plus de liberté ».",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/politique/article/2026/12/12/aux-antilles-emmanuel-macron-fait-son-mea-culpa-et-annonce-de-nouvelles-mesures_6821134_823448.html",
+   "pub": "2026-12-12T08:11:33+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/politique/article/2026/12/12/aux-antilles-emmanuel-macron-fait-son-mea-culpa-et-annonce-de-nouvelles-mesures_6821134_823448.html"
+    }
+   ],
+   "order": 112
+  },
+  {
+   "id": "b-2026-12-12-e5fee216",
+   "date": "2026-12-12",
+   "cat": "Monde",
+   "kind": "breve",
+   "title": "Mark Carney reçoit Narendra Modi pour parachever la réconciliation entre le Canada et l’Inde après une grave crise diplomatique",
+   "body": "Les deux dirigeants doivent signer un accord de libre-échange au terme de mois de négociations. Les relations s’étaient détériorées en 2023 lorsque Ottawa avait accusé New Delhi d’avoir orchestré le meurtre à Vancouver d’un séparatiste sikh naturalisé canadien.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/international/article/2026/12/12/mark-carney-recoit-narendra-modi-pour-parachever-la-reconciliation-entre-le-canada-et-l-inde-apres-une-grave-crise-diplomatique_6821132_3210.html",
+   "pub": "2026-12-12T07:51:37+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/international/article/2026/12/12/mark-carney-recoit-narendra-modi-pour-parachever-la-reconciliation-entre-le-canada-et-l-inde-apres-une-grave-crise-diplomatique_6821132_3210.html"
+    }
+   ],
+   "order": 113
+  },
+  {
+   "id": "b-2026-12-12-8e7aed5e",
+   "date": "2026-12-12",
+   "cat": "France",
+   "kind": "breve",
+   "title": "En difficulté dans les sondages, Edouard Philippe pressé de questions sur le financement de sa campagne",
+   "body": "L'ancien Premier ministre, premier candidat déclaré à l'élection présidentielle de 2027, a indiqué avoir contracté un prêt personnel pour financer sa campagne.",
+   "source": "franceinfo",
+   "url": "https://www.franceinfo.fr/replay-radio/le-brief-politique/en-difficulte-dans-les-sondages-edouard-philippe-presse-de-questions-sur-le-financement-de-sa-campagne_8303952.html#xtor=RSS-3-%5Bpolitique%5D",
+   "pub": "2026-12-12T07:50:27+01:00",
+   "sources": [
+    {
+     "name": "franceinfo",
+     "url": "https://www.franceinfo.fr/replay-radio/le-brief-politique/en-difficulte-dans-les-sondages-edouard-philippe-presse-de-questions-sur-le-financement-de-sa-campagne_8303952.html#xtor=RSS-3-%5Bpolitique%5D"
+    }
+   ],
+   "order": 115
+  },
+  {
+   "id": "b-2026-12-12-6ae14561",
+   "date": "2026-12-12",
+   "cat": "Monde",
+   "kind": "breve",
+   "title": "Plusieurs fortes explosions dans une usine d'explosifs en Serbie font au moins 300 blessés",
+   "body": "Les autorités serbes ont ordonné l'évacuation de la population dans la localité de Baric, près de Belgrade, où l'incident a eu lieu dans la nuit de vendredi à samedi.",
+   "source": "franceinfo",
+   "url": "https://www.franceinfo.fr/monde/de-fortes-explosions-dans-une-usine-d-explosifs-en-serbie-font-un-tres-grand-nombre-de-blesses_8326308.html#xtor=RSS-3-%5Bmonde%5D",
+   "pub": "2026-12-12T07:54:21+01:00",
+   "sources": [
+    {
+     "name": "franceinfo",
+     "url": "https://www.franceinfo.fr/monde/de-fortes-explosions-dans-une-usine-d-explosifs-en-serbie-font-un-tres-grand-nombre-de-blesses_8326308.html#xtor=RSS-3-%5Bmonde%5D"
+    }
+   ],
+   "order": 116
+  },
+  {
+   "id": "b-2026-12-12-0984020d",
+   "date": "2026-12-12",
+   "cat": "France",
+   "kind": "breve",
+   "title": "Présidentielle 2027 : le débat sur les dates du scrutin relancé, premiers tests pour Lisnard, le récap hebdo",
+   "body": "Emmanuel Macron a demandé à son ministre de l'Intérieur Laurent Nuñez, en charge de l'organisation des élections, de mener de \"nouvelles consultations\" sur les dates du scrutin présidentiel. Au menu également cette semaine : le vote des adhérents Les Écologistes sur le projet d'accord entre leur parti et La France insoumise, les révélations de Mediapart sur Jean-Luc Mélenchon et les dangers de l'utilisation de l'IA pour s'informer sur les programmes des candidats.",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/france/20261211-france-presidentielle-2027-debat-dates-du-scrutin-relance-tests-pour-lisnard-recap-hebdo",
+   "pub": "2026-12-11T16:08:54+00:00",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/fr/france/20261211-france-presidentielle-2027-debat-dates-du-scrutin-relance-tests-pour-lisnard-recap-hebdo"
+    }
+   ],
+   "order": 118
+  },
+  {
+   "id": "b-2026-12-12-d4ed5e60",
+   "date": "2026-12-12",
+   "cat": "Monde",
+   "kind": "breve",
+   "title": "Guerre en Ukraine : des trêves pour les fêtes et un échange de prisonniers en discussion",
+   "body": "Le président américain et le Kremlin ont indiqué que le président russe Vladimir Poutine avait accepté deux cessez-le-feu de courte durée \"sur toute la ligne de contact\" en Ukraine pendant les fêtes de fin d'année, ainsi qu'un échange de prisonniers. Donald Trump a précisé que l'accord portait sur deux courtes trêves, du 31 décembre au 2 janvier et l'autre, du 6 janvier au 8 janvier. Les précisions de Gulliver Cragg, correspondant de France 24 en Ukraine.",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/vid%C3%A9o/20261212-guerre-en-ukraine-des-tr%C3%AAves-pour-les-f%C3%AAtes-et-un-%C3%A9change-de-prisonniers-en-discussion",
+   "pub": "2026-12-12T06:40:40+00:00",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20261212-guerre-en-ukraine-des-tr%C3%AAves-pour-les-f%C3%AAtes-et-un-%C3%A9change-de-prisonniers-en-discussion"
+    }
+   ],
+   "order": 119
+  }
+ ]
+}
