@@ -18,15 +18,24 @@ FEEDS = [  # (rubrique, source, url) : l'ordre compte, en cas d'égalité la pre
     ('France', 'franceinfo', 'https://www.francetvinfo.fr/politique.rss'),
     ('France', 'France 24', 'https://www.france24.com/fr/france/rss'),
     ('France', 'Le Figaro', 'https://www.lefigaro.fr/rss/figaro_politique.xml'),
+    # Monde : une brève par flux à tour de rôle, d'où l'alternance des régions
     ('Monde', 'Le Monde', 'https://www.lemonde.fr/international/rss_full.xml'),
+    ('Monde', 'Le Monde', 'https://www.lemonde.fr/afrique/rss_full.xml'),
+    ('Monde', 'Le Monde', 'https://www.lemonde.fr/asie-pacifique/rss_full.xml'),
+    ('Monde', 'Le Monde', 'https://www.lemonde.fr/ameriques/rss_full.xml'),
+    ('Monde', 'France 24', 'https://www.france24.com/fr/afrique/rss'),
+    ('Monde', 'France 24', 'https://www.france24.com/fr/asie-pacifique/rss'),
+    ('Monde', 'France 24', 'https://www.france24.com/fr/am%C3%A9riques/rss'),
     ('Monde', 'franceinfo', 'https://www.francetvinfo.fr/monde.rss'),
-    ('Monde', 'France 24', 'https://www.france24.com/fr/europe/rss'),
     ('Monde', 'Le Figaro', 'https://www.lefigaro.fr/rss/figaro_international.xml'),
+    ('Monde', 'France 24', 'https://www.france24.com/fr/europe/rss'),
+    ('Paris', 'Le Parisien', 'https://feeds.leparisien.fr/leparisien/rss/paris-75'),
+    ('Paris', 'Sortir à Paris', 'https://www.sortiraparis.com/rss/sortir'),
     ('Sciences', 'Le Monde', 'https://www.lemonde.fr/sciences/rss_full.xml'),
 ]
-CATS = ['France', 'Monde', 'Sciences']
-QUOTA = {'France': 7, 'Monde': 7, 'Sciences': 3}   # premier passage de la journée
-CAP = {'France': 10, 'Monde': 10, 'Sciences': 4}    # maximum par jour, passage du soir compris
+CATS = ['France', 'Monde', 'Paris', 'Sciences']
+QUOTA = {'France': 7, 'Monde': 9, 'Paris': 4, 'Sciences': 3}   # premier passage de la journée
+CAP = {'France': 10, 'Monde': 13, 'Paris': 6, 'Sciences': 4}    # maximum par jour, passage du soir compris
 MAX_AGE_H = 30          # on ignore les articles plus anciens
 LOOKBACK_DAYS = 2       # pas de doublon avec les brèves des jours précédents
 MIN_LEN, MAX_LEN = 70, 700
@@ -182,11 +191,13 @@ def main():
             kept += 1
         print(f'[{i}] {source} {cat} : {len(items)} articles dans le flux, {kept} retenus')
 
-    first = not existing
+    # le matin, le quota du jour ; à partir de midi, on complète jusqu'au plafond. Avant 5 h, la moitié seulement,
+    # pour laisser de la place aux nouvelles du petit matin.
+    hour = now.astimezone(paris).hour
     out = []
     for ci, cat in enumerate(CATS):
         old = sorted((it for it in existing if it.get('cat') == cat), key=lambda it: it.get('order', 0))
-        room = (QUOTA[cat] if first else CAP[cat]) - len(old)
+        room = ((QUOTA[cat] + 1) // 2 if hour < 5 else QUOTA[cat] if hour < 12 else CAP[cat]) - len(old)
         # alterner les sources (la plus récente de chaque flux d'abord) pour varier les points de vue
         by_feed = {}
         for c in sorted(cand[cat], key=lambda c: (c['pub'] == '', c['pub'] and -dt.datetime.fromisoformat(c['pub']).timestamp(), c['rank'])):

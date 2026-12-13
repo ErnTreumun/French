@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Validate the content files, drop news older than KEEP_DAYS, write data/manifest.json.
 Run from the repository root: python3 tools/manifest.py"""
-import datetime, json, os, re, sys
+import datetime, hashlib, json, os, re, sys
 KEEP_DAYS = 21
 ROOT = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'data')
 ORDER = ['escalade', 'corps-sport', 'maths-ot', 'labo', 'politique', 'voyages', 'maison', 'verbes', 'familier', 'pieges']
@@ -22,8 +22,10 @@ for f in os.listdir(os.path.join(ROOT, 'news')):
         os.remove(os.path.join(ROOT, 'news', f)); print('removed old news', f)
 decks = files('decks', 'cards')
 decks.sort(key=lambda f: ORDER.index(f[:-5]) if f[:-5] in ORDER else 99)
-m = {'decks': decks, 'grammar': files('grammar', 'lessons'), 'stories': files('stories', 'stories'),
-     'news': sorted(files('news', 'items'), reverse=True)[:40]}
+news = sorted(files('news', 'items'), reverse=True)[:40]
+# a short fingerprint per news file, so the app sees when today's file got new items (evening run) without a new name
+nv = {f: hashlib.sha1(open(os.path.join(ROOT, 'news', f), 'rb').read()).hexdigest()[:10] for f in news}
+m = {'decks': decks, 'grammar': files('grammar', 'lessons'), 'stories': files('stories', 'stories'), 'news': news, 'nv': nv}
 json.dump(m, open(os.path.join(ROOT, 'manifest.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
 print(json.dumps(m, ensure_ascii=False))
 if bad:
