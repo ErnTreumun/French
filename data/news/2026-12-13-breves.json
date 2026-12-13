@@ -270,6 +270,114 @@
     }
    ],
    "order": 119
+  },
+  {
+   "id": "b-2026-12-13-7d002cc6",
+   "date": "2026-12-13",
+   "cat": "France",
+   "kind": "breve",
+   "title": "Meurtre de Valentin à Nîmes : une marche non autorisée, à l’appel de plusieurs groupes d’ultradroite, rassemble plusieurs centaines de personnes",
+   "body": "La marche, à laquelle s’est opposée la famille de Valentin, s’est achevée dimanche en fin d’après-midi à l’endroit où est mort le jeune homme. La marche n’avait pas fait l’objet d’une déclaration, a déploré la préfecture du Gard.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/societe/article/2026/12/13/meurtre-de-valentin-a-nimes-une-marche-non-autorisee-a-l-appel-de-plusieurs-groupes-d-ultradroite-rassemble-plusieurs-centaines-de-personnes_6821407_3224.html",
+   "pub": "2026-12-13T18:23:55+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/societe/article/2026/12/13/meurtre-de-valentin-a-nimes-une-marche-non-autorisee-a-l-appel-de-plusieurs-groupes-d-ultradroite-rassemble-plusieurs-centaines-de-personnes_6821407_3224.html"
+    }
+   ],
+   "order": 121
+  },
+  {
+   "id": "b-2026-12-13-a25fdc31",
+   "date": "2026-12-13",
+   "cat": "Monde",
+   "kind": "breve",
+   "title": "En Egypte, le procès de six journalistes accusés de terrorisme reporté, deux d’entre eux remis en liberté",
+   "body": "Ces six journalistes composent l’ensemble de la rédaction de « Matsadaash » (« N’y crois pas » en arabe), spécialisée dans la vérification d’informations et qui remet souvent en cause les déclarations des autorités et d’organismes gouvernementaux.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/afrique/article/2026/12/13/en-egypte-le-proces-de-six-journalistes-accuses-de-terrorisme-reporte-deux-d-entre-eux-remis-en-liberte_6821406_3212.html",
+   "pub": "2026-12-13T18:23:02+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/afrique/article/2026/12/13/en-egypte-le-proces-de-six-journalistes-accuses-de-terrorisme-reporte-deux-d-entre-eux-remis-en-liberte_6821406_3212.html"
+    }
+   ],
+   "order": 122
+  },
+  {
+   "id": "b-2026-12-13-11a96c4d",
+   "date": "2026-12-13",
+   "cat": "France",
+   "kind": "breve",
+   "title": "David Lisnard se présente en candidat du \"bon sens\" et se voit déjà au second tour de la présidentielle \"devant Jean-Luc Mélenchon\", lors de son premier meeting de campagne à Lyon",
+   "body": "Le candidat de droite conservateur s'est exprimé devant des sympathisants enthousiastes à l'idée qu'il puisse être au second tour de la présidentielle.",
+   "source": "franceinfo",
+   "url": "https://www.franceinfo.fr/politique/david-lisnard/david-lisnard-se-presente-en-candidat-du-bon-sens-et-se-voit-deja-au-second-tour-de-la-presidentielle-devant-jean-luc-melenchon-lors-de-son-premier-meeting-de-campagne-a-lyon_8327898.html#xtor=RSS-3-%5Bpolitique%5D",
+   "pub": "2026-12-13T18:07:46+01:00",
+   "sources": [
+    {
+     "name": "franceinfo",
+     "url": "https://www.franceinfo.fr/politique/david-lisnard/david-lisnard-se-presente-en-candidat-du-bon-sens-et-se-voit-deja-au-second-tour-de-la-presidentielle-devant-jean-luc-melenchon-lors-de-son-premier-meeting-de-campagne-a-lyon_8327898.html#xtor=RSS-3-%5Bpolitique%5D"
+    }
+   ],
+   "order": 124
+  },
+  {
+   "id": "b-2026-12-13-a7f819fd",
+   "date": "2026-12-13",
+   "cat": "Monde",
+   "kind": "breve",
+   "title": "A Gaza, des tirs israéliens font quatre morts, dont une enfant de 7 ans",
+   "body": "Ces nouveaux tirs interviennent quelques jours après l'investiture du gouvernement de Gadi Eisenkot.",
+   "source": "franceinfo",
+   "url": "https://www.franceinfo.fr/monde/palestine/gaza/a-gaza-des-tirs-israeliens-font-quatre-morts-dont-une-enfant-de-sept-ans_8327871.html#xtor=RSS-3-%5Bmonde%5D",
+   "pub": "2026-12-13T17:57:43+01:00",
+   "sources": [
+    {
+     "name": "franceinfo",
+     "url": "https://www.franceinfo.fr/monde/palestine/gaza/a-gaza-des-tirs-israeliens-font-quatre-morts-dont-une-enfant-de-sept-ans_8327871.html#xtor=RSS-3-%5Bmonde%5D"
+    }
+   ],
+   "order": 125
+  },
+  {
+   "id": "b-2026-12-13-c63a154f",
+   "date": "2026-12-13",
+   "cat": "France",
+   "kind": "breve",
+   "title": "Présidentielle 2027 : les Écologistes actent leur ralliement à la candidature de Mélenchon",
+   "body": "Les Écologistes ont approuvé dimanche, à 67 % des suffrages exprimés, l'accord de coalition conclu avec La France insoumise, entraînant le désistement de leur candidate Marine Tondelier. Selon le parti, la participation à ce scrutin a atteint un niveau record de 75 %.",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/france/20261213-pr%C3%A9sidentielle-2027-les-%C3%A9cologistes-choisissent-67-soutenir-jean-luc-m%C3%A9lenchon-abandon-marine-tondelier",
+   "pub": "2026-12-13T09:32:30+00:00",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/fr/france/20261213-pr%C3%A9sidentielle-2027-les-%C3%A9cologistes-choisissent-67-soutenir-jean-luc-m%C3%A9lenchon-abandon-marine-tondelier"
+    }
+   ],
+   "order": 127
+  },
+  {
+   "id": "b-2026-12-13-2fbd3018",
+   "date": "2026-12-13",
+   "cat": "Monde",
+   "kind": "breve",
+   "title": "L'archevêque de Paris Laurent Ulrich parmi les sept nouveaux cardinaux du pape",
+   "body": "Le pape Léon XIV a annoncé dimanche la création de sept nouveaux cardinaux, dont l'archevêque de Paris, Laurent Ulrich. La cérémonie se tiendra le 22 février au Vatican. Parmi les autres nominations figurent celles des archevêques de New York et de Londres.",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/europe/20261213-archev%C3%AAque-paris-laurent-ulrich-parmi-sept-nouveaux-cardinaux-pape-leon-xiv-eglise-catholique",
+   "pub": "2026-12-13T12:49:24+00:00",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/fr/europe/20261213-archev%C3%AAque-paris-laurent-ulrich-parmi-sept-nouveaux-cardinaux-pape-leon-xiv-eglise-catholique"
+    }
+   ],
+   "order": 128
   }
  ]
 }
