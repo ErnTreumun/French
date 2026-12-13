@@ -159,7 +159,7 @@ async function initCloud() {
 function softRefresh() {
   const v = $('#view'); const ae = document.activeElement;
   const busy = $$('#view textarea, #view #pTitle').some(e => e.value) || (v.contains(ae) && ae.matches('input,textarea,select') && ae.id !== 'q');
-  if ($('#page').hidden && $('#sheet').hidden && !busy) refresh(); else updateBadge();
+  if ($('#page').hidden && $('#sheet').hidden && !busy) refresh(); else { S.viewStale = true; updateBadge(); }
 }
 
 /* ================= Standalone app (PWA): this device's storage and voice; no paid service ================= */
@@ -187,13 +187,6 @@ function initLocal() {
   if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => { });
   window.addEventListener('beforeinstallprompt', e => { e.preventDefault(); S.installEvt = e; });
   window.addEventListener('appinstalled', () => { S.installEvt = null; });
-  // back from the background: new day → reload; after a few hours → fetch today's news
-  const loadedDay = ymd(); let loadedAt = Date.now();
-  document.addEventListener('visibilitychange', () => {
-    if (document.visibilityState !== 'visible') return;
-    if (ymd() !== loadedDay) { if (!PAGES.length && $('#sheet').hidden) location.reload(); return; }
-    if (Date.now() - loadedAt > 3 * 3600e3) { loadedAt = Date.now(); loadData().then(() => softRefresh()).catch(() => { }); }
-  });
 }
 
 /* the phone's own French voice (Web Speech API), same interface as Claude's tts */
@@ -350,18 +343,28 @@ async function speak(text, btn, opts = {}) {
 const speakBtn = (attr = '') => S.tts ? `<button class="iconbtn" ${attr} aria-label="Écouter">${ico.speak}</button>` : '';
 
 /* ================= Data loading ================= */
-async function loadJSON(p) { const r = await fetch(p, { cache: 'no-cache' }); if (!r.ok) throw new Error(p + ' ' + r.status); return r.json(); }
+/* meta.cached: the installed app's service worker answered from its saved copy (offline or slow network) */
+async function loadJSON(p, meta) { const r = await fetch(p, { cache: 'no-cache' }); if (!r.ok) throw new Error(p + ' ' + r.status); if (meta) meta.cached = r.headers.get('x-carnet-cache') === '1'; return r.json(); }
+/* which news the manifest announces: file names, plus a fingerprint per file (today's file grows in the evening) */
+const newsList = m => JSON.stringify(((m && m.news) || []).map(f => [f, ((m && m.nv) || {})[f] || '']));
+async function loadNews(m) {
+  const files = m.news || [], old = S.newsByFile || {}, by = {}, fresh = [];
+  await Promise.all(files.map(f => loadJSON(`data/news/${f}`).then(n => { by[f] = n.items || []; fresh.push(f); }, () => { if (old[f]) by[f] = old[f]; })));
+  S.newsByFile = by;
+  S.newsWant = newsList(m); S.newsGot = newsList({ news: files.filter(f => fresh.includes(f)), nv: m.nv });
+  S.newsFiles = files.flatMap(f => by[f] || []);
+}
 async function loadData() {
-  let m;
-  try { m = await loadJSON('data/manifest.json'); } catch { m = { decks: [], grammar: [], stories: [], news: [] }; }
+  let m; const meta = {};
+  try { m = await loadJSON('data/manifest.json', meta); S.newsStale = meta.cached; }
+  catch { m = { decks: [], grammar: [], stories: [], news: [] }; S.newsStale = true; }
   const get = (dir, files) => Promise.all((files || []).map(f => loadJSON(`data/${dir}/${f}`).catch(() => null)));
-  const [decks, gram, stories, news] = await Promise.all([get('decks', m.decks), get('grammar', m.grammar), get('stories', m.stories), get('news', m.news)]);
+  const [decks, gram, stories] = await Promise.all([get('decks', m.decks), get('grammar', m.grammar), get('stories', m.stories), loadNews(m)]);
   S.decks = decks.filter(Boolean).filter(d => Array.isArray(d.cards));
   S.deckById = Object.fromEntries(S.decks.map(d => [d.id, d]));
   S.lessons = gram.filter(Boolean).flatMap(g => g.lessons || []).filter(l => l && l.id);
   S.lessonById = Object.fromEntries(S.lessons.map(l => [l.id, l]));
   S.stories = stories.filter(Boolean).flatMap(s => s.stories || []).filter(s => s && s.id && s.text);
-  S.newsFiles = news.filter(Boolean).flatMap(n => n.items || []);
   mergeNews(); buildLexicon();
 }
 function mergeNews() {
@@ -370,6 +373,36 @@ function mergeNews() {
   S.news = [...by.values()].sort((a, b) => (b.date || '').localeCompare(a.date || '') || (a.order || 0) - (b.order || 0));
   corpus = null;
 }
+
+/* ---- today's news as soon as it is online, whatever the signal was at launch ----
+   Installed app: one cheap request (the manifest; 304 when nothing changed) when the app comes back to the foreground,
+   every 5 minutes while it is on screen, when the network returns, and shortly after a load that was served from the
+   saved copy. A new day reloads the app (which also brings a new version) unless a page is open: then the news is
+   fetched in place and the lists are redrawn when the page closes. */
+let shownDay = ymd(), checkedAt = Date.now(), checking = false, retryT = 0;
+const needRetry = () => S.newsStale || S.newsGot !== S.newsWant;
+function retrySoon(tries) { clearTimeout(retryT); if (tries > 0) retryT = setTimeout(() => freshen(0, tries - 1), tries > 1 ? 20e3 : 60e3); }
+async function freshen(minGap, tries = 2) {
+  if (!S.loaded || checking) return;
+  const newDay = ymd() !== shownDay;
+  if (newDay) {
+    if (PWA && !PAGES.length && $('#sheet').hidden) { location.reload(); return; }
+    shownDay = ymd(); S.newsDatePicked = false; showDate();
+    if (!PWA) { softRefresh(); return; }
+  } else if (!PWA || Date.now() - checkedAt < minGap) return;
+  checking = true; checkedAt = Date.now(); let changed = newDay;
+  try {
+    const meta = {}, m = await loadJSON('data/manifest.json', meta);
+    if (newsList(m) !== S.newsWant || S.newsGot !== S.newsWant) { await loadNews(m); mergeNews(); changed = true; }
+    S.newsStale = meta.cached;
+  } catch { S.newsStale = true; }
+  finally { checking = false; }
+  if (changed) softRefresh();
+  if (needRetry()) retrySoon(tries);
+}
+document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') freshen(2 * 60e3); });
+window.addEventListener('online', () => freshen(0));
+setInterval(() => { if (document.visibilityState === 'visible') freshen(5 * 60e3); }, 60e3);
 
 /* ---- Claude's articles, carried by copy and paste from the Claude version to the installable app ----
    The Claude version copies {app:'bonjour-actu', items:[…]}; the app checks every field, keeps 21 days on this device. */
@@ -546,6 +579,7 @@ function route() {
 }
 function refresh() {
   if (!S.loaded) return;
+  S.viewStale = false;
   const v = $('#view');
   if (S.tab === 'aujourdhui') renderToday(v);
   else if (S.tab === 'lire') renderLire(v);
@@ -658,6 +692,8 @@ function renderToday(v) {
     : `<h1 style="font-size:26px">Ton carnet est vide pour l’instant</h1><p class="lead">Lis un article ou un récit et touche un mot pour le chercher et l’ajouter, ou pioche dans un paquet thématique (escalade, maths, politique…).</p><div class="row" style="margin-top:14px"><button class="btn primary" id="goDecks">Voir les paquets</button></div>`}
   </div>
   <h2>À la une${lastDate ? ` <span class="muted small" style="font-weight:500">· ${esc(frDate(lastDate, { day: 'numeric', month: 'long' }))}</span>` : ''}</h2>
+  ${lastDate && lastDate < ymd() ? `<p class="hint" style="margin:-2px 0 10px">${PWA ? `Les brèves d’aujourd’hui ne sont pas encore là (elles arrivent tôt le matin ; l’app les cherche dès que tu as du réseau). Voici celles du ${esc(frDate(lastDate, { weekday: 'long', day: 'numeric', month: 'long' }))}.`
+    : [0, 6].includes(new Date().getDay()) ? 'Pas de revue de presse le week-end. Les brèves du jour sont dans l’app installée.' : 'La revue de presse du jour arrive dans la matinée.'}</p>` : ''}
   <div class="card" style="padding:4px 16px">${top.length ? top.map(n => newsItem(n)).join('') : '<p class="muted">Pas encore d’articles.</p>'}</div>
   ${story ? `<h2>Le récit du jour</h2>
   <div class="card"><div class="row"><span class="tag">${esc(themeLabel(story.theme))}</span><span class="tag ${story.level === 'C1' ? 'red' : 'green'}">${esc(story.level || 'B2')}</span></div>
@@ -729,7 +765,7 @@ function renderLire(v) {
   }
   v.innerHTML = seg + body;
   for (const b of $$('[data-seg]', v)) b.addEventListener('click', () => { S.lire = b.dataset.seg; refresh(); });
-  for (const b of $$('[data-date]', v)) b.addEventListener('click', () => { S.newsDate = b.dataset.date; S.newsDatePicked = true; refresh(); });
+  for (const b of $$('[data-date]', v)) b.addEventListener('click', () => { S.newsDate = b.dataset.date; S.newsDatePicked = b !== $('[data-date]', v); refresh(); });
   $('#bridgeCopy', v)?.addEventListener('click', () => copyBridge($('#bridgeBox', v)));
   $('#bridgePaste', v)?.addEventListener('click', async () => {
     let text = '';
@@ -872,7 +908,7 @@ function selectTok(R, a, b, root) {
 
 /* ================= Lookup sheet ================= */
 let LK = null;
-function closeSheet(fromPop) { if (fromPop !== true && !$('#sheet').hidden) popLayer(); if (LK && LK.ctl) LK.ctl.abort(); LK = null; $('#sheet').hidden = true; $$('.w.sel').forEach(e => e.classList.remove('sel')); }
+function closeSheet(fromPop) { if (fromPop !== true && !$('#sheet').hidden) popLayer(); if (LK && LK.ctl) LK.ctl.abort(); LK = null; $('#sheet').hidden = true; $$('.w.sel').forEach(e => e.classList.remove('sel')); if (S.viewStale && $('#page').hidden) softRefresh(); }
 $('#sheet').addEventListener('click', e => { if (e.target.id === 'sheet') closeSheet(); });
 const DICTS = [
   ['WordReference', w => `https://www.wordreference.com/fres/${encodeURIComponent(w)}`],
@@ -907,7 +943,7 @@ function renderLookup() {
     ${lex.length ? `<div class="lk-sec"><h4>Dans tes paquets</h4>${lex.map(e => `<div style="margin:4px 0"><span class="lk-main">${esc(e.fr)}</span> <span class="pos">${esc(e.pos || '')}</span> — <span class="lk-es">${esc(e.es || '')}</span>${e.note ? `<div class="muted small">${esc(e.note)}</div>` : ''}${e.deckTitle ? `<div class="tiny muted">${esc(e.deckTitle)}</div>` : e.mine ? '<div class="tiny muted">Dans ton carnet</div>' : ''}</div>`).join('')}</div>` : ''}
     <div class="lk-sec"><h4>Ajouter à mes mots</h4>
       <div class="row"><input type="text" id="lkFr" value="${esc(lemma)}" aria-label="Forme à apprendre" style="flex:1 1 150px"><input type="text" id="lkEs" value="${esc(es0)}" placeholder="traducción" aria-label="Traduction" style="flex:1 1 150px"></div>
-      <div class="row" style="margin-top:10px"><button class="btn primary" id="lkAdd">${hasWord(lemma) ? 'Déjà dans le carnet · ajouter ce contexte' : 'Ajouter à mes mots'}</button></div></div>
+      <div class="row" style="margin-top:10px"><button class="btn primary" id="lkAdd">${hasWord(lemma) ? 'Déjà dans le carnet · ajouter ce contexte' : 'Ajouter à mes mots'}</button><button class="btn ghost" id="lkDel" style="color:var(--red)"${hasWord(lemma) ? '' : ' hidden'}>Retirer de mes mots</button></div></div>
     ${conc.length ? `<div class="lk-sec"><h4>Ailleurs dans tes lectures</h4>${conc.map(c => `<div class="ex">${hlForms(c.s, formsFor(o.text, ai?.lemma || lex[0]?.fr, ai?.pos || lex[0]?.pos))}<span class="es">${esc(c.kind)} · ${esc(c.src)}</span></div>`).join('')}</div>` : ''}
     <div class="lk-sec"><h4>Dictionnaires et contextes</h4><div class="dicts">${DICTS.map(([n, f]) => `<a href="${esc(f(dictWord))}" target="_blank" rel="noopener">${n}</a>`).join('')}${o.sentence ? `<a href="${esc(deeplUrl(o.sentence))}" target="_blank" rel="noopener">Phrase sur DeepL</a>` : ''}</div></div>`;
   const tx = $('#lkText');
@@ -929,6 +965,17 @@ function renderLookup() {
     addWord({ fr, es, pos: (ai && ai.pos) || (card && card.pos) || (lex[0] && lex[0].pos) || (wk && wk.entries[0] ? wkPos(wk.entries[0]) : ''), note: ai && ai.sense ? String(ai.sense) : (card?.note || lex[0]?.note || ''), ex: exs, deck: card ? card.deck : null });
     if (o.root) for (const t of o.root.querySelectorAll('.w.sel')) t.classList.add('known');
     closeSheet();
+  };
+  // a word saved by mistake can be taken out right here (two taps, like in « Mes mots »)
+  const savedFr = () => { const v = $('#lkFr').value.trim(); return hasWord(v) ? v : hasWord(lemma) ? lemma : ''; };
+  const syncBtns = () => { const f = savedFr(), d = $('#lkDel'); $('#lkAdd').textContent = hasWord($('#lkFr').value.trim()) ? 'Déjà dans le carnet · ajouter ce contexte' : 'Ajouter à mes mots'; d.hidden = !f; delete d.dataset.sure; d.textContent = f && norm(f) !== norm($('#lkFr').value.trim()) ? `Retirer « ${f} »` : 'Retirer de mes mots'; };
+  $('#lkFr').addEventListener('input', syncBtns);
+  $('#lkDel').onclick = () => {
+    const b = $('#lkDel'), f = savedFr(); if (!f) return;
+    if (!b.dataset.sure) { b.dataset.sure = 1; b.textContent = 'Confirmer : retirer'; return; }
+    saveWord({ id: wordId(f), deleted: true });
+    if (o.root) for (const t of o.root.querySelectorAll('.w.sel')) t.classList.remove('known');
+    closeSheet(); softRefresh(); toast(`« ${f} » retiré de tes mots`);
   };
   for (const id of ['#lkFr', '#lkEs']) $(id)?.addEventListener('input', e => { e.target.dataset.touched = 1; });
   $('#lkRetry')?.addEventListener('click', runAI);
@@ -1383,9 +1430,10 @@ Explique en ESPAGNOL, en 3 à 5 phrases simples, pourquoi la bonne réponse est 
 }
 
 /* ================= Boot ================= */
-$('#today').innerHTML = `<span class="dl">${esc(frDate(ymd(), { weekday: 'long', day: 'numeric', month: 'long' }))}</span><span class="ds">${esc(frDate(ymd(), { weekday: 'short', day: 'numeric', month: 'short' }))}</span>`;
+function showDate() { $('#today').innerHTML = `<span class="dl">${esc(frDate(ymd(), { weekday: 'long', day: 'numeric', month: 'long' }))}</span><span class="ds">${esc(frDate(ymd(), { weekday: 'short', day: 'numeric', month: 'short' }))}</span>`; }
+showDate();
 window.addEventListener('hashchange', route);
 if (PWA) S.newsImported = loadImported();
 initCloud();
-loadData().then(() => { S.loaded = true; route(); }).catch(() => { $('#view').innerHTML = '<p class="muted">Impossible de charger le contenu. Recharge la page.</p>'; });
+loadData().then(() => { S.loaded = true; checkedAt = Date.now(); route(); if (PWA && needRetry()) retrySoon(2); }).catch(() => { $('#view').innerHTML = '<p class="muted">Impossible de charger le contenu. Recharge la page.</p>'; });
 }
