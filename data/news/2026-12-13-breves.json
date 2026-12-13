@@ -38,6 +38,24 @@
    "order": 101
   },
   {
+   "id": "b-2026-12-13-a7297c4e",
+   "date": "2026-12-13",
+   "cat": "Paris",
+   "kind": "breve",
+   "title": "Les restaurants avec service à l'ancienne à Paris, nos bonnes adresses au cérémonial traditionnel",
+   "body": "Flambage sous vos yeux, découpe en salle, chariot de fromages ou fil d’aligot... À Paris, des restaurants entretiennent encore les gestes du service à l’ancienne. Direction les bonnes tables où le cérémonial fait partie intégrante du repas.",
+   "source": "Sortir à Paris",
+   "url": "https://www.sortiraparis.com/hotel-restaurant/restaurant/guides/350327-les-restaurants-avec-service-a-l-ancienne-a-paris-nos-bonnes-adresses-au-ceremonial-traditionnel",
+   "pub": "2026-12-13T18:24:12+01:00",
+   "sources": [
+    {
+     "name": "Sortir à Paris",
+     "url": "https://www.sortiraparis.com/hotel-restaurant/restaurant/guides/350327-les-restaurants-avec-service-a-l-ancienne-a-paris-nos-bonnes-adresses-au-ceremonial-traditionnel"
+    }
+   ],
+   "order": 102
+  },
+  {
    "id": "b-2026-12-13-dd8a959b",
    "date": "2026-12-13",
    "cat": "Sciences",
@@ -53,7 +71,7 @@
      "url": "https://www.lemonde.fr/sciences/article/2026/12/13/les-plus-belles-etoiles-filantes-de-l-annee-s-offrent-a-vous-dans-la-nuit-de-dimanche-a-lundi_6821342_1650684.html"
     }
    ],
-   "order": 102
+   "order": 103
   },
   {
    "id": "b-2026-12-13-2c22290c",
@@ -71,7 +89,7 @@
      "url": "https://www.franceinfo.fr/elections/direct-emmanuel-macron-attendu-samedi-en-guadeloupe-pour-inaugurer-un-centre-hospitalier-universitaire_8326398.html#xtor=RSS-3-%5Bpolitique%5D"
     }
    ],
-   "order": 103
+   "order": 104
   },
   {
    "id": "b-2026-12-13-8c2de6d0",
@@ -89,7 +107,25 @@
      "url": "https://www.franceinfo.fr/culture/cinema/30-ans-de-mars-attacks-un-film-anti-trump-avant-l-heure_8326701.html#xtor=RSS-3-%5Bmonde%5D"
     }
    ],
-   "order": 104
+   "order": 105
+  },
+  {
+   "id": "b-2026-12-13-01e862c1",
+   "date": "2026-12-13",
+   "cat": "Paris",
+   "kind": "breve",
+   "title": "Les restaurants ouverts le 1er novembre 2026 à Paris, nos bonnes adresses pour la Toussaint",
+   "body": "Le 1er novembre 2026, jour de la Toussaint, est un jour férié en France dédié à la commémoration des saints et des défunts. Si de nombreux commerces ferment à Paris, plusieurs restaurants restent ouverts pour déjeuner ou dîner, même un jour chômé.",
+   "source": "Sortir à Paris",
+   "url": "https://www.sortiraparis.com/hotel-restaurant/restaurant/guides/335145-les-restaurants-ouverts-le-1er-novembre-2026-a-paris-nos-bonnes-adresses-pour-la-toussaint",
+   "pub": "2026-12-13T18:24:12+01:00",
+   "sources": [
+    {
+     "name": "Sortir à Paris",
+     "url": "https://www.sortiraparis.com/hotel-restaurant/restaurant/guides/335145-les-restaurants-ouverts-le-1er-novembre-2026-a-paris-nos-bonnes-adresses-pour-la-toussaint"
+    }
+   ],
+   "order": 106
   },
   {
    "id": "b-2026-12-13-06ad82c6",
@@ -107,7 +143,7 @@
      "url": "https://www.france24.com/fr/france/20261212-marine-le-pen-en-d%C3%A9placement-%C3%A0-mayotte-pour-relancer-le-th%C3%A8me-de-l-immigration"
     }
    ],
-   "order": 106
+   "order": 108
   },
   {
    "id": "b-2026-12-13-e84b2260",
@@ -125,7 +161,25 @@
      "url": "https://www.france24.com/fr/europe/20261212-ce-que-l-on-sait-d%C3%A9flagration-meurtri%C3%A8re-dans-usine-explosifs-serbie-baric"
     }
    ],
-   "order": 107
+   "order": 109
+  },
+  {
+   "id": "b-2026-12-13-262ea271",
+   "date": "2026-12-13",
+   "cat": "Paris",
+   "kind": "breve",
+   "title": "Où manger avant ou après une séance de film ? Les restaurants autour des salles de cinéma à Paris",
+   "body": "Se rendre au cinéma est souvent l’occasion de découvrir un quartier avant de refaire le film autour d’un bon dîner. Avant ou après la séance de votre film, passez à table au sein des restaurants à proximité des salles de cinéma à Paris.",
+   "source": "Sortir à Paris",
+   "url": "https://www.sortiraparis.com/hotel-restaurant/restaurant/guides/332808-ou-manger-restaurant-avant-apres-seance-salles-cinema-paris-bonnes-adresses",
+   "pub": "2026-12-13T18:24:12+01:00",
+   "sources": [
+    {
+     "name": "Sortir à Paris",
+     "url": "https://www.sortiraparis.com/hotel-restaurant/restaurant/guides/332808-ou-manger-restaurant-avant-apres-seance-salles-cinema-paris-bonnes-adresses"
+    }
+   ],
+   "order": 110
   },
   {
    "id": "b-2026-12-13-e0f2d6fb",
@@ -143,7 +197,7 @@
      "url": "https://www.lefigaro.fr/politique/au-premier-meeting-de-natacha-polony-l-inattendue-rencontre-des-decus-de-la-droite-et-de-la-gauche-20261212"
     }
    ],
-   "order": 109
+   "order": 112
   },
   {
    "id": "b-2026-12-13-2b43e974",
@@ -161,7 +215,25 @@
      "url": "https://www.lefigaro.fr/international/dans-les-coulisses-du-retour-de-carles-puigdemont-dans-une-catalogne-qui-a-change-sans-lui-20261212"
     }
    ],
-   "order": 110
+   "order": 113
+  },
+  {
+   "id": "b-2026-12-13-d27d07d2",
+   "date": "2026-12-13",
+   "cat": "Paris",
+   "kind": "breve",
+   "title": "Les restaurants où manger autour des salles de spectacles, de concerts et des théâtres à Paris",
+   "body": "Que vous ayez le temps ou que vous soyez dans l'urgence, voici une sélection de restaurants et d’adresses pratiques et savoureuses pour manger autour des salles de spectacles, de concerts et des théâtres à Paris.",
+   "source": "Sortir à Paris",
+   "url": "https://www.sortiraparis.com/hotel-restaurant/restaurant/guides/332767-restaurants-manger-autour-salles-spectacles-concerts-theatres-cabarets-alentours-paris",
+   "pub": "2026-12-13T18:24:12+01:00",
+   "sources": [
+    {
+     "name": "Sortir à Paris",
+     "url": "https://www.sortiraparis.com/hotel-restaurant/restaurant/guides/332767-restaurants-manger-autour-salles-spectacles-concerts-theatres-cabarets-alentours-paris"
+    }
+   ],
+   "order": 114
   },
   {
    "id": "b-2026-12-13-0b3b1475",
@@ -179,7 +251,7 @@
      "url": "https://www.lemonde.fr/politique/article/2026/12/13/en-seine-maritime-et-dans-l-eure-deux-maires-mettent-en-place-une-aide-au-carburant-j-ai-deja-fait-un-plein-avec-c-est-toujours-bon-a-prendre_6821336_823448.html"
     }
    ],
-   "order": 112
+   "order": 116
   },
   {
    "id": "b-2026-12-13-a8dc8c4a",
@@ -197,7 +269,25 @@
      "url": "https://www.lemonde.fr/international/article/2026/12/13/en-ukraine-la-defense-antiaerienne-peine-a-s-adapter-au-cycle-tres-court-des-innovations-russes_6821347_3210.html"
     }
    ],
-   "order": 113
+   "order": 117
+  },
+  {
+   "id": "b-2026-12-13-4c01b014",
+   "date": "2026-12-13",
+   "cat": "Paris",
+   "kind": "breve",
+   "title": "Escape games près des Champs-Élysées : les expériences immersives du quartier",
+   "body": "Le 8e arrondissement réserve aussi quelques belles surprises aux amateurs d’énigmes. Escape rooms, aventures interactives et expériences gaming jalonnent le secteur entre Saint-Lazare et les Champs-Élysées.",
+   "source": "Sortir à Paris",
+   "url": "https://www.sortiraparis.com/loisirs/gaming/guides/332436-escape-games-pres-des-champs-elysees-les-experiences-immersives-du-quartier",
+   "pub": "2026-12-13T18:24:12+01:00",
+   "sources": [
+    {
+     "name": "Sortir à Paris",
+     "url": "https://www.sortiraparis.com/loisirs/gaming/guides/332436-escape-games-pres-des-champs-elysees-les-experiences-immersives-du-quartier"
+    }
+   ],
+   "order": 118
   },
   {
    "id": "b-2026-12-13-d24e0b35",
@@ -215,7 +305,7 @@
      "url": "https://www.franceinfo.fr/elections/marine-le-pen-et-jean-luc-melenchon-a-la-conquete-des-electeurs-ultramarins_8327052.html#xtor=RSS-3-%5Bpolitique%5D"
     }
    ],
-   "order": 115
+   "order": 120
   },
   {
    "id": "b-2026-12-13-b85ad1c9",
@@ -233,7 +323,25 @@
      "url": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/des-debris-sont-tombes-juste-a-cote-de-mon-petit-fils-plusieurs-morts-apres-l-explosion-d-une-usine-en-serbie_8327037.html#xtor=RSS-3-%5Bmonde%5D"
     }
    ],
-   "order": 116
+   "order": 121
+  },
+  {
+   "id": "b-2026-12-13-a08a3891",
+   "date": "2026-12-13",
+   "cat": "Paris",
+   "kind": "breve",
+   "title": "Les restaurants ouverts le lundi à Paris, nos bonnes adresses dans chaque arrondissement",
+   "body": "A Paris, les restaurants sont traditionnellement fermés le lundi. Besoin de trouver une table où déjeuner ou diner ce lundi ? Par ici les bonnes adresses dans chaque arrondissement !",
+   "source": "Sortir à Paris",
+   "url": "https://www.sortiraparis.com/hotel-restaurant/restaurant/guides/309310-les-restaurants-ouverts-le-lundi-a-paris-nos-bonnes-adresses-dans-chaque-arrondissement",
+   "pub": "2026-12-13T18:24:12+01:00",
+   "sources": [
+    {
+     "name": "Sortir à Paris",
+     "url": "https://www.sortiraparis.com/hotel-restaurant/restaurant/guides/309310-les-restaurants-ouverts-le-lundi-a-paris-nos-bonnes-adresses-dans-chaque-arrondissement"
+    }
+   ],
+   "order": 122
   },
   {
    "id": "b-2026-12-13-d822d3a9",
@@ -251,7 +359,7 @@
      "url": "https://www.lemonde.fr/politique/article/2026/12/13/presidentielle-les-ecologistes-dans-l-attente-des-resultats-de-la-consultation-sur-le-ralliement-a-jean-luc-melenchon_6821269_823448.html"
     }
    ],
-   "order": 118
+   "order": 124
   },
   {
    "id": "b-2026-12-13-10cf61c5",
@@ -269,7 +377,7 @@
      "url": "https://www.france24.com/fr/europe/20261212-belgique-le-premier-ministre-d%C3%A9missionne-faute-d-accord-sur-le-budget"
     }
    ],
-   "order": 119
+   "order": 125
   },
   {
    "id": "b-2026-12-13-7d002cc6",
@@ -287,7 +395,7 @@
      "url": "https://www.lemonde.fr/societe/article/2026/12/13/meurtre-de-valentin-a-nimes-une-marche-non-autorisee-a-l-appel-de-plusieurs-groupes-d-ultradroite-rassemble-plusieurs-centaines-de-personnes_6821407_3224.html"
     }
    ],
-   "order": 121
+   "order": 128
   },
   {
    "id": "b-2026-12-13-a25fdc31",
@@ -305,7 +413,7 @@
      "url": "https://www.lemonde.fr/afrique/article/2026/12/13/en-egypte-le-proces-de-six-journalistes-accuses-de-terrorisme-reporte-deux-d-entre-eux-remis-en-liberte_6821406_3212.html"
     }
    ],
-   "order": 122
+   "order": 129
   },
   {
    "id": "b-2026-12-13-11a96c4d",
@@ -323,7 +431,7 @@
      "url": "https://www.franceinfo.fr/politique/david-lisnard/david-lisnard-se-presente-en-candidat-du-bon-sens-et-se-voit-deja-au-second-tour-de-la-presidentielle-devant-jean-luc-melenchon-lors-de-son-premier-meeting-de-campagne-a-lyon_8327898.html#xtor=RSS-3-%5Bpolitique%5D"
     }
    ],
-   "order": 124
+   "order": 132
   },
   {
    "id": "b-2026-12-13-a7f819fd",
@@ -341,7 +449,7 @@
      "url": "https://www.franceinfo.fr/monde/palestine/gaza/a-gaza-des-tirs-israeliens-font-quatre-morts-dont-une-enfant-de-sept-ans_8327871.html#xtor=RSS-3-%5Bmonde%5D"
     }
    ],
-   "order": 125
+   "order": 133
   },
   {
    "id": "b-2026-12-13-c63a154f",
@@ -359,7 +467,7 @@
      "url": "https://www.france24.com/fr/france/20261213-pr%C3%A9sidentielle-2027-les-%C3%A9cologistes-choisissent-67-soutenir-jean-luc-m%C3%A9lenchon-abandon-marine-tondelier"
     }
    ],
-   "order": 127
+   "order": 136
   },
   {
    "id": "b-2026-12-13-2fbd3018",
@@ -377,7 +485,61 @@
      "url": "https://www.france24.com/fr/europe/20261213-archev%C3%AAque-paris-laurent-ulrich-parmi-sept-nouveaux-cardinaux-pape-leon-xiv-eglise-catholique"
     }
    ],
-   "order": 128
+   "order": 137
+  },
+  {
+   "id": "b-2026-12-13-54a4ce99",
+   "date": "2026-12-13",
+   "cat": "Monde",
+   "kind": "breve",
+   "title": "Gaza : quatre morts, dont une fillette de sept ans, dans des tirs israéliens",
+   "body": "Ces nouveaux tirs interviennent quelques jours après l’investiture du gouvernement de Gadi Eisenkot, qui a succédé à Benyamin Nétanyahou avec la promesse d’apaiser les divisions internes et de restaurer l’image internationale d’Israël, ternie notamment par le conflit dans l’enclave palestinienne.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/international/article/2026/12/13/gaza-quatre-morts-dont-une-fillette-de-sept-ans-dans-des-tirs-israeliens_6821404_3210.html",
+   "pub": "2026-12-13T18:06:50+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/international/article/2026/12/13/gaza-quatre-morts-dont-une-fillette-de-sept-ans-dans-des-tirs-israeliens_6821404_3210.html"
+    }
+   ],
+   "order": 141
+  },
+  {
+   "id": "b-2026-12-13-2899c712",
+   "date": "2026-12-13",
+   "cat": "Monde",
+   "kind": "breve",
+   "title": "Entre le Maroc et l’Espagne, une inquiétante hostilité",
+   "body": "Quatre mois après la venue, depuis le territoire marocain, de 72 000 migrants dans l’enclave espagnole de Ceuta, une crise s’est installée entre les deux pays, qui se regardent désormais avec méfiance.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/international/article/2026/12/12/entre-le-maroc-et-l-espagne-une-inquietante-hostilite_6821189_3210.html",
+   "pub": "2026-12-12T17:47:57+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/international/article/2026/12/12/entre-le-maroc-et-l-espagne-une-inquietante-hostilite_6821189_3210.html"
+    }
+   ],
+   "order": 145
+  },
+  {
+   "id": "b-2026-12-13-a9c77f8f",
+   "date": "2026-12-13",
+   "cat": "Monde",
+   "kind": "breve",
+   "title": "Au Vietnam, bienvenue à « VinCity », la ville où tout est construit et contrôlé par Vingroup : immeubles, écoles, hôpital, université, voitures…",
+   "body": "Dans la banlieue de Hanoï, des complexes urbains modernes construits par la branche immobilière du Vingroup, le plus gros conglomérat privé du pays, ont été conçus pour attirer les familles aisées de la classe moyenne. Un modèle de ville nouvelle en circuit fermé, symbole d’un pays communiste lancé dans une course débridée à la croissance.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/m-le-mag/article/2026/12/13/au-vietnam-bienvenue-a-vincity-la-ville-ou-tout-est-construit-et-controle-par-vingroup-immeubles-ecoles-hopital-universite-voitures_6821302_4500055.html",
+   "pub": "2026-12-13T04:00:05+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/m-le-mag/article/2026/12/13/au-vietnam-bienvenue-a-vincity-la-ville-ou-tout-est-construit-et-controle-par-vingroup-immeubles-ecoles-hopital-universite-voitures_6821302_4500055.html"
+    }
+   ],
+   "order": 149
   }
  ]
 }
