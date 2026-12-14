@@ -128,6 +128,24 @@
    "order": 106
   },
   {
+   "id": "b-2026-12-14-e7472242",
+   "date": "2026-12-14",
+   "cat": "Sciences",
+   "kind": "breve",
+   "title": "Et si la joie avait une odeur ? Les ressorts scientifiques d’une émotion contagieuse",
+   "body": "« Nos émotions : la joie » Cette émotion est communicative. Elle se diffuse par le sourire, la posture et le ton de la voix mais aussi, selon certaines études, par les odeurs corporelles.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/intimites/article/2026/12/14/et-si-la-joie-avait-une-odeur-les-ressorts-scientifiques-d-une-emotion-contagieuse_6821582_6190330.html",
+   "pub": "2026-12-14T15:47:27+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/intimites/article/2026/12/14/et-si-la-joie-avait-une-odeur-les-ressorts-scientifiques-d-une-emotion-contagieuse_6821582_6190330.html"
+    }
+   ],
+   "order": 107
+  },
+  {
    "id": "b-2026-12-14-a0d3dd2f",
    "date": "2026-12-14",
    "cat": "France",
@@ -272,6 +290,24 @@
    "order": 117
   },
   {
+   "id": "b-2026-12-14-05066044",
+   "date": "2026-12-14",
+   "cat": "Paris",
+   "kind": "breve",
+   "title": "Xbox Series : on joue à quoi sur la console Microsoft ? Découvrez les jeux du moment",
+   "body": "Avis aux détenteurs de consoles Xbox Series ! Vous cherchez un nouveau jeu à découvrir sur votre machine ? On file alors découvrir les titres du moment et les prochaines sorties, entre aventures immersives et expériences multijoueurs !",
+   "source": "Sortir à Paris",
+   "url": "https://www.sortiraparis.com/loisirs/gaming/guides/321211-xbox-series-on-joue-a-quoi-sur-la-console-microsoft-decouvrez-les-jeux-du-moment",
+   "pub": "2026-12-14T16:20:29+01:00",
+   "sources": [
+    {
+     "name": "Sortir à Paris",
+     "url": "https://www.sortiraparis.com/loisirs/gaming/guides/321211-xbox-series-on-joue-a-quoi-sur-la-console-microsoft-decouvrez-les-jeux-du-moment"
+    }
+   ],
+   "order": 118
+  },
+  {
    "id": "b-2026-12-14-08f8e191",
    "date": "2026-12-14",
    "cat": "France",
@@ -306,6 +342,24 @@
     }
    ],
    "order": 121
+  },
+  {
+   "id": "b-2026-12-14-d885b674",
+   "date": "2026-12-14",
+   "cat": "Paris",
+   "kind": "breve",
+   "title": "PS5 : quels sont les jeux du moment à ne pas manquer ? Découvrez notre sélection",
+   "body": "Vous avez une PS5 et vous voulez connaître les prochains jeux à venir ? Avant de faire chauffer la carte bleue, on découvre les titres du moment et les grosses sorties à venir prochainement, histoire de prévoir le coup !",
+   "source": "Sortir à Paris",
+   "url": "https://www.sortiraparis.com/loisirs/gaming/guides/321209-ps5-quels-sont-les-jeux-du-moment-a-ne-pas-manquer-decouvrez-notre-selection",
+   "pub": "2026-12-14T16:20:29+01:00",
+   "sources": [
+    {
+     "name": "Sortir à Paris",
+     "url": "https://www.sortiraparis.com/loisirs/gaming/guides/321209-ps5-quels-sont-les-jeux-du-moment-a-ne-pas-manquer-decouvrez-notre-selection"
+    }
+   ],
+   "order": 122
   },
   {
    "id": "b-2026-12-14-3ae79bfd",
@@ -344,6 +398,24 @@
    "order": 125
   },
   {
+   "id": "b-2026-12-14-471be0eb",
+   "date": "2026-12-14",
+   "cat": "France",
+   "kind": "breve",
+   "title": "Budget : l’agence KBRA menace à son tour d’abaisser la note de la France",
+   "body": "Après S&P fin novembre, l’agence américaine a, elle aussi, assorti d’une perspective négative la note actuelle de la dette française. Cela ouvre la voie à une possible dégradation à moyen terme.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/politique/article/2026/12/14/budget-l-agence-kbra-menace-a-son-tour-d-abaisser-la-note-de-la-france_6821565_823448.html",
+   "pub": "2026-12-14T14:04:27+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/politique/article/2026/12/14/budget-l-agence-kbra-menace-a-son-tour-d-abaisser-la-note-de-la-france_6821565_823448.html"
+    }
+   ],
+   "order": 128
+  },
+  {
    "id": "b-2026-12-14-6807f0f9",
    "date": "2026-12-14",
    "cat": "Monde",
@@ -362,6 +434,24 @@
    "order": 129
   },
   {
+   "id": "b-2026-12-14-cfe6a26c",
+   "date": "2026-12-14",
+   "cat": "France",
+   "kind": "breve",
+   "title": "La file d'attente pour la signature du livre de David Lisnard",
+   "body": "Plusieurs centaines de personnes sont venues se faire dédicacer le livre de David Lisnard à Sainte-Foy-lès-Lyon ce lundi 14 décembre 2026.",
+   "source": "franceinfo",
+   "url": "https://www.franceinfo.fr/politique/david-lisnard/la-file-d-attente-pour-la-signature-du-livre-de-david-lisnard_8328978.html#xtor=RSS-3-%5Bpolitique%5D",
+   "pub": "2026-12-14T16:16:13+01:00",
+   "sources": [
+    {
+     "name": "franceinfo",
+     "url": "https://www.franceinfo.fr/politique/david-lisnard/la-file-d-attente-pour-la-signature-du-livre-de-david-lisnard_8328978.html#xtor=RSS-3-%5Bpolitique%5D"
+    }
+   ],
+   "order": 132
+  },
+  {
    "id": "b-2026-12-14-e70e53b3",
    "date": "2026-12-14",
    "cat": "Monde",
@@ -378,6 +468,96 @@
     }
    ],
    "order": 133
+  },
+  {
+   "id": "b-2026-12-14-ff8bb5ea",
+   "date": "2026-12-14",
+   "cat": "France",
+   "kind": "breve",
+   "title": "Hommage national à Ginette Kolinka : la présence annoncée du RN suscite à nouveau des critiques",
+   "body": "L'hommage à Ginette Kolinka, l'une des dernières rescapées du camp d'Auschwitz-Birkenau, décédée à l'âge de 101 ans, aura lieu jeudi aux Invalides. Alors qu'elle ne cessait de s'exprimer contre les dangers de l'extrême droite, le RN a annoncé sa participation. Une présence très critiquée comme lors de la cérémonie organisée après l'attentat raciste de Trappes.",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/france/20261214-hommage-national-ginette-kolinka-presence-rassemblement-national-polemique-extreme-droite",
+   "pub": "2026-12-14T15:22:26+00:00",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/fr/france/20261214-hommage-national-ginette-kolinka-presence-rassemblement-national-polemique-extreme-droite"
+    }
+   ],
+   "order": 136
+  },
+  {
+   "id": "b-2026-12-14-50ec614c",
+   "date": "2026-12-14",
+   "cat": "Monde",
+   "kind": "breve",
+   "title": "« La Chine n’en a jamais fini avec la lutte contre la corruption »",
+   "body": "Alors que 983 000 personnes ont été sanctionnées en Chine, soit une hausse de plus de 10 %, les purges restent le principal moyen d’écarter les factions concurrentes au sein du parti unique, observe le journaliste Harold Thibault, dans sa chronique au « Monde ».",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/idees/article/2026/12/14/la-chine-n-en-a-jamais-fini-avec-la-lutte-contre-la-corruption_6821585_3232.html",
+   "pub": "2026-12-14T16:07:42+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/idees/article/2026/12/14/la-chine-n-en-a-jamais-fini-avec-la-lutte-contre-la-corruption_6821585_3232.html"
+    }
+   ],
+   "order": 137
+  },
+  {
+   "id": "b-2026-12-14-8f5fcf6c",
+   "date": "2026-12-14",
+   "cat": "Monde",
+   "kind": "breve",
+   "title": "Un séisme de magnitude 5,8 fait 62 morts et une centaine de blessés dans le nord-ouest de la Chine",
+   "body": "Le tremblement de terre, qui s’est produit dans la province du Gansu, tôt lundi, a aussi fait une centaine de blessés. Le président Xi Jinping a donné l’ordre que « tout [soit] mis en œuvre » pour porter secours aux personnes affectées par la catastrophe.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/international/article/2026/12/14/un-seisme-de-magnitude-5-8-fait-au-moins-39-morts-dans-le-nord-ouest-de-la-chine_6821500_3210.html",
+   "pub": "2026-12-14T04:48:48+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/international/article/2026/12/14/un-seisme-de-magnitude-5-8-fait-au-moins-39-morts-dans-le-nord-ouest-de-la-chine_6821500_3210.html"
+    }
+   ],
+   "order": 141
+  },
+  {
+   "id": "b-2026-12-14-e14faf47",
+   "date": "2026-12-14",
+   "cat": "Monde",
+   "kind": "breve",
+   "title": "Au G20 de Miami, les Européens spectateurs du « show » de Donald Trump",
+   "body": "Après la défaite des républicains aux élections de mi-mandat, les Européens ignorent ce que prépare le président américain pour la fin de son mandat. A l’approche du sommet des 14 et 15 décembre, ils prennent contact avec les futurs élus démocrates, sans oser défier le chef de la Maison Blanche ouvertement.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/international/article/2026/12/14/au-g20-de-miami-les-europeens-spectateurs-du-show-de-donald-trump_6821507_3210.html",
+   "pub": "2026-12-14T05:30:46+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/international/article/2026/12/14/au-g20-de-miami-les-europeens-spectateurs-du-show-de-donald-trump_6821507_3210.html"
+    }
+   ],
+   "order": 145
+  },
+  {
+   "id": "b-2026-12-14-7d899081",
+   "date": "2026-12-14",
+   "cat": "Monde",
+   "kind": "breve",
+   "title": "Chine : quand l'intelligence artificielle s'approprie les visages",
+   "body": "En Chine, les productions de mini-séries sur smartphones sont désormais très largement générées par l'intelligence artificielle. Cette tendance s'accompagne d'un phénomène inquiétant : certaines productions n'hésitent pas à \"voler\" des visages sur internet. Certains acteurs et influenceurs découvrent leur visage utilisé à l'écran sans leur autorisation. Pour faire face à cette pratique et l'encadrer légalement, les Chinois ont désormais une possibilité : louer leur visage.",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/%C3%A9missions/focus/20261214-chine-quand-l-intelligence-artificielle-s-approprie-les-visages",
+   "pub": "2026-12-14T12:22:23+00:00",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/fr/%C3%A9missions/focus/20261214-chine-quand-l-intelligence-artificielle-s-approprie-les-visages"
+    }
+   ],
+   "order": 149
   }
  ]
 }
