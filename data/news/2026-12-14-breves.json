@@ -200,6 +200,24 @@
    "order": 110
   },
   {
+   "id": "b-2026-12-14-ce5b5b8f",
+   "date": "2026-12-14",
+   "cat": "Sciences",
+   "kind": "breve",
+   "title": "Ces chercheurs au chevet d’espèces en péril : « Aucune action de protection sérieuse n’est possible si elle ne s’appuie pas sur la science »",
+   "body": "Grenouille des Pyrénées, grande mulette, vison d’Europe et mygale du Luberon : ces quatre espèces sont étudiées de près par des spécialistes qui cherchent à trouver des parades pour éviter leur disparition. Une véritable course contre la montre alors qu’a déjà débuté la sixième extinction massive du vivant.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/sciences/article/2026/12/14/ces-chercheurs-au-chevet-d-especes-en-peril-aucune-action-de-protection-serieuse-n-est-possible-si-elle-ne-s-appuie-pas-sur-la-science_6821605_1650684.html",
+   "pub": "2026-12-14T18:00:17+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/sciences/article/2026/12/14/ces-chercheurs-au-chevet-d-especes-en-peril-aucune-action-de-protection-serieuse-n-est-possible-si-elle-ne-s-appuie-pas-sur-la-science_6821605_1650684.html"
+    }
+   ],
+   "order": 111
+  },
+  {
    "id": "b-2026-12-14-dba3fd64",
    "date": "2026-12-14",
    "cat": "France",
@@ -252,6 +270,24 @@
     }
    ],
    "order": 114
+  },
+  {
+   "id": "b-2026-12-14-fb4bb570",
+   "date": "2026-12-14",
+   "cat": "Sciences",
+   "kind": "breve",
+   "title": "Frédéric Jiguet, ornithologue : « On ne réintroduit pas une espèce pour se faire plaisir, mais pour la sauver »",
+   "body": "L’une des missions essentielles de la science est d’évaluer les mesures de protection déjà mises en place, plaide le biologiste de la conservation dans un entretien au « Monde », qui déplore l’accélération de la dégradation de l’habitat des oiseaux sous l’effet des pratiques humaines.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/sciences/article/2026/12/14/frederic-jiguet-ornithologue-on-ne-reintroduit-pas-une-espece-pour-se-faire-plaisir-mais-pour-la-sauver_6821597_1650684.html",
+   "pub": "2026-12-14T17:30:11+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/sciences/article/2026/12/14/frederic-jiguet-ornithologue-on-ne-reintroduit-pas-une-espece-pour-se-faire-plaisir-mais-pour-la-sauver_6821597_1650684.html"
+    }
+   ],
+   "order": 115
   },
   {
    "id": "b-2026-12-14-a8f629a3",
