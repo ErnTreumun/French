@@ -1648,7 +1648,8 @@ function startReview(onlyIds, opts = {}) {
       $('#rEdit', tools).addEventListener('click', () => { const v = S.words[liveId(c.id)]; if (v && !v.deleted) openWord(v); });
       $('#rSpeak', tools)?.addEventListener('click', e => speak(shown || c.d === 'f' ? w.fr : '', e.currentTarget));
       $('#ctx', root)?.addEventListener('click', () => { $('#ctxBox', root).innerHTML = `<div class="ex" style="margin-top:14px;text-align:left">${c.d === 'f' ? markBr(ex.fr) : blankBr(ex.fr)}</div>`; $('#ctx', root).remove(); });
-      $('#show', root)?.addEventListener('click', () => { shown = true; draw(); if (c.d === 'r' && S.tts) speak(w.fr); });
+      // no sound unless the speaker is tapped (the user's choice)
+      $('#show', root)?.addEventListener('click', () => { shown = true; draw(); });
       for (const b of $$('[data-g]', root)) b.addEventListener('click', () => grade(+b.dataset.g));
     };
     const grade = g => {
