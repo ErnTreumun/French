@@ -20,6 +20,7 @@ const clone = o => JSON.parse(JSON.stringify(o));
 const safeUrl = u => /^https:\/\//i.test(String(u || '')) ? String(u) : null;
 const stripArt = s => String(s || '').replace(/^(un|une|des|le|la|les)\s+/i, '').replace(/^l['’]/i, '').trim();
 const stripSe = s => String(s || '').replace(/^(se|s['’])\s*/i, '').trim();
+const stripPart = s => String(s || '').replace(/^(du|de la|de l['’])\s*/i, '').trim();
 const LS = {
   get(k, d) { try { const v = localStorage.getItem('carnet:' + k); return v == null ? d : JSON.parse(v); } catch { return d; } },
   set(k, v) { try { localStorage.setItem('carnet:' + k, JSON.stringify(v)); } catch { } },
@@ -299,8 +300,9 @@ function wkHtml() {
   return `<h4>Wiktionnaire</h4>
     <div><span class="lk-main">${esc(wkLemma(r))}</span> <span class="pos">${esc(wkPos(r.entries[0]))}</span></div>
     ${r.es.length ? `<div class="lk-es" style="margin:2px 0 6px">${esc(r.es.join(' · '))}</div>` : `<div class="tiny muted" style="margin:2px 0 6px">Pas de traduction espagnole sur le Wiktionnaire : regarde WordReference ci-dessous.</div>`}
-    ${r.form ? `<div class="tiny muted">${esc(r.form)}</div>` : ''}
-    ${r.entries.slice(0, 2).map((e, i) => `${i ? `<div class="pos" style="margin-top:6px">${esc(wkPos(e))}</div>` : ''}<ol class="wk">${e.defs.slice(0, 3).map(d => `<li>${esc(d)}</li>`).join('')}</ol>`).join('')}`;
+    ${r.form ? `<div class="tiny muted">${tapHtml(SHEET.R, r.form, { src: 'Wiktionnaire' })}</div>` : ''}
+    ${r.entries.slice(0, 2).map((e, i) => `${i ? `<div class="pos" style="margin-top:6px">${esc(wkPos(e))}</div>` : ''}<ol class="wk">${e.defs.slice(0, 3).map(d => `<li>${tapHtml(SHEET.R, d, { src: 'Wiktionnaire' })}</li>`).join('')}</ol>`).join('')}
+    <p class="tiny muted" style="margin:6px 0 0">Touche un mot de la définition pour le chercher à son tour.</p>`;
 }
 
 /* ---- settings of the standalone app ---- */
@@ -481,7 +483,7 @@ function pasteResult(r) {
 let LEX = new Map();
 function lexKeys(fr) {
   const k = new Set(); const base = norm(fr); k.add(base);
-  const a = norm(stripArt(fr)); k.add(a); k.add(norm(stripSe(a)));
+  const a = norm(stripArt(fr)); k.add(a); k.add(norm(stripSe(a))); k.add(norm(stripPart(a)));
   return [...k].filter(Boolean);
 }
 function buildLexicon() {
@@ -546,27 +548,61 @@ function formsFor(text, lemma, pos) {
 const TOKEN_RE = /aujourd['’]hui|quelqu['’]une?s?|presqu['’]îles?|(?:jusqu|lorsqu|puisqu|quoiqu|qu|[ldjmnstc])['’](?=[A-Za-zÀ-ÖØ-öø-ÿŒœÆæ])|[A-Za-zÀ-ÖØ-öø-ÿŒœÆæ0-9]+(?:[-‐][A-Za-zÀ-ÖØ-öø-ÿŒœÆæ0-9]+)*/gi;
 function knownForms() {
   const set = new Set();
-  for (const w of liveWords()) { if (/\s/.test(stripSe(stripArt(w.fr)))) continue; set.add(norm(stripSe(stripArt(w.fr)))); for (const e of (w.ex || [])) { const m = /\[([^\]]+)\]/.exec(e.fr || ''); if (m && !/\s/.test(m[1])) set.add(norm(m[1])); } }
+  for (const w of liveWords()) { const b = stripPart(stripSe(stripArt(w.fr))); if (/\s/.test(b)) continue; set.add(norm(b)); for (const e of (w.ex || [])) { const m = /\[([^\]]+)\]/.exec(e.fr || ''); if (m && !/\s/.test(m[1])) set.add(norm(m[1])); } }
   return set;
 }
-/** Build tappable HTML for paragraphs; registers tokens into reader context R. */
-function tokenize(R, text, pIdx, known) {
-  text = typo(text);
+/* light markup → plain text + one style flag per character (1 bold, 2 italic, 4 highlighted): **gras**, *italique*, [mot] */
+function marked(s, o = {}) {
+  let ch = Array.from(typo(s).split(''), c => ({ c, f: 0 }));
+  const pass = (re, flag, l) => {
+    const t = ch.map(x => x.c).join(''), out = []; let last = 0, m; re.lastIndex = 0;
+    while ((m = re.exec(t))) { out.push(...ch.slice(last, m.index)); for (const x of ch.slice(m.index + l, m.index + m[0].length - l)) out.push({ c: x.c, f: x.f | flag }); last = m.index + m[0].length; }
+    out.push(...ch.slice(last)); ch = out;
+  };
+  if (o.rich) { pass(/\*\*(.+?)\*\*/g, 1, 2); pass(/\*(.+?)\*/g, 2, 1); }
+  if (o.br) pass(/\[([^\]]+)\]/g, 4, 1);
+  return { text: ch.map(x => x.c).join(''), f: ch.map(x => x.f) };
+}
+/** Build tappable HTML for paragraphs; registers tokens into reader context R.
+ *  flags (from marked()): styles kept around the words; hl: normalized words to highlight. */
+function tokenize(R, text, pIdx, known, flags, hl) {
+  if (!flags) text = typo(text);
+  const seg = (a, b) => {
+    if (!flags) return esc(text.slice(a, b));
+    let h = '';
+    for (let i = a; i < b;) { const f = flags[i]; let j = i + 1; while (j < b && flags[j] === f) j++; let x = esc(text.slice(i, j)); if (f & 4) x = `<mark class="m">${x}</mark>`; if (f & 2) x = `<i>${x}</i>`; if (f & 1) x = `<b>${x}</b>`; h += x; i = j; }
+    return h;
+  };
   const sents = []; const sre = /[^.!?…]+(?:[.!?…]+[»”")  ]*|$)/g; let sm;
   while ((sm = sre.exec(text)) && sm[0]) { sents.push([sm.index, sm.index + sm[0].length]); if (sm.index + sm[0].length >= text.length) break; }
   const sentOf = off => { for (let i = 0; i < sents.length; i++) if (off < sents[i][1]) return i; return sents.length - 1; };
   let html = '', last = 0, m; TOKEN_RE.lastIndex = 0;
   while ((m = TOKEN_RE.exec(text))) {
-    html += esc(text.slice(last, m.index));
+    html += seg(last, m.index);
     const i = R.tokens.length; const s = sentOf(m.index);
     R.tokens.push({ w: m[0], p: pIdx, a: m.index, b: m.index + m[0].length, s, sa: sents[s] ? sents[s][0] : 0, sb: sents[s] ? sents[s][1] : text.length });
     const k = known.has(norm(m[0])) ? ' known' : '';
-    html += `<span class="w${k}" data-i="${i}">${esc(m[0])}</span>`;
+    const inner = seg(m.index, m.index + m[0].length);
+    html += `<span class="w${k}" data-i="${i}">${hl && hl.has(norm(m[0])) ? `<mark>${inner}</mark>` : inner}</span>`;
     last = m.index + m[0].length;
   }
-  html += esc(text.slice(last));
+  html += seg(last, text.length);
   R.paras[pIdx] = text;
   return html;
+}
+/* tappable text outside the reader (grammar, decks, headlines, word sheet): one context per screen */
+function tapCtx(src) { return { tokens: [], paras: [], doc: { src }, sel: null, known: knownForms() }; }
+function tapHtml(R, s, o = {}) {
+  const m = marked(s, o), p = R.paras.length, h = tokenize(R, m.text, p, R.known, m.f, o.hl);
+  if (o.src) (R.psrc || (R.psrc = {}))[p] = o.src;
+  return h;
+}
+/* a tapped word opens the lookup sheet; « + mot » grows the selection inside the same text */
+function bindTap(root, getR) {
+  root.addEventListener('click', e => {
+    const w = e.target.closest('.w'); const R = getR(); if (!w || !R || !root.contains(w)) return;
+    e.preventDefault(); e.stopPropagation(); selectTok(R, +w.dataset.i, +w.dataset.i, root);
+  });
 }
 
 /* ================= Router & tabs ================= */
@@ -640,7 +676,7 @@ function buildQueue(onlyIds) {
     }
   }
   fresh.sort((a, b) => (S.words[a.id].added || 0) - (S.words[b.id].added || 0));
-  const newLeft = onlyIds ? fresh.length : Math.max(0, S.state.settings.newPerDay - introducedToday());
+  const newLeft = onlyIds ? S.state.settings.newPerDay : Math.max(0, S.state.settings.newPerDay - introducedToday());
   const q = shuffle(due).concat(fresh.slice(0, newLeft));
   // interleave new cards among reviews
   const rev = q.filter(c => !isNew(S.words[c.id], c.d)), nw = q.filter(c => isNew(S.words[c.id], c.d));
@@ -717,7 +753,7 @@ function bindCommon(root) {
 }
 function newsItem(n) {
   const read = S.state.read['news:' + n.id];
-  return `<button class="item${read ? ' read' : ''}" data-news="${esc(n.id)}"><div class="m" style="margin:0 0 4px"><span class="tag${n.cat === 'France' ? ' red' : n.cat === 'Paris' ? ' green' : ''}">${esc(n.cat || 'Actu')}</span>${n.kind === 'breve' && n.source ? `<span>${esc(n.source)}</span>` : ''}${read ? '<span>lu</span>' : ''}</div><div class="t">${esc(typo(n.title))}</div><div class="s">${esc(typo(n.chapo || (n.kind === 'breve' ? n.body : '') || ''))}</div></button>`;
+  return `<button class="item${read ? ' read' : ''}" data-news="${esc(n.id)}"><div class="m" style="margin:0 0 4px"><span class="tag${n.cat === 'France' ? ' red' : n.cat === 'Paris' || n.cat === 'Agenda' ? ' green' : ''}">${esc(n.cat || 'Actu')}</span>${n.kind === 'breve' && n.source ? `<span>${esc(n.source)}</span>` : ''}${read ? '<span>lu</span>' : ''}</div><div class="t">${esc(typo(n.title))}</div><div class="s">${esc(typo(n.chapo || (n.kind === 'breve' ? n.body : '') || ''))}</div></button>`;
 }
 const THEMES = { tous: 'Tous', classique: 'Classiques', escalade: 'Escalade', labo: 'Labo', train: 'Train', paris: 'Paris', voyage: 'Voyage', societe: 'Société', absurde: 'Absurde', quotidien: 'Quotidien' };
 const themeLabel = t => THEMES[t] || (t ? t[0].toUpperCase() + t.slice(1) : 'Récit');
@@ -737,7 +773,7 @@ function renderLire(v) {
     // follow the newest day until the reader picks one (articles from the database can arrive after the first render)
     if (!S.newsDate || !dates.includes(S.newsDate) || !S.newsDatePicked) S.newsDate = dates[0];
     const list = S.news.filter(n => n.date === S.newsDate);
-    body = `<h1>Actualité</h1><p class="lead">${PWA ? 'Les titres du jour de la presse (Le Monde, France 24, franceinfo, Le Figaro, et pour Paris Le Parisien et Sortir à Paris), mis à jour matin et soir, et les articles de Claude que tu colles ici.' : 'Une revue de presse écrite pour toi du lundi au vendredi, à partir des médias français et internationaux.'} Touche n’importe quel mot pendant ta lecture.</p>
+    body = `<h1>Actualité</h1><p class="lead">${PWA ? 'Les titres du jour de la presse (Le Monde, France 24, franceinfo, Le Figaro ; pour Paris actu.fr, France 3, 20 Minutes et Le Parisien), l’agenda de la Ville (« Que faire à Paris ? » : jazz, marchés, sport…), mis à jour plusieurs fois par jour, et les articles de Claude que tu colles ici. Chaque brève a le lien vers l’article complet.' : 'Une revue de presse écrite pour toi du lundi au vendredi, à partir des médias français et internationaux.'} Touche n’importe quel mot pendant ta lecture.</p>
       ${PWA ? `<div class="row" style="margin-top:12px"><button class="btn small" id="bridgePaste">Coller les articles de Claude</button></div>
       <div class="card" id="pasteBox" hidden style="margin-top:10px"><p class="small" style="margin:0 0 8px">Dans l’app Claude, ouvre la version Claude de Bonjour&nbsp;! → Actu → «&nbsp;Copier pour Bonjour&nbsp;!&nbsp;». Puis colle ici (appui long → Coller).</p><textarea placeholder="Colle ici les articles copiés"></textarea><div class="row end" style="margin-top:8px"><button class="btn primary small" id="pasteGo">Importer</button></div></div>`
       : bridgeItems().length ? `<div class="card" style="margin-top:12px"><div class="row" style="justify-content:space-between;align-items:center;gap:10px"><span class="small">Pour lire ces articles dans l’app installée, copie-les puis colle-les là-bas (Actu → «&nbsp;Coller les articles de Claude&nbsp;»).</span><button class="btn small" id="bridgeCopy">Copier pour Bonjour&nbsp;!</button></div>
@@ -812,7 +848,8 @@ function markRead(k) { const r = S.state.read; r[k] = Date.now(); const ks = Obj
 function openNews(n) {
   markRead('news:' + n.id); touch();
   openReader({
-    title: n.title, kicker: n.cat, meta: [frDate(n.date, { weekday: 'long', day: 'numeric', month: 'long' }), [...new Set((n.sources || []).map(s => s.name).filter(Boolean))].slice(0, 3).join(', ')].filter(Boolean),
+    // the sources with a link are shown as links just below (« Lire sur … ↗ »)
+    title: n.title, kicker: n.cat, meta: [frDate(n.date, { weekday: 'long', day: 'numeric', month: 'long' }), [...new Set((n.sources || []).filter(s => !safeUrl(s.url)).map(s => s.name).filter(Boolean))].slice(0, 3).join(', ')].filter(Boolean),
     chapo: n.chapo, paras: String(n.body || '').split(/\n\s*\n/), vocab: n.vocab, sources: n.sources, src: n.title, breve: n.kind === 'breve',
   });
 }
@@ -831,11 +868,20 @@ function openReader(doc) {
     const known = knownForms(); let pi = 0;
     const paras = doc.paras.filter(p => p.trim());
     const bodyHtml = paras.map(p => `<p data-p="${pi}">${tokenize(R, p.trim(), pi++, known)}</p>`).join('');
+    // the headline and the chapo are tappable too (numbered after the body, so reading aloud keeps its paragraphs)
+    const titleHtml = tokenize(R, doc.title, pi++, known), chapoHtml = doc.chapo ? tokenize(R, doc.chapo, pi++, known) : '';
+    // one link per source name, three at most (the full list stays at the end of the article)
+    const srcs = (doc.sources || []).filter((x, i, a) => x && safeUrl(x.url) && a.findIndex(y => y && (y.name || y.url) === (x.name || x.url)) === i).slice(0, 3);
+    const host = u => { try { return new URL(u).hostname.replace(/^www\./, ''); } catch { return ''; } };
+    const srcTop = !srcs.length ? '' : doc.breve
+      ? `<a class="btn small srclink" href="${esc(safeUrl(srcs[0].url))}" target="_blank" rel="noopener">Lire sur ${esc(srcs[0].name || host(srcs[0].url) || 'le site')} ↗</a>`
+      : `<span class="small">${srcs.length > 1 ? 'Sources' : 'Source'} :</span> ${srcs.map(x => `<a class="srclink" href="${esc(safeUrl(x.url))}" target="_blank" rel="noopener">${esc(x.name || host(x.url))} ↗</a>`).join(' ')}`;
     const vocab = (doc.vocab || []).filter(x => x && x.fr);
     root.innerHTML = `<article class="reader">
-      ${doc.kicker ? `<div class="kicker">${esc(doc.kicker)}</div>` : ''}<h1>${esc(typo(doc.title))}</h1>
-      ${doc.chapo ? `<p class="chapo">${esc(typo(doc.chapo))}</p>` : ''}
+      ${doc.kicker ? `<div class="kicker">${esc(doc.kicker)}</div>` : ''}<h1>${titleHtml}</h1>
+      ${doc.chapo ? `<p class="chapo">${chapoHtml}</p>` : ''}
       <div class="meta">${(doc.meta || []).map(m => `<span>${esc(m)}</span>`).join('<span>·</span>')}</div>
+      ${srcTop ? `<div class="srctop">${srcTop}</div>` : ''}
       <div class="body" id="rbody">${bodyHtml}</div>
       ${vocab.length ? `<h2>${esc(doc.vocabTitle || 'Vocabulaire')}</h2><div class="vocab card" style="padding:4px 14px">${vocab.map((x, i) => `<div class="v"><div><b>${esc(x.fr)}</b><div class="muted small">${esc(x.es || '')}</div></div><button class="iconbtn${hasWord(x.fr) ? ' on' : ''}" data-v="${i}" aria-label="Ajouter ${esc(x.fr)}">${hasWord(x.fr) ? ico.check : ico.plus}</button></div>`).join('')}</div>` : ''}
       ${doc.breve && safeUrl(doc.sources?.[0]?.url) ? `<div class="row" style="margin-top:18px"><a class="btn" href="${esc(safeUrl(doc.sources[0].url))}" target="_blank" rel="noopener">Lire l’article complet ↗</a></div><p class="hint">Titre et résumé publiés par ${esc(doc.sources[0].name || 'le journal')} dans son flux d’actualités. L’article complet est sur son site, parfois réservé aux abonnés.</p>` : ''}
@@ -908,8 +954,34 @@ function selectTok(R, a, b, root) {
 
 /* ================= Lookup sheet ================= */
 let LK = null;
-function closeSheet(fromPop) { if (fromPop !== true && !$('#sheet').hidden) popLayer(); if (LK && LK.ctl) LK.ctl.abort(); LK = null; $('#sheet').hidden = true; $$('.w.sel').forEach(e => e.classList.remove('sel')); if (S.viewStale && $('#page').hidden) softRefresh(); }
+/* R: the tappable texts now in the sheet; word: id of the word shown by openWord; back: what the sheet showed before
+   a word was tapped inside it (definitions, notes, examples), for « ‹ Retour » */
+const SHEET = { R: null, word: null, back: [] };
+function closeSheet(fromPop) {
+  const was = !$('#sheet').hidden;
+  if (fromPop !== true && was) popLayer(); if (LK && LK.ctl) LK.ctl.abort(); LK = null; SHEET.back = []; $('#sheet').hidden = true; $$('.w.sel').forEach(e => e.classList.remove('sel'));
+  if (S.viewStale && $('#page').hidden) softRefresh();
+  // the page under the sheet may show what changed (a deck redraws its counts)
+  const top = PAGES[PAGES.length - 1]; if (was && top && top.onSheetClose && !$('#page').hidden) top.onSheetClose();
+}
 $('#sheet').addEventListener('click', e => { if (e.target.id === 'sheet') closeSheet(); });
+$('#sheetBody').addEventListener('click', e => {
+  const el = e.target.closest('.w'), R = SHEET.R; if (!el || !R) return;
+  const i = +el.dataset.i, t = R.tokens[i]; if (!t) return;
+  e.preventDefault();
+  SHEET.back.push(LK ? { lk: LK } : { word: SHEET.word });
+  if (SHEET.back.length > 12) SHEET.back.shift();
+  openLookup({ text: t.w, sentence: sentenceOf(R, i), ctx: bracketed(R, i, i), src: (R.psrc && R.psrc[t.p]) || R.doc.src, R: null, nested: true });
+});
+function sheetBack() {
+  const prev = SHEET.back.pop(); if (!prev) return;
+  if (LK && LK.ctl) LK.ctl.abort();
+  if (prev.word) { const w = S.words[prev.word]; if (w && !w.deleted) { openWord(w, true); return; } closeSheet(); return; }
+  LK = prev.lk; SHEET.word = null; renderLookup();
+  // its answer may have been cut short when the other word was opened
+  if (S.sample) { if (!LK.ai && !LK.err) runAI(); } else if (PWA && !LK.wk) runWikt();
+}
+const backBtn = () => { const p = SHEET.back[SHEET.back.length - 1]; if (!p) return ''; const lbl = p.lk ? p.lk.text : (S.words[p.word] || {}).fr || ''; return `<button class="btn small ghost" id="shBack" style="margin:0 0 6px -8px">‹ ${esc(lbl.length > 30 ? lbl.slice(0, 28) + '…' : lbl)}</button>`; };
 const DICTS = [
   ['WordReference', w => `https://www.wordreference.com/fres/${encodeURIComponent(w)}`],
   ['Reverso Context', w => `https://context.reverso.net/traduccion/frances-espanol/${encodeURIComponent(w)}`],
@@ -921,7 +993,8 @@ const DICTS = [
 const deeplUrl = s => `https://www.deepl.com/translator#fr/es/${encodeURIComponent(s.replace(/\//g, '\\/'))}`;
 function openLookup(o) {
   if (LK && LK.ctl) LK.ctl.abort();
-  LK = Object.assign({ ai: null, ctl: null }, o);
+  if (!o.nested) SHEET.back = [];
+  LK = Object.assign({ ai: null, ctl: null }, o); SHEET.word = null;
   const sh = $('#sheet'); if (sh.hidden) pushLayer(); sh.hidden = false;
   renderLookup();
   if (S.sample) runAI(); else if (PWA) runWikt();
@@ -935,20 +1008,23 @@ function renderLookup() {
   const dictWord = stripArt(lemma) || o.text;
   const conc = concordance(formsFor(o.text, ai?.lemma || lex[0]?.fr, ai?.pos || lex[0]?.pos), o.sentence);
   const es0 = (ai && ai.es) || (lex[0] && lex[0].es) || (wk && wk.es[0]) || '';
-  body.innerHTML = `
+  const R = SHEET.R = tapCtx(o.src || '');
+  const cForms = new Set(formsFor(o.text, ai?.lemma || lex[0]?.fr, ai?.pos || lex[0]?.pos));
+  body.innerHTML = `${backBtn()}
     <div class="lk-head"><input type="text" id="lkText" value="${esc(o.text)}" aria-label="Mot ou expression" autocomplete="off" autocapitalize="off" spellcheck="false">${speakBtn('id="lkSpeak"')}<button class="iconbtn" id="lkClose" aria-label="Fermer">${ico.close}</button></div>
     ${o.R ? `<div class="row" style="margin:8px 0 2px"><button class="btn small" id="lkL" aria-label="Ajouter le mot précédent">‹ + mot</button><button class="btn small" id="lkR" aria-label="Ajouter le mot suivant">mot + ›</button>${o.R.sel && o.R.sel.b > o.R.sel.a ? `<button class="btn small ghost" id="lkReset">Un seul mot</button>` : ''}</div>` : ''}
     ${o.sentence ? `<div class="ex muted" style="margin:10px 0 2px">${o.ctx ? markBr(o.ctx) : esc(typo(o.sentence))}</div>` : ''}
     <div class="lk-sec" id="lkAI">${aiHtml()}</div>
-    ${lex.length ? `<div class="lk-sec"><h4>Dans tes paquets</h4>${lex.map(e => `<div style="margin:4px 0"><span class="lk-main">${esc(e.fr)}</span> <span class="pos">${esc(e.pos || '')}</span> — <span class="lk-es">${esc(e.es || '')}</span>${e.note ? `<div class="muted small">${esc(e.note)}</div>` : ''}${e.deckTitle ? `<div class="tiny muted">${esc(e.deckTitle)}</div>` : e.mine ? '<div class="tiny muted">Dans ton carnet</div>' : ''}</div>`).join('')}</div>` : ''}
+    ${lex.length ? `<div class="lk-sec"><h4>Dans tes paquets</h4>${lex.map(e => `<div style="margin:4px 0"><span class="lk-main">${esc(e.fr)}</span> <span class="pos">${esc(e.pos || '')}</span> — <span class="lk-es">${esc(e.es || '')}</span>${e.note ? `<div class="muted small">${tapHtml(R, e.note, { src: e.deckTitle || 'Note' })}</div>` : ''}${e.deckTitle ? `<div class="tiny muted">${esc(e.deckTitle)}</div>` : e.mine ? '<div class="tiny muted">Dans ton carnet</div>' : ''}</div>`).join('')}</div>` : ''}
     <div class="lk-sec"><h4>Ajouter à mes mots</h4>
       <div class="row"><input type="text" id="lkFr" value="${esc(lemma)}" aria-label="Forme à apprendre" style="flex:1 1 150px"><input type="text" id="lkEs" value="${esc(es0)}" placeholder="traducción" aria-label="Traduction" style="flex:1 1 150px"></div>
       <div class="row" style="margin-top:10px"><button class="btn primary" id="lkAdd">${hasWord(lemma) ? 'Déjà dans le carnet · ajouter ce contexte' : 'Ajouter à mes mots'}</button><button class="btn ghost" id="lkDel" style="color:var(--red)"${hasWord(lemma) ? '' : ' hidden'}>Retirer de mes mots</button></div></div>
-    ${conc.length ? `<div class="lk-sec"><h4>Ailleurs dans tes lectures</h4>${conc.map(c => `<div class="ex">${hlForms(c.s, formsFor(o.text, ai?.lemma || lex[0]?.fr, ai?.pos || lex[0]?.pos))}<span class="es">${esc(c.kind)} · ${esc(c.src)}</span></div>`).join('')}</div>` : ''}
+    ${conc.length ? `<div class="lk-sec"><h4>Ailleurs dans tes lectures</h4>${conc.map(c => `<div class="ex">${tapHtml(R, c.s, { hl: cForms, src: c.src })}<span class="es">${esc(c.kind)} · ${esc(c.src)}</span></div>`).join('')}</div>` : ''}
     <div class="lk-sec"><h4>Dictionnaires et contextes</h4><div class="dicts">${DICTS.map(([n, f]) => `<a href="${esc(f(dictWord))}" target="_blank" rel="noopener">${n}</a>`).join('')}${o.sentence ? `<a href="${esc(deeplUrl(o.sentence))}" target="_blank" rel="noopener">Phrase sur DeepL</a>` : ''}</div></div>`;
   const tx = $('#lkText');
   tx.addEventListener('change', () => { const v = tx.value.trim(); if (v && v !== LK.text) { LK.text = v; LK.ai = null; LK.ctx = LK.sentence && LK.sentence.toLowerCase().includes(v.toLowerCase()) ? LK.sentence.replace(new RegExp(v.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), 'i'), m => '[' + m + ']') : null; renderLookup(); if (S.sample) runAI(); else if (PWA) runWikt(); } });
   $('#lkClose').onclick = closeSheet;
+  $('#shBack')?.addEventListener('click', sheetBack);
   $('#lkSpeak')?.addEventListener('click', e => speak(LK.text, e.currentTarget));
   if (o.R) {
     const R = o.R, sel = R.sel;
@@ -980,11 +1056,6 @@ function renderLookup() {
   for (const id of ['#lkFr', '#lkEs']) $(id)?.addEventListener('input', e => { e.target.dataset.touched = 1; });
   $('#lkRetry')?.addEventListener('click', runAI);
 }
-function hlForms(s, forms) {
-  let h = esc(typo(s)); const nf = forms.filter(Boolean);
-  // highlight by scanning words
-  return h.replace(/[A-Za-zÀ-ÖØ-öø-ÿŒœ'’-]+/g, m => nf.includes(norm(m)) ? `<mark>${m}</mark>` : m);
-}
 function aiHtml() {
   const o = LK;
   if (!S.sample && PWA) return wkHtml();
@@ -996,10 +1067,10 @@ function aiHtml() {
     <div><span class="lk-main">${esc(a.lemma || o.text)}</span> <span class="pos">${esc(a.pos || '')}${a.register && a.register !== 'courant' ? ' · ' + esc(a.register) : ''}</span></div>
     <div class="lk-es" style="margin:2px 0 6px">${esc(a.es || '')}</div>
     ${a.sense ? `<div class="small">${esc(a.sense)}</div>` : ''}
-    ${a.form ? `<div class="tiny muted" style="margin-top:4px">${esc(a.form)}</div>` : ''}
+    ${a.form ? `<div class="tiny muted" style="margin-top:4px">${tapHtml(SHEET.R, a.form, { src: 'Claude' })}</div>` : ''}
     ${(a.alt || []).length ? `<div class="small muted" style="margin-top:6px">Autres sens : ${esc(a.alt.join(' · '))}</div>` : ''}
-    ${(a.examples || []).length ? `<div style="margin-top:8px">${a.examples.map(e => `<div class="ex">${hlForms(e.fr || '', formsFor(o.text, a.lemma, a.pos))}<span class="es">${esc(e.es || '')}</span></div>`).join('')}</div>` : ''}
-    ${(a.expr || []).length ? `<div style="margin-top:8px"><div class="tiny muted" style="font-weight:700">Expressions</div>${a.expr.map(e => `<div class="small" style="margin:3px 0"><b style="font-family:var(--read)">${esc(e.fr || '')}</b> — ${esc(e.es || '')}</div>`).join('')}</div>` : ''}`;
+    ${(a.examples || []).length ? `<div style="margin-top:8px">${a.examples.map(e => `<div class="ex">${tapHtml(SHEET.R, e.fr || '', { hl: new Set(formsFor(o.text, a.lemma, a.pos)), src: 'Claude' })}<span class="es">${esc(e.es || '')}</span></div>`).join('')}</div>` : ''}
+    ${(a.expr || []).length ? `<div style="margin-top:8px"><div class="tiny muted" style="font-weight:700">Expressions</div>${a.expr.map(e => `<div class="small" style="margin:3px 0"><b style="font-family:var(--read)">${tapHtml(SHEET.R, e.fr || '', { src: 'Claude' })}</b> — ${esc(e.es || '')}</div>`).join('')}</div>` : ''}`;
 }
 async function runAI() {
   const o = LK; if (!o || !S.sample) return;
@@ -1057,8 +1128,8 @@ function renderMots(v) {
       <div id="wlist">${list.slice(0, 400).map(w => { const nd = nextDue(w); return `<div class="wordrow" data-w="${esc(w.id)}" tabindex="0" role="button"><div class="fr">${esc(w.fr)} <span class="pos">${esc(w.pos || '')}</span></div><div class="es">${esc(w.es || '—')}</div><div class="due">${nd < 0 ? '<span class="tag green">nouveau</span>' : nd <= t ? '<span class="tag red">à revoir</span>' : 'dans ' + ivlLabel(nd - t)}</div></div>`; }).join('')}</div>`
       : `<div class="empty" style="margin-top:16px">Aucun mot encore. Touche des mots dans tes lectures, ou ajoute un paquet thématique.<div style="margin-top:12px"><button class="btn primary small" id="toDecks">Voir les paquets</button></div></div>`}`;
   } else {
-    body = `<h1>Paquets thématiques</h1><p class="lead">Vocabulaire préparé pour ta vie en France : ajoute ce que tu ne connais pas encore à ton carnet.</p>
-      <div class="stack" style="margin-top:16px">${S.decks.map(d => { const n = d.cards.filter(c => hasWord(c.fr)).length; const pct = Math.round(100 * n / Math.max(1, d.cards.length)); return `<button class="card item" data-deck="${esc(d.id)}" style="border:1px solid var(--line)"><div class="row" style="justify-content:space-between;flex-wrap:nowrap"><div class="t" style="font-family:var(--ui);font-weight:700">${esc(d.title)}</div><span class="tiny muted" style="white-space:nowrap">${n}/${d.cards.length}</span></div><div class="s">${esc(d.subtitle || '')}</div><div class="bar" style="width:100%;margin-top:10px"><i style="width:${pct}%"></i></div></button>`; }).join('') || '<p class="muted">Paquets en cours de chargement.</p>'}</div>`;
+    body = `<h1>Paquets thématiques</h1><p class="lead">Vocabulaire préparé pour ta vie en France : ajoute ce que tu ne connais pas encore à ton carnet, puis étudie les mots d’un paquet à part si tu veux.</p>
+      <div class="stack" style="margin-top:16px">${S.decks.map(d => { const n = d.cards.filter(c => hasWord(c.fr)).length; const pct = Math.round(100 * n / Math.max(1, d.cards.length)); const due = n ? buildQueue(deckIds(d)).length : 0; return `<button class="card item" data-deck="${esc(d.id)}" style="border:1px solid var(--line)"><div class="row" style="justify-content:space-between;flex-wrap:nowrap"><div class="t" style="font-family:var(--ui);font-weight:700">${esc(d.title)}</div><span class="tiny muted" style="white-space:nowrap">${due ? `<span class="tag red">${due} à réviser</span> ` : ''}${n}/${d.cards.length}</span></div><div class="s">${esc(d.subtitle || '')}</div><div class="bar" style="width:100%;margin-top:10px"><i style="width:${pct}%"></i></div></button>`; }).join('') || '<p class="muted">Paquets en cours de chargement.</p>'}</div>`;
   }
   v.innerHTML = seg + body;
   for (const b of $$('[data-seg]', v)) b.addEventListener('click', () => { S.mots = b.dataset.seg; refresh(); });
@@ -1073,43 +1144,78 @@ function renderMots(v) {
   for (const b of $$('[data-deck]', v)) b.addEventListener('click', () => openDeck(S.deckById[b.dataset.deck]));
 }
 const lapses = w => Object.values(w.srs || {}).reduce((s, c) => s + (c.lapses || 0), 0);
-function openWord(w) {
+function openWord(w, keepBack) {
   if (!w) return;
-  const sh = $('#sheet'); sh.hidden = false; LK = null;
+  const sh = $('#sheet'); if (sh.hidden) pushLayer(); sh.hidden = false;
+  if (LK && LK.ctl) LK.ctl.abort(); LK = null;
+  if (!keepBack) SHEET.back = [];
+  SHEET.word = w.id; const R = SHEET.R = tapCtx(w.fr);
   const t = TODAY();
   const st = DIRS().map(d => { const c = cardState(w, d); return `${d === 'f' ? 'FR → ES' : 'ES → FR'} : ${!c || isNew(w, d) ? 'nouveau' : c.due <= t ? 'à revoir' : 'dans ' + ivlLabel(c.due - t)}${c && c.lapses ? ` · ${c.lapses} oubli${c.lapses > 1 ? 's' : ''}` : ''}`; }).join('<br>');
-  $('#sheetBody').innerHTML = `
+  $('#sheetBody').innerHTML = `${backBtn()}
     <div class="lk-head"><div class="lk-main grow" style="font-size:22px">${esc(w.fr)} <span class="pos">${esc(w.pos || '')}</span></div>${speakBtn('id="wSpeak"')}<button class="iconbtn" id="wClose" aria-label="Fermer">${ico.close}</button></div>
     <div class="field"><label for="wFr">Français</label><input type="text" id="wFr" value="${esc(w.fr)}"></div>
     <div class="field"><label for="wEs">Espagnol</label><input type="text" id="wEs" value="${esc(w.es || '')}"></div>
-    <div class="field"><label for="wNote">Note</label><input type="text" id="wNote" value="${esc(w.note || '')}"></div>
-    ${(w.ex || []).length ? `<div class="lk-sec"><h4>Contextes</h4>${w.ex.map(e => `<div class="ex">${markBr(e.fr)}${e.es ? `<span class="es">${esc(e.es)}</span>` : ''}${e.src ? `<span class="es tiny">${esc(e.src)}</span>` : ''}</div>`).join('')}</div>` : ''}
+    ${w.note ? `<div class="field"><label for="wNote">Note</label><div class="small" id="wNoteTxt" style="font-family:var(--read);font-size:15px;line-height:1.5">${tapHtml(R, w.note, { src: 'Note' })} <button class="btn small ghost" id="wNoteEdit" style="padding:2px 8px;min-height:0">Modifier</button></div><input type="text" id="wNote" value="${esc(w.note)}" hidden></div>`
+      : `<div class="field"><label for="wNote">Note</label><input type="text" id="wNote" value=""></div>`}
+    ${(w.ex || []).length ? `<div class="lk-sec"><h4>Contextes</h4>${w.ex.map(e => `<div class="ex">${tapHtml(R, e.fr, { br: true, src: e.src || w.fr })}${e.es ? `<span class="es">${esc(e.es)}</span>` : ''}${e.src ? `<span class="es tiny">${esc(e.src)}</span>` : ''}</div>`).join('')}<p class="tiny muted" style="margin:6px 0 0">Touche un mot d’un contexte ou de la note pour le chercher.</p></div>` : ''}
     <div class="lk-sec"><h4>Révision</h4><div class="small muted">${st}</div></div>
     <div class="lk-sec"><h4>Dictionnaires</h4><div class="dicts">${DICTS.map(([n, f]) => `<a href="${esc(f(stripArt(w.fr)))}" target="_blank" rel="noopener">${n}</a>`).join('')}</div></div>
     <div class="row" style="margin-top:8px;justify-content:space-between"><button class="btn ghost" id="wDel" style="color:var(--red)">Supprimer</button><button class="btn primary" id="wSave">Enregistrer</button></div>`;
   $('#wClose').onclick = closeSheet;
+  $('#shBack')?.addEventListener('click', sheetBack);
+  $('#wNoteEdit')?.addEventListener('click', () => { $('#wNoteTxt').hidden = true; const n = $('#wNote'); n.hidden = false; n.focus(); });
   $('#wSpeak')?.addEventListener('click', e => speak(w.fr, e.currentTarget));
   $('#wSave').onclick = () => { const n = clone(w); n.fr = $('#wFr').value.trim() || w.fr; n.es = $('#wEs').value.trim(); n.note = $('#wNote').value.trim(); saveWord(n); closeSheet(); refresh(); toast('Enregistré'); };
   $('#wDel').onclick = () => { const b = $('#wDel'); if (!b.dataset.sure) { b.dataset.sure = 1; b.textContent = 'Confirmer la suppression'; return; } saveWord({ id: w.id, deleted: true }); closeSheet(); refresh(); toast('Mot supprimé'); };
 }
+/* the words of a deck that are in « Mes mots » (same rule as the n/total count of the deck list) */
+const deckIds = d => new Set(d.cards.filter(c => hasWord(c.fr)).map(c => wordId(c.fr)));
 function openDeck(d) {
   if (!d) return;
   openPage(d.title, (root) => {
+    let R = null;
+    const studyHtml = () => {
+      const ids = deckIds(d), dueN = buildQueue(ids).length;
+      return ids.size ? `<div class="card" style="margin:14px 0"><h3>Étudier mes mots de ce paquet</h3><p class="muted small" style="margin:4px 0 12px">${ids.size} mot${ids.size > 1 ? 's' : ''} de « ${esc(d.title)} » dans ton carnet${dueN ? ` · ${dueN} carte${dueN > 1 ? 's' : ''} à réviser` : ' · rien à réviser aujourd’hui'}. Seulement ces mots, sans les autres.</p>
+          <div class="row">${dueN ? `<button class="btn primary" id="dRev">Réviser (${dueN})</button>` : ''}<button class="btn${dueN ? '' : ' primary'}" id="dFree">Tout revoir (${ids.size})</button><button class="btn" id="dQuiz">Pratiquer</button></div>
+          <p class="hint" style="margin-bottom:0">« Réviser » suit tes intervalles de répétition ; « Tout revoir » passe tous ces mots, à n’importe quel moment, sans changer tes intervalles ; « Pratiquer » : choisir le bon mot dans une phrase.</p></div>`
+        : `<p class="hint" style="margin:14px 0 4px">Ajoute les mots que tu ne connais pas (touche « + ») : tu pourras ensuite les étudier ici, seuls, sans les autres mots de ton carnet.</p>`;
+    };
+    const addAllHtml = () => { const n = d.cards.filter(c => !hasWord(c.fr)).length; return `<button class="btn" id="addAll" ${n ? '' : 'disabled'}>Tout ajouter (${n})</button>`; };
+    const bindStudy = () => {
+      $('#dRev', root)?.addEventListener('click', () => startReview(deckIds(d), { title: d.title, onQuiz: () => startDeckQuiz(d) }));
+      $('#dFree', root)?.addEventListener('click', () => startReview(deckIds(d), { free: true, title: d.title, onQuiz: () => startDeckQuiz(d) }));
+      $('#dQuiz', root)?.addEventListener('click', () => startDeckQuiz(d));
+      $('#addAll', root).onclick = () => { const notIn = d.cards.filter(c => !hasWord(c.fr)); for (const c of notIn) addWord(cardToWord(c, d.id), true); toast(notIn.length + ' mots ajoutés'); draw(); };
+    };
+    // after a change above it, keep the tapped element where it was on the screen
+    const keepPos = (el, fn) => { const pb = $('#pbody'), t0 = el.getBoundingClientRect().top; fn(); pb.scrollTop += el.getBoundingClientRect().top - t0; };
+    const updStudy = () => { $('#dStudy', root).innerHTML = studyHtml(); $('#dAdd', root).innerHTML = addAllHtml(); bindStudy(); };
     const draw = () => {
-      const notIn = d.cards.filter(c => !hasWord(c.fr));
+      R = tapCtx(d.title);
       const tags = [...new Set(d.cards.map(c => c.tag).filter(Boolean))];
       root.innerHTML = `<h1 style="font-size:26px">${esc(d.title)}</h1><p class="lead">${esc(d.subtitle || '')}</p>
-        <div class="row" style="margin:14px 0"><button class="btn primary" id="addAll" ${notIn.length ? '' : 'disabled'}>Tout ajouter (${notIn.length})</button><button class="btn" id="add10" ${notIn.length ? '' : 'disabled'}>10 au hasard</button></div>
-        <p class="hint" style="margin-bottom:8px">Conseil : n’ajoute que les mots que tu ne connais pas — touche « + » sur chaque carte.</p>
+        <div id="dStudy">${studyHtml()}</div>
+        <div class="row" id="dAdd" style="margin:14px 0">${addAllHtml()}</div>
+        <p class="hint" style="margin-bottom:8px">Conseil : n’ajoute que les mots que tu ne connais pas — touche « + » sur chaque carte. Touche un mot d’un exemple pour le chercher.</p>
         ${tags.length > 1 ? tags.map(tg => `<h2>${esc(tg)}</h2>${cardsHtml(d.cards.filter(c => c.tag === tg))}`).join('') + cardsHtml(d.cards.filter(c => !c.tag)) : cardsHtml(d.cards)}`;
-      $('#addAll', root).onclick = () => { for (const c of notIn) addWord(cardToWord(c, d.id), true); toast(notIn.length + ' mots ajoutés'); draw(); };
-      $('#add10', root).onclick = () => { const s = shuffle(notIn).slice(0, 10); for (const c of s) addWord(cardToWord(c, d.id), true); toast(s.length + ' mots ajoutés'); draw(); };
-      for (const b of $$('[data-c]', root)) b.addEventListener('click', () => { const c = d.cards.find(x => x.id === b.dataset.c); if (!c) return; if (hasWord(c.fr)) { openWord(S.words[wordId(c.fr)]); return; } addWord(cardToWord(c, d.id)); b.classList.add('on'); b.innerHTML = ico.check; });
+      bindStudy();
+      for (const b of $$('[data-c]', root)) b.addEventListener('click', () => { const c = d.cards.find(x => x.id === b.dataset.c); if (!c) return; if (hasWord(c.fr)) { openWord(S.words[wordId(c.fr)]); return; } addWord(cardToWord(c, d.id)); b.classList.add('on'); b.innerHTML = ico.check; keepPos(b, updStudy); });
       for (const b of $$('[data-sp]', root)) b.addEventListener('click', e => { const c = d.cards.find(x => x.id === b.dataset.sp); if (c) speak(c.fr, e.currentTarget); });
     };
-    const cardsHtml = cs => cs.length ? `<div class="card" style="padding:2px 14px">${cs.map(c => `<div class="v" style="display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px;padding:12px 0;border-bottom:1px solid var(--line)"><div><div><b style="font:600 17px var(--read)">${esc(c.fr)}</b> <span class="pos">${esc(c.pos || '')}</span></div><div class="lk-es" style="font-size:15px">${esc(c.es)}</div>${c.ex_fr ? `<div class="ex" style="font-size:14px">${markBr(c.ex_fr)}</div>` : ''}${c.note ? `<div class="tiny muted">${esc(c.note)}</div>` : ''}</div><div style="display:flex;flex-direction:column;gap:2px">${S.tts ? `<button class="iconbtn" data-sp="${esc(c.id)}" aria-label="Écouter">${ico.speak}</button>` : ''}<button class="iconbtn${hasWord(c.fr) ? ' on' : ''}" data-c="${esc(c.id)}" aria-label="Ajouter ${esc(c.fr)}">${hasWord(c.fr) ? ico.check : ico.plus}</button></div></div>`).join('')}</div>` : '';
+    const cardsHtml = cs => cs.length ? `<div class="card" style="padding:2px 14px">${cs.map(c => `<div class="v" style="display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px;padding:12px 0;border-bottom:1px solid var(--line)"><div><div><b style="font:600 17px var(--read)">${tapHtml(R, c.fr)}</b> <span class="pos">${esc(c.pos || '')}</span></div><div class="lk-es" style="font-size:15px">${esc(c.es)}</div>${c.ex_fr ? `<div class="ex" style="font-size:14px">${tapHtml(R, c.ex_fr, { br: true })}</div>` : ''}${c.note ? `<div class="tiny muted">${tapHtml(R, c.note)}</div>` : ''}</div><div style="display:flex;flex-direction:column;gap:2px">${S.tts ? `<button class="iconbtn" data-sp="${esc(c.id)}" aria-label="Écouter">${ico.speak}</button>` : ''}<button class="iconbtn${hasWord(c.fr) ? ' on' : ''}" data-c="${esc(c.id)}" aria-label="Ajouter ${esc(c.fr)}">${hasWord(c.fr) ? ico.check : ico.plus}</button></div></div>`).join('')}</div>` : '';
+    bindTap(root, () => R);
+    // a word added or removed from the lookup sheet changes the cards and the counts: redraw, same scroll position
+    PAGES[PAGES.length - 1].onSheetClose = () => { if (!root.isConnected) return; const pb = $('#pbody'), y = pb.scrollTop; draw(); pb.scrollTop = y; };
     draw();
   });
+}
+function startDeckQuiz(d) {
+  const pool = [...deckIds(d)].map(id => S.words[id]).filter(w => w && !w.deleted);
+  const qs = localQuiz(10, pool);
+  if (qs.length < 3) { toast(pool.length < 3 ? 'Ajoute au moins 3 mots de ce paquet pour pratiquer' : 'Pas assez de phrases pour ces mots'); return; }
+  openPage('Pratiquer · ' + d.title, root => runQuiz(root, qs, () => startDeckQuiz(d)));
 }
 function openSettings() {
   openPage('Réglages', root => {
@@ -1141,13 +1247,20 @@ function openSettings() {
 }
 
 /* ---- Review session (flashcards) ---- */
-function startReview(onlyIds) {
-  const q = buildQueue(onlyIds);
+/* opts.free: every word of onlyIds once, whatever its schedule; only « À revoir » touches the intervals (due today, like a quiz error).
+   opts.title: page title (a deck); opts.onQuiz: what « Mettre en pratique » opens at the end. */
+function startReview(onlyIds, opts = {}) {
+  const free = !!opts.free;
+  const q = free ? shuffle([...(onlyIds || [])].map(id => S.words[id]).filter(w => w && !w.deleted)).map(w => ({ id: w.id, d: pick(DIRS()) })) : buildQueue(onlyIds);
   if (!q.length) { toast('Rien à réviser pour l’instant'); return; }
   let done = 0, shown = false;
-  openPage('Révision', (root, tools) => {
+  const title = opts.title || 'Révision';
+  openPage(title, (root, tools) => {
     const draw = () => {
-      if (!q.length) { root.innerHTML = `<div class="hero"><div class="kicker">Terminé</div><div class="big">${done}<small>cartes révisées</small></div><p class="lead">Bravo. Reviens demain : les cartes reviendront juste avant que tu les oublies.</p><div class="row" style="margin-top:14px"><button class="btn primary" id="toQuiz">Mettre en pratique</button><button class="btn" id="fin">Fermer</button></div></div>`; $('#fin', root).onclick = closePage; $('#toQuiz', root).onclick = () => { closePage(); startQuiz(); }; return; }
+      if (!q.length) {
+        root.innerHTML = `<div class="hero"><div class="kicker">Terminé</div><div class="big">${done}<small>${free ? 'mots revus' : 'cartes révisées'}</small></div><p class="lead">${free ? 'Les mots marqués « À revoir » reviennent dans tes révisions d’aujourd’hui.' : 'Bravo. Reviens demain : les cartes reviendront juste avant que tu les oublies.'}</p><div class="row" style="margin-top:14px"><button class="btn primary" id="toQuiz">Mettre en pratique</button><button class="btn" id="fin">Fermer</button></div></div>`;
+        $('#fin', root).onclick = closePage; $('#toQuiz', root).onclick = () => { closePage(); (opts.onQuiz || startQuiz)(); }; return;
+      }
       const c = q[0]; const w = S.words[c.id]; if (!w || w.deleted) { q.shift(); draw(); return; }
       const ex = (w.ex || [])[0]; const st = cardState(w, c.d);
       const prev = [0, 1, 2, 3].map(g => { const n = srsNext(st, g); return g === 0 ? '< 1 min' : ivlLabel(n.ivl); });
@@ -1161,9 +1274,10 @@ function startReview(onlyIds) {
         (w.note ? `<div class="tiny muted" style="margin-top:8px;text-align:left">${esc(w.note)}</div>` : '') : '';
       root.innerHTML = `<div class="progress"><i style="width:${Math.round(100 * done / (done + q.length || 1))}%"></i></div>
         <div class="card flash" id="fc">${front}<div id="ctxBox"></div>${back}</div>
-        ${shown ? `<div class="grades">${['À revoir', 'Difficile', 'Bien', 'Facile'].map((l, g) => `<button class="g${g}" data-g="${g}">${l}<small>${prev[g]}</small></button>`).join('')}</div>`
+        ${shown ? (free ? `<div class="grades free"><button class="g0" data-g="0">À revoir<small>aujourd’hui</small></button><button class="g2" data-g="2">Je savais<small>sans changer</small></button></div>`
+          : `<div class="grades">${['À revoir', 'Difficile', 'Bien', 'Facile'].map((l, g) => `<button class="g${g}" data-g="${g}">${l}<small>${prev[g]}</small></button>`).join('')}</div>`)
           : `<button class="btn primary" id="show" style="width:100%;margin-top:14px;min-height:56px">Voir la réponse</button>`}
-        <p class="hint" style="text-align:center">${q.length} restante${q.length > 1 ? 's' : ''}${isNew(w, c.d) ? ' · nouvelle carte' : ''}</p>`;
+        <p class="hint" style="text-align:center">${q.length} restant${free ? '' : 'e'}${q.length > 1 ? 's' : ''}${free ? ' · tout revoir : tes intervalles ne changent pas' : isNew(w, c.d) ? ' · nouvelle carte' : ''}</p>`;
       tools.innerHTML = speakBtn('id="rSpeak"');
       $('#rSpeak', tools)?.addEventListener('click', e => speak(shown || c.d === 'f' ? w.fr : '', e.currentTarget));
       $('#ctx', root)?.addEventListener('click', () => { $('#ctxBox', root).innerHTML = `<div class="ex" style="margin-top:14px;text-align:left">${c.d === 'f' ? markBr(ex.fr) : blankBr(ex.fr)}</div>`; $('#ctx', root).remove(); });
@@ -1171,12 +1285,18 @@ function startReview(onlyIds) {
       for (const b of $$('[data-g]', root)) b.addEventListener('click', () => grade(+b.dataset.g));
     };
     const grade = g => {
+      if (free) {
+        const c = q.shift(), w = S.words[c.id];
+        if (g === 0) { if (w && !w.deleted && !isNew(w, c.d)) { const n = clone(w); n.srs[c.d] = Object.assign({}, n.srs[c.d], { due: TODAY() }); saveWord(n); } q.splice(Math.min(4, q.length), 0, c); }
+        else done++;
+        touch(); shown = false; draw(); return;
+      }
       const c = q.shift(); const w = clone(S.words[c.id]); w.srs = w.srs || {};
       w.srs[c.d] = srsNext(cardState(w, c.d), g); saveWord(w); touch();
       if (g === 0) q.splice(Math.min(4, q.length), 0, c); else done++;
       shown = false; draw();
     };
-    const key = e => { if (!$('#sheet').hidden || PAGES[PAGES.length - 1]?.title !== 'Révision') return; if (e.target.matches('input,textarea,select')) return; if (!shown && (e.key === ' ' || e.key === 'Enter')) { e.preventDefault(); shown = true; draw(); } else if (shown && /^[1-4]$/.test(e.key)) grade(+e.key - 1); };
+    const key = e => { if (!$('#sheet').hidden || PAGES[PAGES.length - 1]?.title !== title || !root.isConnected) return; if (e.target.matches('input,textarea,select')) return; if (!shown && (e.key === ' ' || e.key === 'Enter')) { e.preventDefault(); shown = true; draw(); } else if (shown && (free ? /^[12]$/ : /^[1-4]$/).test(e.key)) grade(free ? (e.key === '1' ? 0 : 2) : +e.key - 1); };
     document.addEventListener('keydown', key); PAGES[PAGES.length - 1].cleanup = () => document.removeEventListener('keydown', key);
     draw();
   });
@@ -1189,8 +1309,8 @@ function surfaceOf(w) {
   const e = withW.length && Math.random() < 0.6 ? pick(withW) : pick(exs);
   return { e, s: /\[([^\]]+)\]/.exec(e.fr)[1] };
 }
-function localQuiz(n = 10) {
-  const words = liveWords(); const withCtx = words.filter(w => surfaceOf(w));
+function localQuiz(n = 10, pool) {
+  const all = liveWords(), words = pool || all; const withCtx = words.filter(w => surfaceOf(w));
   const weight = w => 1 + lapses(w) * 2 + (DIRS().some(d => isNew(w, d)) ? 1 : 0) + (DIRS().some(d => { const c = cardState(w, d); return c && c.due <= TODAY(); }) ? 2 : 0);
   const chosen = shuffle(withCtx).sort((a, b) => weight(b) - weight(a)).slice(0, n * 2);
   const qs = [];
@@ -1198,8 +1318,8 @@ function localQuiz(n = 10) {
     if (qs.length >= n) break;
     const sf = surfaceOf(w); let opts = (sf.e.wrong || []).slice(0, 3);
     if (opts.length < 3) {
-      const same = words.filter(o => o.id !== w.id && (o.pos || '') === (w.pos || '')).map(o => surfaceOf(o)?.s || stripArt(o.fr));
-      const any = words.filter(o => o.id !== w.id).map(o => surfaceOf(o)?.s || stripArt(o.fr));
+      const same = all.filter(o => o.id !== w.id && (o.pos || '') === (w.pos || '')).map(o => surfaceOf(o)?.s || stripArt(o.fr));
+      const any = all.filter(o => o.id !== w.id).map(o => surfaceOf(o)?.s || stripArt(o.fr));
       opts = [...new Set([...shuffle(same), ...shuffle(any)])].filter(x => norm(x) !== norm(sf.s)).slice(0, 3);
     }
     if (opts.length < 3) continue;
@@ -1240,13 +1360,13 @@ Réponds UNIQUEMENT avec un tableau JSON : [{"id": "id du mot", "q": "phrase ave
     runQuiz(root, qs);
   } catch (e) { hideClaudeIfDenied(e); m.textContent = sampleErr(e); $$('.card.item', root).forEach(b => b.disabled = false); }
 }
-function runQuiz(root, qs) {
+function runQuiz(root, qs, again) {
   let i = 0, score = 0; const missed = [];
   const draw = () => {
     if (i >= qs.length) {
       root.innerHTML = `<div class="hero"><div class="kicker">Résultat</div><div class="big">${score}<small>/ ${qs.length}</small></div><p class="lead">${missed.length ? 'Les mots ratés reviennent dans tes révisions d’aujourd’hui.' : 'Sans faute !'}</p><div class="row" style="margin-top:14px"><button class="btn primary" id="again">Encore</button><button class="btn" id="fin">Fermer</button></div></div>
         ${missed.length ? `<h2>À retravailler</h2><div class="card" style="padding:4px 16px">${missed.map(w => `<div class="wordrow" style="cursor:default"><div class="fr">${esc(w.fr)}</div><div class="es">${esc(w.es)}</div></div>`).join('')}</div>` : ''}`;
-      $('#fin', root).onclick = closePage; $('#again', root).onclick = () => { closePage(); startQuiz(); };
+      $('#fin', root).onclick = closePage; $('#again', root).onclick = () => { closePage(); (again || startQuiz)(); };
       return;
     }
     const x = qs[i];
@@ -1336,25 +1456,31 @@ function renderGram(v) {
   $('#drill', v)?.addEventListener('click', () => startDrill());
   for (const b of $$('[data-l]', v)) b.addEventListener('click', () => openLesson(S.lessonById[b.dataset.l]));
 }
-function blocksHtml(blocks) {
+/* lesson blocks; every French word can be tapped (the Spanish translations cannot) */
+function blocksHtml(blocks, R) {
+  const t = x => tapHtml(R, x, { rich: true });
   return (blocks || []).map(b => {
-    if (b.h) return `<h3>${rich(b.h)}</h3>`;
-    if (b.p) return `<p>${rich(b.p)}</p>`;
-    if (b.ul) return `<ul>${b.ul.map(x => `<li>${rich(x)}</li>`).join('')}</ul>`;
-    if (b.table) return `<div class="scroll"><table>${b.table.map((r, i) => `<tr>${r.map(c => i ? `<td>${rich(c)}</td>` : `<th>${rich(c)}</th>`).join('')}</tr>`).join('')}</table></div>`;
-    if (b.ex) return `<div class="exs">${b.ex.map(e => `<div class="ex">${rich(e.fr)}${e.es ? `<span class="es">${esc(e.es)}</span>` : ''}</div>`).join('')}</div>`;
-    if (b.tip) return `<div class="tip">${rich(b.tip)}</div>`;
+    if (b.h) return `<h3>${t(b.h)}</h3>`;
+    if (b.p) return `<p>${t(b.p)}</p>`;
+    if (b.ul) return `<ul>${b.ul.map(x => `<li>${t(x)}</li>`).join('')}</ul>`;
+    if (b.table) return `<div class="scroll"><table>${b.table.map((r, i) => `<tr>${r.map(c => i ? `<td>${t(c)}</td>` : `<th>${t(c)}</th>`).join('')}</tr>`).join('')}</table></div>`;
+    if (b.ex) return `<div class="exs">${b.ex.map(e => `<div class="ex">${t(e.fr)}${e.es ? `<span class="es">${esc(e.es)}</span>` : ''}</div>`).join('')}</div>`;
+    if (b.tip) return `<div class="tip">${t(b.tip)}</div>`;
     return '';
   }).join('');
 }
 function openLesson(l) {
   if (!l) return;
   openPage(l.title, root => {
+    const R = tapCtx(l.title);
+    const head = tapHtml(R, l.title), intro = l.intro ? tapHtml(R, l.intro, { rich: true }) : '';
     root.innerHTML = `<article class="lesson"><div class="row"><span class="tag ${l.level === 'C1' ? 'red' : 'green'}">${esc(l.level || 'B2')}</span>${l.tag ? `<span class="tag">${esc(l.tag)}</span>` : ''}</div>
-      <h1 style="font-size:26px;margin-top:10px">${esc(typo(l.title))}</h1>${l.intro ? `<p class="lead" style="font-family:var(--read)">${rich(l.intro)}</p>` : ''}
-      ${blocksHtml(l.blocks)}</article>
+      <h1 style="font-size:26px;margin-top:10px">${head}</h1>${intro ? `<p class="lead" style="font-family:var(--read)">${intro}</p>` : ''}
+      ${blocksHtml(l.blocks, R)}</article>
+      <p class="hint">Touche un mot de la leçon pour le chercher et l’ajouter à tes mots.</p>
       <div class="card" style="margin-top:24px"><h3>Exercices</h3><p class="muted small" style="margin:4px 0 12px">${(l.exercises || []).length} questions, corrigées une par une.</p><button class="btn primary" id="go" ${(l.exercises || []).length ? '' : 'disabled'}>Commencer</button></div>`;
     $('#go', root).onclick = () => runExercises(l.title, (l.exercises || []).map(e => Object.assign({ lesson: l }, e)), l.id);
+    bindTap(root, () => R);
   });
 }
 function startDrill() {
@@ -1368,7 +1494,8 @@ function startDrill() {
 }
 function runExercises(title, list, lessonId) {
   openPage(title, root => {
-    let i = 0, score = 0;
+    let i = 0, score = 0, R = null;
+    bindTap(root, () => R);
     const draw = () => {
       if (i >= list.length) {
         const pct = Math.round(100 * score / list.length);
@@ -1389,8 +1516,9 @@ function runExercises(title, list, lessonId) {
       const answers = x.type === 'input' ? (Array.isArray(x.answer) ? x.answer : [x.answer]).map(String) : [String((x.options || [])[x.answer])];
       const finish = (ok, given, note) => {
         if (ok) score++; touch();
-        const full = esc(typo(x.q)).replace('___', `<mark>${esc(answers[0])}</mark>`);
-        $('#fb', root).innerHTML = `<div class="fb ${ok ? 'ok' : 'ko'}"><div class="kicker" style="color:${ok ? 'var(--green)' : 'var(--red)'}">${ok ? 'Juste' : 'Pas tout à fait'}${note ? ' · ' + esc(note) : ''}</div><div class="full">${full}</div>${x.explain ? `<div class="small">${rich(x.explain)}</div>` : ''}<div id="why"></div></div>
+        R = tapCtx(x.lesson.title);
+        const full = tapHtml(R, String(x.q).replace('___', '[' + answers[0].replace(/[[\]]/g, '') + ']'), { br: true });
+        $('#fb', root).innerHTML = `<div class="fb ${ok ? 'ok' : 'ko'}"><div class="kicker" style="color:${ok ? 'var(--green)' : 'var(--red)'}">${ok ? 'Juste' : 'Pas tout à fait'}${note ? ' · ' + esc(note) : ''}</div><div class="full">${full}</div>${x.explain ? `<div class="small">${tapHtml(R, x.explain, { rich: true })}</div>` : ''}<div id="why"></div></div>
           <div class="row" style="margin-top:12px">${S.sample ? `<button class="btn small" id="whyBtn">Pourquoi ? (Claude)</button>` : ''}<button class="btn primary grow" id="next">${i + 1 < list.length ? 'Suivante' : 'Voir le résultat'}</button></div>`;
         $('#next', root).onclick = () => { i++; draw(); }; $('#next', root).focus();
         $('#whyBtn', root)?.addEventListener('click', e => explainWhy(x, answers[0], given, e.currentTarget));
