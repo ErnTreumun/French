@@ -35,7 +35,7 @@ FEEDS = [
     ('lemonde-ameriques', 'Monde', 'Amériques', 'Le Monde', 'https://www.lemonde.fr/ameriques/rss_full.xml', ''),
     ('f24-afrique', 'Monde', 'Afrique', 'France 24', 'https://www.france24.com/fr/afrique/rss', ''),
     ('f24-asie', 'Monde', 'Asie', 'France 24', 'https://www.france24.com/fr/asie-pacifique/rss', ''),
-    ('f24-ameriques', 'Monde', 'Amériques', 'France 24', 'https://www.france24.com/fr/am%C3%A9riques/rss', ''),
+    ('f24-ameriques', 'Monde', 'Amériques', 'France 24', 'https://www.france24.com/fr/ameriques/rss', ''),
     ('franceinfo-monde', 'Monde', 'Monde', 'franceinfo', 'https://www.francetvinfo.fr/monde.rss', ''),
     ('figaro-international', 'Monde', 'Monde', 'Le Figaro', 'https://www.lefigaro.fr/rss/figaro_international.xml', ''),
     ('f24-europe', 'Monde', 'Europe', 'France 24', 'https://www.france24.com/fr/europe/rss', ''),
@@ -62,7 +62,8 @@ SKIP_URL = re.compile(r'/guides?/|/gaming/|/shopping|/bons-plans/codes-promo|/ho
 SKIP_MEDIA_URL = re.compile(r'/videos?/|/live/|/en-direct/|/replay', re.I)
 # URL de secours essayées dans l'ordre si l'URL principale d'un flux échoue
 ALT_URLS = {
-    'f24-ameriques': ['https://www.france24.com/fr/am%c3%a9riques/rss', 'https://www.france24.com/fr/ameriques/rss'],
+    # 15-12 : l'adresse accentuée redirige vers elle-même (301 en boucle) ; sans accent, elle marche
+    'f24-ameriques': ['https://www.france24.com/fr/am%C3%A9riques/rss'],
 }
 UA = 'Mozilla/5.0 (compatible; carnet-breves/1.1; lecteur RSS personnel)'
 NS = {'atom': 'http://www.w3.org/2005/Atom', 'dc': 'http://purl.org/dc/elements/1.1/',
@@ -172,22 +173,34 @@ def fetch(url, accept='application/rss+xml, application/xml;q=0.9, */*;q=0.5'):
         raise
 
 
+# refus passagers (France 24 renvoie parfois 403 à un flux sur cinq quand ils sont lus d'affilée) : un nouvel essai après une pause
+RETRY_CODES = (403, 429, 503)
+RETRY_PAUSE = float(os.environ.get('BREVES_RETRY_PAUSE', '8'))
+
+
 def fetch_feed(key, url, st):
-    """L'URL du flux, puis ses URL de secours (ALT_URLS) ; note dans st celle qui a marché et les échecs."""
-    tries = [url] + ALT_URLS.get(key, [])
-    for n, u in enumerate(tries):
-        try:
-            raw = fetch(u)
-            if n:
-                st['url_utilisee'] = u
-            return raw
-        except Exception as e:
-            fail = {'url': u, 'erreur': f'{type(e).__name__}: {e}'[:200]}
-            if getattr(e, 'redirections', None):
-                fail['redirections'] = e.redirections
-            st.setdefault('essais', []).append(fail)
-            if n == len(tries) - 1:
-                raise
+    """L'URL du flux, puis ses URL de secours (ALT_URLS) ; un refus passager est retenté une fois après RETRY_PAUSE.
+    Note dans st l'URL qui a marché, les échecs (essais) et si le nouvel essai a servi (reessai)."""
+    last = None
+    for n, u in enumerate([url] + ALT_URLS.get(key, [])):
+        for again in (False, True):
+            try:
+                raw = fetch(u)
+                if n:
+                    st['url_utilisee'] = u
+                if again:
+                    st['reessai'] = 'ok'
+                return raw
+            except Exception as e:
+                last = e
+                fail = {'url': u, 'erreur': f'{type(e).__name__}: {e}'[:200]}
+                if getattr(e, 'redirections', None):
+                    fail['redirections'] = e.redirections
+                st.setdefault('essais', []).append(fail)
+                if again or getattr(e, 'code', None) not in RETRY_CODES:
+                    break
+                time.sleep(RETRY_PAUSE)
+    raise last
 
 
 def rejected(it):
