@@ -14,7 +14,7 @@ Test  : python3 tools/breves.py --dir DOSSIER --today 2026-12-11 --now 2026-12-1
         (le flux n° i est lu dans DOSSIER/i.xml, ou DOSSIER/i.json pour l'agenda, au lieu d'Internet)
 """
 import argparse, collections, datetime as dt, email.utils, glob, hashlib, html, json, os, re, sys, time
-import urllib.parse, urllib.request
+import http.cookiejar, urllib.parse, urllib.request
 import xml.etree.ElementTree as ET
 
 QFAP = 'https://opendata.paris.fr/api/explore/v2.1/catalog/datasets/que-faire-a-paris-/records'
@@ -55,8 +55,15 @@ LOOKBACK_DAYS = 21      # pas de doublon avec les brèves encore gardées (21 jo
 AGENDA_DAYS = 7         # l'agenda : événements qui commencent dans les 7 prochains jours
 MIN_LEN, MAX_LEN = 70, 700
 SKIP = re.compile(r'^\W*(en direct|direct|live|vid[ée]o|podcast|replay|quiz|diaporama|photos?|carte|infographie|newsletter|revue de presse|horoscope|mots crois[ée]s|sudoku)\b', re.I)
-# pages permanentes ou hors sujet : guides de Sortir à Paris (même numéro réutilisé d'année en année), jeux vidéo, shopping
-SKIP_URL = re.compile(r'/guides?/|/gaming/|/shopping|/bons-plans/codes-promo|/horoscope', re.I)
+# pages permanentes ou hors sujet : guides de Sortir à Paris (même numéro réutilisé d'année en année), jeux vidéo,
+# shopping, guides pratiques de Disneyland
+SKIP_URL = re.compile(r'/guides?/|/gaming/|/shopping|/bons-plans/codes-promo|/horoscope|/disneyland', re.I)
+# vidéos, directs et replays reconnus à l'URL (le titre ne le dit pas toujours : Le Monde /videos/video/…)
+SKIP_MEDIA_URL = re.compile(r'/videos?/|/live/|/en-direct/|/replay', re.I)
+# URL de secours essayées dans l'ordre si l'URL principale d'un flux échoue
+ALT_URLS = {
+    'f24-ameriques': ['https://www.france24.com/fr/am%c3%a9riques/rss', 'https://www.france24.com/fr/ameriques/rss'],
+}
 UA = 'Mozilla/5.0 (compatible; carnet-breves/1.1; lecteur RSS personnel)'
 NS = {'atom': 'http://www.w3.org/2005/Atom', 'dc': 'http://purl.org/dc/elements/1.1/',
       'content': 'http://purl.org/rss/1.0/modules/content/'}
@@ -143,9 +150,52 @@ def parse_feed(data):
 
 
 def fetch(url, accept='application/rss+xml, application/xml;q=0.9, */*;q=0.5'):
-    req = urllib.request.Request(url, headers={'User-Agent': UA, 'Accept': accept})
-    with urllib.request.urlopen(req, timeout=25) as r:
-        return r.read()
+    """Télécharge url en gardant les cookies (certains sites redirigent vers la même adresse après en avoir posé un).
+    En cas d'échec, l'exception porte .redirections : les redirections suivies (code et adresse), pour data/flux.json."""
+    chain = []
+
+    class Redir(urllib.request.HTTPRedirectHandler):
+        def redirect_request(self, req, fp, code, msg, headers, newurl):
+            chain.append(f'{code} {newurl}')
+            return super().redirect_request(req, fp, code, msg, headers, newurl)
+
+    opener = urllib.request.build_opener(urllib.request.HTTPCookieProcessor(http.cookiejar.CookieJar()), Redir())
+    req = urllib.request.Request(url, headers={'User-Agent': UA, 'Accept': accept, 'Accept-Language': 'fr-FR,fr;q=0.9'})
+    try:
+        with opener.open(req, timeout=25) as r:
+            return r.read()
+    except Exception as e:
+        try:
+            e.redirections = chain[:8]
+        except Exception:
+            pass
+        raise
+
+
+def fetch_feed(key, url, st):
+    """L'URL du flux, puis ses URL de secours (ALT_URLS) ; note dans st celle qui a marché et les échecs."""
+    tries = [url] + ALT_URLS.get(key, [])
+    for n, u in enumerate(tries):
+        try:
+            raw = fetch(u)
+            if n:
+                st['url_utilisee'] = u
+            return raw
+        except Exception as e:
+            fail = {'url': u, 'erreur': f'{type(e).__name__}: {e}'[:200]}
+            if getattr(e, 'redirections', None):
+                fail['redirections'] = e.redirections
+            st.setdefault('essais', []).append(fail)
+            if n == len(tries) - 1:
+                raise
+
+
+def rejected(it):
+    """Une brève déjà publiée que les filtres actuels écarteraient (vidéo, guide permanent, jeu vidéo…)."""
+    if it.get('kind') != 'breve':
+        return False
+    link, title = it.get('url') or '', it.get('title') or ''
+    return bool(SKIP.search(title) or SKIP_URL.search(link) or SKIP_MEDIA_URL.search(link))
 
 
 def norm_url(u):
@@ -265,6 +315,9 @@ def main():
             existing = json.load(open(path, encoding='utf-8')).get('items', [])
         except Exception as e:
             print('fichier du jour illisible, on repart de zéro :', e)
+    n_before = len(existing)
+    existing = [it for it in existing if not rejected(it)]
+    purged = n_before - len(existing)
     seen_u, seen_t = set(), set()
     for p in glob.glob(os.path.join(news_dir, '*-breves.json')):
         day = os.path.basename(p)[:10]
@@ -301,7 +354,7 @@ def main():
                         st['erreur_jazz'] = f'{type(e).__name__}: {e}'[:300]
                 try:   # noms des champs de l'API, pour vérifier le schéma depuis le dépôt
                     r0 = (json.loads(raws[0].decode('utf-8')).get('results') or [{}])[0]
-                    st['champs'] = sorted(r0)[:60]; st['exemple_date'] = str(r0.get('date_start', ''))[:40]
+                    st['champs'] = sorted(r0); st['exemple_date'] = str(r0.get('date_start', ''))[:40]
                     st['exemple_tags'] = str(r0.get('qfap_tags', ''))[:200]
                 except Exception:
                     pass
@@ -313,7 +366,7 @@ def main():
                         st['erreur'] = 'pas de fichier de test'; print(f'[{i}] {key} : pas de fichier de test'); continue
                     raw = open(f, 'rb').read()
                 else:
-                    raw = fetch(url)
+                    raw = fetch_feed(key, url, st)
                 st['octets'] = len(raw)
                 items = parse_feed(raw)
         except Exception as e:
@@ -340,7 +393,7 @@ def main():
             title, desc, link = clean(x['title']), clean(x['desc']), (x['url'] or '').strip()
             if not title or not link.startswith('http'):
                 why['sans titre ou lien'] += 1; continue
-            if SKIP.search(title):
+            if SKIP.search(title) or SKIP_MEDIA_URL.search(link):
                 why['rubrique écartée (direct, vidéo…)'] += 1; continue
             if SKIP_URL.search(link):
                 why['guide ou page permanente'] += 1; continue
@@ -402,14 +455,15 @@ def main():
             it['order'] = 100 + rank * len(CATS) + ci
             out.append(it)
     out.sort(key=lambda it: it['order'])
-    added = len(out) - len(existing)
+    added = len(out) - len(existing)   # les brèves retirées (purged) ne comptent pas
     for st in diag:
         if taken[st['flux']]:
             st['publies'] = taken[st['flux']]
-    if out:
+    if out or purged:
         with open(path, 'w', encoding='utf-8') as f:
             json.dump({'date': today, 'items': out}, f, ensure_ascii=False, indent=1)
-    print(f'{today} : {added} nouvelles brèves, {len(out)} au total ({ok_feeds}/{len(FEEDS)} flux lus)')
+    print(f'{today} : {added} nouvelles brèves, {len(out)} au total ({ok_feeds}/{len(FEEDS)} flux lus)'
+          + (f', {purged} retirées (filtres actuels)' if purged else ''))
 
     # journal des derniers passages, lisible depuis le dépôt (git) : data/flux.json
     fpath = os.path.join(data, 'flux.json')
@@ -417,8 +471,11 @@ def main():
         runs = json.load(open(fpath, encoding='utf-8')).get('passages', [])
     except Exception:
         runs = []
-    runs.insert(0, {'heure': now.astimezone(paris).isoformat(timespec='minutes'), 'jour': today, 'ajoutees': added,
-                    'total_du_jour': len(out), 'flux_lus': f'{ok_feeds}/{len(FEEDS)}', 'flux': diag})
+    run = {'heure': now.astimezone(paris).isoformat(timespec='minutes'), 'jour': today, 'ajoutees': added,
+           'total_du_jour': len(out), 'flux_lus': f'{ok_feeds}/{len(FEEDS)}', 'flux': diag}
+    if purged:
+        run['retirees'] = purged
+    runs.insert(0, run)
     with open(fpath, 'w', encoding='utf-8') as f:
         json.dump({'note': 'État des flux lors des derniers passages de tools/breves.py (le plus récent en premier).',
                    'passages': runs[:12]}, f, ensure_ascii=False, indent=1)
