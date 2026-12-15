@@ -114,6 +114,7 @@ input:focus,textarea:focus,select:focus{outline:2px solid var(--blue);outline-of
 /* full-screen page */
 .wk{margin:6px 0 0;padding-left:20px;font-size:14px;line-height:1.45}.wk li{margin:3px 0}
 .page{position:fixed;inset:0;z-index:40;background:var(--paper);display:flex;flex-direction:column}
+[hidden]{display:none!important}
 .page[hidden]{display:none}
 .pagebar{flex:none;border-bottom:1px solid var(--line);background:var(--paper);padding-top:env(safe-area-inset-top)}
 .pagebar .wrap{display:flex;align-items:center;gap:4px;min-height:56px;padding-left:max(6px,env(safe-area-inset-left))}
@@ -147,6 +148,12 @@ input:focus,textarea:focus,select:focus{outline:2px solid var(--blue);outline-of
 /* bottom sheet */
 .sheet{position:fixed;inset:0;z-index:60;background:#0c0f2466;display:flex;align-items:flex-end;justify-content:center}
 .sheet[hidden]{display:none}
+/* « Nouveau mot » : the buttons stay in reach under a long answer */
+.add-foot{position:sticky;bottom:calc(-22px - env(safe-area-inset-bottom));justify-content:flex-end;flex-wrap:nowrap;margin:12px -18px 0;padding:10px 18px calc(12px + env(safe-area-inset-bottom));background:var(--card);border-top:1px solid var(--line);z-index:1}
+.add-foot .btn{padding:0 14px}
+.sheet-card:has(.add-foot){scroll-padding-bottom:96px}
+.mots-head h1{white-space:nowrap}
+@media (max-width:340px){#addW .lbl{display:none}#addW{padding:0 10px}}
 .sheet-card{width:100%;max-width:720px;max-height:82vh;overflow-y:auto;background:var(--card);border-radius:20px 20px 0 0;padding:8px 18px calc(22px + env(safe-area-inset-bottom));box-shadow:0 -8px 40px #0003;overscroll-behavior:contain;animation:up .2s ease-out}
 @keyframes up{from{transform:translateY(30px);opacity:.4}}
 @media (prefers-reduced-motion:reduce){.sheet-card{animation:none}.progress i{transition:none}}
@@ -175,7 +182,7 @@ mark.m{background:var(--hl);color:inherit;border-radius:0;padding:0}
 .grades button{min-height:58px;border-radius:12px;border:1px solid var(--line);background:var(--card);font-weight:700;cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px}
 .grades button small{font-weight:500;font-size:12px;color:var(--faint)}
 .grades .g0{color:var(--red)}.grades .g3{color:var(--green)}
-.bi{display:inline-flex;width:18px;height:18px;margin-right:6px;flex:none}.bi svg{width:100%;height:100%}
+.bi{display:inline-flex;width:18px;height:18px;margin-right:6px;flex:none}.btn .bi{margin-right:0}.bi svg{width:100%;height:100%}
 .grades.free{grid-template-columns:repeat(2,minmax(0,1fr))}.grades.free .g2{color:var(--green)}
 /* exercises */
 .qtext{font:400 20px/1.5 var(--read);margin:4px 0 16px}

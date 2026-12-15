@@ -71,9 +71,8 @@ function storeEdited(old, n) {
   if (nid === 'w_' || nid === old.id || norm(n.fr) === norm(old.fr) || old.deck) { saveWord(n); return 'Enregistré'; }
   const other = S.words[nid];
   if (other && !other.deleted) {
-    // le mémoire / la mémoire : same id, two different words → no merge
-    const g1 = genOf(n.fr, n.pos), g2 = genOf(other.fr, other.pos);
-    if (g1 && g2 && g1 !== g2) { saveWord(n); return 'Enregistré'; }
+    // le mémoire / la mémoire, une tâche / une tache : same id, two different words → no merge
+    if (!sameWord(other, n.fr, n.pos)) { saveWord(n); return 'Enregistré'; }
     const m = clone(other); m.ex = m.ex || [];
     for (const e of n.ex || []) if (!m.ex.some(x => norm(x.fr) === norm(e.fr))) m.ex.push(e);
     m.ex = m.ex.slice(0, 6);
@@ -526,10 +525,11 @@ function buildLexicon() {
 }
 function lexFind(text) {
   const n = norm(text).replace(/^(l|d|j|m|n|s|t|c|qu|jusqu|lorsqu|puisqu)'/, '');
-  const tries = [norm(text), n, n.replace(/s$/, ''), n.replace(/x$/, ''), n.replace(/e?s$/, '')];
+  const a = norm(stripArt(text));
+  const tries = [...new Set([norm(text), n, n.replace(/s$/, ''), n.replace(/x$/, ''), n.replace(/e?s$/, ''), a, a.replace(/s$/, ''), a.replace(/x$/, ''), a.replace(/e?s$/, '')])];
   const out = []; const seen = new Set();
   for (const t of tries) for (const e of (LEX.get(t) || [])) if (!seen.has(e.fr)) { seen.add(e.fr); out.push(e); }
-  for (const w of liveWords()) for (const k of lexKeys(w.fr)) if (tries.includes(k) && !seen.has(w.fr)) { seen.add(w.fr); out.unshift({ fr: w.fr, es: w.es, pos: w.pos, note: w.note, mine: true }); }
+  for (const w of liveWords()) for (const k of lexKeys(w.fr)) if (tries.includes(k) && !seen.has(w.fr)) { seen.add(w.fr); out.unshift({ id: w.id, fr: w.fr, es: w.es, pos: w.pos, note: w.note, mine: true }); }
   return out.slice(0, 4);
 }
 
@@ -567,7 +567,7 @@ function formsFor(text, lemma, pos) {
     if (/^n\./.test(pos || '') || /adj/.test(pos || '')) f.push(l + 's', l + 'x', l + 'e', l + 'es');
     if (/^v|verb/.test(pos || '') && /(er|ir|re)$/.test(l) && l.length > 4) {
       const st = l.slice(0, -2);
-      ['e', 'es', 'ent', 'ons', 'ez', 'é', 'ée', 'és', 'ées', 'ait', 'aient', 'ais', 'era', 'erait', 'ant', 'i', 'it', 'is', 'u', 'ue', 'us', 'ra', 'rait', 'issent', 'issait'].forEach(x => f.push(st + x));
+      ['e', 'es', 'ent', 'ons', 'ez', 'é', 'ée', 'és', 'ées', 'ait', 'aient', 'ais', 'era', 'erait', 'ant', 'i', 'it', 'is', 'u', 'ue', 'us', 'ra', 'rait', 'issent', 'issait'].forEach(x => f.push(norm(st + x)));
     }
   }
   return f;
@@ -715,14 +715,22 @@ function buildQueue(onlyIds) {
 
 /* ================= Words ================= */
 function wordId(fr) { return 'w_' + slug(stripArt(fr) || fr); }
+/* new contexts into a word's list (6 at most) : the ones where the word is marked first, unmarked ones last ;
+   the new ones are kept, the oldest unmarked (else the oldest) context makes room. added : how many were new */
+function mergeEx(old, add) {
+  old = old || []; const key = e => norm(e.fr);
+  const fresh = (add || []).filter((e, i, a) => e && e.fr && !old.some(x => key(x) === key(e)) && a.findIndex(x => x && x.fr && key(x) === key(e)) === i).slice(0, 6);
+  const keep = old.slice();
+  while (keep.length && keep.length + fresh.length > 6) { let k = keep.length - 1; for (let j = keep.length - 1; j >= 0; j--) if (!isMarked(keep[j])) { k = j; break; } keep.splice(k, 1); }
+  return { ex: [...fresh.filter(isMarked), ...keep, ...fresh.filter(e => !isMarked(e))], added: fresh.length };
+}
 function addWord(o, quiet) {
   const id = o.id || wordId(o.fr);
   const ex = (o.ex || []).filter(e => e && e.fr);
   const ex0 = S.words[id];
   if (ex0 && !ex0.deleted) {
     const w = clone(ex0); let ch = false;
-    for (const e of ex) if (!w.ex.some(x => norm(x.fr) === norm(e.fr))) { w.ex.unshift(e); ch = true; }
-    w.ex = w.ex.slice(0, 6);
+    const mx = mergeEx(w.ex, ex); if (mx.added) { w.ex = mx.ex; ch = true; }
     if (!w.es && o.es) { w.es = o.es; ch = true; }
     if (ch) saveWord(w);
     if (!quiet) toast(ch ? 'Déjà dans tes mots : contexte ajouté' : 'Déjà dans tes mots');
@@ -735,6 +743,7 @@ function addWord(o, quiet) {
 }
 const cardEx = (c, deckId) => c.ex_fr ? Object.assign({ fr: c.ex_fr, es: c.ex_es || '', src: S.deckById[deckId]?.title || '' }, Array.isArray(c.wrong) && c.wrong.length >= 3 ? { wrong: c.wrong.slice(0, 3).map(String) } : {}) : null;
 function cardToWord(c, deckId) { const e = cardEx(c, deckId); return { fr: c.fr, es: c.es, pos: c.pos, note: c.note, ex: e ? [e] : [], deck: deckId }; }
+const isMarked = e => /\[[^\]]+\]/.test((e && e.fr) || '');
 const hasWord = fr => { const w = S.words[wordId(fr)]; return !!(w && !w.deleted); };
 const markBr = s => esc(typo(s)).replace(/\[([^\]]+)\]/g, '<mark>$1</mark>');
 const blankQ = s => esc(typo(s)).replace(/(\S*)___(\S*)/, '<span class="nw">$1<span class="blank">___</span>$2</span>');
@@ -983,12 +992,13 @@ function selectTok(R, a, b, root) {
 
 /* ================= Lookup sheet ================= */
 let LK = null;
+let ADD = null; // the « Nouveau mot » sheet (openAddWord) : search in progress (ctl) and its result (res)
 /* R: the tappable texts now in the sheet; word: id of the word shown by openWord; back: what the sheet showed before
    a word was tapped inside it (definitions, notes, examples), for « ‹ Retour » */
 const SHEET = { R: null, word: null, back: [] };
 function closeSheet(fromPop) {
   const was = !$('#sheet').hidden;
-  if (fromPop !== true && was) popLayer(); if (LK && LK.ctl) LK.ctl.abort(); LK = null; SHEET.back = []; $('#sheet').hidden = true; $$('.w.sel').forEach(e => e.classList.remove('sel'));
+  if (fromPop !== true && was) popLayer(); if (LK && LK.ctl) LK.ctl.abort(); LK = null; if (ADD && ADD.ctl) ADD.ctl.abort(); ADD = null; SHEET.back = []; $('#sheet').hidden = true; $$('.w.sel').forEach(e => e.classList.remove('sel'));
   if (S.viewStale && $('#page').hidden) softRefresh();
   // the page under the sheet may show what changed (a deck redraws its counts)
   const top = PAGES[PAGES.length - 1]; if (was && top && top.onSheetClose && !$('#page').hidden) top.onSheetClose();
@@ -1005,12 +1015,13 @@ $('#sheetBody').addEventListener('click', e => {
 function sheetBack() {
   const prev = SHEET.back.pop(); if (!prev) return;
   if (LK && LK.ctl) LK.ctl.abort();
+  if (prev.add) { openAddWord(true); return; }
   if (prev.word) { const w = S.words[liveId(prev.word)]; if (w && !w.deleted) { openWord(w, true); return; } closeSheet(); return; }
   LK = prev.lk; SHEET.word = null; renderLookup();
   // its answer may have been cut short when the other word was opened
   if (S.sample) { if (!LK.ai && !LK.err) runAI(); } else if (PWA && !LK.wk) runWikt();
 }
-const backBtn = () => { const p = SHEET.back[SHEET.back.length - 1]; if (!p) return ''; const lbl = p.lk ? p.lk.text : (S.words[p.word] || {}).fr || ''; return `<button class="btn small ghost" id="shBack" style="margin:0 0 6px -8px">‹ ${esc(lbl.length > 30 ? lbl.slice(0, 28) + '…' : lbl)}</button>`; };
+const backBtn = () => { const p = SHEET.back[SHEET.back.length - 1]; if (!p) return ''; const lbl = p.add ? 'Nouveau mot' : p.lk ? p.lk.text : (S.words[p.word] || {}).fr || ''; return `<button class="btn small ghost" id="shBack" style="margin:0 0 6px -8px">‹ ${esc(lbl.length > 30 ? lbl.slice(0, 28) + '…' : lbl)}</button>`; };
 const DICTS = [
   ['WordReference', w => `https://www.wordreference.com/fres/${encodeURIComponent(w)}`],
   ['Reverso Context', w => `https://context.reverso.net/traduccion/frances-espanol/${encodeURIComponent(w)}`],
@@ -1020,8 +1031,9 @@ const DICTS = [
   ['Wiktionnaire', w => `https://fr.wiktionary.org/wiki/${encodeURIComponent(w)}`],
 ];
 const deeplUrl = s => `https://www.deepl.com/translator#fr/es/${encodeURIComponent(s.replace(/\//g, '\\/'))}`;
+const stopAdd = label => { if (ADD && ADD.ctl) ADD.ctl.abort(); ADD = null; $('#sheet .sheet-card').setAttribute('aria-label', label); };
 function openLookup(o) {
-  if (LK && LK.ctl) LK.ctl.abort();
+  if (LK && LK.ctl) LK.ctl.abort(); stopAdd('Recherche');
   if (!o.nested) SHEET.back = [];
   LK = Object.assign({ ai: null, ctl: null }, o); SHEET.word = null;
   const sh = $('#sheet'); if (sh.hidden) pushLayer(); sh.hidden = false;
@@ -1101,12 +1113,11 @@ function aiHtml() {
     ${(a.examples || []).length ? `<div style="margin-top:8px">${a.examples.map(e => `<div class="ex">${tapHtml(SHEET.R, e.fr || '', { hl: new Set(formsFor(o.text, a.lemma, a.pos)), src: 'Claude' })}<span class="es">${esc(e.es || '')}</span></div>`).join('')}</div>` : ''}
     ${(a.expr || []).length ? `<div style="margin-top:8px"><div class="tiny muted" style="font-weight:700">Expressions</div>${a.expr.map(e => `<div class="small" style="margin:3px 0"><b style="font-family:var(--read)">${tapHtml(SHEET.R, e.fr || '', { src: 'Claude' })}</b> — ${esc(e.es || '')}</div>`).join('')}</div>` : ''}`;
 }
-async function runAI() {
-  const o = LK; if (!o || !S.sample) return;
-  o.err = null; o.ai = null; const ctl = new AbortController(); o.ctl = ctl;
-  const sentence = (o.sentence || '').slice(0, 600);
-  const prompt = `Tu es un dictionnaire bilingue français→espagnol (espagnol latino-américain, compréhensible au Chili) pour un apprenant hispanophone de niveau B2 qui vit en France (doctorant en mathématiques, grimpeur).
-Expression sélectionnée : «${o.text.slice(0, 160)}»
+/* the bilingual dictionary asked to Claude : prompt and normalized answer (lookup sheet and « Nouveau mot ») */
+function aiPrompt(text, sentence0) {
+  const sentence = String(sentence0 || '').slice(0, 600);
+  return `Tu es un dictionnaire bilingue français→espagnol (espagnol latino-américain, compréhensible au Chili) pour un apprenant hispanophone de niveau B2 qui vit en France (doctorant en mathématiques, grimpeur).
+Expression sélectionnée : «${String(text).slice(0, 160)}»
 ${sentence ? `Phrase où elle apparaît : «${sentence}»` : 'Pas de contexte.'}
 Donne le sens DANS CETTE PHRASE. Réponds UNIQUEMENT par un objet JSON :
 {"lemma": "forme de dictionnaire (nom AVEC un/une ; verbe à l'infinitif, avec se si pronominal ; adjectif au masculin singulier ; expression sous sa forme canonique)",
@@ -1119,11 +1130,17 @@ Donne le sens DANS CETTE PHRASE. Réponds UNIQUEMENT par un objet JSON :
  "examples": [{"fr": "exemple court et naturel", "es": "traducción"}],
  "expr": [{"fr": "expression courante avec ce mot", "es": "traducción"}]}
 Trois exemples variés (vie quotidienne, labo/études, sport ou actualité) ; 0 à 3 expressions.`;
+}
+const aiParse = r => ({ lemma: String(r.lemma || ''), pos: String(r.pos || ''), es: String(r.es || ''), alt: (Array.isArray(r.alt) ? r.alt : []).map(String).slice(0, 3), sense: String(r.sense || ''), form: String(r.form || ''), register: String(r.register || ''), examples: (Array.isArray(r.examples) ? r.examples : []).filter(e => e && e.fr).slice(0, 3).map(e => ({ fr: String(e.fr), es: String(e.es || '') })), expr: (Array.isArray(r.expr) ? r.expr : []).filter(e => e && e.fr).slice(0, 3).map(e => ({ fr: String(e.fr), es: String(e.es || '') })) });
+async function runAI() {
+  const o = LK; if (!o || !S.sample) return;
+  o.err = null; o.ai = null; const ctl = new AbortController(); o.ctl = ctl;
+  const prompt = aiPrompt(o.text, o.sentence);
   try {
     const r = await S.sample.json(prompt, { modelTier: 'quick', signal: ctl.signal, cache: { gcTime: 864e5 } });
     if (LK !== o) return;
     if (!r || typeof r !== 'object') throw { code: 'invalid_json' };
-    o.ai = { lemma: String(r.lemma || ''), pos: String(r.pos || ''), es: String(r.es || ''), alt: (Array.isArray(r.alt) ? r.alt : []).map(String).slice(0, 3), sense: String(r.sense || ''), form: String(r.form || ''), register: String(r.register || ''), examples: (Array.isArray(r.examples) ? r.examples : []).filter(e => e && e.fr).slice(0, 3).map(e => ({ fr: String(e.fr), es: String(e.es || '') })), expr: (Array.isArray(r.expr) ? r.expr : []).filter(e => e && e.fr).slice(0, 3).map(e => ({ fr: String(e.fr), es: String(e.es || '') })) };
+    o.ai = aiParse(r);
     keepInputs(renderLookup);
   } catch (e) {
     if (LK !== o || (e && e.code === 'cancelled')) return;
@@ -1150,12 +1167,12 @@ function renderMots(v) {
     else if (S.sort === 'due') list.sort((a, b) => nextDue(a) - nextDue(b));
     else if (S.sort === 'hard') list.sort((a, b) => lapses(b) - lapses(a));
     else list.sort((a, b) => stripArt(a.fr).localeCompare(stripArt(b.fr), 'fr'));
-    body = `<div class="row" style="justify-content:space-between"><h1>Mes mots</h1><button class="iconbtn" id="settings" aria-label="Réglages">${ico.gear}</button></div>
+    body = `<div class="row mots-head" style="justify-content:space-between;flex-wrap:nowrap"><h1>Mes mots</h1><div class="row" style="gap:4px;flex-wrap:nowrap"><button class="btn small" id="addW" aria-label="Ajouter un mot à la main" title="Ajouter un mot lu ou entendu ailleurs"><span class="bi" aria-hidden="true">${ico.plus}</span><span class="lbl">Ajouter</span></button><button class="iconbtn" id="settings" aria-label="Réglages">${ico.gear}</button></div></div>
       <p class="lead">${words.length} mot${words.length > 1 ? 's' : ''} · ${dc.due} à revoir · ${dc.fresh} nouveaux aujourd’hui</p>
       <div class="row" style="margin:14px 0 6px"><button class="btn primary" id="rev" ${dc.total ? '' : 'disabled'}>Réviser${dc.total ? ' (' + dc.total + ')' : ''}</button><button class="btn" id="quiz" ${words.length >= 4 ? '' : 'disabled'}>Pratiquer</button>${S.sample ? `<button class="btn" id="write" ${words.length ? '' : 'disabled'}>Écrire</button>` : ''}</div>
       ${words.length ? `<div class="row" style="margin:14px 0 4px"><input type="search" id="q" placeholder="Chercher (français ou espagnol)" value="${esc(S.q)}" style="flex:1 1 180px"><select id="sort" style="width:auto">${[['recent', 'Récents'], ['due', 'À revoir'], ['hard', 'Difficiles'], ['az', 'A → Z']].map(([k, l]) => `<option value="${k}"${S.sort === k ? ' selected' : ''}>${l}</option>`).join('')}</select></div>
       <div id="wlist">${list.slice(0, 400).map(w => { const nd = nextDue(w); return `<div class="wordrow" data-w="${esc(w.id)}" tabindex="0" role="button"><div class="fr">${esc(w.fr)} <span class="pos">${esc(w.pos || '')}</span></div><div class="es">${esc(w.es || '—')}</div><div class="due">${nd < 0 ? '<span class="tag green">nouveau</span>' : nd <= t ? '<span class="tag red">à revoir</span>' : 'dans ' + ivlLabel(nd - t)}</div></div>`; }).join('')}</div>`
-      : `<div class="empty" style="margin-top:16px">Aucun mot encore. Touche des mots dans tes lectures, ou ajoute un paquet thématique.<div style="margin-top:12px"><button class="btn primary small" id="toDecks">Voir les paquets</button></div></div>`}`;
+      : `<div class="empty" style="margin-top:16px">Aucun mot encore. Touche des mots dans tes lectures, ajoute ceux que tu as vus ailleurs, ou prends-en dans un paquet thématique.<div class="row" style="margin-top:12px;justify-content:center"><button class="btn primary small" id="addW2">Ajouter un mot</button><button class="btn small" id="toDecks">Voir les paquets</button></div></div>`}`;
   } else {
     body = `<h1>Paquets thématiques</h1><p class="lead">Vocabulaire préparé pour ta vie en France : ajoute ce que tu ne connais pas encore à ton carnet, puis étudie les mots d’un paquet à part si tu veux.</p>
       <div class="stack" style="margin-top:16px">${S.decks.map(d => { const n = d.cards.filter(c => hasWord(c.fr)).length; const pct = Math.round(100 * n / Math.max(1, d.cards.length)); const due = n ? buildQueue(deckIds(d)).length : 0; return `<button class="card item" data-deck="${esc(d.id)}" style="border:1px solid var(--line)"><div class="row" style="justify-content:space-between;flex-wrap:nowrap"><div class="t" style="font-family:var(--ui);font-weight:700">${esc(d.title)}</div><span class="tiny muted" style="white-space:nowrap">${due ? `<span class="tag red">${due} à réviser</span> ` : ''}${n}/${d.cards.length}</span></div><div class="s">${esc(d.subtitle || '')}</div><div class="bar" style="width:100%;margin-top:10px"><i style="width:${pct}%"></i></div></button>`; }).join('') || '<p class="muted">Paquets en cours de chargement.</p>'}</div>`;
@@ -1167,6 +1184,7 @@ function renderMots(v) {
   $('#write', v)?.addEventListener('click', () => startWrite());
   $('#toDecks', v)?.addEventListener('click', () => { S.mots = 'paquets'; refresh(); });
   $('#settings', v)?.addEventListener('click', openSettings);
+  for (const id of ['#addW', '#addW2']) $(id, v)?.addEventListener('click', () => openAddWord());
   const qi = $('#q', v); if (qi) { qi.addEventListener('input', () => { S.q = qi.value; const pos = qi.selectionStart; refresh(); const n = $('#q'); n.focus(); try { n.setSelectionRange(pos, pos); } catch { } }); }
   $('#sort', v)?.addEventListener('change', e => { S.sort = e.target.value; refresh(); });
   for (const r of $$('[data-w]', v)) { const open = () => openWord(S.words[r.dataset.w]); r.addEventListener('click', open); r.addEventListener('keydown', e => { if (e.key === 'Enter') open(); }); }
@@ -1176,7 +1194,7 @@ const lapses = w => Object.values(w.srs || {}).reduce((s, c) => s + (c.lapses ||
 function openWord(w, keepBack) {
   if (!w) return;
   const sh = $('#sheet'); if (sh.hidden) pushLayer(); sh.hidden = false;
-  if (LK && LK.ctl) LK.ctl.abort(); LK = null;
+  if (LK && LK.ctl) LK.ctl.abort(); LK = null; stopAdd('Fiche du mot');
   if (!keepBack) SHEET.back = [];
   SHEET.word = w.id; const R = SHEET.R = tapCtx(w.fr);
   const t = TODAY();
@@ -1184,7 +1202,7 @@ function openWord(w, keepBack) {
   $('#sheetBody').innerHTML = `${backBtn()}
     <div class="lk-head"><div class="lk-main grow" style="font-size:22px">${esc(w.fr)} <span class="pos">${esc(w.pos || '')}</span></div>${speakBtn('id="wSpeak"')}<button class="iconbtn" id="wClose" aria-label="Fermer">${ico.close}</button></div>
     <div class="field"><label for="wFr">Français</label><input type="text" id="wFr" value="${esc(w.fr)}"><p class="tiny muted" style="margin:4px 0 0">Forme de base : l’infinitif d’un verbe (se lever), le masculin singulier d’un adjectif, un nom avec son article (un / une).</p></div>
-    <div class="field"><label for="wPos">Nature et genre</label><input type="text" id="wPos" list="posList" value="${esc(w.pos || '')}" placeholder="n.m., n.f., v., adj.…" autocomplete="off"><datalist id="posList">${POS_LIST.map(x => `<option value="${x}">`).join('')}</datalist></div>
+    <div class="field"><label for="wPos">Nature et genre</label><input type="text" id="wPos" list="posList" value="${esc(w.pos || '')}" placeholder="n.m., n.f., v., adj…" autocomplete="off"><datalist id="posList">${POS_LIST.map(x => `<option value="${x}">`).join('')}</datalist></div>
     <div class="field"><label for="wEs">Espagnol</label><input type="text" id="wEs" value="${esc(w.es || '')}"></div>
     ${w.note ? `<div class="field"><label for="wNote">Note</label><div class="small" id="wNoteTxt" style="font-family:var(--read);font-size:15px;line-height:1.5">${tapHtml(R, w.note, { src: 'Note' })} <button class="btn small ghost" id="wNoteEdit" style="padding:2px 8px;min-height:0">Modifier</button></div><input type="text" id="wNote" value="${esc(w.note)}" hidden></div>`
       : `<div class="field"><label for="wNote">Note</label><input type="text" id="wNote" value=""></div>`}
@@ -1198,6 +1216,206 @@ function openWord(w, keepBack) {
   $('#wSpeak')?.addEventListener('click', e => speak(w.fr, e.currentTarget));
   $('#wSave').onclick = () => { const n = clone(w); n.fr = $('#wFr').value.trim() || w.fr; n.es = $('#wEs').value.trim(); n.note = $('#wNote').value.trim(); n.pos = $('#wPos').value.trim(); const msg = storeEdited(w, n); closeSheet(); refresh(); toast(msg); };
   $('#wDel').onclick = () => { const b = $('#wDel'); if (!b.dataset.sure) { b.dataset.sure = 1; b.textContent = 'Confirmer la suppression'; return; } saveWord({ id: w.id, deleted: true }); closeSheet(); refresh(); toast('Mot supprimé'); };
+}
+/* ---- a word typed by hand : read or heard somewhere else (a book, a poster, a conversation) ---- */
+// the sentence with the word in [brackets] (for the exercises) ; '' when it is not found in it ; brackets typed by hand are kept
+function markIn(sentence, fr, pos) {
+  const s = String(sentence || '').replace(/\s+/g, ' ').trim(); if (!s) return '';
+  if (/\[[^\]]+\]/.test(s)) return s;
+  const ap = x => x.replace(/[’ʼ]/g, "'"), letter = c => !!c && /[\p{L}\p{N}\-‐]/u.test(c);
+  const target = ap(stripSe(stripArt(fr)).toLowerCase()), low = ap(s.toLowerCase());
+  if (target.length >= 2 && low.length === s.length) for (let i = low.indexOf(target); i >= 0; i = low.indexOf(target, i + 1))
+    if (!letter(low[i - 1]) && !letter(low[i + target.length])) return s.slice(0, i) + '[' + s.slice(i, i + target.length) + ']' + s.slice(i + target.length);
+  const art = /^(un|une|le|la|les|des)\s|^l['’]/i.test(String(fr || '').trim());
+  const verb = /^(se |s['’])/i.test(fr) || /^v|verb/.test(pos || '') || (!pos && !art && /(er|ir|re)$/i.test(target) && !/\s/.test(target));
+  const forms = new Set(formsFor(fr, fr, pos || (verb ? 'v.' : 'n.')));
+  const re = new RegExp(TOKEN_RE.source, 'gi'); let m;
+  while ((m = re.exec(s))) if (forms.has(norm(m[0]))) return s.slice(0, m.index) + '[' + m[0] + ']' + s.slice(m.index + m[0].length);
+  return '';
+}
+/* the id of a word drops accents and articles : « un marché » and « une marche » would share one. The word of the carnet
+   that IS the one typed has the same letters and accents, and no contradicting gender (le / la mémoire) ; a different word
+   that happens to share the id is saved next to it, under the id followed by -2, -3… */
+const accKey = s => stripArt(String(s || '')).toLowerCase().replace(/[’ʼ]/g, "'").replace(/[^\p{L}\p{N}']+/gu, ' ').trim();
+const noDia = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+const sameWord = (w, fr, pos) => {
+  if (!w) return false; const a = accKey(w.fr), b = accKey(fr);
+  if (a !== b && !(b === noDia(b) && noDia(a) === b)) return false;
+  const g1 = genOf(fr, pos), g2 = genOf(w.fr, w.pos); return !(g1 && g2 && g1 !== g2);
+};
+// a deck noun typed in the plural with its article (des poireaux) : the card's base form is used.
+// Only with « des » / « les » : « fils » (son) is not the plural of « fil » (thread)
+const pluralOf = (e, fr) => {
+  if (!/^(des|les)\s/i.test(String(fr || '').trim()) || !/^n/.test(e.pos || '')) return false;
+  const a = noDia(accKey(e.fr)), b = noDia(accKey(fr)); return b === a + 's' || b === a + 'x';
+};
+const idsFor = fr => { const b = wordId(fr); return [b, ...[2, 3, 4, 5, 6, 7, 8, 9].map(k => `${b}-${k}`)]; };
+const savedAs = (fr, pos) => idsFor(fr).map(id => S.words[id]).find(w => w && !w.deleted && sameWord(w, fr, pos)) || null;
+const freeId = fr => idsFor(fr).find(id => !S.words[id] || S.words[id].deleted) || wordId(fr) + '-' + Date.now().toString(36);
+let ADD_DRAFT = null; // what was typed in « Nouveau mot » : kept when the sheet closes before « Ajouter »
+function openAddWord(fromBack) {
+  const sh = $('#sheet'); if (sh.hidden) pushLayer(); sh.hidden = false;
+  if (LK && LK.ctl) LK.ctl.abort(); LK = null; stopAdd('Nouveau mot');
+  if (!fromBack) SHEET.back = []; SHEET.word = null; SHEET.R = tapCtx('');
+  const A = ADD = { ctl: null, res: null, searched: (ADD_DRAFT && ADD_DRAFT.searched) || '', auto: Object.assign({}, ADD_DRAFT && ADD_DRAFT.auto), mine: null, lex: [] };
+  const canLook = !!S.sample || PWA, D = ADD_DRAFT;
+  $('#sheetBody').innerHTML = `<div id="nForm">${backBtn()}
+    <div class="lk-head"><div class="lk-main grow" style="font-size:22px">Nouveau mot</div><button class="iconbtn" id="nClose" aria-label="Fermer">${ico.close}</button></div>
+    <p class="small muted" id="nIntro" style="margin:4px 0 0">Un mot lu ou entendu ailleurs : un livre, une affiche, une conversation… Seul le français est obligatoire.</p>
+    <div class="row small" id="nDraft" style="margin-top:6px;gap:6px"${D ? '' : ' hidden'}><span class="muted">Ton brouillon est resté là.</span><button class="btn small ghost" id="nClear">Tout effacer</button></div>
+    <div class="field"><label for="nFr">Français</label><div class="row" style="flex-wrap:nowrap;gap:8px"><input type="text" id="nFr" placeholder="se lever, une falaise, avoir du mal à…" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="${canLook ? 'search' : 'next'}">${canLook ? `<button class="btn" id="nLook">Chercher</button>` : ''}</div>
+      <p class="tiny muted" style="margin:0">Forme de base : l’infinitif d’un verbe (se lever), le masculin singulier d’un adjectif, un nom avec son article (un / une).</p></div>
+    <div class="field"><label for="nSent">Phrase où tu l’as trouvé</label><textarea id="nSent" rows="2" style="min-height:72px" placeholder="Copie la phrase : elle sert de contexte et d’exercice." aria-describedby="nPrev"></textarea><div id="nPrev"></div></div>
+    <div id="nKnown"></div><div id="nRes" aria-live="polite"></div>
+    <div class="field"><label for="nEs">Espagnol</label><input type="text" id="nEs" autocomplete="off" enterkeyhint="next"></div>
+    <div class="field"><label for="nPos">Nature et genre</label><input type="text" id="nPos" list="posListN" placeholder="n.m., n.f., v., adj…" autocomplete="off" enterkeyhint="next"><datalist id="posListN">${POS_LIST.map(x => `<option value="${x}">`).join('')}</datalist></div>
+    <div class="field"><label for="nNote">Note</label><input type="text" id="nNote" autocomplete="off" enterkeyhint="done"></div>
+    <div class="lk-sec" id="nDictSec" hidden><h4>Dictionnaires</h4><div class="dicts" id="nDicts"></div></div>
+    <div class="row add-foot"><button class="btn" id="nMore">Ajouter et continuer</button><button class="btn primary" id="nAdd">Ajouter</button></div></div>`;
+  const F = id => $('#' + id), val = id => F(id).value.trim();
+  const same = (a, b) => !!a && !!b && norm(stripArt(a)) === norm(stripArt(b));
+  const FIELDS = [['fr', 'nFr'], ['sent', 'nSent'], ['es', 'nEs'], ['pos', 'nPos'], ['note', 'nNote']];
+  // the word of the carnet it is (also through the deck card : « des poireaux » → « un poireau »), else the deck card it is
+  const resolve = (fr, pos, lex) => {
+    let mine = fr ? savedAs(fr, pos) : null;
+    const L = !mine && fr ? lex || lexFind(fr) : [];
+    const card = L.find(e => e.card && sameWord(e, fr, pos)) || L.find(e => e.card && pluralOf(e, fr)) || null;
+    if (!mine && card) mine = savedAs(card.fr, card.pos);
+    return { mine, card: mine ? null : card };
+  };
+  // what the carnet and the decks already know about the word typed
+  const known = () => {
+    const fr = val('nFr'), pos = val('nPos'), box = F('nKnown');
+    A.lex = fr ? lexFind(fr) : []; const mine = A.mine = resolve(fr, pos, A.lex).mine;
+    if (mine) { for (const [k, id] of [['es', 'nEs'], ['pos', 'nPos']]) if (A.auto[k] && val(id) === A.auto[k]) F(id).value = ''; A.auto = {}; }
+    const base = fr && !mine ? S.words[wordId(fr)] : null, other = base && !base.deleted ? base : null;
+    const rows = A.lex.map((e, i) => ({ e, i })).filter(({ e }) => !(mine && e.mine && e.id === mine.id));
+    box.innerHTML = (mine ? `<div class="lk-sec"><h4>Déjà dans ton carnet</h4><div class="row" style="flex-wrap:nowrap;justify-content:space-between"><div><span class="lk-main">${esc(mine.fr)}</span> <span class="pos">${esc(mine.pos || '')}</span> — <span class="lk-es">${esc(mine.es || '')}</span></div><button class="btn small ghost" id="nOpen">Ouvrir</button></div><p class="tiny muted" style="margin:4px 0 0">Ce que tu écris ici complète sa fiche : la phrase rejoint ses contextes ; l’espagnol, la nature et la note remplacent les siens.</p></div>` : '')
+      + (other ? `<p class="tiny muted" style="margin:10px 0 0">« ${esc(other.fr)} »${other.es ? ` (${esc(other.es)})` : ''} est un autre mot de ton carnet : celui-ci sera ajouté à part.</p>` : '')
+      + (rows.length ? `<div class="lk-sec"><h4>Dans tes mots et tes paquets</h4>${rows.map(({ e, i }) => `<div class="row" style="flex-wrap:nowrap;justify-content:space-between;margin:4px 0"><div><span class="lk-main" style="font-size:17px">${esc(e.fr)}</span> <span class="pos">${esc(e.pos || '')}</span> — <span class="lk-es">${esc(e.es || '')}</span><div class="tiny muted">${esc(e.deckTitle || (e.mine ? 'Dans ton carnet' : ''))}</div></div>${e.mine ? `<button class="btn small ghost" data-open="${esc(e.id || '')}">Ouvrir</button>` : `<button class="btn small" data-use="${i}">Utiliser</button>`}</div>`).join('')}</div>` : '');
+    const openFiche = id => { const w = S.words[id]; if (!w || w.deleted) return; SHEET.back.push({ add: true }); openWord(w, true); };
+    F('nOpen')?.addEventListener('click', () => openFiche(mine.id));
+    for (const b of $$('[data-open]', box)) b.addEventListener('click', () => openFiche(b.dataset.open));
+    for (const b of $$('[data-use]', box)) b.addEventListener('click', () => { const e = A.lex[+b.dataset.use]; if (e) fill({ fr: e.fr, es: e.es, pos: e.pos, note: e.note }); });
+  };
+  const fill = o => {
+    if (o.fr) F('nFr').value = o.fr;
+    if (!resolve(val('nFr'), o.pos || val('nPos')).mine) { for (const [k, id] of [['es', 'nEs'], ['pos', 'nPos'], ['note', 'nNote']]) if (o[k]) F(id).value = o[k]; A.auto = {}; }
+    known(); sync();
+  };
+  // buttons, sentence preview, dictionary links, draft
+  const sync = () => {
+    const fr = val('nFr'), sent = val('nSent'), mine = A.mine;
+    const changes = !!mine && [['es', 'nEs'], ['pos', 'nPos'], ['note', 'nNote']].some(([k, id]) => val(id) && val(id) !== (mine[k] || ''));
+    const ok = !!fr && (!mine || !!sent || changes);
+    F('nAdd').disabled = F('nMore').disabled = !ok;
+    F('nAdd').textContent = !mine ? 'Ajouter' : sent && changes ? 'Ajouter et mettre à jour' : sent ? 'Ajouter ce contexte' : changes ? 'Mettre à jour' : 'Déjà dans ton carnet';
+    const m = sent && fr ? markIn(sent, fr, val('nPos')) : '';
+    F('nPrev').innerHTML = !sent || !fr ? '' : m ? `<div class="ex" style="margin:2px 0 0">${markBr(m)}</div><p class="tiny muted" style="margin:4px 0 0">Le mot surligné sera caché dans les exercices.</p>`
+      : `<p class="tiny muted" style="margin:4px 0 0">« ${esc(stripArt(fr))} » n’apparaît pas tel quel dans la phrase. Mets entre crochets la forme qui y figure, par exemple : Elle s’est [levée] tôt. Sinon, la phrase restera un simple contexte.</p>`;
+    F('nDictSec').hidden = !fr;
+    F('nDicts').innerHTML = fr ? DICTS.map(([n, f]) => `<a href="${esc(f(stripArt(fr) || fr))}" target="_blank" rel="noopener">${n}</a>`).join('') : '';
+    if (F('nExNote')) F('nExNote').hidden = !!sent;
+    if (F('nRe')) F('nRe').hidden = !(sent && A.res && A.res.kind === 'ai' && sent !== A.res.sent);
+    const d = Object.fromEntries(FIELDS.map(([k, id]) => [k, F(id).value]));
+    ADD_DRAFT = FIELDS.some(([k]) => d[k].trim()) ? Object.assign(d, { auto: A.auto, searched: A.searched }) : null;
+  };
+  // the meaning : Claude (artifact), the Wiktionnaire (installed app)
+  const show = () => {
+    const r = A.res, box = F('nRes'); if (!r) { box.innerHTML = ''; sync(); return; }
+    const head = (lemma, pos) => `<div class="row" style="flex-wrap:nowrap;justify-content:space-between;align-items:flex-start"><div><span class="lk-main">${esc(lemma)}</span> <span class="pos">${esc(pos)}</span></div><button class="btn small" id="nUse" title="Remplir les champs avec cette forme et ce sens">Utiliser</button></div>`;
+    if (r.kind === 'ai') box.innerHTML = `<div class="lk-sec"><h4>Claude</h4>${head(r.lemma || r.text, (r.pos || '') + (r.register && r.register !== 'courant' ? ' · ' + r.register : ''))}<div class="lk-es" style="margin:2px 0 6px">${esc(r.es || '')}</div>${r.sense ? `<div class="small">${esc(r.sense)}</div>` : ''}${r.form ? `<div class="tiny muted" style="margin-top:4px">${esc(r.form)}</div>` : ''}${r.alt.length ? `<div class="small muted" style="margin-top:6px">Autres sens : ${esc(r.alt.join(' · '))}</div>` : ''}${r.examples.length ? `<div style="margin-top:8px">${r.examples.map(e => `<div class="ex">${esc(typo(e.fr))}<span class="es">${esc(e.es || '')}</span></div>`).join('')}</div><p class="tiny muted" id="nExNote" style="margin:4px 0 0">Sans phrase à toi, jusqu’à deux de ces exemples serviront de contextes.</p>` : ''}<button class="btn small ghost" id="nRe" style="margin-top:8px" hidden>Chercher à nouveau avec ta phrase</button></div>`;
+    else if (r.kind === 'wk') box.innerHTML = `<div class="lk-sec"><h4>Wiktionnaire</h4>${head(r.lemma, r.pos || '')}${r.es ? `<div class="lk-es" style="margin:2px 0 6px">${esc(r.esAll)}</div>` : `<div class="tiny muted" style="margin:2px 0 6px">Pas de traduction espagnole sur le Wiktionnaire : regarde WordReference ci-dessous.</div>`}${r.form ? `<div class="tiny muted">${esc(r.form)}</div>` : ''}${r.defs.length ? `<ol class="wk">${r.defs.map(d => `<li>${esc(d)}</li>`).join('')}</ol>` : ''}</div>`;
+    else box.innerHTML = `<div class="lk-sec"><h4>${esc(r.title)}</h4><p class="muted small">${esc(r.msg)}</p></div>`;
+    F('nUse')?.addEventListener('click', () => fill({ fr: r.lemma, es: r.es, pos: r.pos, note: r.kind === 'ai' ? r.sense : '' }));
+    F('nRe')?.addEventListener('click', look);
+    sync();
+  };
+  const look = async () => {
+    const fr = val('nFr'); if (!fr) { F('nFr').focus(); return; }
+    if (!S.sample && !PWA) { F('nLook')?.remove(); F('nFr').setAttribute('enterkeyhint', 'next'); A.res = { kind: 'msg', text: fr, title: 'Sens', msg: 'La recherche du sens n’est pas disponible ici : regarde tes mots, tes paquets et les dictionnaires.' }; show(); return; }
+    if (A.ctl) A.ctl.abort(); const ctl = A.ctl = new AbortController(), box = F('nRes'), sent = val('nSent');
+    A.searched = fr;
+    const live = () => ADD === A && A.ctl === ctl && box.isConnected;
+    const auto = r => { A.ctl = null; A.auto = {}; if (!A.mine) { if (r.es && !val('nEs')) F('nEs').value = A.auto.es = r.es; if (r.pos && !val('nPos')) F('nPos').value = A.auto.pos = r.pos; } known(); sync(); };
+    if (S.sample) {
+      box.innerHTML = `<div class="lk-sec"><h4>Claude</h4><p class="think">Claude cherche le sens…</p></div>`;
+      try {
+        const r = await S.sample.json(aiPrompt(fr, sent), { modelTier: 'quick', signal: ctl.signal, cache: { gcTime: 864e5 } });
+        if (!live()) return; if (!r || typeof r !== 'object') throw { code: 'invalid_json' };
+        A.res = Object.assign({ kind: 'ai', text: fr, sent }, aiParse(r)); show(); auto(A.res);
+      } catch (e) {
+        if (!live() || (e && e.code === 'cancelled')) return;
+        hideClaudeIfDenied(e); A.ctl = null; A.res = { kind: 'msg', text: fr, title: 'Claude', msg: sampleErr(e) }; show();
+        if (!S.sample) { F('nLook')?.remove(); F('nFr').setAttribute('enterkeyhint', 'next'); }
+      }
+    } else if (PWA) {
+      box.innerHTML = `<div class="lk-sec"><h4>Wiktionnaire</h4><p class="think">Recherche dans le Wiktionnaire…</p></div>`;
+      const tm = setTimeout(() => ctl.abort(), 9000);
+      try {
+        const w = await wiktLookup(fr, ctl.signal); if (!live()) return;
+        A.res = !w ? { kind: 'msg', text: fr, title: 'Wiktionnaire', msg: `Pas d’article pour « ${fr} ». Essaie la forme de base (infinitif, singulier) ou les dictionnaires ci-dessous.` }
+          : { kind: 'wk', text: fr, lemma: wkLemma(w), pos: w.entries[0] ? wkPos(w.entries[0]) : '', es: w.es[0] || '', esAll: w.es.join(' · '), form: w.form || '', defs: (w.entries[0] || { defs: [] }).defs.slice(0, 3) };
+        show(); if (A.res.kind === 'wk') auto(A.res); else A.ctl = null;
+      } catch { if (!live()) return; A.ctl = null; A.res = { kind: 'msg', text: fr, title: 'Wiktionnaire', msg: 'Le Wiktionnaire ne répond pas (connexion lente ou absente ?). Remplis l’espagnol toi-même, ou touche « Chercher » pour réessayer.' }; show(); }
+      finally { clearTimeout(tm); }
+    }
+  };
+  const clearForm = () => { if (A.ctl) A.ctl.abort(); A.ctl = null; A.res = null; A.auto = {}; A.searched = ''; for (const [, id] of FIELDS) F(id).value = ''; ADD_DRAFT = null; F('nDraft').hidden = true; show(); known(); sync(); };
+  const doAdd = cont => {
+    const fr = val('nFr'); if (!fr) { F('nFr').focus(); return; }
+    if (F('nAdd').disabled) return;
+    const es = val('nEs'), pos = val('nPos'), note = val('nNote'), sent = val('nSent');
+    const { mine, card } = resolve(fr, pos), ctx = [];
+    if (sent) ctx.push({ fr: markIn(sent, fr, pos) || sent.replace(/\s+/g, ' '), src: 'Ajouté à la main' });
+    else if (!mine && A.res && A.res.kind === 'ai' && (same(A.res.text, fr) || same(A.res.lemma, fr)))
+      for (const e of A.res.examples) { const m = markIn(e.fr, fr, pos || A.res.pos); if (m) ctx.push({ fr: m, es: e.es, src: 'Exemple de Claude' }); if (ctx.length >= 2) break; }
+    let w, msg, line;
+    if (mine) {
+      w = clone(mine); const mx = mergeEx(w.ex, ctx); let upd = false;
+      for (const [k, v] of [['es', es], ['pos', pos], ['note', note]]) if (v && v !== (w[k] || '')) { w[k] = v; upd = true; }
+      if (mx.added) w.ex = mx.ex;
+      if (mx.added || upd) saveWord(w);
+      line = msg = mx.added && upd ? `Contexte ajouté et « ${w.fr} » mis à jour` : mx.added ? `Contexte ajouté à « ${w.fr} »` : upd ? `« ${w.fr} » mis à jour` : `Cette phrase était déjà dans les contextes de « ${w.fr} »`;
+    } else {
+      if (card) { const ce = cardEx(card.card, card.deck); if (ce) ctx.push(ce); }
+      w = addWord({ id: freeId(card ? card.fr : fr), fr: card ? card.fr : fr, es: es || (card && card.es) || '', pos: pos || (card && card.pos) || '', note: note || (card && card.note) || '', ex: ctx, deck: card ? card.deck : null }, true);
+      msg = 'Ajouté à « Mes mots »'; line = `« ${w.fr} » ajouté`;
+    }
+    ADD_DRAFT = null; refresh();
+    if (!cont) { closeSheet(); toast(msg); return; }
+    clearForm(); F('nIntro').textContent = `✓ ${line}. Mot suivant :`; F('nFr').focus();
+  };
+  F('nClose').onclick = closeSheet;
+  F('shBack')?.addEventListener('click', sheetBack);
+  F('nLook')?.addEventListener('click', look);
+  F('nClear').onclick = () => { clearForm(); F('nFr').focus(); };
+  F('nAdd').onclick = () => doAdd(false); F('nMore').onclick = () => doAdd(true);
+  // a new word typed after a search : its answer (and what it filled in) no longer applies
+  F('nFr').addEventListener('input', () => {
+    const fr = val('nFr');
+    if ((A.ctl || A.res || A.auto.es || A.auto.pos) && !same(fr, A.searched) && !(A.res && same(fr, A.res.lemma))) {
+      if (A.ctl) A.ctl.abort(); A.ctl = null;
+      for (const [k, id] of [['es', 'nEs'], ['pos', 'nPos']]) if (A.auto[k] && val(id) === A.auto[k]) F(id).value = '';
+      A.res = null; A.auto = {}; show();
+    }
+    known(); sync();
+  });
+  F('nPos').addEventListener('input', () => { known(); sync(); });
+  for (const id of ['nSent', 'nEs', 'nNote']) F(id).addEventListener('input', sync);
+  // Enter : search from Français, next field elsewhere ; the buttons add (Ctrl/⌘ + Enter too)
+  const NEXT = { nFr: 'nSent', nEs: 'nPos', nPos: 'nNote' };
+  F('nForm').addEventListener('keydown', e => {
+    if (ADD !== A || e.key !== 'Enter' || e.isComposing) return;
+    if (e.ctrlKey || e.metaKey) { e.preventDefault(); doAdd(false); return; }
+    const id = e.target.id; if (id === 'nSent') return;
+    if (id === 'nFr') { e.preventDefault(); if (F('nLook')) look(); else F('nSent').focus(); }
+    else if (NEXT[id]) { e.preventDefault(); F(NEXT[id]).focus(); }
+    else if (id === 'nNote') { e.preventDefault(); e.target.blur(); }
+  });
+  if (D) for (const [k, id] of FIELDS) F(id).value = D[k] || '';
+  known(); sync();
+  setTimeout(() => { if (ADD === A) F('nFr').focus(); }, 60);
 }
 const POS_LIST = ['n.m.', 'n.f.', 'n.m.pl.', 'n.f.pl.', 'n.m. et f.', 'v.', 'v. pron.', 'adj.', 'adv.', 'loc. verb.', 'loc. nom.', 'loc. adj.', 'loc. adv.', 'expr.', 'prép.', 'conj.', 'interj.'];
 /* the words of a deck that are in « Mes mots » (same rule as the n/total count of the deck list) */
@@ -1294,11 +1512,11 @@ function startReview(onlyIds, opts = {}) {
         $('#fin', root).onclick = closePage; $('#toQuiz', root).onclick = () => { closePage(); (opts.onQuiz || startQuiz)(); }; return;
       }
       const c = q[0]; c.id = liveId(c.id); const w = S.words[c.id]; if (!w || w.deleted) { q.shift(); shown = false; draw(); return; }
-      const ex = (w.ex || [])[0]; const st = cardState(w, c.d);
+      const ex = (w.ex || []).find(isMarked) || (w.ex || [])[0]; const st = cardState(w, c.d);
       const prev = [0, 1, 2, 3].map(g => { const n = srsNext(st, g); return g === 0 ? '< 1 min' : ivlLabel(n.ivl); });
       const front = c.d === 'f'
         ? `<div class="dirl">Français → espagnol</div><div class="q">${esc(w.fr)}</div><div class="pos" style="margin-top:6px">${esc(w.pos || '')}</div>${ex && !shown ? `<div style="margin-top:12px"><button class="btn small ghost" id="ctx">Voir le contexte</button></div>` : ''}`
-        : `<div class="dirl">Espagnol → français</div><div class="q" style="font-family:var(--ui)">${esc(w.es || '—')}</div><div class="pos" style="margin-top:6px">${esc(w.pos || '')}</div>${ex && !shown ? `<div style="margin-top:12px"><button class="btn small ghost" id="ctx">Indice</button></div>` : ''}`;
+        : `<div class="dirl">Espagnol → français</div><div class="q" style="font-family:var(--ui)">${esc(w.es || '—')}</div><div class="pos" style="margin-top:6px">${esc(w.pos || '')}</div>${ex && !shown && isMarked(ex) ? `<div style="margin-top:12px"><button class="btn small ghost" id="ctx">Indice</button></div>` : ''}`;
       const back = shown ? (c.d === 'f'
         ? `<div class="a">${esc(w.es || '—')}</div>`
         : `<div class="a" style="font-family:var(--read)">${esc(w.fr)}</div>`) +
