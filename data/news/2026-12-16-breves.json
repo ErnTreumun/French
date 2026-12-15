@@ -1,0 +1,299 @@
+{
+ "date": "2026-12-16",
+ "items": [
+  {
+   "id": "b-2026-12-16-46cd5f53",
+   "date": "2026-12-16",
+   "cat": "France",
+   "rub": "France",
+   "grp": "France",
+   "feed": "lemonde-politique",
+   "kind": "breve",
+   "title": "Présidentielle 2027 : Emmanuel Macron encore un peu plus sous pression pour avancer la date de l’élection",
+   "body": "Réunies mardi 15 décembre au ministère de l’intérieur pour de nouvelles consultations, les forces politiques n’ont pas réussi à s’accorder sur le très sensible calendrier électoral. La majorité réclame néanmoins l’avancement d’une semaine du scrutin. A l’exécutif désormais de trancher.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/15/presidentielle-2027-emmanuel-macron-encore-un-peu-plus-sous-pression-pour-avancer-la-date-de-l-election_6821918_6205049.html",
+   "pub": "2026-12-15T23:44:19+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/15/presidentielle-2027-emmanuel-macron-encore-un-peu-plus-sous-pression-pour-avancer-la-date-de-l-election_6821918_6205049.html"
+    }
+   ],
+   "order": 100
+  },
+  {
+   "id": "b-2026-12-16-b3fb664d",
+   "date": "2026-12-16",
+   "cat": "Monde",
+   "rub": "Monde",
+   "grp": "Monde",
+   "feed": "lemonde-international",
+   "kind": "breve",
+   "title": "Le Parlement européen lève la procédure qu’il avait engagée contre la Hongrie au nom des « risques de violation de l’Etat de droit »",
+   "body": "Les eurodéputés, jugeant suffisantes les réformes déjà adoptées par le nouveau premier ministre hongrois Peter Magyar, ont voté, mardi 15 décembre, pour mettre fin à la procédure de l’article 7 du traité sur l’Union européenne, lancée en 2018 contre le pays, alors dirigé par Viktor Orban.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/international/article/2026/12/15/le-parlement-europeen-leve-la-procedure-qu-il-avait-engagee-contre-la-hongrie-au-nom-des-risques-de-violation-de-l-etat-de-droit_6821914_3210.html",
+   "pub": "2026-12-15T21:40:08+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/international/article/2026/12/15/le-parlement-europeen-leve-la-procedure-qu-il-avait-engagee-contre-la-hongrie-au-nom-des-risques-de-violation-de-l-etat-de-droit_6821914_3210.html"
+    }
+   ],
+   "order": 101
+  },
+  {
+   "id": "b-2026-12-16-cc803095",
+   "date": "2026-12-16",
+   "cat": "Paris",
+   "rub": "Paris",
+   "grp": "Paris",
+   "feed": "actu-paris",
+   "kind": "breve",
+   "title": "Ostracisée par Mélenchon et Tondelier, Clémentine Autain appelle les électeurs de Seine-Saint-Denis à l'aide",
+   "body": "Écartée de l'accord entre LFI et Les Écologistes, la députée de Seine-Saint-Denis Clémentine Autain sollicite le soutien financier des électeurs pour sa prochaine campagne.",
+   "source": "actu.fr",
+   "url": "https://actu.fr/politique/elections-legislatives/ostracisee-par-melenchon-et-tondelier-clementine-autain-appelle-les-electeurs-de-seine-saint-denis-a-l-aide_65185045.html",
+   "pub": "2026-12-15T21:46:01+01:00",
+   "sources": [
+    {
+     "name": "actu.fr",
+     "url": "https://actu.fr/politique/elections-legislatives/ostracisee-par-melenchon-et-tondelier-clementine-autain-appelle-les-electeurs-de-seine-saint-denis-a-l-aide_65185045.html"
+    }
+   ],
+   "order": 102
+  },
+  {
+   "id": "b-2026-12-16-46670fd7",
+   "date": "2026-12-16",
+   "cat": "Sciences",
+   "rub": "Sciences",
+   "grp": "Sciences",
+   "feed": "lemonde-sciences",
+   "kind": "breve",
+   "title": "L’Agence spatiale européenne met le cap sur le vol spatial habité autonome",
+   "body": "Réunis à Rome, mardi 15 décembre, les Etats membres de l’ESA ont approuvé le lancement immédiat de travaux préparatoires pour que l’agence fasse voler elle-même ses astronautes. La décision finale interviendra à la fin de 2028.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/sciences/article/2026/12/15/l-agence-spatiale-europeenne-met-le-cap-sur-le-vol-spatial-habite-autonome_6821898_1650684.html",
+   "pub": "2026-12-15T19:25:39+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/sciences/article/2026/12/15/l-agence-spatiale-europeenne-met-le-cap-sur-le-vol-spatial-habite-autonome_6821898_1650684.html"
+    }
+   ],
+   "order": 103
+  },
+  {
+   "id": "b-2026-12-16-8696a091",
+   "date": "2026-12-16",
+   "cat": "France",
+   "rub": "France",
+   "grp": "France",
+   "feed": "franceinfo-politique",
+   "kind": "breve",
+   "title": "Emmanuel Macron appelle le RN à \"tirer les conclusions\" de l'opposition de la famille de Ginette Kolinka à sa présence à l'hommage national",
+   "body": "\"Les engagements de madame Kolinka, ses déclarations, les souhaits de la famille, devraient conduire chacun à en tirer les conclusions\", a insisté le chef de l'Etat, mardi, en marge du sommet du G20 à Miami.",
+   "source": "franceinfo",
+   "url": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/hommage-national-a-ginette-kolinka-emmanuel-macron-appelle-le-rn-a-tirer-les-conclusions-de-l-opposition-de-la-famille-a-sa-presence_8330961.html#xtor=RSS-3-%5Bpolitique%5D",
+   "pub": "2026-12-15T23:42:40+01:00",
+   "sources": [
+    {
+     "name": "franceinfo",
+     "url": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/hommage-national-a-ginette-kolinka-emmanuel-macron-appelle-le-rn-a-tirer-les-conclusions-de-l-opposition-de-la-famille-a-sa-presence_8330961.html#xtor=RSS-3-%5Bpolitique%5D"
+    }
+   ],
+   "order": 104
+  },
+  {
+   "id": "b-2026-12-16-1ddc56e4",
+   "date": "2026-12-16",
+   "cat": "Afrique",
+   "rub": "Monde",
+   "grp": "Afrique",
+   "feed": "lemonde-afrique",
+   "kind": "breve",
+   "title": "Répression de l’homosexualité au Sénégal : cinq ans de prison requis contre 26 prévenus",
+   "body": "Dans un procès au tribunal correctionnel de Louga, le procureur a requis cinq ans d’emprisonnement contre 26 prévenus sur les 32 personnes jugées pour « actes contre nature » et « transmission volontaire du VIH/sida ».",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/international/article/2026/12/15/repression-de-l-homosexualite-au-senegal-cinq-ans-de-prison-requis-contre-26-prevenus_6821832_3210.html",
+   "pub": "2026-12-15T13:03:16+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/international/article/2026/12/15/repression-de-l-homosexualite-au-senegal-cinq-ans-de-prison-requis-contre-26-prevenus_6821832_3210.html"
+    }
+   ],
+   "order": 105
+  },
+  {
+   "id": "b-2026-12-16-638b3ea1",
+   "date": "2026-12-16",
+   "cat": "Agenda",
+   "rub": "Paris",
+   "grp": "Agenda",
+   "feed": "qfap",
+   "kind": "breve",
+   "title": "LIVING SPACE",
+   "body": "Le mercredi 16 décembre 2026 · de 20h00 à 20h30 · Conservatoire Municipal Gustave Charpentier, Paris 18e · gratuit. Concert des ateliers Jazz 2 et 3 dirigés par Frédéric Jean",
+   "source": "Que faire à Paris",
+   "url": "https://www.paris.fr/evenements/living-space-128414",
+   "pub": "",
+   "sources": [
+    {
+     "name": "Que faire à Paris",
+     "url": "https://www.paris.fr/evenements/living-space-128414"
+    }
+   ],
+   "order": 106
+  },
+  {
+   "id": "b-2026-12-16-1c407572",
+   "date": "2026-12-16",
+   "cat": "Sciences",
+   "rub": "Sciences",
+   "grp": "Sciences",
+   "feed": "lemonde-sciences",
+   "kind": "breve",
+   "title": "AstraZeneca rachète le spécialiste de l’obésité Rhythm Pharmaceuticals pour plus de 10 milliards de dollars",
+   "body": "L’américain Rhythm Pharmaceuticals développe des traitements pour des formes rares d’obésité. Son acquisition par le groupe pharmaceutique britannique AstraZeneca doit être bouclée au premier semestre 2027.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/15/astrazeneca-rachete-le-specialiste-de-l-obesite-rhythm-pour-plus-de-10-milliards-de-dollars_6821808_3234.html",
+   "pub": "2026-12-15T10:24:05+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/economie/article/2026/12/15/astrazeneca-rachete-le-specialiste-de-l-obesite-rhythm-pour-plus-de-10-milliards-de-dollars_6821808_3234.html"
+    }
+   ],
+   "order": 107
+  },
+  {
+   "id": "b-2026-12-16-d690eec5",
+   "date": "2026-12-16",
+   "cat": "France",
+   "rub": "France",
+   "grp": "France",
+   "feed": "f24-france",
+   "kind": "breve",
+   "title": "Présidentielle 2027 : en mauvaise posture, Gabriel Attal veut \"tracer sa route\"",
+   "body": "Le candidat Renaissance, qui a acté qu'il n'y aurait pas de primaire avec ses concurrents à droite, a débuté lundi une importante opération de communication pour relancer sa campagne présidentielle. Il entend désormais \"tracer [sa] route\" en espérant avoir encore une chance de convaincre les Français.",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/france/20261215-france-presidentielle-2027-mauvaise-posture-gabriel-attal-veut-tracer-route",
+   "pub": "2026-12-15T13:14:41+00:00",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/fr/france/20261215-france-presidentielle-2027-mauvaise-posture-gabriel-attal-veut-tracer-route"
+    }
+   ],
+   "order": 108
+  },
+  {
+   "id": "b-2026-12-16-97eb286c",
+   "date": "2026-12-16",
+   "cat": "Asie",
+   "rub": "Monde",
+   "grp": "Asie",
+   "feed": "lemonde-asie",
+   "kind": "breve",
+   "title": "Au G20, l’Inde et les Etats-Unis affirment être parvenus à un « accord commercial » aux contours flous",
+   "body": "Après plusieurs mois de négociations, Donald Trump évoque un « deal » à 500 milliards de dollars, tandis que Narendra Modi parle de « nouveau chapitre » des relations bilatérales. Mais le détail de l’accord, conclu à Miami, en Floride, reste à préciser.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/15/au-g20-l-inde-et-les-etats-unis-affirment-etre-parvenus-a-un-accord-commercial-aux-contours-flous_6821806_3234.html",
+   "pub": "2026-12-15T10:03:41+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/economie/article/2026/12/15/au-g20-l-inde-et-les-etats-unis-affirment-etre-parvenus-a-un-accord-commercial-aux-contours-flous_6821806_3234.html"
+    }
+   ],
+   "order": 109
+  },
+  {
+   "id": "b-2026-12-16-c28dc548",
+   "date": "2026-12-16",
+   "cat": "Paris",
+   "rub": "Paris",
+   "grp": "Paris",
+   "feed": "france3-paris",
+   "kind": "breve",
+   "title": "\"On vient faire la quête\" : une manifestation pour demander \"plus de moyens\" pour les lycées devant le conseil régional d’Île-de-France",
+   "body": "À l’appel de la FCPE, des parents d’élèves, des lycéens et des professeurs se sont réunis ce mardi devant le conseil régional, à Saint-Ouen. Une manifestation organisée pour \"faire du bruit\", à l’occasion du vote du budget destiné aux lycées et à leur rénovation. Un collectif du lycée Jean-Jaurès de Montreuil était notamment présent.",
+   "source": "France 3 Paris",
+   "url": "https://france3-regions.franceinfo.fr/paris-ile-de-france/seine-saint-denis/on-vient-faire-la-quete-une-manifestation-pour-demander-plus-de-moyens-pour-les-lycees-devant-le-conseil-regional-d-ile-de-france-3466850.html",
+   "pub": "2026-12-15T18:19:22+01:00",
+   "sources": [
+    {
+     "name": "France 3 Paris",
+     "url": "https://france3-regions.franceinfo.fr/paris-ile-de-france/seine-saint-denis/on-vient-faire-la-quete-une-manifestation-pour-demander-plus-de-moyens-pour-les-lycees-devant-le-conseil-regional-d-ile-de-france-3466850.html"
+    }
+   ],
+   "order": 110
+  },
+  {
+   "id": "b-2026-12-16-730c6639",
+   "date": "2026-12-16",
+   "cat": "France",
+   "rub": "France",
+   "grp": "France",
+   "feed": "figaro-politique",
+   "kind": "breve",
+   "title": "Contre l’avis de la famille, le RN défend sa présence à l’hommage à Ginette Kolinka",
+   "body": "Emmanuel Macron présidera jeudi, aux Invalides, une cérémonie d’hommage national à l’une des dernières rescapées du camp d’extermination d’Auschwitz-Birkenau, décédée mercredi dernier à l’âge de 101 ans.",
+   "source": "Le Figaro",
+   "url": "https://www.lefigaro.fr/politique/contre-l-avis-de-la-famille-le-rn-defend-sa-presence-a-l-hommage-a-ginette-kolinka-20261215",
+   "pub": "2026-12-15T21:06:39+01:00",
+   "sources": [
+    {
+     "name": "Le Figaro",
+     "url": "https://www.lefigaro.fr/politique/contre-l-avis-de-la-famille-le-rn-defend-sa-presence-a-l-hommage-a-ginette-kolinka-20261215"
+    }
+   ],
+   "order": 112
+  },
+  {
+   "id": "b-2026-12-16-4f018389",
+   "date": "2026-12-16",
+   "cat": "Amériques",
+   "rub": "Monde",
+   "grp": "Amériques",
+   "feed": "lemonde-ameriques",
+   "kind": "breve",
+   "title": "Dans le Salvador de Nayib Bukele, des corps de détenus jetés dans des fosses communes",
+   "body": "Une enquête de l’Agence France-Presse fait apparaître des mauvais traitements dans les prisons salvadoriennes ainsi que des corps retrouvés dans des fosses communes. Depuis l’instauration d’un état d’exception, l’Etat salvadorien a incarcéré 100 000 personnes.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/international/article/2026/12/15/dans-le-salvador-de-nayib-bukele-des-corps-de-detenus-jetes-dans-des-fosses-communes_6821850_3210.html",
+   "pub": "2026-12-15T15:21:24+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/international/article/2026/12/15/dans-le-salvador-de-nayib-bukele-des-corps-de-detenus-jetes-dans-des-fosses-communes_6821850_3210.html"
+    }
+   ],
+   "order": 113
+  },
+  {
+   "id": "b-2026-12-16-1b4bfee4",
+   "date": "2026-12-16",
+   "cat": "Europe",
+   "rub": "Monde",
+   "grp": "Europe",
+   "feed": "f24-europe",
+   "kind": "breve",
+   "title": "Ukraine en direct : sept morts dans une attaque de missiles balistiques sur Kiev",
+   "body": "Au moins sept personnes ont été tuées mardi soir dans une attaque de missiles balistiques russes ayant visé la capitale ukrainienne, Kiev, provoquant également des coupures de chauffage, selon les autorités. La Russie et l'Ukraine ont échangé 500 prisonniers de guerre de chaque camp, première étape d'un échange présenté comme inédit par son ampleur et seul résultat de pourparlers le mois dernier entre Kiev et Moscou visant à un règlement du conflit. Suivez notre direct.",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/europe/20261215-en-direct-ukraine-russie-attaques-missiles-balistiques-kiev-morts-zelensky-poutine",
+   "pub": "2026-12-15T22:40:56+00:00",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/fr/europe/20261215-en-direct-ukraine-russie-attaques-missiles-balistiques-kiev-morts-zelensky-poutine"
+    }
+   ],
+   "order": 117
+  }
+ ]
+}
