@@ -38,19 +38,22 @@
    "order": 101
   },
   {
-   "id": "b-2026-12-15-ce2d8b5d",
+   "id": "b-2026-12-15-efdd44f9",
    "date": "2026-12-15",
-   "cat": "Paris",
+   "cat": "Agenda",
+   "rub": "Paris",
+   "grp": "Agenda",
+   "feed": "qfap",
    "kind": "breve",
-   "title": "GTA 6 : Tous les morceaux de Honey FM, la playlist complète de la radio",
-   "body": "Mariah Carey, Usher, TLC, Mary J. Blige, Toni Braxton… Les grandes voix du R&B américain se retrouvent sur Honey FM dans GTA 6. Vous cherchez un morceau entendu pendant votre partie ? Retrouvez la liste des 52 chansons répertoriées sur cette station de radio.",
-   "source": "Sortir à Paris",
-   "url": "https://www.sortiraparis.com/loisirs/gaming/articles/361345-gta-6-tous-les-morceaux-de-honey-fm-la-playlist-complete-de-la-radio",
-   "pub": "2026-12-15T01:01:13+01:00",
+   "title": "Le 9e arrondissement, épicentre des débuts du jazz en France",
+   "body": "Le mardi 15 décembre 2026 · de 19h30 à 21h00 · Hôtel de Ville, Paris 4e · gratuit sous condition. Découvrez l'histoire passionnante du jazz à Paris, ses célèbres musiciens et ses adresses mythiques dans le 9e arrondissement.",
+   "source": "Que faire à Paris",
+   "url": "https://www.paris.fr/evenements/le-9e-arrondissement-epicentre-des-debuts-du-jazz-en-france-112946",
+   "pub": "",
    "sources": [
     {
-     "name": "Sortir à Paris",
-     "url": "https://www.sortiraparis.com/loisirs/gaming/articles/361345-gta-6-tous-les-morceaux-de-honey-fm-la-playlist-complete-de-la-radio"
+     "name": "Que faire à Paris",
+     "url": "https://www.paris.fr/evenements/le-9e-arrondissement-epicentre-des-debuts-du-jazz-en-france-112946"
     }
    ],
    "order": 102
@@ -110,19 +113,22 @@
    "order": 105
   },
   {
-   "id": "b-2026-12-15-173068ea",
+   "id": "b-2026-12-15-ddf9b2de",
    "date": "2026-12-15",
-   "cat": "Paris",
+   "cat": "Agenda",
+   "rub": "Paris",
+   "grp": "Agenda",
+   "feed": "sortiraparis",
    "kind": "breve",
-   "title": "GTA 6 : Tous les morceaux de Gloriana Blues Radio, la playlist complète de la radio",
-   "body": "Muddy Waters, B.B. King, John Lee Hooker, Keith Richards… Les grandes figures du blues se retrouvent sur Gloriana Blues Radio dans GTA 6. Retrouvez la liste complète des 23 morceaux diffusés sur cette station de radio de Grand Theft Auto VI.",
+   "title": "Métro, RER : les perturbations à Paris et Ile-de-France cette semaine du 14 au 20 décembre 2026",
+   "body": "Métro, RER et Transilien vivent une semaine chargée en Île-de-France, entre la grève reconduite sur la ligne L, une coupure sur la ligne H après un vol de câbles et un préavis à Roissy et Orly à la veille des vacances de Noël. On fait le point ligne par ligne.",
    "source": "Sortir à Paris",
-   "url": "https://www.sortiraparis.com/loisirs/gaming/articles/361342-gta-6-tous-les-morceaux-de-gloriana-blues-radio-la-playlist-complete-de-la-radio",
-   "pub": "2026-12-15T00:54:57+01:00",
+   "url": "https://www.sortiraparis.com/actualites/a-paris/articles/291320-metro-rer-les-perturbations-a-paris-et-ile-de-france-cette-semaine-du-14-au-20-decembre-2026",
+   "pub": "2026-12-15T09:01:06+01:00",
    "sources": [
     {
      "name": "Sortir à Paris",
-     "url": "https://www.sortiraparis.com/loisirs/gaming/articles/361342-gta-6-tous-les-morceaux-de-gloriana-blues-radio-la-playlist-complete-de-la-radio"
+     "url": "https://www.sortiraparis.com/actualites/a-paris/articles/291320-metro-rer-les-perturbations-a-paris-et-ile-de-france-cette-semaine-du-14-au-20-decembre-2026"
     }
    ],
    "order": 106
@@ -164,40 +170,64 @@
    "order": 108
   },
   {
-   "id": "b-2026-12-15-c32b5366",
+   "id": "b-2026-12-15-9c144bdf",
    "date": "2026-12-15",
    "cat": "Monde",
    "kind": "breve",
-   "title": "En Chine, les images du séisme de magnitude 5,8 qui a fait 61 morts",
-   "body": "Le tremblement de terre, qui s’est produit dans la province du Gansu, tôt lundi, a aussi fait une centaine de blessés. Le président Xi Jinping a donné l’ordre que « tout [soit] mis en œuvre » pour porter secours aux personnes affectées par la catastrophe.",
+   "title": "L’Ukraine, l’autre échec de Donald Trump",
+   "body": "L’Iran n’est pas le seul dossier dans lequel s’est empêtré le président des Etats-Unis. Le conflit en Ukraine constitue une autre manifestation de l’impuissance américaine, qui en dit long sur la prétention de faire la paix sans vouloir peser dans le rapport de force.",
    "source": "Le Monde",
-   "url": "https://www.lemonde.fr/international/video/2026/12/14/en-chine-les-images-du-seisme-de-magnitude-5-8-qui-a-fait-61-morts_6821551_3210.html",
-   "pub": "2026-12-14T11:24:47+01:00",
+   "url": "https://www.lemonde.fr/idees/article/2026/12/14/l-ukraine-l-autre-echec-de-donald-trump_6821553_3232.html",
+   "pub": "2026-12-14T11:30:05+01:00",
    "sources": [
     {
      "name": "Le Monde",
-     "url": "https://www.lemonde.fr/international/video/2026/12/14/en-chine-les-images-du-seisme-de-magnitude-5-8-qui-a-fait-61-morts_6821551_3210.html"
+     "url": "https://www.lemonde.fr/idees/article/2026/12/14/l-ukraine-l-autre-echec-de-donald-trump_6821553_3232.html"
     }
    ],
    "order": 109
   },
   {
-   "id": "b-2026-12-15-4ff8f44f",
+   "id": "b-2026-12-15-59047390",
    "date": "2026-12-15",
    "cat": "Paris",
+   "rub": "Paris",
+   "grp": "Paris",
+   "feed": "actu-paris",
    "kind": "breve",
-   "title": "Disney Express à Disneyland Paris : comment faire transférer ses bagages de la gare à l’hôtel",
-   "body": "À Disneyland Paris, Disney Express permet de confier ses valises dès l’arrivée en gare de Marne-la-Vallée – Chessy pour les faire transférer vers un hôtel éligible. Réservation, dépôt et récupération des bagages : voici comment organiser ce service avant votre séjour.",
-   "source": "Sortir à Paris",
-   "url": "https://www.sortiraparis.com/loisirs/disneyland-paris/articles/358239-disney-express-a-disneyland-paris-comment-faire-transferer-ses-bagages-de-la-gare-a-l-hotel",
-   "pub": "2026-12-15T09:20:01+01:00",
+   "title": "Le maire de Paris, Emmanuel Grégoire, présente son premier budget dans un contexte \"d'incertitudes économiques\"",
+   "body": "Le budget présenté par Emmanuel Grégoire le mardi 15 décembre sera d'un montant de 11,5 milliards d'euros.",
+   "source": "actu.fr",
+   "url": "https://actu.fr/ile-de-france/paris_75056/le-maire-de-paris-emmanuel-gregoire-presente-son-premier-budget-dans-un-contexte-d-incertitudes-economiques_65180334.html",
+   "pub": "2026-12-15T09:03:56+01:00",
    "sources": [
     {
-     "name": "Sortir à Paris",
-     "url": "https://www.sortiraparis.com/loisirs/disneyland-paris/articles/358239-disney-express-a-disneyland-paris-comment-faire-transferer-ses-bagages-de-la-gare-a-l-hotel"
+     "name": "actu.fr",
+     "url": "https://actu.fr/ile-de-france/paris_75056/le-maire-de-paris-emmanuel-gregoire-presente-son-premier-budget-dans-un-contexte-d-incertitudes-economiques_65180334.html"
     }
    ],
    "order": 110
+  },
+  {
+   "id": "b-2026-12-15-20ed9fd2",
+   "date": "2026-12-15",
+   "cat": "Sciences",
+   "rub": "Sciences",
+   "grp": "Sciences",
+   "feed": "lemonde-sciences",
+   "kind": "breve",
+   "title": "À 13 et 16 ans, ils se souviennent de presque tout ce qu’ils ont vécu",
+   "body": "Deux équipes de chercheurs en neuropsychologie, l’une italienne, l’autre franco-italo-polonaise, rapportent le cas de deux adolescents dotés d’une mémoire autobiographique phénoménale.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/realites-biomedicales/article/2026/12/15/a-13-et-16-ans-ils-se-souviennent-de-presque-tout-ce-qu-ils-ont-vecu_6821802_6579630.html",
+   "pub": "2026-12-15T09:46:54+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/realites-biomedicales/article/2026/12/15/a-13-et-16-ans-ils-se-souviennent-de-presque-tout-ce-qu-ils-ont-vecu_6821802_6579630.html"
+    }
+   ],
+   "order": 111
   },
   {
    "id": "b-2026-12-15-f43dfc27",
@@ -218,37 +248,40 @@
    "order": 112
   },
   {
-   "id": "b-2026-12-15-9c144bdf",
+   "id": "b-2026-12-15-313be52f",
    "date": "2026-12-15",
    "cat": "Monde",
    "kind": "breve",
-   "title": "L’Ukraine, l’autre échec de Donald Trump",
-   "body": "L’Iran n’est pas le seul dossier dans lequel s’est empêtré le président des Etats-Unis. Le conflit en Ukraine constitue une autre manifestation de l’impuissance américaine, qui en dit long sur la prétention de faire la paix sans vouloir peser dans le rapport de force.",
-   "source": "Le Monde",
-   "url": "https://www.lemonde.fr/idees/article/2026/12/14/l-ukraine-l-autre-echec-de-donald-trump_6821553_3232.html",
-   "pub": "2026-12-14T11:30:05+01:00",
+   "title": "RDC : Félix Tshisekedi relance l’appel au dialogue national",
+   "body": "En RDC, Félix Tshisekedi a abordé les grands défis du pays dans son discours annuel : insécurité, vie chère et pénuries de carburants, sur fond de tensions politiques. En Côte d’Ivoire, des organisations féministes réclament une loi spécifique contre les féminicides. Nous en parlons avec Marie-Bénédicte Kouadio, de la Ligue ivoirienne des droits des femmes. Enfin, au Sénégal, Pape Thiaw sort du silence. L’ancien sélectionneur revient sur la finale controversée de la CAN face au Maroc et assume son geste.",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261214-rdc-f%C3%A9lix-tshisekedi-relance-l-appel-au-dialogue-national",
+   "pub": "2026-12-14T23:13:51+00:00",
    "sources": [
     {
-     "name": "Le Monde",
-     "url": "https://www.lemonde.fr/idees/article/2026/12/14/l-ukraine-l-autre-echec-de-donald-trump_6821553_3232.html"
+     "name": "France 24",
+     "url": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261214-rdc-f%C3%A9lix-tshisekedi-relance-l-appel-au-dialogue-national"
     }
    ],
    "order": 113
   },
   {
-   "id": "b-2026-12-15-2eeb7223",
+   "id": "b-2026-12-15-9b51d4b2",
    "date": "2026-12-15",
    "cat": "Paris",
+   "rub": "Paris",
+   "grp": "Paris",
+   "feed": "france3-paris",
    "kind": "breve",
-   "title": "Disneyland Paris : quelles attractions découvrir au Parc Disneyland, land après land ?",
-   "body": "Train de mine, pirates, princesses ou aventures spatiales : découvrez les attractions du Parc Disneyland, regroupées par land, pour planifier votre visite.",
-   "source": "Sortir à Paris",
-   "url": "https://www.sortiraparis.com/loisirs/disneyland-paris/articles/359060-disneyland-paris-quelles-attractions-decouvrir-au-parc-disneyland-land-apres-land",
-   "pub": "2026-12-15T09:12:04+01:00",
+   "title": "Le trafic de la ligne L et du RER A encore perturbé ce mardi par une grève contre la concurrence",
+   "body": "Le trafic sur la ligne régionale L de la SNCF sera encore perturbé dans l'ouest de l'Île-de-France ce mardi et le reste de la semaine, en raison d'une grève contre les transferts de personnels organisés dans le cadre de l'ouverture du réseau à la concurrence.",
+   "source": "France 3 Paris",
+   "url": "https://france3-regions.franceinfo.fr/paris-ile-de-france/le-trafic-de-la-ligne-l-et-du-rer-a-encore-perturbe-ce-mardi-par-une-greve-contre-la-concurrence-3466346.html",
+   "pub": "2026-12-15T08:05:48+01:00",
    "sources": [
     {
-     "name": "Sortir à Paris",
-     "url": "https://www.sortiraparis.com/loisirs/disneyland-paris/articles/359060-disneyland-paris-quelles-attractions-decouvrir-au-parc-disneyland-land-apres-land"
+     "name": "France 3 Paris",
+     "url": "https://france3-regions.franceinfo.fr/paris-ile-de-france/le-trafic-de-la-ligne-l-et-du-rer-a-encore-perturbe-ce-mardi-par-une-greve-contre-la-concurrence-3466346.html"
     }
    ],
    "order": 114
@@ -272,63 +305,6 @@
    "order": 116
   },
   {
-   "id": "b-2026-12-15-313be52f",
-   "date": "2026-12-15",
-   "cat": "Monde",
-   "kind": "breve",
-   "title": "RDC : Félix Tshisekedi relance l’appel au dialogue national",
-   "body": "En RDC, Félix Tshisekedi a abordé les grands défis du pays dans son discours annuel : insécurité, vie chère et pénuries de carburants, sur fond de tensions politiques. En Côte d’Ivoire, des organisations féministes réclament une loi spécifique contre les féminicides. Nous en parlons avec Marie-Bénédicte Kouadio, de la Ligue ivoirienne des droits des femmes. Enfin, au Sénégal, Pape Thiaw sort du silence. L’ancien sélectionneur revient sur la finale controversée de la CAN face au Maroc et assume son geste.",
-   "source": "France 24",
-   "url": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261214-rdc-f%C3%A9lix-tshisekedi-relance-l-appel-au-dialogue-national",
-   "pub": "2026-12-14T23:13:51+00:00",
-   "sources": [
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261214-rdc-f%C3%A9lix-tshisekedi-relance-l-appel-au-dialogue-national"
-    }
-   ],
-   "order": 117
-  },
-  {
-   "id": "b-2026-12-15-efdd44f9",
-   "date": "2026-12-15",
-   "cat": "Agenda",
-   "rub": "Paris",
-   "grp": "Agenda",
-   "feed": "qfap",
-   "kind": "breve",
-   "title": "Le 9e arrondissement, épicentre des débuts du jazz en France",
-   "body": "Le mardi 15 décembre 2026 · de 19h30 à 21h00 · Hôtel de Ville, Paris 4e · gratuit sous condition. Découvrez l'histoire passionnante du jazz à Paris, ses célèbres musiciens et ses adresses mythiques dans le 9e arrondissement.",
-   "source": "Que faire à Paris",
-   "url": "https://www.paris.fr/evenements/le-9e-arrondissement-epicentre-des-debuts-du-jazz-en-france-112946",
-   "pub": "",
-   "sources": [
-    {
-     "name": "Que faire à Paris",
-     "url": "https://www.paris.fr/evenements/le-9e-arrondissement-epicentre-des-debuts-du-jazz-en-france-112946"
-    }
-   ],
-   "order": 118
-  },
-  {
-   "id": "b-2026-12-15-da00e22d",
-   "date": "2026-12-15",
-   "cat": "France",
-   "kind": "breve",
-   "title": "Polémique sur la présence du RN à l'hommage à Ginette Kolinka, budget, David Lisnard... Le \"8h30 franceinfo\" de Sébastien Chenu",
-   "body": "Sébastien Chenu, président du groupe RN et vice-président de l'Assemblée nationale, est l'invité du \"8h30 franceinfo\", le 15 décembre 2026.",
-   "source": "franceinfo",
-   "url": "https://www.franceinfo.fr/replay-radio/8h30-fauvelle-dely/polemique-sur-la-presence-du-rn-a-l-hommage-a-ginette-kolinka-budget-david-lisnard-le-8h30-franceinfo-de-sebastien-chenu_8307702.html#xtor=RSS-3-%5Bpolitique%5D",
-   "pub": "2026-12-15T09:16:43+01:00",
-   "sources": [
-    {
-     "name": "franceinfo",
-     "url": "https://www.franceinfo.fr/replay-radio/8h30-fauvelle-dely/polemique-sur-la-presence-du-rn-a-l-hommage-a-ginette-kolinka-budget-david-lisnard-le-8h30-franceinfo-de-sebastien-chenu_8307702.html#xtor=RSS-3-%5Bpolitique%5D"
-    }
-   ],
-   "order": 120
-  },
-  {
    "id": "b-2026-12-15-96412984",
    "date": "2026-12-15",
    "cat": "Monde",
@@ -344,28 +320,28 @@
      "url": "https://www.lemonde.fr/economie/article/2026/12/15/en-allemagne-le-modele-de-l-industrie-automobile-remis-en-cause-apres-les-annonces-de-dizaines-de-milliers-de-suppressions-de-postes_6821797_3234.html"
     }
    ],
-   "order": 121
+   "order": 117
   },
   {
-   "id": "b-2026-12-15-ddf9b2de",
+   "id": "b-2026-12-15-6e35523e",
    "date": "2026-12-15",
-   "cat": "Agenda",
+   "cat": "Paris",
    "rub": "Paris",
-   "grp": "Agenda",
-   "feed": "sortiraparis",
+   "grp": "Paris",
+   "feed": "20minutes-paris",
    "kind": "breve",
-   "title": "Métro, RER : les perturbations à Paris et Ile-de-France cette semaine du 14 au 20 décembre 2026",
-   "body": "Métro, RER et Transilien vivent une semaine chargée en Île-de-France, entre la grève reconduite sur la ligne L, une coupure sur la ligne H après un vol de câbles et un préavis à Roissy et Orly à la veille des vacances de Noël. On fait le point ligne par ligne.",
-   "source": "Sortir à Paris",
-   "url": "https://www.sortiraparis.com/actualites/a-paris/articles/291320-metro-rer-les-perturbations-a-paris-et-ile-de-france-cette-semaine-du-14-au-20-decembre-2026",
-   "pub": "2026-12-15T09:01:06+01:00",
+   "title": "Mercato : PSG, Bayern, Real Madrid… Quel club pour sauver le soldat Rayan Cherki cet hiver ?",
+   "body": "Solidement enchaîné sur le banc de touche par Maresca, Rayan Cherki pourrait enfin retrouver du temps de jeu mardi soir en coupe contre Bradford. Ce qui ne doit pas l’empêcher à réfléchir à son avenir immédiat alors que le mercato hivernal approche",
+   "source": "20 Minutes",
+   "url": "https://www.20minutes.fr/sport/football/mercato/4270023-20261215-mercato-psg-bayern-real-madrid-club-sauver-soldat-rayan-cherki-hiver?at_medium=display&at_campaign=149",
+   "pub": "2026-12-15T07:32:37+00:00",
    "sources": [
     {
-     "name": "Sortir à Paris",
-     "url": "https://www.sortiraparis.com/actualites/a-paris/articles/291320-metro-rer-les-perturbations-a-paris-et-ile-de-france-cette-semaine-du-14-au-20-decembre-2026"
+     "name": "20 Minutes",
+     "url": "https://www.20minutes.fr/sport/football/mercato/4270023-20261215-mercato-psg-bayern-real-madrid-club-sauver-soldat-rayan-cherki-hiver?at_medium=display&at_campaign=149"
     }
    ],
-   "order": 122
+   "order": 118
   },
   {
    "id": "b-2026-12-15-30f41885",
@@ -383,7 +359,7 @@
      "url": "https://www.france24.com/fr/france/20261215-france-presidentielle-2027-pouvoirs-president-republique-constitution"
     }
    ],
-   "order": 124
+   "order": 120
   },
   {
    "id": "b-2026-12-15-696d19c4",
@@ -401,7 +377,49 @@
      "url": "https://www.lemonde.fr/afrique/article/2026/12/14/l-ancien-president-malgache-andry-rajoelina-cerne-par-les-procedures-judiciaires_6821603_3212.html"
     }
    ],
-   "order": 125
+   "order": 121
+  },
+  {
+   "id": "b-2026-12-15-018fa1e7",
+   "date": "2026-12-15",
+   "cat": "Agenda",
+   "rub": "Paris",
+   "grp": "Agenda",
+   "feed": "qfap",
+   "kind": "breve",
+   "title": "Concert-lecture au Musée de la Vie romantique : piano et théâtre",
+   "body": "Le mardi 15 décembre 2026 · de 18h30 à 19h30 · Musée de la Vie romantique, Paris 9e · gratuit. Les élèves de la classe d'accompagnement au piano et en Théâtre proposent un concert-lecture au Musée de la Vie romantique",
+   "source": "Que faire à Paris",
+   "url": "https://www.paris.fr/evenements/concert-a-l-atelier-au-musee-de-la-vie-romantique-accompagnement-au-piano-116845",
+   "pub": "",
+   "sources": [
+    {
+     "name": "Que faire à Paris",
+     "url": "https://www.paris.fr/evenements/concert-a-l-atelier-au-musee-de-la-vie-romantique-accompagnement-au-piano-116845"
+    }
+   ],
+   "order": 122
+  },
+  {
+   "id": "b-2026-12-15-80531ad9",
+   "date": "2026-12-15",
+   "cat": "France",
+   "rub": "France",
+   "grp": "France",
+   "feed": "lemonde-politique",
+   "kind": "breve",
+   "title": "L’hommage national à Ginette Kolinka ne peut pas avoir lieu en « excluant » le RN, estime Marine Le Pen",
+   "body": "Sa famille, qui envisage de ne pas assister à la cérémonie si le parti d’extrême droite est présent, peut « refuser l’hommage national » si elle y voit « un inconvénient », a affirmé la candidate à l’élection présidentielle.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/politique/article/2026/12/15/l-hommage-national-a-ginette-kolinka-ne-peut-pas-avoir-lieu-en-excluant-le-rn-estime-marine-le-pen_6821803_823448.html",
+   "pub": "2026-12-15T09:47:34+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/politique/article/2026/12/15/l-hommage-national-a-ginette-kolinka-ne-peut-pas-avoir-lieu-en-excluant-le-rn-estime-marine-le-pen_6821803_823448.html"
+    }
+   ],
+   "order": 124
   },
   {
    "id": "b-2026-12-15-ef20028e",
@@ -419,22 +437,46 @@
      "url": "https://www.lemonde.fr/international/article/2026/12/14/inde-une-explosion-dans-une-mine-de-charbon-fait-au-moins-deux-morts-une-cinquantaine-de-mineurs-bloques_6821545_3210.html"
     }
    ],
-   "order": 129
+   "order": 125
   },
   {
-   "id": "b-2026-12-15-c85c1ab7",
+   "id": "b-2026-12-15-5ea13c42",
    "date": "2026-12-15",
-   "cat": "Monde",
+   "cat": "Afrique",
+   "rub": "Monde",
+   "grp": "Afrique",
+   "feed": "lemonde-afrique",
    "kind": "breve",
-   "title": "Résultats définitifs des midterms 2026 : comment a évolué le contrôle des deux Chambres aux Etats-Unis depuis 1932 ?",
-   "body": "Les résultats définitifs des élections de mi-mandat sont enfin connus, après la victoire républicaine aux deux derniers scrutins, samedi 12 décembre. Revivez en animation les changements de majorité au sein du Sénat et de la Chambre des représentants.",
+   "title": "Vincent Bolloré campe sur ses positions de patron « pas informé » au cours de son procès pour « corruption »",
+   "body": "L’homme d’affaires a été longuement interrogé, lundi 14 décembre devant le tribunal correctionnel de Paris, sur le fond du dossier qui lui vaut de comparaître pour « corruption d’agent public étranger » et « complicité d’abus de confiance » dans le cadre des campagnes électorales de 2010 au Togo et en Guinée.",
    "source": "Le Monde",
-   "url": "https://www.lemonde.fr/videos/video/2026/12/14/resultats-definitifs-des-midterms-2026-comment-a-evolue-le-controle-des-deux-chambres-aux-etats-unis-depuis-1932_6821602_1669088.html",
-   "pub": "2026-12-14T18:00:14+01:00",
+   "url": "https://www.lemonde.fr/societe/article/2026/12/15/a-son-proces-pour-corruption-vincent-bollore-campe-sur-ses-positions-de-patron-pas-informe_6821794_3224.html",
+   "pub": "2026-12-15T08:02:29+01:00",
    "sources": [
     {
      "name": "Le Monde",
-     "url": "https://www.lemonde.fr/videos/video/2026/12/14/resultats-definitifs-des-midterms-2026-comment-a-evolue-le-controle-des-deux-chambres-aux-etats-unis-depuis-1932_6821602_1669088.html"
+     "url": "https://www.lemonde.fr/societe/article/2026/12/15/a-son-proces-pour-corruption-vincent-bollore-campe-sur-ses-positions-de-patron-pas-informe_6821794_3224.html"
+    }
+   ],
+   "order": 129
+  },
+  {
+   "id": "b-2026-12-15-89707410",
+   "date": "2026-12-15",
+   "cat": "Asie",
+   "rub": "Monde",
+   "grp": "Asie",
+   "feed": "lemonde-asie",
+   "kind": "breve",
+   "title": "L’Australie rend hommage aux victimes de l’attentat antisémite de la plage de Bondi, à Sydney",
+   "body": "Un an après la tuerie qui a fait 16 morts, le pays se recueille. Les services de renseignements australiens avertissent que les citoyens de confession juive sont toujours confrontés à une menace persistante, notamment celle d’attaques par imitation.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/international/article/2026/12/14/sydney-l-australie-rend-hommage-aux-victimes-de-la-tuerie-antisemite-de-la-plage-de-bondi_6821543_3210.html",
+   "pub": "2026-12-14T10:29:51+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/international/article/2026/12/14/sydney-l-australie-rend-hommage-aux-victimes-de-la-tuerie-antisemite-de-la-plage-de-bondi_6821543_3210.html"
     }
    ],
    "order": 133
