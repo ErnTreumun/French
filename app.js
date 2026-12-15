@@ -37,13 +37,14 @@ const ico = {
   gear: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg>',
   minus: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M5 12h14"/></svg>',
   star: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 3.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.7-5.2 2.7 1-5.8-4.2-4.1 5.8-.8z"/></svg>',
+  edit: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20h4L19 9l-4-4L4 16z"/><path d="M13.5 6.5l4 4"/></svg>',
   starOn: '<svg viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 3.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.7-5.2 2.7 1-5.8-4.2-4.1 5.8-.8z"/></svg>',
 };
 let toastT;
 function toast(msg) { const t = $('#toast'); t.textContent = msg; t.hidden = false; clearTimeout(toastT); toastT = setTimeout(() => { t.hidden = true; }, 2600); }
 
 /* ================= State ================= */
-const defState = () => ({ settings: { dir: 'both', newPerDay: 15, fs: 19, rate: 0.9 }, grammar: {}, stats: { days: {} }, read: {}, favs: {}, upd: 0 });
+const defState = () => ({ settings: { dir: 'both', newPerDay: 20, fs: 19, rate: 0.9 }, grammar: {}, stats: { days: {} }, read: {}, favs: {}, upd: 0 });
 const S = {
   decks: [], deckById: {}, lessons: [], lessonById: {}, stories: [], news: [], newsDb: [], newsImported: [],
   words: LS.get('words', {}),
@@ -58,6 +59,34 @@ document.documentElement.style.setProperty('--fs', S.state.settings.fs + 'px');
 /* ---- persistence: localStorage first, db when signed in ---- */
 const dirty = new Set(LS.get('dirty', []));
 const persistDirty = () => LS.set('dirty', [...dirty]);
+/* a word whose French form was corrected (base form of a verb…) moves to the id of the new form, so that tapping that
+   form later finds it ; RENAMED keeps track of the old ids for the cards and questions already on screen */
+const RENAMED = {};
+const liveId = id => { for (let k = 0; k < 8 && RENAMED[id] && !(S.words[id] && !S.words[id].deleted); k++) id = RENAMED[id]; return id; };
+// gender from the article (le/un, la/une) or from the nature (n.m., n.f.) : '' when unknown
+const genOf = (fr, pos) => { const a = /^(le|un|la|une)\s/i.exec(String(fr || '').trim()); if (a) return /^(le|un)$/i.test(a[1]) ? 'm' : 'f'; const p = String(pos || '').trim(); return /^n\.m\.(?!\s*et)/.test(p) ? 'm' : /^n\.f\./.test(p) ? 'f' : ''; };
+function storeEdited(old, n) {
+  const nid = wordId(n.fr);
+  // same form, or a word from a deck (the deck finds its words by the id of its own form) : the word stays where it is
+  if (nid === 'w_' || nid === old.id || norm(n.fr) === norm(old.fr) || old.deck) { saveWord(n); return 'Enregistré'; }
+  const other = S.words[nid];
+  if (other && !other.deleted) {
+    // le mémoire / la mémoire : same id, two different words → no merge
+    const g1 = genOf(n.fr, n.pos), g2 = genOf(other.fr, other.pos);
+    if (g1 && g2 && g1 !== g2) { saveWord(n); return 'Enregistré'; }
+    const m = clone(other); m.ex = m.ex || [];
+    for (const e of n.ex || []) if (!m.ex.some(x => norm(x.fr) === norm(e.fr))) m.ex.push(e);
+    m.ex = m.ex.slice(0, 6);
+    // what was just typed wins ; otherwise what the word already had
+    for (const k of ['es', 'pos', 'note']) if (n[k] && (n[k] !== (old[k] || '') || !m[k])) m[k] = n[k];
+    m.srs = m.srs || {};
+    for (const d of ['f', 'r']) { const a = (n.srs || {})[d], b = m.srs[d]; if (a && (!b || (a.reps || 0) > (b.reps || 0))) m.srs[d] = a; }
+    saveWord(m); saveWord({ id: old.id, deleted: true }); delete RENAMED[nid]; RENAMED[old.id] = nid;
+    return `Fusionné avec « ${m.fr} », déjà dans ton carnet`;
+  }
+  n.id = nid; saveWord(n); saveWord({ id: old.id, deleted: true }); delete RENAMED[nid]; RENAMED[old.id] = nid;
+  return 'Enregistré';
+}
 function saveWord(w) { w.upd = Date.now(); S.words[w.id] = w; LS.set('words', S.words); dirty.add(w.id); persistDirty(); pushWord(w.id); updateBadge(); }
 const writing = {};
 function wordsCol() { return S.db.doc('data/users/' + S.uid + '/carnet').collection('words'); }
@@ -976,7 +1005,7 @@ $('#sheetBody').addEventListener('click', e => {
 function sheetBack() {
   const prev = SHEET.back.pop(); if (!prev) return;
   if (LK && LK.ctl) LK.ctl.abort();
-  if (prev.word) { const w = S.words[prev.word]; if (w && !w.deleted) { openWord(w, true); return; } closeSheet(); return; }
+  if (prev.word) { const w = S.words[liveId(prev.word)]; if (w && !w.deleted) { openWord(w, true); return; } closeSheet(); return; }
   LK = prev.lk; SHEET.word = null; renderLookup();
   // its answer may have been cut short when the other word was opened
   if (S.sample) { if (!LK.ai && !LK.err) runAI(); } else if (PWA && !LK.wk) runWikt();
@@ -1154,7 +1183,8 @@ function openWord(w, keepBack) {
   const st = DIRS().map(d => { const c = cardState(w, d); return `${d === 'f' ? 'FR → ES' : 'ES → FR'} : ${!c || isNew(w, d) ? 'nouveau' : c.due <= t ? 'à revoir' : 'dans ' + ivlLabel(c.due - t)}${c && c.lapses ? ` · ${c.lapses} oubli${c.lapses > 1 ? 's' : ''}` : ''}`; }).join('<br>');
   $('#sheetBody').innerHTML = `${backBtn()}
     <div class="lk-head"><div class="lk-main grow" style="font-size:22px">${esc(w.fr)} <span class="pos">${esc(w.pos || '')}</span></div>${speakBtn('id="wSpeak"')}<button class="iconbtn" id="wClose" aria-label="Fermer">${ico.close}</button></div>
-    <div class="field"><label for="wFr">Français</label><input type="text" id="wFr" value="${esc(w.fr)}"></div>
+    <div class="field"><label for="wFr">Français</label><input type="text" id="wFr" value="${esc(w.fr)}"><p class="tiny muted" style="margin:4px 0 0">Forme de base : l’infinitif d’un verbe (se lever), le masculin singulier d’un adjectif, un nom avec son article (un / une).</p></div>
+    <div class="field"><label for="wPos">Nature et genre</label><input type="text" id="wPos" list="posList" value="${esc(w.pos || '')}" placeholder="n.m., n.f., v., adj.…" autocomplete="off"><datalist id="posList">${POS_LIST.map(x => `<option value="${x}">`).join('')}</datalist></div>
     <div class="field"><label for="wEs">Espagnol</label><input type="text" id="wEs" value="${esc(w.es || '')}"></div>
     ${w.note ? `<div class="field"><label for="wNote">Note</label><div class="small" id="wNoteTxt" style="font-family:var(--read);font-size:15px;line-height:1.5">${tapHtml(R, w.note, { src: 'Note' })} <button class="btn small ghost" id="wNoteEdit" style="padding:2px 8px;min-height:0">Modifier</button></div><input type="text" id="wNote" value="${esc(w.note)}" hidden></div>`
       : `<div class="field"><label for="wNote">Note</label><input type="text" id="wNote" value=""></div>`}
@@ -1166,9 +1196,10 @@ function openWord(w, keepBack) {
   $('#shBack')?.addEventListener('click', sheetBack);
   $('#wNoteEdit')?.addEventListener('click', () => { $('#wNoteTxt').hidden = true; const n = $('#wNote'); n.hidden = false; n.focus(); });
   $('#wSpeak')?.addEventListener('click', e => speak(w.fr, e.currentTarget));
-  $('#wSave').onclick = () => { const n = clone(w); n.fr = $('#wFr').value.trim() || w.fr; n.es = $('#wEs').value.trim(); n.note = $('#wNote').value.trim(); saveWord(n); closeSheet(); refresh(); toast('Enregistré'); };
+  $('#wSave').onclick = () => { const n = clone(w); n.fr = $('#wFr').value.trim() || w.fr; n.es = $('#wEs').value.trim(); n.note = $('#wNote').value.trim(); n.pos = $('#wPos').value.trim(); const msg = storeEdited(w, n); closeSheet(); refresh(); toast(msg); };
   $('#wDel').onclick = () => { const b = $('#wDel'); if (!b.dataset.sure) { b.dataset.sure = 1; b.textContent = 'Confirmer la suppression'; return; } saveWord({ id: w.id, deleted: true }); closeSheet(); refresh(); toast('Mot supprimé'); };
 }
+const POS_LIST = ['n.m.', 'n.f.', 'n.m.pl.', 'n.f.pl.', 'n.m. et f.', 'v.', 'v. pron.', 'adj.', 'adv.', 'loc. verb.', 'loc. nom.', 'loc. adj.', 'loc. adv.', 'expr.', 'prép.', 'conj.', 'interj.'];
 /* the words of a deck that are in « Mes mots » (same rule as the n/total count of the deck list) */
 const deckIds = d => new Set(d.cards.filter(c => hasWord(c.fr)).map(c => wordId(c.fr)));
 function openDeck(d) {
@@ -1222,7 +1253,7 @@ function openSettings() {
     const s = S.state.settings;
     root.innerHTML = `<h1 style="font-size:26px">Réglages</h1>
       <div class="field"><label for="sDir">Sens des cartes</label><select id="sDir"><option value="both"${s.dir === 'both' ? ' selected' : ''}>Les deux (FR → ES puis ES → FR)</option><option value="f"${s.dir === 'f' ? ' selected' : ''}>Français → espagnol</option><option value="r"${s.dir === 'r' ? ' selected' : ''}>Espagnol → français</option></select></div>
-      <div class="field"><label for="sNew">Nouvelles cartes par jour</label><select id="sNew">${[5, 10, 15, 20, 30, 50].map(n => `<option${n === s.newPerDay ? ' selected' : ''}>${n}</option>`).join('')}</select></div>
+      <div class="field"><label for="sNew">Nouvelles cartes par jour</label><select id="sNew">${[...new Set([10, 20, 30, 50, 80, 100, 120, 150, 180, 200, s.newPerDay])].sort((a, b) => a - b).map(n => `<option${n === s.newPerDay ? ' selected' : ''}>${n}</option>`).join('')}</select></div>
       <div class="field"><label for="sRate">Vitesse de lecture audio</label><select id="sRate">${[[0.75, 'Lente'], [0.9, 'Posée'], [1, 'Normale'], [1.15, 'Rapide']].map(([n, l]) => `<option value="${n}"${n === s.rate ? ' selected' : ''}>${l}</option>`).join('')}</select></div>
       <h2>Sauvegarde</h2>
       <p class="muted small">${PWA ? 'Ton carnet est enregistré sur cet appareil, sans synchronisation. Garde une sauvegarde de temps en temps ; elle sert aussi à passer tes mots de la version Claude à cette app (Réglages → Copier la sauvegarde, là-bas, puis Importer ici).' : S.cloud === 'ok' ? 'Ton carnet est synchronisé avec ton compte Claude : il te suit sur le téléphone et l’ordinateur.' : 'Ton carnet est enregistré dans ce navigateur. Connecte-toi à Claude pour le synchroniser entre appareils.'}${PWA ? '' : ' Tu peux aussi copier une sauvegarde.'}</p>
@@ -1259,9 +1290,10 @@ function startReview(onlyIds, opts = {}) {
     const draw = () => {
       if (!q.length) {
         root.innerHTML = `<div class="hero"><div class="kicker">Terminé</div><div class="big">${done}<small>${free ? 'mots revus' : 'cartes révisées'}</small></div><p class="lead">${free ? 'Les mots marqués « À revoir » reviennent dans tes révisions d’aujourd’hui.' : 'Bravo. Reviens demain : les cartes reviendront juste avant que tu les oublies.'}</p><div class="row" style="margin-top:14px"><button class="btn primary" id="toQuiz">Mettre en pratique</button><button class="btn" id="fin">Fermer</button></div></div>`;
+        tools.innerHTML = '';
         $('#fin', root).onclick = closePage; $('#toQuiz', root).onclick = () => { closePage(); (opts.onQuiz || startQuiz)(); }; return;
       }
-      const c = q[0]; const w = S.words[c.id]; if (!w || w.deleted) { q.shift(); draw(); return; }
+      const c = q[0]; c.id = liveId(c.id); const w = S.words[c.id]; if (!w || w.deleted) { q.shift(); shown = false; draw(); return; }
       const ex = (w.ex || [])[0]; const st = cardState(w, c.d);
       const prev = [0, 1, 2, 3].map(g => { const n = srsNext(st, g); return g === 0 ? '< 1 min' : ivlLabel(n.ivl); });
       const front = c.d === 'f'
@@ -1278,7 +1310,8 @@ function startReview(onlyIds, opts = {}) {
           : `<div class="grades">${['À revoir', 'Difficile', 'Bien', 'Facile'].map((l, g) => `<button class="g${g}" data-g="${g}">${l}<small>${prev[g]}</small></button>`).join('')}</div>`)
           : `<button class="btn primary" id="show" style="width:100%;margin-top:14px;min-height:56px">Voir la réponse</button>`}
         <p class="hint" style="text-align:center">${q.length} restant${free ? '' : 'e'}${q.length > 1 ? 's' : ''}${free ? ' · tout revoir : tes intervalles ne changent pas' : isNew(w, c.d) ? ' · nouvelle carte' : ''}</p>`;
-      tools.innerHTML = speakBtn('id="rSpeak"');
+      tools.innerHTML = `<button class="iconbtn" id="rEdit" aria-label="Modifier la carte" title="Modifier la carte (E)">${ico.edit}</button>` + speakBtn('id="rSpeak"');
+      $('#rEdit', tools).addEventListener('click', () => { const v = S.words[liveId(c.id)]; if (v && !v.deleted) openWord(v); });
       $('#rSpeak', tools)?.addEventListener('click', e => speak(shown || c.d === 'f' ? w.fr : '', e.currentTarget));
       $('#ctx', root)?.addEventListener('click', () => { $('#ctxBox', root).innerHTML = `<div class="ex" style="margin-top:14px;text-align:left">${c.d === 'f' ? markBr(ex.fr) : blankBr(ex.fr)}</div>`; $('#ctx', root).remove(); });
       $('#show', root)?.addEventListener('click', () => { shown = true; draw(); if (c.d === 'r' && S.tts) speak(w.fr); });
@@ -1286,18 +1319,25 @@ function startReview(onlyIds, opts = {}) {
     };
     const grade = g => {
       if (free) {
-        const c = q.shift(), w = S.words[c.id];
+        const c = q.shift(); c.id = liveId(c.id); const w = S.words[c.id];
         if (g === 0) { if (w && !w.deleted && !isNew(w, c.d)) { const n = clone(w); n.srs[c.d] = Object.assign({}, n.srs[c.d], { due: TODAY() }); saveWord(n); } q.splice(Math.min(4, q.length), 0, c); }
         else done++;
         touch(); shown = false; draw(); return;
       }
-      const c = q.shift(); const w = clone(S.words[c.id]); w.srs = w.srs || {};
+      const c = q.shift(); c.id = liveId(c.id); const w0 = S.words[c.id]; if (!w0 || w0.deleted) { shown = false; draw(); return; } const w = clone(w0); w.srs = w.srs || {};
       w.srs[c.d] = srsNext(cardState(w, c.d), g); saveWord(w); touch();
       if (g === 0) q.splice(Math.min(4, q.length), 0, c); else done++;
       shown = false; draw();
     };
-    const key = e => { if (!$('#sheet').hidden || PAGES[PAGES.length - 1]?.title !== title || !root.isConnected) return; if (e.target.matches('input,textarea,select')) return; if (!shown && (e.key === ' ' || e.key === 'Enter')) { e.preventDefault(); shown = true; draw(); } else if (shown && (free ? /^[12]$/ : /^[1-4]$/).test(e.key)) grade(free ? (e.key === '1' ? 0 : 2) : +e.key - 1); };
+    const key = e => { if (!$('#sheet').hidden || PAGES[PAGES.length - 1]?.title !== title || !root.isConnected) return; if (e.target.matches('input,textarea,select')) return; if ((e.key === 'e' || e.key === 'E') && q.length && !e.ctrlKey && !e.metaKey && !e.altKey) { $('#rEdit')?.click(); return; } if (!shown && (e.key === ' ' || e.key === 'Enter')) { e.preventDefault(); shown = true; draw(); } else if (shown && (free ? /^[12]$/ : /^[1-4]$/).test(e.key)) grade(free ? (e.key === '1' ? 0 : 2) : +e.key - 1); };
     document.addEventListener('keydown', key); PAGES[PAGES.length - 1].cleanup = () => document.removeEventListener('keydown', key);
+    // after the word sheet (edit, delete), the same card again, with what changed
+    PAGES[PAGES.length - 1].onSheetClose = () => {
+      if (!root.isConnected) return;
+      const seen = new Set();
+      for (let k = 0; k < q.length; k++) { q[k].id = liveId(q[k].id); const id = free ? q[k].id : q[k].id + q[k].d; if (seen.has(id)) q.splice(k--, 1); else seen.add(id); }
+      draw();
+    };
     draw();
   });
 }
@@ -1323,7 +1363,7 @@ function localQuiz(n = 10, pool) {
       opts = [...new Set([...shuffle(same), ...shuffle(any)])].filter(x => norm(x) !== norm(sf.s)).slice(0, 3);
     }
     if (opts.length < 3) continue;
-    qs.push({ id: w.id, q: sf.e.fr.replace(/\[[^\]]+\]/, '___'), answer: sf.s, options: shuffle([sf.s, ...opts]), es: sf.e.es || '', why: `${w.fr} — ${w.es}` });
+    qs.push({ id: w.id, q: sf.e.fr.replace(/\[[^\]]+\]/, '___'), answer: sf.s, options: shuffle([sf.s, ...opts]), es: sf.e.es || '', why: `${w.fr} — ${w.es}`, own: true });
   }
   return qs;
 }
@@ -1361,11 +1401,13 @@ Réponds UNIQUEMENT avec un tableau JSON : [{"id": "id du mot", "q": "phrase ave
   } catch (e) { hideClaudeIfDenied(e); m.textContent = sampleErr(e); $$('.card.item', root).forEach(b => b.disabled = false); }
 }
 function runQuiz(root, qs, again) {
+  if (!root.isConnected) return; // Claude answered after the page was left
   let i = 0, score = 0; const missed = [];
   const draw = () => {
     if (i >= qs.length) {
+      const ms = []; for (const m of missed) { const v = S.words[liveId(m.id)] || m; if (!v.deleted && !ms.some(x => x.id === v.id)) ms.push(v); }
       root.innerHTML = `<div class="hero"><div class="kicker">Résultat</div><div class="big">${score}<small>/ ${qs.length}</small></div><p class="lead">${missed.length ? 'Les mots ratés reviennent dans tes révisions d’aujourd’hui.' : 'Sans faute !'}</p><div class="row" style="margin-top:14px"><button class="btn primary" id="again">Encore</button><button class="btn" id="fin">Fermer</button></div></div>
-        ${missed.length ? `<h2>À retravailler</h2><div class="card" style="padding:4px 16px">${missed.map(w => `<div class="wordrow" style="cursor:default"><div class="fr">${esc(w.fr)}</div><div class="es">${esc(w.es)}</div></div>`).join('')}</div>` : ''}`;
+        ${ms.length ? `<h2>À retravailler</h2><div class="card" style="padding:4px 16px">${ms.map(w => `<div class="wordrow" style="cursor:default"><div class="fr">${esc(w.fr)}</div><div class="es">${esc(w.es)}</div></div>`).join('')}</div>` : ''}`;
       $('#fin', root).onclick = closePage; $('#again', root).onclick = () => { closePage(); (again || startQuiz)(); };
       return;
     }
@@ -1380,15 +1422,23 @@ function runQuiz(root, qs, again) {
       for (const o of $$('.opt', root)) { o.disabled = true; if (norm(x.options[+o.dataset.k]) === norm(x.answer)) o.classList.add('right'); }
       if (!ok) b.classList.add('wrong');
       if (ok) score++;
-      const w = S.words[x.id];
+      x.id = liveId(x.id); const w = S.words[x.id];
       if (w && !w.deleted) { if (!ok) { const n = clone(w); n.srs = n.srs || {}; for (const d of DIRS()) if (!isNew(n, d)) n.srs[d] = Object.assign({}, n.srs[d], { due: TODAY() }); saveWord(n); missed.push(n); } }
       touch();
       const full = esc(typo(x.q)).replace('___', `<mark>${esc(x.answer)}</mark>`);
-      $('#fb', root).innerHTML = `<div class="fb ${ok ? 'ok' : 'ko'}"><div class="full">${full}</div>${x.es ? `<div class="muted small">${esc(x.es)}</div>` : ''}${x.why ? `<div class="small" style="margin-top:6px">${esc(x.why)}</div>` : ''}</div>
-        <div class="row" style="margin-top:12px">${speakBtn('id="qSpeak"')}<button class="btn primary grow" id="next">${i + 1 < qs.length ? 'Suivante' : 'Voir le résultat'}</button></div>`;
+      $('#fb', root).innerHTML = `<div class="fb ${ok ? 'ok' : 'ko'}"><div class="full">${full}</div>${x.es ? `<div class="muted small">${esc(x.es)}</div>` : ''}${x.why ? `<div class="small" id="qWhy" style="margin-top:6px">${esc(x.why)}</div>` : ''}</div>
+        <div class="row" style="margin-top:12px">${speakBtn('id="qSpeak"')}${w && !w.deleted ? `<button class="btn" id="qEdit" aria-label="Modifier le mot"><span class="bi" aria-hidden="true">${ico.edit}</span>Modifier</button>` : ''}<button class="btn primary grow" id="next">${i + 1 < qs.length ? 'Suivante' : 'Voir le résultat'}</button></div>`;
       $('#qSpeak', root)?.addEventListener('click', e => speak(x.q.replace('___', x.answer), e.currentTarget));
+      $('#qEdit', root)?.addEventListener('click', () => { const v = S.words[liveId(x.id)]; if (v && !v.deleted) openWord(v); });
       $('#next', root).onclick = () => { i++; draw(); }; $('#next', root).focus();
     });
+  };
+  // after the word sheet : the line « mot — traduction » of this question shows the corrected word
+  const top = PAGES[PAGES.length - 1];
+  if (top) top.onSheetClose = () => {
+    const x = qs[i]; if (!x || !root.isConnected) return; x.id = liveId(x.id); const v = S.words[x.id];
+    if (x.own && v && !v.deleted) { x.why = `${v.fr} — ${v.es}`; const el = $('#qWhy', root); if (el) el.textContent = x.why; }
+    if ((!v || v.deleted) && $('#qEdit', root)) $('#qEdit', root).remove();
   };
   draw();
 }
