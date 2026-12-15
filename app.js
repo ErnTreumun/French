@@ -44,7 +44,7 @@ let toastT;
 function toast(msg) { const t = $('#toast'); t.textContent = msg; t.hidden = false; clearTimeout(toastT); toastT = setTimeout(() => { t.hidden = true; }, 2600); }
 
 /* ================= State ================= */
-const defState = () => ({ settings: { dir: 'both', newPerDay: 20, fs: 19, rate: 0.9 }, grammar: {}, stats: { days: {} }, read: {}, favs: {}, upd: 0 });
+const defState = () => ({ settings: { dir: 'both', newPerDay: 20, newOrder: 'mix', fs: 19, rate: 0.9 }, grammar: {}, stats: { days: {} }, read: {}, favs: {}, upd: 0 });
 const S = {
   decks: [], deckById: {}, lessons: [], lessonById: {}, stories: [], news: [], newsDb: [], newsImported: [],
   words: LS.get('words', {}),
@@ -672,45 +672,146 @@ document.addEventListener('keydown', e => {
   if (e.key === 'Escape') { if (!$('#sheet').hidden) closeSheet(); else if (PAGES.length) closePage(); }
 });
 
-/* ================= SRS (SM-2, Anki-like) ================= */
+/* ================= SRS (SM-2, the way Anki schedules and orders cards) =================
+   A card is new (never answered), learning (answered, not graduated yet : reps 0) or a review card (reps ≥ 1).
+   - New cards go through two learning steps in the session (Anki's 1 min / 10 min) before graduating to 1 day ;
+     a forgotten review card goes through one (relearning). Learning cards come back a few cards later.
+   - Review intervals get Anki's fuzz, so the words added on the same day do not keep coming back together.
+   - Order : reviews by relative overdueness (the cards most likely forgotten first), at random among equals ;
+     new cards in the order chosen in the settings (by default the words added today or yesterday, then at random,
+     the same draw all day long ; the reverse cards of words already started take one slot in two), spread evenly
+     among the reviews ; learning cards due today first ; the two directions of a word kept apart. */
 const DIRS = () => S.state.settings.dir === 'both' ? ['f', 'r'] : [S.state.settings.dir];
 function cardState(w, d) { return (w.srs && w.srs[d]) || null; }
 function isNew(w, d) { const c = cardState(w, d); return !c || !c.reps && !c.last; }
-function srsNext(c, g) {
+const isLearning = c => !!c && !c.reps && !!c.last;
+// a number in [0, 1) that only depends on the text : the same draw for the same card, day or answer
+const hash01 = s => { let h = 2166136261; for (let i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 16777619); } h ^= h >>> 15; h = Math.imul(h, 2246822507); h ^= h >>> 13; h = Math.imul(h, 3266489909); h ^= h >>> 16; return (h >>> 0) / 4294967296; };
+// Anki's fuzz (rslib scheduler/states/fuzz.rs) : none under 2.5 days, then ±(1 day + 15 % of days 2.5–7 + 10 % of 7–20 + 5 % beyond)
+const FUZZ = [[2.5, 7, 0.15], [7, 20, 0.1], [20, Infinity, 0.05]];
+function fuzzIvl(ivl, min, f) {
+  min = Math.max(1, min || 1); ivl = Math.max(min, ivl);
+  if (f == null || ivl < 2.5) return Math.round(ivl);
+  const delta = FUZZ.reduce((d, [a, b, k]) => d + k * Math.max(0, Math.min(ivl, b) - a), 1);
+  const lo = Math.max(min, Math.round(ivl - delta)); let hi = Math.max(lo, Math.round(ivl + delta));
+  if (hi === lo && hi > 2) hi = lo + 1;
+  return Math.floor(lo + f * (1 + hi - lo));
+}
+/* g : 0 À revoir, 1 Difficile, 2 Bien, 3 Facile. seed (the card) : with it the interval is fuzzed, always the same way
+   for the same card and answer, so what the buttons show is what is saved. n.step : the learning step (0, then 1 = last) */
+function srsNext(c, g, seed) {
   const t = TODAY(); const n = Object.assign({ ivl: 0, ease: 2.5, reps: 0, lapses: 0 }, c || {});
-  if (g === 0) { n.lapses++; n.reps = 0; n.ivl = 0; n.ease = Math.max(1.3, n.ease - 0.2); n.due = t; }
-  else if (g === 1) { n.ivl = n.reps ? Math.max(1, Math.round(n.ivl * 1.2)) : 1; n.ease = Math.max(1.3, n.ease - 0.15); n.reps++; n.due = t + n.ivl; }
-  else if (g === 2) { n.ivl = n.reps === 0 ? 1 : n.reps === 1 ? 3 : Math.max(n.ivl + 1, Math.round(n.ivl * n.ease)); n.reps++; n.due = t + n.ivl; }
-  else { n.ivl = n.reps === 0 ? 4 : Math.max(n.ivl + 2, Math.round(n.ivl * n.ease * 1.3)); n.ease += 0.15; n.reps++; n.due = t + n.ivl; }
+  const f = seed == null ? null : hash01(`${seed}|${n.reps}|${n.lapses}|${n.ivl}`);
+  if (!n.reps) {
+    // new or learning : the ease and the forgotten count do not move (Anki)
+    const relearn = !!n.last && n.lapses > 0, last = relearn || n.step === 1;
+    if (g === 3 || (g === 2 && last)) { n.ivl = g === 2 ? 1 : relearn ? 2 : fuzzIvl(4, 1, f); n.reps = 1; n.due = t + n.ivl; delete n.step; }
+    else { n.step = relearn ? 1 : g === 2 ? 1 : g === 1 && n.step === 1 ? 1 : 0; n.ivl = 0; n.due = t; }
+  } else if (g === 0) { n.lapses++; n.reps = 0; n.ivl = 0; n.step = 1; n.ease = Math.max(1.3, n.ease - 0.2); n.due = t; }
+  else {
+    // Anki's SM-2 : days late count (half for Bien, all for Facile) ; Difficile > previous, Bien > Difficile, Facile > Bien
+    const late = Math.max(0, t - (n.due == null ? t : n.due)), cur = Math.max(1, n.ivl);
+    const hard = fuzzIvl(cur * 1.2, cur + 1, f);
+    if (g === 1) { n.ivl = hard; n.ease = Math.max(1.3, n.ease - 0.15); }
+    else {
+      const good = fuzzIvl((cur + late / 2) * n.ease, hard + 1, f);
+      if (g === 2) n.ivl = good;
+      else { n.ivl = fuzzIvl((cur + late) * n.ease * 1.3, good + 1, f); n.ease += 0.15; }
+    }
+    n.reps++; n.due = t + n.ivl; delete n.step;
+  }
   n.last = t; if (!n.first) n.first = t; return n;
 }
-const ivlLabel = d => d <= 0 ? '< 1 j' : d < 30 ? d + ' j' : d < 365 ? Math.round(d / 30) + ' mois' : (d / 365).toFixed(1).replace('.0', '') + ' an';
-function introducedToday() { const t = TODAY(); let n = 0; for (const w of liveWords()) for (const d of ['f', 'r']) { const c = cardState(w, d); if (c && c.first === t) n++; } return n; }
-function dueCount() {
-  const t = TODAY(); let due = 0, fresh = 0;
-  for (const w of liveWords()) for (const d of DIRS()) {
-    if (isNew(w, d)) { if (d === 'r' && DIRS().length === 2 && isNew(w, 'f')) continue; fresh++; }
-    else if (cardState(w, d).due <= t) due++;
-  }
-  const newLeft = Math.max(0, S.state.settings.newPerDay - introducedToday());
-  return { due, fresh: Math.min(fresh, newLeft), total: due + Math.min(fresh, newLeft) };
+// what an answer brings back in the session : how many cards later a learning card comes back (À revoir 1 min, Difficile 6 min, 10 min)
+// a word missed in « Pratiquer » or « Tout revoir » comes back today ; a review card not due yet keeps as interval only the days
+// really elapsed, so that « Bien » does not multiply an interval the word did not hold
+function pullToday(c) {
+  const t = TODAY(), n = Object.assign({}, c, { due: t });
+  if (c && c.reps && c.due > t) n.ivl = Math.max(1, Math.min(c.ivl || 1, t - (c.last == null ? t : c.last)));
+  return n;
 }
-function buildQueue(onlyIds) {
-  const t = TODAY(); const due = [], fresh = [];
+const learnGap = (before, g) => g === 0 ? 3 : g === 1 && !(before && before.reps) && !(before && (before.step === 1 || before.lapses)) ? 6 : 10;
+const gradeLabel = (st, g, seed) => { const n = srsNext(st, g, seed); return n.reps ? ivlLabel(n.ivl) : g === 0 ? '< 1 min' : learnGap(st, g) === 6 ? '< 6 min' : '< 10 min'; };
+const dec1 = x => String(Math.round(x * 10) / 10).replace('.', ',');
+const ivlLabel = d => d <= 0 ? '< 1 j' : d < 30 ? d + ' j' : d < 365 ? dec1(d / 30) + ' mois' : dec1(d / 365) + (Math.round(d / 36.5) >= 20 ? ' ans' : ' an');
+function introducedToday() { const t = TODAY(); let n = 0; for (const w of liveWords()) for (const d of ['f', 'r']) { const c = cardState(w, d); if (c && c.first === t) n++; } return n; }
+// a learning card answered in a session : when it may come back (its step, 1 / 6 / 10 min, as in Anki). Older states : at once
+const learnReady = c => !c.at || Date.now() - c.at >= (c.wait || 0) * 60000;
+const waitGap = c => (c.wait || 0) <= 1 ? 3 : c.wait <= 6 ? 6 : 10;
+// the cards that can be studied today : learning cards due today (ready ones first, the others a few cards later), reviews
+// most at risk first, and new ones in their order. count : only how many (the badge, the home page) — no sorting
+function gatherCards(onlyIds, count) {
+  const t = TODAY(), dirs = DIRS(), both = dirs.length === 2, learn = [], wait = [], due = [], fresh = [], sib = [];
+  let sibToday = 0, freshToday = 0;
   for (const w of liveWords()) {
+    // today's new cards, all words : reverse cards of words started earlier vs the others (to share the day's slots)
+    for (const d of dirs) { const c = cardState(w, d); if (c && c.first === t) { const cf = d === 'r' && both ? cardState(w, 'f') : null; if (cf && cf.first < t) sibToday++; else freshToday++; } }
     if (onlyIds && !onlyIds.has(w.id)) continue;
-    for (const d of DIRS()) {
-      if (isNew(w, d)) { if (d === 'r' && DIRS().length === 2 && isNew(w, 'f')) continue; fresh.push({ id: w.id, d }); }
-      else if (cardState(w, d).due <= t) due.push({ id: w.id, d, due: cardState(w, d).due });
+    for (const d of dirs) {
+      if (isNew(w, d)) {
+        // the reverse card waits for the day after the first one (Anki : bury new siblings) ; then it has its own share
+        if (d === 'r' && both) { const cf = cardState(w, 'f'); if (isNew(w, 'f') || (cf && cf.first >= t)) continue; sib.push({ id: w.id, d, k: cf.first || 0 }); }
+        else fresh.push({ id: w.id, d });
+      } else {
+        const c = cardState(w, d); if (c.due > t) continue;
+        if (isLearning(c) && c.due >= t) (learnReady(c) ? learn : wait).push({ id: w.id, d, g: waitGap(c) });
+        else due.push({ id: w.id, d, k: (t - c.due) / Math.max(1, c.ivl || 0), l: isLearning(c) });
+      }
     }
   }
-  fresh.sort((a, b) => (S.words[a.id].added || 0) - (S.words[b.id].added || 0));
-  const newLeft = onlyIds ? S.state.settings.newPerDay : Math.max(0, S.state.settings.newPerDay - introducedToday());
-  const q = shuffle(due).concat(fresh.slice(0, newLeft));
-  // interleave new cards among reviews
-  const rev = q.filter(c => !isNew(S.words[c.id], c.d)), nw = q.filter(c => isNew(S.words[c.id], c.d));
-  const out = []; while (rev.length || nw.length) { if (rev.length) out.push(rev.shift()); if (rev.length) out.push(rev.shift()); if (nw.length) out.push(nw.shift()); }
+  if (count) { const l = due.filter(x => x.l).length; return { learn: learn.length + wait.length + l, due: due.length - l, fresh: fresh.length + sib.length }; }
+  for (const c of due) c.r = Math.random();
+  due.sort((a, b) => b.k - a.k || a.r - b.r);
+  const ord = S.state.settings.newOrder || 'mix', add = c => S.words[c.id].added || 0;
+  if (ord === 'old') fresh.sort((a, b) => add(a) - add(b));
+  else if (ord === 'recent') fresh.sort((a, b) => add(b) - add(a));
+  else {
+    // at random, the same draw all day ; 'mix' : the words added today or yesterday before the others
+    const recent = c => ord === 'mix' && dayIdx(new Date(add(c))) >= t - 1 ? 0 : 1;
+    const keyed = fresh.map(c => [recent(c) + hash01(`${c.id}|${t}`), c]).sort((a, b) => a[0] - b[0]);
+    fresh.length = 0; for (const [, c] of keyed) fresh.push(c);
+  }
+  // reverse cards of words already started : oldest started first, half of the day's new cards (counted over the whole
+  // day, so that stopping and coming back does not tilt it) ; what one list cannot use goes to the other
+  sib.sort((a, b) => a.k - b.k);
+  const half = S.state.settings.newPerDay / 2, needS = Math.max(0, Math.ceil(half) - sibToday), needF = Math.max(0, Math.floor(half) - freshToday);
+  const nw = [], alt = (A, B) => { for (let i = 0, j = 0; i < A.length || j < B.length;) { if (i < A.length) nw.push(A[i++]); if (j < B.length) nw.push(B[j++]); } };
+  const ahead = needS - needF;
+  if (ahead > 0) { nw.push(...sib.slice(0, ahead)); alt(fresh, sib.slice(ahead)); }
+  else if (ahead < 0) { nw.push(...fresh.slice(0, -ahead)); alt(fresh.slice(-ahead), sib); }
+  else alt(fresh, sib);
+  const ids = x => ({ id: x.id, d: x.d });
+  return { learn: learn.map(ids), wait: wait.map(x => ({ id: x.id, d: x.d, g: x.g })), due: due.map(ids), fresh: nw.map(ids) };
+}
+const newLeftFor = onlyIds => onlyIds ? S.state.settings.newPerDay : Math.max(0, S.state.settings.newPerDay - introducedToday());
+function dueCount() {
+  const g = gatherCards(null, true), fresh = Math.min(g.fresh, newLeftFor());
+  return { due: g.due, learn: g.learn, fresh, total: g.due + g.learn + fresh };
+}
+// « 3 à revoir · 1 en cours · 5 nouvelles » (only what there is ; « rien à réviser » when nothing)
+const countsLine = (rev, learn, fresh) => [rev && `${rev} à revoir`, learn && `${learn} en cours`, fresh && `${fresh} nouvelle${fresh > 1 ? 's' : ''}`].filter(Boolean).join(' · ') || 'rien à réviser';
+/* the two directions of a word in a queue : at least 4 other cards between them when the queue allows it. The second one
+   moves 5 places after the first ; if the queue is too short for that, it goes last and the first 5 places before */
+function keepApart(out) {
+  const pos = new Map();
+  for (let i = 0, guard = 0; i < out.length; i++) {
+    const id = out[i].id, a = pos.get(id);
+    if (a == null || i - a >= 5 || guard > 4 * out.length) { if (a == null) pos.set(id, i); continue; }
+    const [c] = out.splice(i, 1);
+    if (a + 5 <= out.length) out.splice(a + 5, 0, c);
+    else { const [f] = out.splice(a, 1); out.splice(Math.max(0, out.length - 4), 0, f); out.push(c); }
+    pos.clear(); i = -1; guard++;
+  }
   return out;
+}
+function buildQueue(onlyIds) {
+  const g = gatherCards(onlyIds), rev = g.due, nw = g.fresh.slice(0, newLeftFor(onlyIds));
+  // Anki's intersperser : the new cards evenly among the reviews
+  const out = [], ratio = (rev.length + 1) / (nw.length + 1); let i = 0, j = 0;
+  while (i < rev.length || j < nw.length) out.push(j < nw.length && (i >= rev.length || (j + 1) * ratio < i + 1) ? nw[j++] : rev[i++]);
+  out.unshift(...g.learn);
+  for (const c of g.wait) out.splice(Math.min(out.length, c.g), 0, { id: c.id, d: c.d });
+  return keepApart(out);
 }
 
 /* ================= Words ================= */
@@ -761,7 +862,7 @@ function renderToday(v) {
   <div class="hero">
     <div class="kicker">${esc(frDate(ymd()))}</div>
     ${words.length ? `<div class="big">${dc.total}<small>${dc.total === 1 ? 'carte à réviser' : 'cartes à réviser'}</small></div>
-    <p class="lead">${dc.due} à revoir · ${dc.fresh} nouvelles · ${words.length} mots dans ton carnet${st ? ` · série de ${st} jour${st > 1 ? 's' : ''}` : ''}</p>
+    <p class="lead">${countsLine(dc.due, dc.learn, dc.fresh)} · ${words.length} mots dans ton carnet${st ? ` · série de ${st} jour${st > 1 ? 's' : ''}` : ''}</p>
     <div class="row" style="margin-top:14px"><button class="btn primary" id="goRev" ${dc.total ? '' : 'disabled'}>Réviser</button><button class="btn" id="goQuiz" ${words.length >= 4 ? '' : 'disabled'}>Mettre en pratique</button></div>`
     : `<h1 style="font-size:26px">Ton carnet est vide pour l’instant</h1><p class="lead">Lis un article ou un récit et touche un mot pour le chercher et l’ajouter, ou pioche dans un paquet thématique (escalade, maths, politique…).</p><div class="row" style="margin-top:14px"><button class="btn primary" id="goDecks">Voir les paquets</button></div>`}
   </div>
@@ -1168,7 +1269,7 @@ function renderMots(v) {
     else if (S.sort === 'hard') list.sort((a, b) => lapses(b) - lapses(a));
     else list.sort((a, b) => stripArt(a.fr).localeCompare(stripArt(b.fr), 'fr'));
     body = `<div class="row mots-head" style="justify-content:space-between;flex-wrap:nowrap"><h1>Mes mots</h1><div class="row" style="gap:4px;flex-wrap:nowrap"><button class="btn small" id="addW" aria-label="Ajouter un mot à la main" title="Ajouter un mot lu ou entendu ailleurs"><span class="bi" aria-hidden="true">${ico.plus}</span><span class="lbl">Ajouter</span></button><button class="iconbtn" id="settings" aria-label="Réglages">${ico.gear}</button></div></div>
-      <p class="lead">${words.length} mot${words.length > 1 ? 's' : ''} · ${dc.due} à revoir · ${dc.fresh} nouveaux aujourd’hui</p>
+      <p class="lead">${words.length} mot${words.length > 1 ? 's' : ''} · ${countsLine(dc.due, dc.learn, dc.fresh)}</p>
       <div class="row" style="margin:14px 0 6px"><button class="btn primary" id="rev" ${dc.total ? '' : 'disabled'}>Réviser${dc.total ? ' (' + dc.total + ')' : ''}</button><button class="btn" id="quiz" ${words.length >= 4 ? '' : 'disabled'}>Pratiquer</button>${S.sample ? `<button class="btn" id="write" ${words.length ? '' : 'disabled'}>Écrire</button>` : ''}</div>
       ${words.length ? `<div class="row" style="margin:14px 0 4px"><input type="search" id="q" placeholder="Chercher (français ou espagnol)" value="${esc(S.q)}" style="flex:1 1 180px"><select id="sort" style="width:auto">${[['recent', 'Récents'], ['due', 'À revoir'], ['hard', 'Difficiles'], ['az', 'A → Z']].map(([k, l]) => `<option value="${k}"${S.sort === k ? ' selected' : ''}>${l}</option>`).join('')}</select></div>
       <div id="wlist">${list.slice(0, 400).map(w => { const nd = nextDue(w); return `<div class="wordrow" data-w="${esc(w.id)}" tabindex="0" role="button"><div class="fr">${esc(w.fr)} <span class="pos">${esc(w.pos || '')}</span></div><div class="es">${esc(w.es || '—')}</div><div class="due">${nd < 0 ? '<span class="tag green">nouveau</span>' : nd <= t ? '<span class="tag red">à revoir</span>' : 'dans ' + ivlLabel(nd - t)}</div></div>`; }).join('')}</div>`
@@ -1472,6 +1573,7 @@ function openSettings() {
     root.innerHTML = `<h1 style="font-size:26px">Réglages</h1>
       <div class="field"><label for="sDir">Sens des cartes</label><select id="sDir"><option value="both"${s.dir === 'both' ? ' selected' : ''}>Les deux (FR → ES puis ES → FR)</option><option value="f"${s.dir === 'f' ? ' selected' : ''}>Français → espagnol</option><option value="r"${s.dir === 'r' ? ' selected' : ''}>Espagnol → français</option></select></div>
       <div class="field"><label for="sNew">Nouvelles cartes par jour</label><select id="sNew">${[...new Set([10, 20, 30, 50, 80, 100, 120, 150, 180, 200, s.newPerDay])].sort((a, b) => a - b).map(n => `<option${n === s.newPerDay ? ' selected' : ''}>${n}</option>`).join('')}</select></div>
+      <div class="field"><label for="sOrd">Ordre des nouvelles cartes</label><select id="sOrd">${[['mix', 'Récentes, puis au hasard'], ['random', 'Au hasard'], ['recent', 'Les plus récentes d’abord'], ['old', 'Les plus anciennes d’abord']].map(([v, l]) => `<option value="${v}"${v === (s.newOrder || 'mix') ? ' selected' : ''}>${l}</option>`).join('')}</select><p class="hint" style="margin:6px 0 0">Comme dans Anki, les nouvelles cartes sont réparties entre les révisions, qui commencent par les cartes que tu risques le plus d’oublier. « Récentes, puis au hasard » : les mots ajoutés hier et aujourd’hui passent en premier, puis les autres au hasard. « Au hasard » : chaque jour, un nouveau tirage parmi les cartes jamais vues.</p></div>
       <div class="field"><label for="sRate">Vitesse de lecture audio</label><select id="sRate">${[[0.75, 'Lente'], [0.9, 'Posée'], [1, 'Normale'], [1.15, 'Rapide']].map(([n, l]) => `<option value="${n}"${n === s.rate ? ' selected' : ''}>${l}</option>`).join('')}</select></div>
       <h2>Sauvegarde</h2>
       <p class="muted small">${PWA ? 'Ton carnet est enregistré sur cet appareil, sans synchronisation. Garde une sauvegarde de temps en temps ; elle sert aussi à passer tes mots de la version Claude à cette app (Réglages → Copier la sauvegarde, là-bas, puis Importer ici).' : S.cloud === 'ok' ? 'Ton carnet est synchronisé avec ton compte Claude : il te suit sur le téléphone et l’ordinateur.' : 'Ton carnet est enregistré dans ce navigateur. Connecte-toi à Claude pour le synchroniser entre appareils.'}${PWA ? '' : ' Tu peux aussi copier une sauvegarde.'}</p>
@@ -1482,6 +1584,7 @@ function openSettings() {
       <h2>Statistiques</h2><div class="stat"><div><b>${liveWords().length}</b>mots</div><div><b>${streak()}</b>jours de série</div><div><b>${Object.values(S.state.stats.days).reduce((a, b) => a + b, 0)}</b>activités (120 j)</div></div>`;
     $('#sDir', root).onchange = e => { s.dir = e.target.value; saveState(); };
     $('#sNew', root).onchange = e => { s.newPerDay = +e.target.value; saveState(); };
+    $('#sOrd', root).onchange = e => { s.newOrder = e.target.value; saveState(); };
     $('#sRate', root).onchange = e => { s.rate = +e.target.value; saveState(); };
     if (PWA) bindPwaSettings(root);
     $('#dl', root)?.addEventListener('click', () => saveBackupFile());
@@ -1502,8 +1605,18 @@ function startReview(onlyIds, opts = {}) {
   const free = !!opts.free;
   const q = free ? shuffle([...(onlyIds || [])].map(id => S.words[id]).filter(w => w && !w.deleted)).map(w => ({ id: w.id, d: pick(DIRS()) })) : buildQueue(onlyIds);
   if (!q.length) { toast('Rien à réviser pour l’instant'); return; }
-  let done = 0, shown = false;
+  let done = 0, answered = 0, shown = false;
   const title = opts.title || 'Révision';
+  // what is left : a new card or one at the first learning step needs two more answers, the others one (progress bar) ;
+  // and how many new / learning / review cards, as in Anki
+  const left = () => {
+    const n = { steps: 0, new: 0, learn: 0, rev: 0 };
+    for (const x of q) {
+      const ww = S.words[liveId(x.id)]; if (!ww || ww.deleted) continue; const st = cardState(ww, x.d);
+      if (isNew(ww, x.d)) { n.new++; n.steps += 2; } else if (isLearning(st)) { n.learn++; n.steps += st.step === 0 && !st.lapses ? 2 : 1; } else { n.rev++; n.steps++; }
+    }
+    return n;
+  };
   openPage(title, (root, tools) => {
     const draw = () => {
       if (!q.length) {
@@ -1513,7 +1626,7 @@ function startReview(onlyIds, opts = {}) {
       }
       const c = q[0]; c.id = liveId(c.id); const w = S.words[c.id]; if (!w || w.deleted) { q.shift(); shown = false; draw(); return; }
       const ex = (w.ex || []).find(isMarked) || (w.ex || [])[0]; const st = cardState(w, c.d);
-      const prev = [0, 1, 2, 3].map(g => { const n = srsNext(st, g); return g === 0 ? '< 1 min' : ivlLabel(n.ivl); });
+      const prev = [0, 1, 2, 3].map(g => gradeLabel(st, g, c.id + '|' + c.d));
       const front = c.d === 'f'
         ? `<div class="dirl">Français → espagnol</div><div class="q">${esc(w.fr)}</div><div class="pos" style="margin-top:6px">${esc(w.pos || '')}</div>${ex && !shown ? `<div style="margin-top:12px"><button class="btn small ghost" id="ctx">Voir le contexte</button></div>` : ''}`
         : `<div class="dirl">Espagnol → français</div><div class="q" style="font-family:var(--ui)">${esc(w.es || '—')}</div><div class="pos" style="margin-top:6px">${esc(w.pos || '')}</div>${ex && !shown && isMarked(ex) ? `<div style="margin-top:12px"><button class="btn small ghost" id="ctx">Indice</button></div>` : ''}`;
@@ -1522,12 +1635,15 @@ function startReview(onlyIds, opts = {}) {
         : `<div class="a" style="font-family:var(--read)">${esc(w.fr)}</div>`) +
         (ex ? `<div class="ex" style="margin-top:14px;text-align:left">${markBr(ex.fr)}${ex.es ? `<span class="es">${esc(ex.es)}</span>` : ''}</div>` : '') +
         (w.note ? `<div class="tiny muted" style="margin-top:8px;text-align:left">${esc(w.note)}</div>` : '') : '';
-      root.innerHTML = `<div class="progress"><i style="width:${Math.round(100 * done / (done + q.length || 1))}%"></i></div>
+      const L = free ? null : left(), pct = free ? done / (done + q.length || 1) : answered / (answered + L.steps || 1);
+      const tag = isNew(w, c.d) ? 'nouvelle carte' : isLearning(st) ? (st.lapses ? 'à réapprendre' : 'en apprentissage') : '';
+      const counts = free ? '' : countsLine(L.rev, L.learn, L.new);
+      root.innerHTML = `<div class="progress"><i style="width:${Math.round(100 * pct)}%"></i></div>
         <div class="card flash" id="fc">${front}<div id="ctxBox"></div>${back}</div>
         ${shown ? (free ? `<div class="grades free"><button class="g0" data-g="0">À revoir<small>aujourd’hui</small></button><button class="g2" data-g="2">Je savais<small>sans changer</small></button></div>`
           : `<div class="grades">${['À revoir', 'Difficile', 'Bien', 'Facile'].map((l, g) => `<button class="g${g}" data-g="${g}">${l}<small>${prev[g]}</small></button>`).join('')}</div>`)
           : `<button class="btn primary" id="show" style="width:100%;margin-top:14px;min-height:56px">Voir la réponse</button>`}
-        <p class="hint" style="text-align:center">${q.length} restant${free ? '' : 'e'}${q.length > 1 ? 's' : ''}${free ? ' · tout revoir : tes intervalles ne changent pas' : isNew(w, c.d) ? ' · nouvelle carte' : ''}</p>`;
+        <p class="hint" style="text-align:center">${free ? `${q.length} restant${q.length > 1 ? 's' : ''} · tout revoir : tes intervalles ne changent pas` : counts + (tag ? ' — ' + tag : '')}</p>`;
       tools.innerHTML = `<button class="iconbtn" id="rEdit" aria-label="Modifier la carte" title="Modifier la carte (E)">${ico.edit}</button>` + speakBtn('id="rSpeak"');
       $('#rEdit', tools).addEventListener('click', () => { const v = S.words[liveId(c.id)]; if (v && !v.deleted) openWord(v); });
       $('#rSpeak', tools)?.addEventListener('click', e => speak(shown || c.d === 'f' ? w.fr : '', e.currentTarget));
@@ -1538,13 +1654,21 @@ function startReview(onlyIds, opts = {}) {
     const grade = g => {
       if (free) {
         const c = q.shift(); c.id = liveId(c.id); const w = S.words[c.id];
-        if (g === 0) { if (w && !w.deleted && !isNew(w, c.d)) { const n = clone(w); n.srs[c.d] = Object.assign({}, n.srs[c.d], { due: TODAY() }); saveWord(n); } q.splice(Math.min(4, q.length), 0, c); }
+        if (g === 0) { if (w && !w.deleted && !isNew(w, c.d)) { const n = clone(w); n.srs[c.d] = pullToday(n.srs[c.d]); saveWord(n); } q.splice(Math.min(4, q.length), 0, c); }
         else done++;
         touch(); shown = false; draw(); return;
       }
       const c = q.shift(); c.id = liveId(c.id); const w0 = S.words[c.id]; if (!w0 || w0.deleted) { shown = false; draw(); return; } const w = clone(w0); w.srs = w.srs || {};
-      w.srs[c.d] = srsNext(cardState(w, c.d), g); saveWord(w); touch();
-      if (g === 0) q.splice(Math.min(4, q.length), 0, c); else done++;
+      const before = cardState(w, c.d), n = w.srs[c.d] = srsNext(before, g, c.id + '|' + c.d);
+      if (!n.reps) { const gap = learnGap(before, g); n.at = Date.now(); n.wait = gap === 3 ? 1 : gap; } else { delete n.at; delete n.wait; }
+      saveWord(w); touch();
+      // still learning : back a few cards later (right away when the queue is short)
+      if (!n.reps) {
+        const p = Math.min(learnGap(before, g), q.length); q.splice(p, 0, c);
+        const s = q.findIndex((x, k) => k !== p && x.id === c.id && x.d !== c.d);
+        if (s >= 0 && Math.abs(s - p) < 5) { const [sb] = q.splice(s, 1); const at = q.indexOf(c); q.splice(Math.min(q.length, at + 5), 0, sb); }
+      } else done++;
+      answered++;
       shown = false; draw();
     };
     const key = e => { if (!$('#sheet').hidden || PAGES[PAGES.length - 1]?.title !== title || !root.isConnected) return; if (e.target.matches('input,textarea,select')) return; if ((e.key === 'e' || e.key === 'E') && q.length && !e.ctrlKey && !e.metaKey && !e.altKey) { $('#rEdit')?.click(); return; } if (!shown && (e.key === ' ' || e.key === 'Enter')) { e.preventDefault(); shown = true; draw(); } else if (shown && (free ? /^[12]$/ : /^[1-4]$/).test(e.key)) grade(free ? (e.key === '1' ? 0 : 2) : +e.key - 1); };
@@ -1641,7 +1765,7 @@ function runQuiz(root, qs, again) {
       if (!ok) b.classList.add('wrong');
       if (ok) score++;
       x.id = liveId(x.id); const w = S.words[x.id];
-      if (w && !w.deleted) { if (!ok) { const n = clone(w); n.srs = n.srs || {}; for (const d of DIRS()) if (!isNew(n, d)) n.srs[d] = Object.assign({}, n.srs[d], { due: TODAY() }); saveWord(n); missed.push(n); } }
+      if (w && !w.deleted) { if (!ok) { const n = clone(w); n.srs = n.srs || {}; for (const d of DIRS()) if (!isNew(n, d)) n.srs[d] = pullToday(n.srs[d]); saveWord(n); missed.push(n); } }
       touch();
       const full = esc(typo(x.q)).replace('___', `<mark>${esc(x.answer)}</mark>`);
       $('#fb', root).innerHTML = `<div class="fb ${ok ? 'ok' : 'ko'}"><div class="full">${full}</div>${x.es ? `<div class="muted small">${esc(x.es)}</div>` : ''}${x.why ? `<div class="small" id="qWhy" style="margin-top:6px">${esc(x.why)}</div>` : ''}</div>
