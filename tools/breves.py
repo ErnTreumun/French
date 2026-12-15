@@ -1,57 +1,77 @@
 #!/usr/bin/env python3
-"""Brèves du jour : titres et résumés des flux RSS de la presse française.
+"""Brèves du jour : titres et résumés des flux RSS de la presse française, et l'agenda « Que faire à Paris ? ».
 
-Écrit data/news/AAAA-MM-JJ-breves.json (date de Paris). Lancé matin et soir par
-.github/workflows/carnet.yml ; le passage du soir complète celui du matin.
+Écrit data/news/AAAA-MM-JJ-breves.json (date de Paris). Lancé plusieurs fois par jour par
+.github/workflows/carnet.yml ; chaque passage complète les précédents.
 Seuls le titre, le résumé publié dans le flux et le lien vers l'article sont repris.
+Écrit aussi data/flux.json : l'état de chaque flux lors des derniers passages (téléchargé ou non,
+nombre d'articles, combien écartés et pourquoi), pour comprendre depuis le dépôt pourquoi une source
+n'apporte rien. L'app ne lit pas ce fichier.
 Bibliothèque standard uniquement.
 
 Usage : python3 tools/breves.py
 Test  : python3 tools/breves.py --dir DOSSIER --today 2026-12-11 --now 2026-12-11T06:00:00+01:00 --data DOSSIER_DATA
-        (le flux n° i est lu dans DOSSIER/i.xml au lieu d'Internet)
+        (le flux n° i est lu dans DOSSIER/i.xml, ou DOSSIER/i.json pour l'agenda, au lieu d'Internet)
 """
-import argparse, datetime as dt, email.utils, hashlib, html, json, os, re, sys, urllib.request
+import argparse, collections, datetime as dt, email.utils, glob, hashlib, html, json, os, re, sys, time
+import urllib.parse, urllib.request
 import xml.etree.ElementTree as ET
 
-FEEDS = [  # (rubrique, source, url) : l'ordre compte, en cas d'égalité la première source passe devant
-    ('France', 'Le Monde', 'https://www.lemonde.fr/politique/rss_full.xml'),
-    ('France', 'franceinfo', 'https://www.francetvinfo.fr/politique.rss'),
-    ('France', 'France 24', 'https://www.france24.com/fr/france/rss'),
-    ('France', 'Le Figaro', 'https://www.lefigaro.fr/rss/figaro_politique.xml'),
-    # Monde : une brève par flux à tour de rôle, d'où l'alternance des régions
-    ('Monde', 'Le Monde', 'https://www.lemonde.fr/international/rss_full.xml'),
-    ('Monde', 'Le Monde', 'https://www.lemonde.fr/afrique/rss_full.xml'),
-    ('Monde', 'Le Monde', 'https://www.lemonde.fr/asie-pacifique/rss_full.xml'),
-    ('Monde', 'Le Monde', 'https://www.lemonde.fr/ameriques/rss_full.xml'),
-    ('Monde', 'France 24', 'https://www.france24.com/fr/afrique/rss'),
-    ('Monde', 'France 24', 'https://www.france24.com/fr/asie-pacifique/rss'),
-    ('Monde', 'France 24', 'https://www.france24.com/fr/am%C3%A9riques/rss'),
-    ('Monde', 'franceinfo', 'https://www.francetvinfo.fr/monde.rss'),
-    ('Monde', 'Le Figaro', 'https://www.lefigaro.fr/rss/figaro_international.xml'),
-    ('Monde', 'France 24', 'https://www.france24.com/fr/europe/rss'),
-    ('Paris', 'Le Parisien', 'https://feeds.leparisien.fr/leparisien/rss/paris-75'),
-    ('Paris', 'Sortir à Paris', 'https://www.sortiraparis.com/rss/sortir'),
-    ('Sciences', 'Le Monde', 'https://www.lemonde.fr/sciences/rss_full.xml'),
+QFAP = 'https://opendata.paris.fr/api/explore/v2.1/catalog/datasets/que-faire-a-paris-/records'
+# (clé, rubrique, groupe, source, url, options)
+# rubrique : quota du jour (France, Monde, Paris, Sciences). groupe : les brèves alternent d'abord entre les groupes
+# d'une rubrique (régions du monde ; actualité de Paris / agenda), puis entre les flux d'un même groupe ; c'est aussi
+# l'étiquette affichée dans l'app pour le monde (Afrique, Asie…).
+# options : 'sans_resume' = le flux ne donne pas de résumé (Le Parisien) : on garde le titre seul ;
+#           'agenda' = API « Que faire à Paris ? » au lieu d'un flux RSS.
+FEEDS = [
+    ('lemonde-politique', 'France', 'France', 'Le Monde', 'https://www.lemonde.fr/politique/rss_full.xml', ''),
+    ('franceinfo-politique', 'France', 'France', 'franceinfo', 'https://www.francetvinfo.fr/politique.rss', ''),
+    ('f24-france', 'France', 'France', 'France 24', 'https://www.france24.com/fr/france/rss', ''),
+    ('figaro-politique', 'France', 'France', 'Le Figaro', 'https://www.lefigaro.fr/rss/figaro_politique.xml', ''),
+    ('lemonde-international', 'Monde', 'Monde', 'Le Monde', 'https://www.lemonde.fr/international/rss_full.xml', ''),
+    ('lemonde-afrique', 'Monde', 'Afrique', 'Le Monde', 'https://www.lemonde.fr/afrique/rss_full.xml', ''),
+    ('lemonde-asie', 'Monde', 'Asie', 'Le Monde', 'https://www.lemonde.fr/asie-pacifique/rss_full.xml', ''),
+    ('lemonde-ameriques', 'Monde', 'Amériques', 'Le Monde', 'https://www.lemonde.fr/ameriques/rss_full.xml', ''),
+    ('f24-afrique', 'Monde', 'Afrique', 'France 24', 'https://www.france24.com/fr/afrique/rss', ''),
+    ('f24-asie', 'Monde', 'Asie', 'France 24', 'https://www.france24.com/fr/asie-pacifique/rss', ''),
+    ('f24-ameriques', 'Monde', 'Amériques', 'France 24', 'https://www.france24.com/fr/am%C3%A9riques/rss', ''),
+    ('franceinfo-monde', 'Monde', 'Monde', 'franceinfo', 'https://www.francetvinfo.fr/monde.rss', ''),
+    ('figaro-international', 'Monde', 'Monde', 'Le Figaro', 'https://www.lefigaro.fr/rss/figaro_international.xml', ''),
+    ('f24-europe', 'Monde', 'Europe', 'France 24', 'https://www.france24.com/fr/europe/rss', ''),
+    ('actu-paris', 'Paris', 'Paris', 'actu.fr', 'https://actu.fr/paris/rss.xml', ''),
+    ('france3-paris', 'Paris', 'Paris', 'France 3 Paris', 'https://france3-regions.franceinfo.fr/paris-ile-de-france/rss', ''),
+    ('20minutes-paris', 'Paris', 'Paris', '20 Minutes', 'https://www.20minutes.fr/feeds/rss-paris.xml', ''),
+    ('leparisien-paris', 'Paris', 'Paris', 'Le Parisien', 'https://feeds.leparisien.fr/leparisien/rss/paris-75', 'sans_resume'),
+    ('qfap', 'Paris', 'Agenda', 'Que faire à Paris', QFAP, 'agenda'),
+    ('sortiraparis', 'Paris', 'Agenda', 'Sortir à Paris', 'https://www.sortiraparis.com/rss/sortir', ''),
+    ('lemonde-sciences', 'Sciences', 'Sciences', 'Le Monde', 'https://www.lemonde.fr/sciences/rss_full.xml', ''),
 ]
 CATS = ['France', 'Monde', 'Paris', 'Sciences']
-QUOTA = {'France': 7, 'Monde': 9, 'Paris': 4, 'Sciences': 3}   # premier passage de la journée
-CAP = {'France': 10, 'Monde': 13, 'Paris': 6, 'Sciences': 4}    # maximum par jour, passage du soir compris
+QUOTA = {'France': 7, 'Monde': 9, 'Paris': 6, 'Sciences': 3}   # premiers passages de la journée
+CAP = {'France': 10, 'Monde': 13, 'Paris': 9, 'Sciences': 4}    # maximum par jour, passages de l'après-midi compris
 MAX_AGE_H = 30          # on ignore les articles plus anciens
-LOOKBACK_DAYS = 2       # pas de doublon avec les brèves des jours précédents
+LOOKBACK_DAYS = 21      # pas de doublon avec les brèves encore gardées (21 jours, comme tools/manifest.py)
+AGENDA_DAYS = 7         # l'agenda : événements qui commencent dans les 7 prochains jours
 MIN_LEN, MAX_LEN = 70, 700
-SKIP = re.compile(r'^\W*(en direct|direct|live|vid[ée]o|podcast|replay|quiz|diaporama|photos?|carte|infographie|newsletter|revue de presse)\b', re.I)
-UA = 'Mozilla/5.0 (compatible; carnet-breves/1.0; lecteur RSS personnel)'
+SKIP = re.compile(r'^\W*(en direct|direct|live|vid[ée]o|podcast|replay|quiz|diaporama|photos?|carte|infographie|newsletter|revue de presse|horoscope|mots crois[ée]s|sudoku)\b', re.I)
+# pages permanentes ou hors sujet : guides de Sortir à Paris (même numéro réutilisé d'année en année), jeux vidéo, shopping
+SKIP_URL = re.compile(r'/guides?/|/gaming/|/shopping|/bons-plans/codes-promo|/horoscope', re.I)
+UA = 'Mozilla/5.0 (compatible; carnet-breves/1.1; lecteur RSS personnel)'
 NS = {'atom': 'http://www.w3.org/2005/Atom', 'dc': 'http://purl.org/dc/elements/1.1/',
       'content': 'http://purl.org/rss/1.0/modules/content/'}
+JOURS = ['lundi', 'mardi', 'mercredi', 'jeudi', 'vendredi', 'samedi', 'dimanche']
+MOIS = ['janvier', 'février', 'mars', 'avril', 'mai', 'juin', 'juillet', 'août', 'septembre', 'octobre', 'novembre', 'décembre']
 
 
 def clean(s):
     s = html.unescape(html.unescape(s or ''))
     s = re.sub(r'<(script|style)\b.*?</\1>', ' ', s, flags=re.S | re.I)
+    s = re.sub(r'<br\s*/?>', ' · ', s, flags=re.I)
     s = re.sub(r'<[^>]+>', ' ', s)
     s = re.sub(r'\s*(\[…\]|\[\.\.\.\]|\(…\)|Lire la suite.*|Continuer à lire.*|Read more.*)\s*$', '', s, flags=re.I)
     s = re.sub(r'\s+', ' ', s).strip()
-    return s
+    return re.sub(r'^(· )+|( ·)+$', '', s).strip()
 
 
 def shorten(s):
@@ -74,6 +94,22 @@ def parse_date(s):
         except ValueError:
             return None
     return d if d.tzinfo else d.replace(tzinfo=dt.timezone.utc)
+
+
+def url_date(u, tz):
+    """Date lue dans le lien, quand le flux n'en donne pas : …-14-12-2026-….php (Le Parisien), /2026/12/14/ (Le Monde),
+    /20261214- (France 24). Midi, heure de Paris : la date seule ne dit pas l'heure."""
+    for rx, order in ((r'-(\d{2})-(\d{2})-(20\d{2})-', 'dmy'), (r'/(20\d{2})/(\d{2})/(\d{2})/', 'ymd'), (r'/(20\d{2})(\d{2})(\d{2})-', 'ymd')):
+        m = re.search(rx, u or '')
+        if not m:
+            continue
+        a, b, c = map(int, m.groups())
+        y, mo, d = (c, b, a) if order == 'dmy' else (a, b, c)
+        try:
+            return dt.datetime(y, mo, d, 12, 0, tzinfo=tz)
+        except ValueError:
+            pass
+    return None
 
 
 def text(el, *paths):
@@ -106,8 +142,8 @@ def parse_feed(data):
     return out
 
 
-def fetch(url):
-    req = urllib.request.Request(url, headers={'User-Agent': UA, 'Accept': 'application/rss+xml, application/xml;q=0.9, */*;q=0.5'})
+def fetch(url, accept='application/rss+xml, application/xml;q=0.9, */*;q=0.5'):
+    req = urllib.request.Request(url, headers={'User-Agent': UA, 'Accept': accept})
     with urllib.request.urlopen(req, timeout=25) as r:
         return r.read()
 
@@ -118,6 +154,92 @@ def norm_url(u):
 
 def norm_title(t):
     return re.sub(r'[^a-z0-9àâçéèêëîïôûùüÿœ]+', ' ', (t or '').lower()).strip()
+
+
+# ---------- agenda « Que faire à Paris ? » (opendata.paris.fr, données ouvertes de la Ville, licence ODbL) ----------
+
+def qfap_urls(today):
+    """Deux requêtes : les 100 prochains événements, et ceux qui parlent de jazz (l'utilisateur en raffole)."""
+    d0, d1 = today.isoformat(), (today + dt.timedelta(days=AGENDA_DAYS)).isoformat()
+    win = f"date_start >= date'{d0}' AND date_start < date'{d1}'"
+    q = lambda where, n: QFAP + '?' + urllib.parse.urlencode({'where': where, 'order_by': 'date_start', 'limit': n})
+    return [q(win, 100), q(win + ' AND "jazz"', 50)]
+
+
+def as_list(v):
+    if isinstance(v, list):
+        return [str(x) for x in v if x]
+    return [x.strip() for x in re.split(r'[;,|]', str(v or '')) if x.strip()]
+
+
+def event_when(rec, paris):
+    desc = clean(rec.get('date_description') or '')
+    if desc:
+        return desc[0].upper() + desc[1:]
+    s = (rec.get('date_start') or '')[:19]   # l'heure est celle de Paris, même quand le décalage indiqué est +00:00
+    try:
+        d = dt.datetime.fromisoformat(s)
+    except ValueError:
+        return ''
+    t = f"{JOURS[d.weekday()]} {d.day}{'er' if d.day == 1 else ''} {MOIS[d.month - 1]}"
+    if d.hour or d.minute:
+        t += f" à {d.hour} h" + (f" {d.minute:02d}" if d.minute else '')
+    return t[0].upper() + t[1:]
+
+
+KINDS = [('jazz', r'jazz', 4), ('concert', r'concert|musique|festival|chorale|orchestre', 2),
+         ('marché', r'march[ée]|brocante|vide-grenier|puces', 2), ('sport', r'sport|match|course|marathon|tournoi|escalade|trail|vélo', 2),
+         ('expo', r'expo|exposition|musée', 1)]
+
+
+def event_score(rec, text_):
+    """(intérêt, genre) : le jazz d'abord, puis concerts, marchés, sport, expos ; un peu plus si c'est gratuit."""
+    t = text_.lower()
+    s, kind = 0, 'autre'
+    for k, rx, pts in KINDS:
+        if re.search(rx, t):
+            if kind == 'autre': kind = k
+            if not (k == 'concert' and 'jazz' in t): s += pts
+    if 'gratuit' in str(rec.get('price_type') or '').lower(): s += 1
+    return s, kind
+
+
+def diversify(items):
+    """Ordre de l'agenda : le meilleur, puis on pénalise les genres déjà pris, pour varier (jazz, marché, sport…)."""
+    left, out, used = sorted(items, key=lambda x: (-x['score'], x['sort'])), [], collections.Counter()
+    while left:
+        best = max(left, key=lambda x: (x['score'] - 3 * used[x['kind']], -left.index(x)))
+        left.remove(best); used[best['kind']] += 1; out.append(best)
+    for i, x in enumerate(out):
+        x['score'] = len(out) - i
+    return out
+
+
+def parse_agenda(raws, paris):
+    """Réponses JSON de l'API → mêmes entrées que parse_feed, plus 'score' et 'sort' (date de début)."""
+    out, seen = [], set()
+    for raw in raws:
+        for rec in (json.loads(raw.decode('utf-8')).get('results') or []):
+            title = clean(rec.get('title') or rec.get('title_event') or '')
+            url = (rec.get('url') or rec.get('access_link') or rec.get('contact_url') or '').strip()
+            key = norm_url(url) or title
+            if not title or key in seen:
+                continue
+            seen.add(key)
+            lead = clean(rec.get('lead_text') or '') or clean(rec.get('description') or '')[:400]
+            place = clean(rec.get('address_name') or '')
+            zipc = str(rec.get('address_zipcode') or '').strip()
+            if re.fullmatch(r'750\d\d', zipc):
+                n = int(zipc[3:]); place = (place + ', ' if place else '') + f"Paris {n}{'er' if n == 1 else 'e'}"
+            elif rec.get('address_city'):
+                place = (place + ', ' if place else '') + clean(rec.get('address_city'))
+            price = str(rec.get('price_type') or '').strip().lower()
+            info = ' · '.join(x for x in (event_when(rec, paris), place, price) if x)
+            tags = ' '.join(as_list(rec.get('qfap_tags')) + as_list(rec.get('tags')) + as_list(rec.get('universe_tags')))
+            score, kind = event_score(rec, ' '.join((title, lead, tags)))
+            out.append({'title': title, 'desc': (info + '. ' if info else '') + lead, 'url': url, 'pub': '',
+                        'score': score, 'kind': kind, 'sort': rec.get('date_start') or ''})
+    return diversify(out)
 
 
 def main():
@@ -131,6 +253,7 @@ def main():
         paris = dt.timezone(dt.timedelta(hours=1))
     now = dt.datetime.fromisoformat(a.now) if a.now else dt.datetime.now(paris)
     today = a.today or now.astimezone(paris).date().isoformat()
+    d0 = dt.date.fromisoformat(today)
     data = a.data or os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'data')
     news_dir = os.path.join(data, 'news')
     os.makedirs(news_dir, exist_ok=True)
@@ -143,84 +266,162 @@ def main():
         except Exception as e:
             print('fichier du jour illisible, on repart de zéro :', e)
     seen_u, seen_t = set(), set()
-    d0 = dt.date.fromisoformat(today)
-    for k in range(1, LOOKBACK_DAYS + 1):
-        p = os.path.join(news_dir, f'{(d0 - dt.timedelta(days=k)).isoformat()}-breves.json')
-        if os.path.exists(p):
-            try:
-                for it in json.load(open(p, encoding='utf-8')).get('items', []):
-                    seen_u.add(norm_url(it.get('url'))); seen_t.add(norm_title(it.get('title')))
-            except Exception:
-                pass
+    for p in glob.glob(os.path.join(news_dir, '*-breves.json')):
+        day = os.path.basename(p)[:10]
+        if p == path or not (d0 - dt.timedelta(days=LOOKBACK_DAYS)).isoformat() <= day < today:
+            continue
+        try:
+            for it in json.load(open(p, encoding='utf-8')).get('items', []):
+                seen_u.add(norm_url(it.get('url'))); seen_t.add(norm_title(it.get('title')))
+        except Exception:
+            pass
     for it in existing:
         seen_u.add(norm_url(it.get('url'))); seen_t.add(norm_title(it.get('title')))
 
     cand = {c: [] for c in CATS}
+    diag = []          # état de chaque flux pour data/flux.json
     ok_feeds = 0
-    for i, (cat, source, url) in enumerate(FEEDS):
+    for i, (key, cat, grp, source, url, opt) in enumerate(FEEDS):
+        st = {'flux': key, 'source': source, 'url': url}
+        diag.append(st)
+        t0 = time.time()
         try:
-            if a.dir:
-                f = os.path.join(a.dir, f'{i}.xml')
-                if not os.path.exists(f):
-                    print(f'[{i}] {source} {cat} : pas de fichier de test'); continue
-                raw = open(f, 'rb').read()
+            if opt == 'agenda':
+                if a.dir:
+                    f = os.path.join(a.dir, f'{i}.json')
+                    if not os.path.exists(f):
+                        st['erreur'] = 'pas de fichier de test'; print(f'[{i}] {key} : pas de fichier de test'); continue
+                    raws = [open(f, 'rb').read()]
+                else:
+                    first, jazz = qfap_urls(d0)
+                    raws = [fetch(first, 'application/json')]
+                    try:
+                        raws.append(fetch(jazz, 'application/json'))
+                    except Exception as e:
+                        st['erreur_jazz'] = f'{type(e).__name__}: {e}'[:300]
+                try:   # noms des champs de l'API, pour vérifier le schéma depuis le dépôt
+                    r0 = (json.loads(raws[0].decode('utf-8')).get('results') or [{}])[0]
+                    st['champs'] = sorted(r0)[:60]; st['exemple_date'] = str(r0.get('date_start', ''))[:40]
+                    st['exemple_tags'] = str(r0.get('qfap_tags', ''))[:200]
+                except Exception:
+                    pass
+                items = parse_agenda(raws, paris)
             else:
-                raw = fetch(url)
-            items = parse_feed(raw)
+                if a.dir:
+                    f = os.path.join(a.dir, f'{i}.xml')
+                    if not os.path.exists(f):
+                        st['erreur'] = 'pas de fichier de test'; print(f'[{i}] {key} : pas de fichier de test'); continue
+                    raw = open(f, 'rb').read()
+                else:
+                    raw = fetch(url)
+                st['octets'] = len(raw)
+                items = parse_feed(raw)
         except Exception as e:
-            print(f'[{i}] {source} {cat} : ÉCHEC {type(e).__name__}: {e}'); continue
+            st['erreur'] = f'{type(e).__name__}: {e}'[:300]; st['ms'] = round((time.time() - t0) * 1000)
+            print(f'[{i}] {key} : ÉCHEC {st["erreur"]}'); continue
+        st['ms'] = round((time.time() - t0) * 1000)
         ok_feeds += 1
+        st['articles'] = len(items)
+        why = collections.Counter()
+        # dates : absentes, ou toutes identiques (heure de lecture du flux et non de publication) → on les ignore
+        dates = [parse_date(x['pub']) for x in items]
+        known = [d for d in dates if d]
+        if opt == 'agenda':
+            st['dates'] = 'agenda'
+        elif not known:
+            st['dates'] = 'absentes'
+        elif (same := collections.Counter(known).most_common(1)[0])[1] >= max(3, 0.6 * len(known)):
+            st['dates'] = f'identiques pour {same[1]} articles sur {len(items)} (ignorées)'
+            dates = [None if d == same[0] else d for d in dates]
+        else:
+            st['dates'] = 'ok'; st['plus_recent'] = max(known).isoformat()
         kept = 0
-        for rank, x in enumerate(items):
+        for rank, (x, pub) in enumerate(zip(items, dates)):
             title, desc, link = clean(x['title']), clean(x['desc']), (x['url'] or '').strip()
-            if not title or not link.startswith('http') or SKIP.search(title):
-                continue
+            if not title or not link.startswith('http'):
+                why['sans titre ou lien'] += 1; continue
+            if SKIP.search(title):
+                why['rubrique écartée (direct, vidéo…)'] += 1; continue
+            if SKIP_URL.search(link):
+                why['guide ou page permanente'] += 1; continue
             if desc.lower().startswith(title.lower()):
                 desc = desc[len(title):].lstrip(' .:–—-')
-            if len(desc) < MIN_LEN:
-                continue
-            pub = parse_date(x['pub'])
-            if pub and (now - pub).total_seconds() > MAX_AGE_H * 3600:
-                continue
+            if opt == 'sans_resume':
+                if len(desc) < MIN_LEN:
+                    desc = ''
+            elif len(desc) < MIN_LEN:
+                why['résumé absent ou trop court'] += 1; continue
+            if opt != 'agenda':
+                pub = pub or url_date(link, paris)
+                if pub and (now - pub).total_seconds() > MAX_AGE_H * 3600:
+                    why[f'plus de {MAX_AGE_H} h'] += 1; continue
             nu, nt = norm_url(link), norm_title(title)
             if nu in seen_u or nt in seen_t:
-                continue
+                why['déjà publié'] += 1; continue
             seen_u.add(nu); seen_t.add(nt)
             cand[cat].append({'title': title, 'body': shorten(desc), 'url': link, 'source': source,
-                              'pub': pub.isoformat() if pub else '', 'feed': i, 'rank': rank})
+                              'pub': pub.isoformat() if pub else '', 'feed': key, 'grp': grp, 'rank': rank,
+                              'score': x.get('score', 0), 'sort': x.get('sort', '')})
             kept += 1
-        print(f'[{i}] {source} {cat} : {len(items)} articles dans le flux, {kept} retenus')
+        st['retenus'] = kept
+        if why:
+            st['ecartes'] = dict(why)
+        print(f'[{i}] {key} : {len(items)} articles, {kept} retenus' + (f', écartés : {dict(why)}' if why else ''))
 
     # le matin, le quota du jour ; à partir de midi, on complète jusqu'au plafond. Avant 5 h, la moitié seulement,
     # pour laisser de la place aux nouvelles du petit matin.
     hour = now.astimezone(paris).hour
+    order_of = {f[0]: i for i, f in enumerate(FEEDS)}
+    taken = collections.Counter()
     out = []
     for ci, cat in enumerate(CATS):
-        old = sorted((it for it in existing if it.get('cat') == cat), key=lambda it: it.get('order', 0))
+        old = sorted((it for it in existing if (it.get('rub') or it.get('cat')) == cat), key=lambda it: it.get('order', 0))
         room = ((QUOTA[cat] + 1) // 2 if hour < 5 else QUOTA[cat] if hour < 12 else CAP[cat]) - len(old)
-        # alterner les sources (la plus récente de chaque flux d'abord) pour varier les points de vue
-        by_feed = {}
-        for c in sorted(cand[cat], key=lambda c: (c['pub'] == '', c['pub'] and -dt.datetime.fromisoformat(c['pub']).timestamp(), c['rank'])):
-            by_feed.setdefault(c['feed'], []).append(c)
-        new, queues = [], [by_feed[k] for k in sorted(by_feed)]
-        while room > 0 and any(queues):
-            for q in queues:
-                if q and room > 0:
-                    new.append(q.pop(0)); room -= 1
+        # chaque flux : le plus récent d'abord (l'agenda : les événements les plus intéressants, puis les plus proches)
+        queues = collections.defaultdict(list)
+        for c in sorted(cand[cat], key=lambda c: (-c['score'], c['sort'], c['pub'] == '', c['pub'] and -dt.datetime.fromisoformat(c['pub']).timestamp(), c['rank'])):
+            queues[c['feed']].append(c)
+        # alterner entre les groupes (régions, actualité/agenda), puis entre les flux, en comptant ce qui est déjà publié
+        # aujourd'hui : chaque source finit par passer, pas seulement les premières de la liste
+        used_g = collections.Counter(it.get('grp') or it.get('cat') for it in old)
+        used_f = collections.Counter(it.get('feed') or it.get('source') for it in old)
+        new = []
+        while room > 0:
+            avail = [k for k in queues if queues[k]]
+            if not avail:
+                break
+            k = min(avail, key=lambda k: (used_g[queues[k][0]['grp']], used_f[k], order_of.get(k, 99)))
+            c = queues[k].pop(0); new.append(c); used_g[c['grp']] += 1; used_f[k] += 1; taken[k] += 1; room -= 1
         for rank, it in enumerate(old + new):
             it = dict(it)
             if 'id' not in it:
-                it = {'id': f"b-{today}-{hashlib.sha1(it['url'].encode()).hexdigest()[:8]}", 'date': today, 'cat': cat,
-                      'kind': 'breve', 'title': it['title'], 'body': it['body'], 'source': it['source'], 'url': it['url'],
-                      'pub': it['pub'], 'sources': [{'name': it['source'], 'url': it['url']}]}
+                label = it['grp'] if cat in ('Monde', 'Paris') else cat
+                it = {'id': f"b-{today}-{hashlib.sha1(it['url'].encode()).hexdigest()[:8]}", 'date': today, 'cat': label,
+                      'rub': cat, 'grp': it['grp'], 'feed': it['feed'], 'kind': 'breve', 'title': it['title'], 'body': it['body'],
+                      'source': it['source'], 'url': it['url'], 'pub': it['pub'], 'sources': [{'name': it['source'], 'url': it['url']}]}
             it['order'] = 100 + rank * len(CATS) + ci
             out.append(it)
     out.sort(key=lambda it: it['order'])
     added = len(out) - len(existing)
+    for st in diag:
+        if taken[st['flux']]:
+            st['publies'] = taken[st['flux']]
     if out:
         with open(path, 'w', encoding='utf-8') as f:
             json.dump({'date': today, 'items': out}, f, ensure_ascii=False, indent=1)
     print(f'{today} : {added} nouvelles brèves, {len(out)} au total ({ok_feeds}/{len(FEEDS)} flux lus)')
+
+    # journal des derniers passages, lisible depuis le dépôt (git) : data/flux.json
+    fpath = os.path.join(data, 'flux.json')
+    try:
+        runs = json.load(open(fpath, encoding='utf-8')).get('passages', [])
+    except Exception:
+        runs = []
+    runs.insert(0, {'heure': now.astimezone(paris).isoformat(timespec='minutes'), 'jour': today, 'ajoutees': added,
+                    'total_du_jour': len(out), 'flux_lus': f'{ok_feeds}/{len(FEEDS)}', 'flux': diag})
+    with open(fpath, 'w', encoding='utf-8') as f:
+        json.dump({'note': 'État des flux lors des derniers passages de tools/breves.py (le plus récent en premier).',
+                   'passages': runs[:12]}, f, ensure_ascii=False, indent=1)
     if ok_feeds == 0:
         sys.exit('Aucun flux n’a pu être lu.')
 
