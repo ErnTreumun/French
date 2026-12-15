@@ -287,6 +287,27 @@
    "order": 114
   },
   {
+   "id": "b-2026-12-15-b4603fe9",
+   "date": "2026-12-15",
+   "cat": "Sciences",
+   "rub": "Sciences",
+   "grp": "Sciences",
+   "feed": "lemonde-sciences",
+   "kind": "breve",
+   "title": "Des néandertaliens auraient utilisé l’ocre pour traiter les peaux de bêtes",
+   "body": "Des traces de pigment sur des lissoirs en os de cheval trouvés en Allemagne et vieux de plus de 50 000 ans témoignent du savoir-faire technique de notre cousin disparu.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/sciences/article/2026/12/15/des-neandertaliens-auraient-utilise-l-ocre-pour-traiter-les-peaux-de-betes_6821812_1650684.html",
+   "pub": "2026-12-15T10:38:22+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/sciences/article/2026/12/15/des-neandertaliens-auraient-utilise-l-ocre-pour-traiter-les-peaux-de-betes_6821812_1650684.html"
+    }
+   ],
+   "order": 115
+  },
+  {
    "id": "b-2026-12-15-13f9a809",
    "date": "2026-12-15",
    "cat": "France",
@@ -440,6 +461,48 @@
    "order": 125
   },
   {
+   "id": "b-2026-12-15-e7e5e625",
+   "date": "2026-12-15",
+   "cat": "Paris",
+   "rub": "Paris",
+   "grp": "Paris",
+   "feed": "leparisien-paris",
+   "kind": "breve",
+   "title": "« Il y a un monde fou » : à Paris, les vitrines de Noël fascinent toujours autant boulevard Haussmann",
+   "body": "",
+   "source": "Le Parisien",
+   "url": "https://www.leparisien.fr/culture-loisirs/sortir-region-parisienne/il-y-a-un-monde-fou-a-paris-les-vitrines-de-noel-fascinent-toujours-autant-boulevard-haussmann-15-12-2026-TNIKN2YLZJDNNBVZES475ACC3Y.php",
+   "pub": "2026-12-15T12:00:00+01:00",
+   "sources": [
+    {
+     "name": "Le Parisien",
+     "url": "https://www.leparisien.fr/culture-loisirs/sortir-region-parisienne/il-y-a-un-monde-fou-a-paris-les-vitrines-de-noel-fascinent-toujours-autant-boulevard-haussmann-15-12-2026-TNIKN2YLZJDNNBVZES475ACC3Y.php"
+    }
+   ],
+   "order": 126
+  },
+  {
+   "id": "b-2026-12-15-e03b7fe0",
+   "date": "2026-12-15",
+   "cat": "France",
+   "rub": "France",
+   "grp": "France",
+   "feed": "franceinfo-politique",
+   "kind": "breve",
+   "title": "Le RN sera présent à l'hommage national de Ginette Kolinka",
+   "body": "Un hommage national sera rendu jeudi 17 décembre à Ginette Kolinka, l'une des dernières rescapées du camp d'extermination d'Auschwitz-Birkenau. La famille Kolinka refuse la présence du RN. Qui annonce qu’il y participera malgré tout.",
+   "source": "franceinfo",
+   "url": "https://www.franceinfo.fr/politique/front-national/le-rn-sera-present-a-l-hommage-national-de-ginette-kolinka_8330235.html#xtor=RSS-3-%5Bpolitique%5D",
+   "pub": "2026-12-15T13:05:06+01:00",
+   "sources": [
+    {
+     "name": "franceinfo",
+     "url": "https://www.franceinfo.fr/politique/front-national/le-rn-sera-present-a-l-hommage-national-de-ginette-kolinka_8330235.html#xtor=RSS-3-%5Bpolitique%5D"
+    }
+   ],
+   "order": 128
+  },
+  {
    "id": "b-2026-12-15-5ea13c42",
    "date": "2026-12-15",
    "cat": "Afrique",
@@ -461,6 +524,48 @@
    "order": 129
   },
   {
+   "id": "b-2026-12-15-43468c21",
+   "date": "2026-12-15",
+   "cat": "Agenda",
+   "rub": "Paris",
+   "grp": "Agenda",
+   "feed": "sortiraparis",
+   "kind": "breve",
+   "title": "Le saviez-vous ? Il existe à Paris un passage à niveau réservé aux rames de métro",
+   "body": "Attention, un métro peut en cacher un autre ! Dans le 20e arrondissement de Paris, la rue de Lagny abrite le dernier passage à niveau encore en activité de la capitale. Particularité de ce dernier : ce ne sont pas des trains qui traversent la chaussée, mais des rames de la ligne 2 du métro parisien.",
+   "source": "Sortir à Paris",
+   "url": "https://www.sortiraparis.com/arts-culture/histoire-patrimoine/articles/361403-le-saviez-vous-il-existe-a-paris-un-passage-a-niveau-reserve-aux-rames-de-metro",
+   "pub": "2026-12-15T13:08:47+01:00",
+   "sources": [
+    {
+     "name": "Sortir à Paris",
+     "url": "https://www.sortiraparis.com/arts-culture/histoire-patrimoine/articles/361403-le-saviez-vous-il-existe-a-paris-un-passage-a-niveau-reserve-aux-rames-de-metro"
+    }
+   ],
+   "order": 130
+  },
+  {
+   "id": "b-2026-12-15-15fbd54a",
+   "date": "2026-12-15",
+   "cat": "France",
+   "rub": "France",
+   "grp": "France",
+   "feed": "f24-france",
+   "kind": "breve",
+   "title": "Hommage à Ginette Kolinka : pour Marine Le Pen, la cérémonie ne peut se faire en \"excluant\" le RN",
+   "body": "Alors que la famille de Ginette Kolinka a exprimé son opposition à la présence du RN lors de l'hommage national organisé jeudi en mémoire de l'une des dernières rescapées du camp d'Auschwitz-Birkenau, décédée à l'âge de 101 ans, Marine Le Pen a déclaré mardi que cette cérémonie ne pouvait pas se faire en \"excluant\" son parti.",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/france/20261215-hommage-ginette-kolinka-le-pen-presence-rn-ceremonie-invalides-extreme-droite",
+   "pub": "2026-12-15T09:37:59+00:00",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/fr/france/20261215-hommage-ginette-kolinka-le-pen-presence-rn-ceremonie-invalides-extreme-droite"
+    }
+   ],
+   "order": 132
+  },
+  {
    "id": "b-2026-12-15-89707410",
    "date": "2026-12-15",
    "cat": "Asie",
@@ -480,6 +585,132 @@
     }
    ],
    "order": 133
+  },
+  {
+   "id": "b-2026-12-15-e95f16d9",
+   "date": "2026-12-15",
+   "cat": "Paris",
+   "rub": "Paris",
+   "grp": "Paris",
+   "feed": "actu-paris",
+   "kind": "breve",
+   "title": "Plate-forme de témoignages, task-force... Comment la préfecture de Police traque les pillards du 17 octobre à Paris",
+   "body": "Ce sont 129 personnes suspectées d'avoir pillé des commerces le 17 octobre à Paris qui ont été interpellées après les investigations menées par la préfecture de Police.",
+   "source": "actu.fr",
+   "url": "https://actu.fr/ile-de-france/paris_75056/plate-forme-de-temoignages-task-force-comment-la-prefecture-de-police-traque-les-pillards-du-17-octobre-a-paris_65180865.html",
+   "pub": "2026-12-15T11:35:35+01:00",
+   "sources": [
+    {
+     "name": "actu.fr",
+     "url": "https://actu.fr/ile-de-france/paris_75056/plate-forme-de-temoignages-task-force-comment-la-prefecture-de-police-traque-les-pillards-du-17-octobre-a-paris_65180865.html"
+    }
+   ],
+   "order": 134
+  },
+  {
+   "id": "b-2026-12-15-63650e42",
+   "date": "2026-12-15",
+   "cat": "France",
+   "rub": "France",
+   "grp": "France",
+   "feed": "figaro-politique",
+   "kind": "breve",
+   "title": "Guillaume Tabard : « Sébastien Lecornu, inspecteur Columbo à Matignon »",
+   "body": "CONTRE-POINT - Comme le célèbre lieutenant de police, le premier ministre sait jouer de ses impasses apparentes.",
+   "source": "Le Figaro",
+   "url": "https://www.lefigaro.fr/politique/guillaume-tabard-sebastien-lecornu-inspecteur-columbo-a-matignon-20261215",
+   "pub": "2026-12-15T08:00:00+01:00",
+   "sources": [
+    {
+     "name": "Le Figaro",
+     "url": "https://www.lefigaro.fr/politique/guillaume-tabard-sebastien-lecornu-inspecteur-columbo-a-matignon-20261215"
+    }
+   ],
+   "order": 136
+  },
+  {
+   "id": "b-2026-12-15-b64ff94c",
+   "date": "2026-12-15",
+   "cat": "Amériques",
+   "rub": "Monde",
+   "grp": "Amériques",
+   "feed": "lemonde-ameriques",
+   "kind": "breve",
+   "title": "Etats-Unis : la justice rejette les poursuites contre James Comey, ex-directeur du FBI et bête noire de Donald Trump",
+   "body": "Un juge nommé par Donald Trump a estimé que les procureurs n’avaient pas réussi à faire inculper l’ancien fonctionnaire devant un « grand jury » avant l’expiration du délai de dix ans et que l’exécutif ne pouvait pas « sanctionner à sa guise ».",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/international/article/2026/12/15/etats-unis-la-justice-rejette-les-poursuites-contre-james-comey-ex-directeur-du-fbi-et-bete-noire-de-donald-trump_6821634_3210.html",
+   "pub": "2026-12-15T02:22:06+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/international/article/2026/12/15/etats-unis-la-justice-rejette-les-poursuites-contre-james-comey-ex-directeur-du-fbi-et-bete-noire-de-donald-trump_6821634_3210.html"
+    }
+   ],
+   "order": 137
+  },
+  {
+   "id": "b-2026-12-15-d2b2354c",
+   "date": "2026-12-15",
+   "cat": "Europe",
+   "rub": "Monde",
+   "grp": "Europe",
+   "feed": "f24-europe",
+   "kind": "breve",
+   "title": "Royaume-Uni : Londres accuse Moscou d'une cyberattaque en juin dernier",
+   "body": "Londres a accusé lundi 14 décembre Moscou d'avoir mené une cyberattaque contre son secteur énergétique en juin et a annoncé des sanctions contre une unité du FSB, les services de sécurité russes, qui en serait à l'origine. L'impact de l'attaque a été \"limité\" et n'a pas menacé l'approvisionnement énergétique du Royaume-Uni, mais \"l'intention hostile était manifeste\".",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/vid%C3%A9o/20261214-royaume-uni-londres-accuse-moscou-d-une-cyberattaque-en-juin-dernier",
+   "pub": "2026-12-14T16:38:52+00:00",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20261214-royaume-uni-londres-accuse-moscou-d-une-cyberattaque-en-juin-dernier"
+    }
+   ],
+   "order": 141
+  },
+  {
+   "id": "b-2026-12-15-024e6960",
+   "date": "2026-12-15",
+   "cat": "Afrique",
+   "rub": "Monde",
+   "grp": "Afrique",
+   "feed": "f24-afrique",
+   "kind": "breve",
+   "title": "Au Sénégal, Bassirou Diomaye Faye adopte le budget 2027 par décret pour débloquer l'aide du FMI",
+   "body": "Le président sénégalais, Bassirou Diomaye Faye, a promulgué, lundi, le budget 2027 par décret, contournant ainsi l'opposition de l'Assemblée nationale au texte. L'adoption de ce texte était une des conditions préalables pour obtenir l'aide du Fonds monétaire international, censée sortir le pays de la crise de la dette dans laquelle il est plongé depuis mars 2025.",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/afrique/20261214-au-s%C3%A9n%C3%A9gal-bassirou-diamoye-faye-adopte-le-budget-2027-par-d%C3%A9cret-pour-d%C3%A9bloquer-l-aide-du-fmi",
+   "pub": "2026-12-14T21:13:05+00:00",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/fr/afrique/20261214-au-s%C3%A9n%C3%A9gal-bassirou-diamoye-faye-adopte-le-budget-2027-par-d%C3%A9cret-pour-d%C3%A9bloquer-l-aide-du-fmi"
+    }
+   ],
+   "order": 145
+  },
+  {
+   "id": "b-2026-12-15-73e72f57",
+   "date": "2026-12-15",
+   "cat": "Asie",
+   "rub": "Monde",
+   "grp": "Asie",
+   "feed": "f24-asie",
+   "kind": "breve",
+   "title": "Fléau de la pollution en Indonésie : le microplastique, l'ennemi invisible",
+   "body": "Quinze grammes de microplastique – l'équivalent de trois cartes bancaires –, c'est ce qu'un Indonésien moyen avale chaque mois sans le savoir, selon une étude de l'université Cornell aux États-Unis. Ce chiffre fait de l'Indonésie le pays où l'on avale le plus de plastique au monde. Invisibles à l'œil nu, ces particules sont partout : dans l'air, dans l'eau, dans les poissons et jusque dans les artères humaines. À Jakarta, la pollution explose et les autorités peinent à réagir : le ministre de la Santé a même recommandé le port du masque… quand il pleut.",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/%C3%A9missions/focus/20261215-fl%C3%A9au-de-la-pollution-en-indon%C3%A9sie-microplastique-l-ennemi-invisible",
+   "pub": "2026-12-15T10:49:31+00:00",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/fr/%C3%A9missions/focus/20261215-fl%C3%A9au-de-la-pollution-en-indon%C3%A9sie-microplastique-l-ennemi-invisible"
+    }
+   ],
+   "order": 149
   }
  ]
 }
