@@ -56,6 +56,24 @@
    "order": 102
   },
   {
+   "id": "b-2026-12-15-65a50aca",
+   "date": "2026-12-15",
+   "cat": "Sciences",
+   "kind": "breve",
+   "title": "Lire dans le cerveau ce que nous voyons et le retranscrire en vidéo, l’avancée fulgurante de Meta vers un modèle d’IA « universel » en neurosciences",
+   "body": "Le laboratoire parisien du géant du numérique associé à des laboratoires académiques présente un dispositif capable d’interpréter des données cérébrales d’origines diverses. Un décodeur qui lui est associé peut retranscrire en textes et en images animées.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/sciences/article/2026/12/15/lire-dans-le-cerveau-ce-que-nous-voyons-et-le-retranscrire-en-video-l-avancee-fulgurante-de-meta-vers-un-modele-d-ia-universel-en-neurosciences_6821777_1650684.html",
+   "pub": "2026-12-15T06:00:25+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/sciences/article/2026/12/15/lire-dans-le-cerveau-ce-que-nous-voyons-et-le-retranscrire-en-video-l-avancee-fulgurante-de-meta-vers-un-modele-d-ia-universel-en-neurosciences_6821777_1650684.html"
+    }
+   ],
+   "order": 103
+  },
+  {
    "id": "b-2026-12-15-e4da7c76",
    "date": "2026-12-15",
    "cat": "France",
@@ -110,6 +128,24 @@
    "order": 106
   },
   {
+   "id": "b-2026-12-15-27f8a4aa",
+   "date": "2026-12-15",
+   "cat": "Sciences",
+   "kind": "breve",
+   "title": "Jean-Rémi King, chercheur CNRS chez Meta AI : « Notre modèle de cerveau offre une voie pour unifier les neurosciences »",
+   "body": "Le laboratoire parisien de Meta IA, associé à des laboratoires académiques essentiellement français, vient de rendre public un modèle d’intelligence artificielle capable d’interpréter des signaux cérébraux issus de sources diverses. Jean-Rémi King, qui a coordonné ces travaux, revient sur leur genèse et leurs implications.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/sciences/article/2026/12/15/jean-remi-king-chercheur-cnrs-chez-meta-ai-notre-modele-de-cerveau-offre-une-voie-pour-unifier-les-neurosciences_6821769_1650684.html",
+   "pub": "2026-12-15T05:30:13+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/sciences/article/2026/12/15/jean-remi-king-chercheur-cnrs-chez-meta-ai-notre-modele-de-cerveau-offre-une-voie-pour-unifier-les-neurosciences_6821769_1650684.html"
+    }
+   ],
+   "order": 107
+  },
+  {
    "id": "b-2026-12-15-c4da2a6d",
    "date": "2026-12-15",
    "cat": "France",
@@ -144,6 +180,24 @@
     }
    ],
    "order": 109
+  },
+  {
+   "id": "b-2026-12-15-4ff8f44f",
+   "date": "2026-12-15",
+   "cat": "Paris",
+   "kind": "breve",
+   "title": "Disney Express à Disneyland Paris : comment faire transférer ses bagages de la gare à l’hôtel",
+   "body": "À Disneyland Paris, Disney Express permet de confier ses valises dès l’arrivée en gare de Marne-la-Vallée – Chessy pour les faire transférer vers un hôtel éligible. Réservation, dépôt et récupération des bagages : voici comment organiser ce service avant votre séjour.",
+   "source": "Sortir à Paris",
+   "url": "https://www.sortiraparis.com/loisirs/disneyland-paris/articles/358239-disney-express-a-disneyland-paris-comment-faire-transferer-ses-bagages-de-la-gare-a-l-hotel",
+   "pub": "2026-12-15T09:20:01+01:00",
+   "sources": [
+    {
+     "name": "Sortir à Paris",
+     "url": "https://www.sortiraparis.com/loisirs/disneyland-paris/articles/358239-disney-express-a-disneyland-paris-comment-faire-transferer-ses-bagages-de-la-gare-a-l-hotel"
+    }
+   ],
+   "order": 110
   },
   {
    "id": "b-2026-12-15-f43dfc27",
@@ -182,6 +236,42 @@
    "order": 113
   },
   {
+   "id": "b-2026-12-15-2eeb7223",
+   "date": "2026-12-15",
+   "cat": "Paris",
+   "kind": "breve",
+   "title": "Disneyland Paris : quelles attractions découvrir au Parc Disneyland, land après land ?",
+   "body": "Train de mine, pirates, princesses ou aventures spatiales : découvrez les attractions du Parc Disneyland, regroupées par land, pour planifier votre visite.",
+   "source": "Sortir à Paris",
+   "url": "https://www.sortiraparis.com/loisirs/disneyland-paris/articles/359060-disneyland-paris-quelles-attractions-decouvrir-au-parc-disneyland-land-apres-land",
+   "pub": "2026-12-15T09:12:04+01:00",
+   "sources": [
+    {
+     "name": "Sortir à Paris",
+     "url": "https://www.sortiraparis.com/loisirs/disneyland-paris/articles/359060-disneyland-paris-quelles-attractions-decouvrir-au-parc-disneyland-land-apres-land"
+    }
+   ],
+   "order": 114
+  },
+  {
+   "id": "b-2026-12-15-13f9a809",
+   "date": "2026-12-15",
+   "cat": "France",
+   "kind": "breve",
+   "title": "« 19/12 » : des appels à une nouvelle manifestation, sur le modèle du 17 octobre, se multiplient sur les boucles de messagerie",
+   "body": "Dans les boucles de messagerie les plus mobilisées contre la vie chère et la défense des lycéens, on espère que le premier samedi des vacances conduira à une mobilisation comparable à celle du mois d’octobre. Mais ces appels font face à l’essoufflement du mouvement, et à la modération des plateformes.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/pixels/article/2026/12/15/manifestations-du-19-decembre-en-ligne-des-appels-a-raviver-la-contestation-sur-le-modele-du-17-octobre_6821791_4408996.html",
+   "pub": "2026-12-15T07:00:05+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/pixels/article/2026/12/15/manifestations-du-19-decembre-en-ligne-des-appels-a-raviver-la-contestation-sur-le-modele-du-17-octobre_6821791_4408996.html"
+    }
+   ],
+   "order": 116
+  },
+  {
    "id": "b-2026-12-15-313be52f",
    "date": "2026-12-15",
    "cat": "Monde",
@@ -198,6 +288,114 @@
     }
    ],
    "order": 117
+  },
+  {
+   "id": "b-2026-12-15-da00e22d",
+   "date": "2026-12-15",
+   "cat": "France",
+   "kind": "breve",
+   "title": "Polémique sur la présence du RN à l'hommage à Ginette Kolinka, budget, David Lisnard... Le \"8h30 franceinfo\" de Sébastien Chenu",
+   "body": "Sébastien Chenu, président du groupe RN et vice-président de l'Assemblée nationale, est l'invité du \"8h30 franceinfo\", le 15 décembre 2026.",
+   "source": "franceinfo",
+   "url": "https://www.franceinfo.fr/replay-radio/8h30-fauvelle-dely/polemique-sur-la-presence-du-rn-a-l-hommage-a-ginette-kolinka-budget-david-lisnard-le-8h30-franceinfo-de-sebastien-chenu_8307702.html#xtor=RSS-3-%5Bpolitique%5D",
+   "pub": "2026-12-15T09:16:43+01:00",
+   "sources": [
+    {
+     "name": "franceinfo",
+     "url": "https://www.franceinfo.fr/replay-radio/8h30-fauvelle-dely/polemique-sur-la-presence-du-rn-a-l-hommage-a-ginette-kolinka-budget-david-lisnard-le-8h30-franceinfo-de-sebastien-chenu_8307702.html#xtor=RSS-3-%5Bpolitique%5D"
+    }
+   ],
+   "order": 120
+  },
+  {
+   "id": "b-2026-12-15-96412984",
+   "date": "2026-12-15",
+   "cat": "Monde",
+   "kind": "breve",
+   "title": "En Allemagne, le modèle de l’industrie automobile remis en cause, après les annonces de dizaines de milliers de suppressions de postes",
+   "body": "Au-delà des réductions d’effectifs des grands constructeurs, équipementiers et sous-traitants souffrent. L’automobile allemande vit un bouleversement structurel aux lourdes conséquences politiques et sociales.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/15/en-allemagne-le-modele-de-l-industrie-automobile-remis-en-cause-apres-les-annonces-de-dizaines-de-milliers-de-suppressions-de-postes_6821797_3234.html",
+   "pub": "2026-12-15T09:00:02+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/economie/article/2026/12/15/en-allemagne-le-modele-de-l-industrie-automobile-remis-en-cause-apres-les-annonces-de-dizaines-de-milliers-de-suppressions-de-postes_6821797_3234.html"
+    }
+   ],
+   "order": 121
+  },
+  {
+   "id": "b-2026-12-15-30f41885",
+   "date": "2026-12-15",
+   "cat": "France",
+   "kind": "breve",
+   "title": "Présidentielle 2027 : les pouvoirs du président de la République",
+   "body": "Les Français doivent élire leur président de la République, les 18 avril et 2 mai, pour un mandat de cinq ans renouvelable une seule fois. Mais quels sont précisément les pouvoirs du chef de l’État ? France 24 fait le point.",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/france/20261215-france-presidentielle-2027-pouvoirs-president-republique-constitution",
+   "pub": "2026-12-15T06:24:17+00:00",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/fr/france/20261215-france-presidentielle-2027-pouvoirs-president-republique-constitution"
+    }
+   ],
+   "order": 124
+  },
+  {
+   "id": "b-2026-12-15-696d19c4",
+   "date": "2026-12-15",
+   "cat": "Monde",
+   "kind": "breve",
+   "title": "L’ancien président malgache Andry Rajoelina cerné par les procédures judiciaires",
+   "body": "L’ex-chef d’Etat, qui s’est exilé dans un lieu tenu secret, est visé par deux procédures de la justice malgache, notamment pour une affaire de Boeing 777 livrés clandestinement à l’Iran en juillet 2025.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/afrique/article/2026/12/14/l-ancien-president-malgache-andry-rajoelina-cerne-par-les-procedures-judiciaires_6821603_3212.html",
+   "pub": "2026-12-14T18:00:21+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/afrique/article/2026/12/14/l-ancien-president-malgache-andry-rajoelina-cerne-par-les-procedures-judiciaires_6821603_3212.html"
+    }
+   ],
+   "order": 125
+  },
+  {
+   "id": "b-2026-12-15-ef20028e",
+   "date": "2026-12-15",
+   "cat": "Monde",
+   "kind": "breve",
+   "title": "En Inde, une explosion dans une mine de charbon fait au moins deux morts, une cinquantaine de mineurs bloqués",
+   "body": "L’explosion a eu lieu dimanche 13 décembre, et les secours ne pouvaient, lundi, toujours pas accéder sous le 13ᵉ niveau de l’installation pour extraire les 28 mineurs retenus au fond de la mine, en raison de la présence de fortes concentrations de monoxyde de carbone, toxique.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/international/article/2026/12/14/inde-une-explosion-dans-une-mine-de-charbon-fait-au-moins-deux-morts-une-cinquantaine-de-mineurs-bloques_6821545_3210.html",
+   "pub": "2026-12-14T10:32:18+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/international/article/2026/12/14/inde-une-explosion-dans-une-mine-de-charbon-fait-au-moins-deux-morts-une-cinquantaine-de-mineurs-bloques_6821545_3210.html"
+    }
+   ],
+   "order": 129
+  },
+  {
+   "id": "b-2026-12-15-c85c1ab7",
+   "date": "2026-12-15",
+   "cat": "Monde",
+   "kind": "breve",
+   "title": "Résultats définitifs des midterms 2026 : comment a évolué le contrôle des deux Chambres aux Etats-Unis depuis 1932 ?",
+   "body": "Les résultats définitifs des élections de mi-mandat sont enfin connus, après la victoire républicaine aux deux derniers scrutins, samedi 12 décembre. Revivez en animation les changements de majorité au sein du Sénat et de la Chambre des représentants.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/videos/video/2026/12/14/resultats-definitifs-des-midterms-2026-comment-a-evolue-le-controle-des-deux-chambres-aux-etats-unis-depuis-1932_6821602_1669088.html",
+   "pub": "2026-12-14T18:00:14+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/videos/video/2026/12/14/resultats-definitifs-des-midterms-2026-comment-a-evolue-le-controle-des-deux-chambres-aux-etats-unis-depuis-1932_6821602_1669088.html"
+    }
+   ],
+   "order": 133
   }
  ]
 }
