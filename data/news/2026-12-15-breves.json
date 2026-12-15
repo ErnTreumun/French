@@ -290,6 +290,27 @@
    "order": 117
   },
   {
+   "id": "b-2026-12-15-efdd44f9",
+   "date": "2026-12-15",
+   "cat": "Agenda",
+   "rub": "Paris",
+   "grp": "Agenda",
+   "feed": "qfap",
+   "kind": "breve",
+   "title": "Le 9e arrondissement, épicentre des débuts du jazz en France",
+   "body": "Le mardi 15 décembre 2026 · de 19h30 à 21h00 · Hôtel de Ville, Paris 4e · gratuit sous condition. Découvrez l'histoire passionnante du jazz à Paris, ses célèbres musiciens et ses adresses mythiques dans le 9e arrondissement.",
+   "source": "Que faire à Paris",
+   "url": "https://www.paris.fr/evenements/le-9e-arrondissement-epicentre-des-debuts-du-jazz-en-france-112946",
+   "pub": "",
+   "sources": [
+    {
+     "name": "Que faire à Paris",
+     "url": "https://www.paris.fr/evenements/le-9e-arrondissement-epicentre-des-debuts-du-jazz-en-france-112946"
+    }
+   ],
+   "order": 118
+  },
+  {
    "id": "b-2026-12-15-da00e22d",
    "date": "2026-12-15",
    "cat": "France",
@@ -324,6 +345,27 @@
     }
    ],
    "order": 121
+  },
+  {
+   "id": "b-2026-12-15-ddf9b2de",
+   "date": "2026-12-15",
+   "cat": "Agenda",
+   "rub": "Paris",
+   "grp": "Agenda",
+   "feed": "sortiraparis",
+   "kind": "breve",
+   "title": "Métro, RER : les perturbations à Paris et Ile-de-France cette semaine du 14 au 20 décembre 2026",
+   "body": "Métro, RER et Transilien vivent une semaine chargée en Île-de-France, entre la grève reconduite sur la ligne L, une coupure sur la ligne H après un vol de câbles et un préavis à Roissy et Orly à la veille des vacances de Noël. On fait le point ligne par ligne.",
+   "source": "Sortir à Paris",
+   "url": "https://www.sortiraparis.com/actualites/a-paris/articles/291320-metro-rer-les-perturbations-a-paris-et-ile-de-france-cette-semaine-du-14-au-20-decembre-2026",
+   "pub": "2026-12-15T09:01:06+01:00",
+   "sources": [
+    {
+     "name": "Sortir à Paris",
+     "url": "https://www.sortiraparis.com/actualites/a-paris/articles/291320-metro-rer-les-perturbations-a-paris-et-ile-de-france-cette-semaine-du-14-au-20-decembre-2026"
+    }
+   ],
+   "order": 122
   },
   {
    "id": "b-2026-12-15-30f41885",
