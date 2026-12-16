@@ -51,7 +51,7 @@ const S = {
   state: (() => { const s = Object.assign(defState(), LS.get('state', {})); s.settings = Object.assign(defState().settings, s.settings); s.stats = Object.assign({ days: {} }, s.stats); if (!s.favs || typeof s.favs !== 'object') s.favs = {}; return s; })(),
   texts: LS.get('texts', []),
   db: null, uid: null, sample: null, tts: null, cloud: 'local', loaded: false,
-  tab: 'aujourdhui', lire: 'actu', mots: 'mes', storyTheme: 'tous', newsDate: null, q: '', sort: 'recent',
+  tab: 'aujourdhui', lire: 'actu', mots: 'mes', storyTheme: 'tous', newsDate: null, breveDate: null, homeStory: {}, q: '', sort: 'recent',
 };
 const liveWords = () => Object.values(S.words).filter(w => w && !w.deleted);
 document.documentElement.style.setProperty('--fs', S.state.settings.fs + 'px');
@@ -146,7 +146,8 @@ async function initCloud() {
   S.db = db;
   // shared news written daily by Claude
   try {
-    db.collection('news').orderBy('date', 'desc').limit(120).onSnapshot(snap => {
+    // ~20 articles a weekday : the last 12 days or so (« Lire » shows 10 dates, the copy for the app 7 days)
+    db.collection('news').orderBy('date', 'desc').limit(240).onSnapshot(snap => {
       S.newsDb = snap.docs.map(d => d.data()).filter(n => n && n.id && n.title && n.body);
       mergeNews(); if (S.loaded) softRefresh();
     }, () => { });
@@ -417,7 +418,7 @@ async function freshen(minGap, tries = 2) {
   const newDay = ymd() !== shownDay;
   if (newDay) {
     if (PWA && !PAGES.length && $('#sheet').hidden) { location.reload(); return; }
-    shownDay = ymd(); S.newsDatePicked = false; showDate();
+    shownDay = ymd(); S.newsDatePicked = S.breveDatePicked = false; S.homeStory = {}; showDate();
     if (!PWA) { softRefresh(); return; }
   } else if (!PWA || Date.now() - checkedAt < minGap) return;
   checking = true; checkedAt = Date.now(); let changed = newDay;
@@ -461,7 +462,7 @@ function loadImported() { const from = daysAgo(KEEP_NEWS_DAYS); const l = LS.get
 function saveImported(list) {
   const from = daysAgo(KEEP_NEWS_DAYS), kept = [];
   let size = 2;
-  for (const n of list.filter(n => n.date >= from).sort((a, b) => b.date.localeCompare(a.date) || a.order - b.order).slice(0, 250)) {
+  for (const n of list.filter(n => n.date >= from).sort((a, b) => b.date.localeCompare(a.date) || a.order - b.order).slice(0, 450)) {
     size += JSON.stringify(n).length + 1; if (size > NEWS_BUDGET) break; kept.push(n);
   }
   S.newsImported = kept;
@@ -674,8 +675,10 @@ document.addEventListener('keydown', e => {
 
 /* ================= SRS (SM-2, the way Anki schedules and orders cards) =================
    A card is new (never answered), learning (answered, not graduated yet : reps 0) or a review card (reps ≥ 1).
-   - New cards go through two learning steps in the session (Anki's 1 min / 10 min) before graduating to 1 day ;
-     a forgotten review card goes through one (relearning). Learning cards come back a few cards later.
+   - One learning step (Anki with a single 10 min step) : « Bien » on a new or forgotten card sends it to tomorrow,
+     « Facile » further ; only « À revoir » and « Difficile » bring it back in the session, a few cards later.
+   - One direction of a word a day (Anki's burying of siblings) : once a direction is answered, the other one waits for
+     tomorrow ; when both are due, the more overdue one comes.
    - Review intervals get Anki's fuzz, so the words added on the same day do not keep coming back together.
    - Order : reviews by relative overdueness (the cards most likely forgotten first), at random among equals ;
      new cards in the order chosen in the settings (by default the words added today or yesterday, then at random,
@@ -698,16 +701,18 @@ function fuzzIvl(ivl, min, f) {
   return Math.floor(lo + f * (1 + hi - lo));
 }
 /* g : 0 À revoir, 1 Difficile, 2 Bien, 3 Facile. seed (the card) : with it the interval is fuzzed, always the same way
-   for the same card and answer, so what the buttons show is what is saved. n.step : the learning step (0, then 1 = last) */
+   for the same card and answer, so what the buttons show is what is saved */
 function srsNext(c, g, seed) {
   const t = TODAY(); const n = Object.assign({ ivl: 0, ease: 2.5, reps: 0, lapses: 0 }, c || {});
   const f = seed == null ? null : hash01(`${seed}|${n.reps}|${n.lapses}|${n.ivl}`);
   if (!n.reps) {
-    // new or learning : the ease and the forgotten count do not move (Anki)
-    const relearn = !!n.last && n.lapses > 0, last = relearn || n.step === 1;
-    if (g === 3 || (g === 2 && last)) { n.ivl = g === 2 ? 1 : relearn ? 2 : fuzzIvl(4, 1, f); n.reps = 1; n.due = t + n.ivl; delete n.step; }
-    else { n.step = relearn ? 1 : g === 2 ? 1 : g === 1 && n.step === 1 ? 1 : 0; n.ivl = 0; n.due = t; }
-  } else if (g === 0) { n.lapses++; n.reps = 0; n.ivl = 0; n.step = 1; n.ease = Math.max(1.3, n.ease - 0.2); n.due = t; }
+    // new or learning : Bien → 1 day, Facile → 4 days (2 after a forgetting) ; À revoir, Difficile → again in the session.
+    // The ease and the forgotten count do not move (Anki). (n.step : older versions, two learning steps)
+    const relearn = !!n.last && n.lapses > 0;
+    if (g >= 2) { n.ivl = g === 2 ? 1 : relearn ? 2 : fuzzIvl(4, 1, f); n.reps = 1; n.due = t + n.ivl; }
+    else { n.ivl = 0; n.due = t; }
+    delete n.step;
+  } else if (g === 0) { n.lapses++; n.reps = 0; n.ivl = 0; delete n.step; n.ease = Math.max(1.3, n.ease - 0.2); n.due = t; }
   else {
     // Anki's SM-2 : days late count (half for Bien, all for Facile) ; Difficile > previous, Bien > Difficile, Facile > Bien
     const late = Math.max(0, t - (n.due == null ? t : n.due)), cur = Math.max(1, n.ivl);
@@ -720,9 +725,9 @@ function srsNext(c, g, seed) {
     }
     n.reps++; n.due = t + n.ivl; delete n.step;
   }
-  n.last = t; if (!n.first) n.first = t; return n;
+  delete n.pull; n.last = t; if (!n.first) n.first = t; return n;
 }
-// what an answer brings back in the session : how many cards later a learning card comes back (À revoir 1 min, Difficile 6 min, 10 min)
+// what an answer brings back in the session : how many cards later a learning card comes back (À revoir 1 min, Difficile 10 min)
 // a word missed in « Pratiquer » or « Tout revoir » comes back today ; a review card not due yet keeps as interval only the days
 // really elapsed, so that « Bien » does not multiply an interval the word did not hold
 function pullToday(c) {
@@ -730,8 +735,8 @@ function pullToday(c) {
   if (c && c.reps && c.due > t) n.ivl = Math.max(1, Math.min(c.ivl || 1, t - (c.last == null ? t : c.last)));
   return n;
 }
-const learnGap = (before, g) => g === 0 ? 3 : g === 1 && !(before && before.reps) && !(before && (before.step === 1 || before.lapses)) ? 6 : 10;
-const gradeLabel = (st, g, seed) => { const n = srsNext(st, g, seed); return n.reps ? ivlLabel(n.ivl) : g === 0 ? '< 1 min' : learnGap(st, g) === 6 ? '< 6 min' : '< 10 min'; };
+const learnGap = (before, g) => g === 0 ? 3 : 10;
+const gradeLabel = (st, g, seed) => { const n = srsNext(st, g, seed); return n.reps ? ivlLabel(n.ivl) : g === 0 ? '< 1 min' : '< 10 min'; };
 const dec1 = x => String(Math.round(x * 10) / 10).replace('.', ',');
 const ivlLabel = d => d <= 0 ? '< 1 j' : d < 30 ? d + ' j' : d < 365 ? dec1(d / 30) + ' mois' : dec1(d / 365) + (Math.round(d / 36.5) >= 20 ? ' ans' : ' an');
 function introducedToday() { const t = TODAY(); let n = 0; for (const w of liveWords()) for (const d of ['f', 'r']) { const c = cardState(w, d); if (c && c.first === t) n++; } return n; }
@@ -747,17 +752,25 @@ function gatherCards(onlyIds, count) {
     // today's new cards, all words : reverse cards of words started earlier vs the others (to share the day's slots)
     for (const d of dirs) { const c = cardState(w, d); if (c && c.first === t) { const cf = d === 'r' && both ? cardState(w, 'f') : null; if (cf && cf.first < t) sibToday++; else freshToday++; } }
     if (onlyIds && !onlyIds.has(w.id)) continue;
+    // one direction of a word a day (Anki : bury siblings) : a direction answered today (or missed in « Tout revoir » today,
+    // pull) keeps only those cards ; otherwise the most urgent one : a due card before a new one, the more overdue of two
+    const today = c => !!c && (c.last === t || c.pull === t), done = dirs.some(d => today(cardState(w, d)));
+    let best = null;
     for (const d of dirs) {
       if (isNew(w, d)) {
+        if (done || best) continue;
         // the reverse card waits for the day after the first one (Anki : bury new siblings) ; then it has its own share
-        if (d === 'r' && both) { const cf = cardState(w, 'f'); if (isNew(w, 'f') || (cf && cf.first >= t)) continue; sib.push({ id: w.id, d, k: cf.first || 0 }); }
-        else fresh.push({ id: w.id, d });
+        if (d === 'r' && both) { const cf = cardState(w, 'f'); if (isNew(w, 'f') || (cf && cf.first >= t)) continue; best = { list: sib, x: { id: w.id, d, k: cf.first || 0 }, k: -1 }; }
+        else best = { list: fresh, x: { id: w.id, d }, k: -1 };
       } else {
-        const c = cardState(w, d); if (c.due > t) continue;
-        if (isLearning(c) && c.due >= t) (learnReady(c) ? learn : wait).push({ id: w.id, d, g: waitGap(c) });
-        else due.push({ id: w.id, d, k: (t - c.due) / Math.max(1, c.ivl || 0), l: isLearning(c) });
+        const c = cardState(w, d); if (c.due > t || (done && !today(c))) continue;
+        // learning cards answered today come back in their session ; older ones are due like the others
+        if (isLearning(c) && c.last === t) { (learnReady(c) ? learn : wait).push({ id: w.id, d, g: waitGap(c) }); continue; }
+        const k = (t - c.due) / Math.max(1, c.ivl || 0), x = { id: w.id, d, k, l: isLearning(c) };
+        if (done) due.push(x); else if (!best || best.k < k) best = { list: due, x, k };
       }
     }
+    if (best) best.list.push(best.x);
   }
   if (count) { const l = due.filter(x => x.l).length; return { learn: learn.length + wait.length + l, due: due.length - l, fresh: fresh.length + sib.length }; }
   for (const c of due) c.r = Math.random();
@@ -853,10 +866,14 @@ const blankBr = s => esc(typo(s)).replace(/\[([^\]]+)\]/g, '<span class="blank">
 /* ================= TODAY ================= */
 function renderToday(v) {
   const dc = dueCount(); const words = liveWords(); const st = streak();
-  const lastDate = S.news[0]?.date; const top = S.news.filter(n => n.date === lastDate).slice(0, 3);
-  const unread = S.stories.filter(s => !S.state.read['story:' + s.id]);
-  const pool = unread.length ? unread : S.stories;
-  const story = pool.length ? pool[TODAY() % pool.length] : null;
+  // « À la une » : the articles (Claude's review) ; the brèves only when there is no article at all
+  const arts = S.news.filter(n => n.kind !== 'breve'), brv = S.news.filter(n => n.kind === 'breve'), src = arts.length ? arts : brv;
+  const lastDate = src[0]?.date; const top = src.filter(n => n.date === lastDate).slice(0, 3);
+  const weekend = [0, 6].includes(new Date().getDay());
+  const late = !lastDate || lastDate >= ymd() ? '' : !PWA ? (weekend ? 'Pas de revue de presse le week-end. Les brèves du jour sont dans l’app installée.' : 'La revue de presse du jour arrive dans la matinée.')
+    : arts.length ? (weekend ? 'Pas de revue de presse le week-end.' : 'Les articles de Claude d’aujourd’hui ne sont pas encore collés ici (Lire → Actu → «&nbsp;Coller les articles de Claude&nbsp;»).')
+    : `Les brèves d’aujourd’hui ne sont pas encore là (elles arrivent tôt le matin ; l’app les cherche dès que tu as du réseau). Voici celles du ${esc(frDate(lastDate, { weekday: 'long', day: 'numeric', month: 'long' }))}.`;
+  const stories = ['claude', 'auteur'].map(storyCard).join('');
   const gDone = Object.keys(S.state.grammar).length;
   v.innerHTML = `
   <div class="hero">
@@ -867,14 +884,10 @@ function renderToday(v) {
     : `<h1 style="font-size:26px">Ton carnet est vide pour l’instant</h1><p class="lead">Lis un article ou un récit et touche un mot pour le chercher et l’ajouter, ou pioche dans un paquet thématique (escalade, maths, politique…).</p><div class="row" style="margin-top:14px"><button class="btn primary" id="goDecks">Voir les paquets</button></div>`}
   </div>
   <h2>À la une${lastDate ? ` <span class="muted small" style="font-weight:500">· ${esc(frDate(lastDate, { day: 'numeric', month: 'long' }))}</span>` : ''}</h2>
-  ${lastDate && lastDate < ymd() ? `<p class="hint" style="margin:-2px 0 10px">${PWA ? `Les brèves d’aujourd’hui ne sont pas encore là (elles arrivent tôt le matin ; l’app les cherche dès que tu as du réseau). Voici celles du ${esc(frDate(lastDate, { weekday: 'long', day: 'numeric', month: 'long' }))}.`
-    : [0, 6].includes(new Date().getDay()) ? 'Pas de revue de presse le week-end. Les brèves du jour sont dans l’app installée.' : 'La revue de presse du jour arrive dans la matinée.'}</p>` : ''}
+  ${late ? `<p class="hint" style="margin:-2px 0 10px">${late}</p>` : ''}
   <div class="card" style="padding:4px 16px">${top.length ? top.map(n => newsItem(n)).join('') : '<p class="muted">Pas encore d’articles.</p>'}</div>
-  ${story ? `<h2>Le récit du jour</h2>
-  <div class="card"><div class="row"><span class="tag">${esc(themeLabel(story.theme))}</span><span class="tag ${story.level === 'C1' ? 'red' : 'green'}">${esc(story.level || 'B2')}</span></div>
-    <h3 style="font:600 22px/1.2 var(--read);margin:10px 0 2px">${esc(story.title)}</h3><p class="tiny muted" style="margin:0 0 8px">${esc(byline(story))}</p>
-    <p class="muted" style="margin:0 0 12px;font-family:var(--read)">${esc(typo(String(story.text).slice(0, 120)))}…</p>
-    <div class="row"><button class="btn primary small" data-story="${esc(story.id)}">Lire</button><button class="btn small ghost" id="rndStory">Un autre au hasard</button></div></div>` : ''}
+  ${arts.length && brv.length ? `<div class="row" style="margin-top:10px"><button class="btn small ghost" id="goBreves">Les brèves de la presse →</button></div>` : ''}
+  ${stories ? `<h2>Les récits du jour</h2>${stories}` : ''}
   <h2>Grammaire express</h2>
   <div class="card"><p style="margin:0 0 12px">10 questions tirées des leçons B2–C1, en priorité celles que tu maîtrises le moins.</p>
     <div class="row"><button class="btn primary small" id="goDrill" ${S.lessons.length ? '' : 'disabled'}>Commencer</button><span class="muted small">${gDone} leçon${gDone > 1 ? 's' : ''} travaillée${gDone > 1 ? 's' : ''} sur ${S.lessons.length}</span></div></div>`;
@@ -883,7 +896,34 @@ function renderToday(v) {
   $('#goQuiz', v)?.addEventListener('click', () => startQuiz());
   $('#goDecks', v)?.addEventListener('click', () => { S.mots = 'paquets'; location.hash = '#mots'; });
   $('#goDrill', v)?.addEventListener('click', () => startDrill());
-  $('#rndStory', v)?.addEventListener('click', () => { const s = pick(pool); if (s) openStory(s); });
+  $('#goBreves', v)?.addEventListener('click', () => { S.lire = 'breves'; location.hash = '#lire'; });
+  for (const c of $$('[data-scard]', v)) bindStoryCard(c);
+}
+/* the two stories of the day on the home page : one written by Claude, one by an author (unread ones first, one a day).
+   « Un autre au hasard » only changes the card, so that the reader can choose before opening it */
+function storyOfDay(kind) {
+  const all = S.stories.filter(s => kind === 'auteur' ? !!s.author : !s.author);
+  const unread = all.filter(s => !S.state.read['story:' + s.id]), pool = unread.length ? unread : all;
+  const chosen = S.homeStory[kind] && all.find(s => s.id === S.homeStory[kind]);
+  return { s: chosen || (pool.length ? pool[TODAY() % pool.length] : null), pool, all };
+}
+function storyCard(kind) {
+  const { s, all } = storyOfDay(kind); if (!s) return '';
+  const read = S.state.read['story:' + s.id];
+  return `<div class="card" data-scard="${kind}"${kind === 'auteur' ? ' style="margin-top:12px"' : ''}><div class="row"><span class="tag${kind === 'auteur' ? ' red' : ''}">${kind === 'auteur' ? 'Texte d’auteur' : 'Écrit par Claude'}</span>${s.theme !== 'classique' ? `<span class="tag">${esc(themeLabel(s.theme))}</span>` : ''}<span class="tag ${s.level === 'C1' ? 'red' : 'green'}">${esc(s.level || 'B2')}</span>${read ? '<span class="muted small">lu</span>' : ''}</div>
+    <h3 style="font:600 22px/1.2 var(--read);margin:10px 0 2px">${esc(s.title)}</h3><p class="tiny muted" style="margin:0 0 8px">${esc((kind === 'auteur' ? [s.author, s.work, s.year].filter(Boolean).join(', ') : 'Micro-fiction') + ' · ' + wc(s.text) + ' mots')}</p>
+    <p class="muted" style="margin:0 0 12px;font-family:var(--read)">${esc(typo(String(s.text).slice(0, 160)))}…</p>
+    <div class="row"><button class="btn primary small" data-story="${esc(s.id)}">Lire</button>${all.length > 1 ? `<button class="btn small ghost" data-rnd="${kind}">Un autre au hasard</button>` : ''}</div></div>`;
+}
+function bindStoryCard(card) {
+  bindCommon(card);
+  $('[data-rnd]', card)?.addEventListener('click', () => {
+    const kind = card.dataset.scard, { s, pool, all } = storyOfDay(kind);
+    const others = (pool.length > 1 ? pool : all).filter(x => x.id !== s.id); if (!others.length) return;
+    S.homeStory[kind] = pick(others).id;
+    const tmp = document.createElement('div'); tmp.innerHTML = storyCard(kind);
+    const nc = tmp.firstElementChild; card.replaceWith(nc); bindStoryCard(nc);
+  });
 }
 function bindCommon(root) {
   for (const b of $$('[data-news]', root)) b.addEventListener('click', () => { const n = S.news.find(x => x.id === b.dataset.news); if (n) openNews(n); });
@@ -905,20 +945,31 @@ function storyCredit(s) {
 
 /* ================= LIRE ================= */
 function renderLire(v) {
-  const seg = `<div class="seg" role="group" aria-label="Type de lecture">${[['actu', 'Actu'], ['recits', 'Récits'], ['coller', 'Mes textes']].map(([k, l]) => `<button data-seg="${k}" aria-pressed="${S.lire === k}">${l}</button>`).join('')}</div>`;
+  // the brèves (press headlines, installed app) have their own tab, apart from the articles of Claude's review
+  const hasBreves = PWA || S.news.some(n => n.kind === 'breve');
+  if (S.lire === 'breves' && !hasBreves) S.lire = 'actu';
+  const seg = `<div class="seg${hasBreves ? ' tight' : ''}" role="group" aria-label="Type de lecture">${[['actu', 'Actu'], ...(hasBreves ? [['breves', 'Brèves']] : []), ['recits', 'Récits'], ['coller', 'Mes textes']].map(([k, l]) => `<button data-seg="${k}" aria-pressed="${S.lire === k}">${l}</button>`).join('')}</div>`;
+  // the days of a list (10 at most) and the one shown : the newest until the reader picks one (articles can arrive later)
+  const days = (items, dk, pk) => {
+    const dates = [...new Set(items.map(n => n.date))].slice(0, 10);
+    if (!S[dk] || !dates.includes(S[dk]) || !S[pk]) S[dk] = dates[0];
+    return { list: items.filter(n => n.date === S[dk]), chips: dates.length ? `<div class="chips" style="margin-top:14px">${dates.map(d => `<button class="chip" data-date="${esc(d)}" aria-pressed="${d === S[dk]}">${esc(frDate(d, { weekday: 'short', day: 'numeric', month: 'short' }))}</button>`).join('')}</div>` : '' };
+  };
   let body = '';
-  if (S.lire === 'actu') {
-    const dates = [...new Set(S.news.map(n => n.date))].slice(0, 10);
-    // follow the newest day until the reader picks one (articles from the database can arrive after the first render)
-    if (!S.newsDate || !dates.includes(S.newsDate) || !S.newsDatePicked) S.newsDate = dates[0];
-    const list = S.news.filter(n => n.date === S.newsDate);
-    body = `<h1>Actualité</h1><p class="lead">${PWA ? 'Les titres du jour de la presse (Le Monde, France 24, franceinfo, Le Figaro ; pour Paris actu.fr, France 3, 20 Minutes et Le Parisien), l’agenda de la Ville (« Que faire à Paris ? » : jazz, marchés, sport…), mis à jour plusieurs fois par jour, et les articles de Claude que tu colles ici. Chaque brève a le lien vers l’article complet.' : 'Une revue de presse écrite pour toi du lundi au vendredi, à partir des médias français et internationaux.'} Touche n’importe quel mot pendant ta lecture.</p>
+  if (S.lire === 'breves') {
+    const { list, chips } = days(S.news.filter(n => n.kind === 'breve'), 'breveDate', 'breveDatePicked');
+    const newest = S.news.find(n => n.kind === 'breve')?.date;
+    body = `<h1>Brèves</h1><p class="lead">Les titres du jour de la presse (Le Monde, France 24, franceinfo, Le Figaro ; pour Paris actu.fr, France 3, 20 Minutes et Le Parisien) et l’agenda de la Ville (« Que faire à Paris ? » : jazz, marchés, sport…), mis à jour plusieurs fois par jour. Chaque brève a le lien vers l’article complet. Touche n’importe quel mot pendant ta lecture.</p>
+      ${newest && newest < ymd() ? `<p class="hint">Les brèves d’aujourd’hui ne sont pas encore là (elles arrivent tôt le matin ; l’app les cherche dès que tu as du réseau).</p>` : ''}
+      ${chips}<div class="card" style="padding:4px 16px${chips ? '' : ';margin-top:14px'}">${list.length ? list.map(newsItem).join('') : '<p class="muted">Pas encore de brèves.</p>'}</div>`;
+  } else if (S.lire === 'actu') {
+    const { list, chips } = days(S.news.filter(n => n.kind !== 'breve'), 'newsDate', 'newsDatePicked');
+    body = `<h1>Actualité</h1><p class="lead">${PWA ? 'La revue de presse que Claude écrit pour toi du lundi au vendredi : copie-la depuis la version Claude et colle-la ici. Les titres de la presse, mis à jour plusieurs fois par jour, sont dans « Brèves ».' : 'Une revue de presse écrite pour toi du lundi au vendredi, à partir des médias français et internationaux.'} Touche n’importe quel mot pendant ta lecture.</p>
       ${PWA ? `<div class="row" style="margin-top:12px"><button class="btn small" id="bridgePaste">Coller les articles de Claude</button></div>
       <div class="card" id="pasteBox" hidden style="margin-top:10px"><p class="small" style="margin:0 0 8px">Dans l’app Claude, ouvre la version Claude de Bonjour&nbsp;! → Actu → «&nbsp;Copier pour Bonjour&nbsp;!&nbsp;». Puis colle ici (appui long → Coller).</p><textarea placeholder="Colle ici les articles copiés"></textarea><div class="row end" style="margin-top:8px"><button class="btn primary small" id="pasteGo">Importer</button></div></div>`
       : bridgeItems().length ? `<div class="card" style="margin-top:12px"><div class="row" style="justify-content:space-between;align-items:center;gap:10px"><span class="small">Pour lire ces articles dans l’app installée, copie-les puis colle-les là-bas (Actu → «&nbsp;Coller les articles de Claude&nbsp;»).</span><button class="btn small" id="bridgeCopy">Copier pour Bonjour&nbsp;!</button></div>
       <div id="bridgeBox" hidden><textarea readonly style="margin-top:10px;height:96px"></textarea><p class="hint">Si la copie automatique ne marche pas&nbsp;: touche le texte, «&nbsp;Tout sélectionner&nbsp;», puis «&nbsp;Copier&nbsp;».</p></div></div>` : ''}
-      <div class="chips" style="margin-top:14px">${dates.map(d => `<button class="chip" data-date="${esc(d)}" aria-pressed="${d === S.newsDate}">${esc(frDate(d, { weekday: 'short', day: 'numeric', month: 'short' }))}</button>`).join('')}</div>
-      <div class="card" style="padding:4px 16px">${list.length ? list.map(newsItem).join('') : '<p class="muted">Aucun article.</p>'}</div>`;
+      ${chips}<div class="card" style="padding:4px 16px${chips ? '' : ';margin-top:14px'}">${list.length ? list.map(newsItem).join('') : `<p class="muted">${PWA ? 'Pas encore d’article de Claude : dans la version Claude, Actu → «&nbsp;Copier pour Bonjour&nbsp;!&nbsp;», puis «&nbsp;Coller les articles de Claude&nbsp;» ici.' : 'Aucun article.'}</p>`}</div>`;
   } else if (S.lire === 'recits') {
     const favs = S.stories.filter(s => isFav(s.id)).sort((a, b) => S.state.favs['story:' + b.id].t - S.state.favs['story:' + a.id].t);
     const themes = ['tous', 'favoris', ...new Set(S.stories.map(s => s.theme))];
@@ -940,7 +991,7 @@ function renderLire(v) {
   }
   v.innerHTML = seg + body;
   for (const b of $$('[data-seg]', v)) b.addEventListener('click', () => { S.lire = b.dataset.seg; refresh(); });
-  for (const b of $$('[data-date]', v)) b.addEventListener('click', () => { S.newsDate = b.dataset.date; S.newsDatePicked = b !== $('[data-date]', v); refresh(); });
+  for (const b of $$('[data-date]', v)) b.addEventListener('click', () => { const [dk, pk] = S.lire === 'breves' ? ['breveDate', 'breveDatePicked'] : ['newsDate', 'newsDatePicked']; S[dk] = b.dataset.date; S[pk] = b !== $('[data-date]', v); refresh(); });
   $('#bridgeCopy', v)?.addEventListener('click', () => copyBridge($('#bridgeBox', v)));
   $('#bridgePaste', v)?.addEventListener('click', async () => {
     let text = '';
@@ -1607,13 +1658,13 @@ function startReview(onlyIds, opts = {}) {
   if (!q.length) { toast('Rien à réviser pour l’instant'); return; }
   let done = 0, answered = 0, shown = false;
   const title = opts.title || 'Révision';
-  // what is left : a new card or one at the first learning step needs two more answers, the others one (progress bar) ;
-  // and how many new / learning / review cards, as in Anki
+  // what is left (progress bar) : how many new / learning / review cards, as in Anki
   const left = () => {
     const n = { steps: 0, new: 0, learn: 0, rev: 0 };
     for (const x of q) {
       const ww = S.words[liveId(x.id)]; if (!ww || ww.deleted) continue; const st = cardState(ww, x.d);
-      if (isNew(ww, x.d)) { n.new++; n.steps += 2; } else if (isLearning(st)) { n.learn++; n.steps += st.step === 0 && !st.lapses ? 2 : 1; } else { n.rev++; n.steps++; }
+      if (isNew(ww, x.d)) n.new++; else if (isLearning(st)) n.learn++; else n.rev++;
+      n.steps++;
     }
     return n;
   };
@@ -1655,7 +1706,15 @@ function startReview(onlyIds, opts = {}) {
     const grade = g => {
       if (free) {
         const c = q.shift(); c.id = liveId(c.id); const w = S.words[c.id];
-        if (g === 0) { if (w && !w.deleted && !isNew(w, c.d)) { const n = clone(w); n.srs[c.d] = pullToday(n.srs[c.d]); saveWord(n); } q.splice(Math.min(4, q.length), 0, c); }
+        // the direction missed comes back today, marked so that the other direction answered today does not hide it
+        // (pull) ; if it is still new, the directions already studied come back instead
+        if (g === 0) {
+          if (w && !w.deleted) {
+            const n = clone(w); n.srs = n.srs || {}; const ds = !isNew(n, c.d) ? [c.d] : DIRS().filter(d => !isNew(n, d));
+            if (ds.length) { for (const d of ds) n.srs[d] = Object.assign(pullToday(n.srs[d]), { pull: TODAY() }); saveWord(n); }
+          }
+          q.splice(Math.min(4, q.length), 0, c);
+        }
         else done++;
         touch(); shown = false; draw(); return;
       }
@@ -1663,6 +1722,8 @@ function startReview(onlyIds, opts = {}) {
       const before = cardState(w, c.d), n = w.srs[c.d] = srsNext(before, g, c.id + '|' + c.d);
       if (!n.reps) { const gap = learnGap(before, g); n.at = Date.now(); n.wait = gap === 3 ? 1 : gap; } else { delete n.at; delete n.wait; }
       saveWord(w); touch();
+      // the other direction of the word waits for tomorrow, unless it was answered today too (Anki : bury siblings)
+      for (let k = q.length - 1; k >= 0; k--) { const o = cardState(w, q[k].d) || {}; if (liveId(q[k].id) === c.id && q[k].d !== c.d && o.last !== TODAY() && o.pull !== TODAY()) q.splice(k, 1); }
       // still learning : back a few cards later (right away when the queue is short)
       if (!n.reps) {
         const p = Math.min(learnGap(before, g), q.length); q.splice(p, 0, c);

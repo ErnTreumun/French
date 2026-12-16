@@ -1,6 +1,6 @@
 /* Bonjour !: offline cache. Network first (fresh news when online), saved copy when offline, slow or failing.
    A response taken from the saved copy carries the header x-carnet-cache: 1, so the app knows to look again soon. */
-const CACHE = 'carnet-98b4adfc0f';
+const CACHE = 'carnet-163c00e40b';
 const SHELL = ["./", "index.html", "app.js", "manifest.webmanifest", "fonts/fonts.css", "data/manifest.json", "fonts/figtree-7471c0c2.woff2", "fonts/figtree-f96cbbc0.woff2", "fonts/literata-75abf947.woff2", "fonts/literata-87bf0650.woff2", "fonts/literata-a94ca91a.woff2", "fonts/literata-fbe38f91.woff2", "fonts/playwrite-fr-moderne-04f8efa1.woff2", "icons/apple-touch-icon.png", "icons/favicon-32.png", "icons/icon-192.png", "icons/icon-512.png", "icons/maskable-512.png", "data/decks/escalade.json", "data/decks/corps-sport.json", "data/decks/sports.json", "data/decks/maths-ot.json", "data/decks/labo.json", "data/decks/politique.json", "data/decks/voyages.json", "data/decks/cuisine.json", "data/decks/maison.json", "data/decks/personnes.json", "data/decks/verbes.json", "data/decks/familier.json", "data/decks/pieges.json", "data/grammar/grammar-1.json", "data/grammar/grammar-2.json", "data/grammar/grammar-3.json", "data/grammar/grammar-4.json", "data/grammar/grammar-5.json", "data/stories/classiques.json", "data/stories/stories-1.json", "data/stories/stories-2.json", "data/stories/stories-3.json"];
 const fresh = u => new Request(u, { cache: 'no-cache' });   // past the browser's own HTTP cache
 self.addEventListener('install', e => {
