@@ -317,6 +317,27 @@
    "order": 114
   },
   {
+   "id": "b-2026-12-16-9832bd28",
+   "date": "2026-12-16",
+   "cat": "Sciences",
+   "rub": "Sciences",
+   "grp": "Sciences",
+   "feed": "lemonde-sciences",
+   "kind": "breve",
+   "title": "Quand un jeu vidéo aide à traquer les bactéries de l’intestin",
+   "body": "Le jeu de tir « Borderlands 3 » a abrité une expérience de science participative créée par des chercheurs en bio-informatique. Un succès, avec plus de 6 millions de participants.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/sciences/article/2026/12/16/quand-un-jeu-video-aide-a-traquer-les-bacteries-de-l-intestin_6822191_1650684.html",
+   "pub": "2026-12-16T13:00:10+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/sciences/article/2026/12/16/quand-un-jeu-video-aide-a-traquer-les-bacteries-de-l-intestin_6822191_1650684.html"
+    }
+   ],
+   "order": 115
+  },
+  {
    "id": "b-2026-12-16-cf054f0f",
    "date": "2026-12-16",
    "cat": "France",
@@ -485,6 +506,48 @@
    "order": 125
   },
   {
+   "id": "b-2026-12-16-d37baea6",
+   "date": "2026-12-16",
+   "cat": "Paris",
+   "rub": "Paris",
+   "grp": "Paris",
+   "feed": "leparisien-paris",
+   "kind": "breve",
+   "title": "« C’est inhabituel, on va le recommander » : au Paradis latin, on ose le cabaret de Kamel Ouali pour les enfants",
+   "body": "",
+   "source": "Le Parisien",
+   "url": "https://www.leparisien.fr/culture-loisirs/sortir-region-parisienne/cest-inhabituel-on-va-le-recommander-au-paradis-latin-on-ose-le-cabaret-de-kamel-ouali-pour-les-enfants-16-12-2026-SOS6ZGSDGZFLLP37MA45YPX6GE.php",
+   "pub": "2026-12-16T12:00:00+01:00",
+   "sources": [
+    {
+     "name": "Le Parisien",
+     "url": "https://www.leparisien.fr/culture-loisirs/sortir-region-parisienne/cest-inhabituel-on-va-le-recommander-au-paradis-latin-on-ose-le-cabaret-de-kamel-ouali-pour-les-enfants-16-12-2026-SOS6ZGSDGZFLLP37MA45YPX6GE.php"
+    }
+   ],
+   "order": 126
+  },
+  {
+   "id": "b-2026-12-16-6be20b4d",
+   "date": "2026-12-16",
+   "cat": "France",
+   "rub": "France",
+   "grp": "France",
+   "feed": "figaro-politique",
+   "kind": "breve",
+   "title": "Guillaume Tabard : «Second tour de la présidentielle, surveiller la rue ou protéger les urnes ?»",
+   "body": "CONTRE-POINT - Il ne faut pas perdre de vue que le plus grave ne serait pas que la veille du scrutin soit mouvementée mais que le scrutin lui-même soit empêché.",
+   "source": "Le Figaro",
+   "url": "https://www.lefigaro.fr/politique/guillaume-tabard-second-tour-de-la-presidentielle-surveiller-la-rue-ou-proteger-les-urnes-20261216",
+   "pub": "2026-12-16T08:30:00+01:00",
+   "sources": [
+    {
+     "name": "Le Figaro",
+     "url": "https://www.lefigaro.fr/politique/guillaume-tabard-second-tour-de-la-presidentielle-surveiller-la-rue-ou-proteger-les-urnes-20261216"
+    }
+   ],
+   "order": 128
+  },
+  {
    "id": "b-2026-12-16-3c0e7b48",
    "date": "2026-12-16",
    "cat": "Monde",
@@ -506,6 +569,48 @@
    "order": 129
   },
   {
+   "id": "b-2026-12-16-d9d17ab9",
+   "date": "2026-12-16",
+   "cat": "Agenda",
+   "rub": "Paris",
+   "grp": "Agenda",
+   "feed": "sortiraparis",
+   "kind": "breve",
+   "title": "Ce parc méconnu du 19e arrondissement de Paris cache un vestige de l'exposition universelle",
+   "body": "Dans le 19e arrondissement de Paris, le parc de la Butte-du-Chapeau-Rouge abrite une fontaine monumentale surmontée d'une imposante statue d'Ève. Derrière cette création Art déco du sculpteur Raymond Couvègnes se cache une histoire intimement liée à l'Exposition universelle de 1937.",
+   "source": "Sortir à Paris",
+   "url": "https://www.sortiraparis.com/arts-culture/histoire-patrimoine/articles/361473-ce-parc-meconnu-du-19e-arrondissement-de-paris-cache-un-vestige-de-l-exposition-universelle",
+   "pub": "2026-12-16T12:38:41+01:00",
+   "sources": [
+    {
+     "name": "Sortir à Paris",
+     "url": "https://www.sortiraparis.com/arts-culture/histoire-patrimoine/articles/361473-ce-parc-meconnu-du-19e-arrondissement-de-paris-cache-un-vestige-de-l-exposition-universelle"
+    }
+   ],
+   "order": 130
+  },
+  {
+   "id": "b-2026-12-16-e225b8d4",
+   "date": "2026-12-16",
+   "cat": "France",
+   "rub": "France",
+   "grp": "France",
+   "feed": "lemonde-politique",
+   "kind": "breve",
+   "title": "Présidentielle 2027 : Olivier Becht, député du Haut-Rhin, tente l’aventure en solo",
+   "body": "Passé de la gauche au centre-droit, l’ancien ministre délégué d’Emmanuel Macron, aujourd’hui « sans étiquette », tente de se faire connaître grâce à un tour de France.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/politique/article/2026/12/16/presidentielle-2027-olivier-becht-depute-du-haut-rhin-tente-l-aventure-en-solo_6822178_823448.html",
+   "pub": "2026-12-16T11:00:10+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/politique/article/2026/12/16/presidentielle-2027-olivier-becht-depute-du-haut-rhin-tente-l-aventure-en-solo_6822178_823448.html"
+    }
+   ],
+   "order": 132
+  },
+  {
    "id": "b-2026-12-16-44896ac8",
    "date": "2026-12-16",
    "cat": "Asie",
@@ -525,6 +630,132 @@
     }
    ],
    "order": 133
+  },
+  {
+   "id": "b-2026-12-16-4f304308",
+   "date": "2026-12-16",
+   "cat": "Paris",
+   "rub": "Paris",
+   "grp": "Paris",
+   "feed": "actu-paris",
+   "kind": "breve",
+   "title": "Deux ans après les JO de Paris, la boxeuse Imane Khelif s’impose dès son premier combat professionnel",
+   "body": "Devant un millier de spectateurs à la Maison de la Mutualité à Paris, l'Algérienne a dominé la Française Elsa Hemat sur arrêt de l'arbitre au dernier round.",
+   "source": "actu.fr",
+   "url": "https://actu.fr/ile-de-france/paris_75056/deux-ans-apres-les-jo-de-paris-la-boxeuse-imane-khelif-s-impose-des-son-premier-combat-professionnel_65187220.html",
+   "pub": "2026-12-16T12:47:58+01:00",
+   "sources": [
+    {
+     "name": "actu.fr",
+     "url": "https://actu.fr/ile-de-france/paris_75056/deux-ans-apres-les-jo-de-paris-la-boxeuse-imane-khelif-s-impose-des-son-premier-combat-professionnel_65187220.html"
+    }
+   ],
+   "order": 134
+  },
+  {
+   "id": "b-2026-12-16-6a93abca",
+   "date": "2026-12-16",
+   "cat": "France",
+   "rub": "France",
+   "grp": "France",
+   "feed": "franceinfo-politique",
+   "kind": "breve",
+   "title": "Marine Le Pen inéligible en 2027 ? \"Il y a un monde où le Conseil constitutionnel ne la déclare pas candidate. Ce monde-là n'est probablement pas le nôtre\", juge le constitutionnaliste Benjamin Morel",
+   "body": "Alors que la Cour de cassation se penche ce mercredi sur le recours de la candidate dans l'affaire des assistants parlementaires, le politologue et maître de conférences en droit public à l’université, explique les enjeux de l'examen des questions prioritaires de constitutionnalité de Marine Le Pen ce mercredi 16 décembre.",
+   "source": "franceinfo",
+   "url": "https://www.franceinfo.fr/politique/marine-le-pen/marine-le-pen-ineligible-en-2027-il-y-a-un-monde-ou-le-conseil-constitutionnel-ne-la-declare-pas-candidate-ce-monde-la-n-est-probablement-pas-le-notre-juge-le-constitutionnaliste-benjamin-morel_8331624.html#xtor=RSS-3-%5Bpolitique%5D",
+   "pub": "2026-12-16T11:42:23+01:00",
+   "sources": [
+    {
+     "name": "franceinfo",
+     "url": "https://www.franceinfo.fr/politique/marine-le-pen/marine-le-pen-ineligible-en-2027-il-y-a-un-monde-ou-le-conseil-constitutionnel-ne-la-declare-pas-candidate-ce-monde-la-n-est-probablement-pas-le-notre-juge-le-constitutionnaliste-benjamin-morel_8331624.html#xtor=RSS-3-%5Bpolitique%5D"
+    }
+   ],
+   "order": 136
+  },
+  {
+   "id": "b-2026-12-16-0bdbab38",
+   "date": "2026-12-16",
+   "cat": "Europe",
+   "rub": "Monde",
+   "grp": "Europe",
+   "feed": "f24-europe",
+   "kind": "breve",
+   "title": "Guerre hybride : quels enjeux pour l'Europe ?",
+   "body": "Désinformation, cyberattaques, sabotages, ingérences étrangères... La guerre ne se joue plus seulement sur les champs de bataille. Depuis plusieurs années, certains pays multiplient les opérations de \"guerre hybride\" pour déstabiliser les pays européens. Face à cette menace, les Européens tentent de renforcer leur coopération et mieux protéger leurs infrastructures. Mais quels sont précisément les enjeux de cette nouvelle guerre ? Décryptage",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/vid%C3%A9o/20261216-guerre-hybride-quels-enjeux-pour-l-europe",
+   "pub": "2026-12-16T10:56:49+00:00",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20261216-guerre-hybride-quels-enjeux-pour-l-europe"
+    }
+   ],
+   "order": 137
+  },
+  {
+   "id": "b-2026-12-16-3a0c2329",
+   "date": "2026-12-16",
+   "cat": "Asie",
+   "rub": "Monde",
+   "grp": "Asie",
+   "feed": "f24-asie",
+   "kind": "breve",
+   "title": "Cyberattaque en Australie : le groupe de supermarchés Woolworths sans services en ligne d'ici 2027",
+   "body": "Après la cyberattaque majeure qui a exposé les données de millions de ses clients, le géant australien de la grande distribution Woolworths a prévenu mercredi que ses services en ligne ne seraient pas rétablis d'ici la fin de l'année.",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/asie-pacifique/20261216-australie-apr%C3%A8s-une-cyberattaque-les-services-en-ligne-de-woolworths",
+   "pub": "2026-12-16T08:27:42+00:00",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/fr/asie-pacifique/20261216-australie-apr%C3%A8s-une-cyberattaque-les-services-en-ligne-de-woolworths"
+    }
+   ],
+   "order": 141
+  },
+  {
+   "id": "b-2026-12-16-625a60b1",
+   "date": "2026-12-16",
+   "cat": "Monde",
+   "rub": "Monde",
+   "grp": "Monde",
+   "feed": "figaro-international",
+   "kind": "breve",
+   "title": "Comment les Européens cherchent à protéger le soutien à long terme à l’Ukraine en cas de victoire de Marine Le Pen",
+   "body": "DÉCRYPTAGE - Un nouveau prêt de 45 milliards d’euros à Kiev est tributaire d’un accord sur le futur budget de l’UE, dont les négociations ont été reportées à la mi-janvier après l’alternance politique en Espagne. À Bruxelles, on tente d’écarter ce risque à l’avenir.",
+   "source": "Le Figaro",
+   "url": "https://www.lefigaro.fr/international/comment-les-europeens-cherchent-a-proteger-le-soutien-a-long-terme-a-l-ukraine-en-cas-de-victoire-de-marine-le-pen-20261215",
+   "pub": "2026-12-16T11:06:12+01:00",
+   "sources": [
+    {
+     "name": "Le Figaro",
+     "url": "https://www.lefigaro.fr/international/comment-les-europeens-cherchent-a-proteger-le-soutien-a-long-terme-a-l-ukraine-en-cas-de-victoire-de-marine-le-pen-20261215"
+    }
+   ],
+   "order": 145
+  },
+  {
+   "id": "b-2026-12-16-ae2c1f62",
+   "date": "2026-12-16",
+   "cat": "Afrique",
+   "rub": "Monde",
+   "grp": "Afrique",
+   "feed": "lemonde-afrique",
+   "kind": "breve",
+   "title": "Les militaires français de retour au Tchad après en avoir été sèchement expulsés il y a deux ans",
+   "body": "Les armées française et tchadienne ont mené lundi un exercice aéroterrestre conjoint, illustrant le retour en grâce de la France dans un pays où le président, Mahamat Idriss Déby, se sait menacé.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/afrique/article/2026/12/15/les-militaires-francais-de-retour-au-tchad-apres-en-avoir-ete-sechement-expulses-il-y-a-deux-ans_6821881_3212.html",
+   "pub": "2026-12-15T18:00:01+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/afrique/article/2026/12/15/les-militaires-francais-de-retour-au-tchad-apres-en-avoir-ete-sechement-expulses-il-y-a-deux-ans_6821881_3212.html"
+    }
+   ],
+   "order": 149
   }
  ]
 }
