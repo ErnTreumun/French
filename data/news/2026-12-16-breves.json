@@ -233,6 +233,27 @@
    "order": 110
   },
   {
+   "id": "b-2026-12-16-70ccc6eb",
+   "date": "2026-12-16",
+   "cat": "Sciences",
+   "rub": "Sciences",
+   "grp": "Sciences",
+   "feed": "lemonde-sciences",
+   "kind": "breve",
+   "title": "L’alimentation bio au cours de la période de diversification du nourrisson réduirait le risque d’obésité infantile",
+   "body": "Une étude menée sur une large cohorte d’enfants français montre un lien entre la part d’alimentation bio consommée par les bébés entre 3 et 10 mois et la réduction de l’indice de masse corporelle jusqu’à l’âge de 10 ans.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/sciences/article/2026/12/16/l-alimentation-bio-au-cours-de-la-periode-de-diversification-du-nourrisson-reduirait-le-risque-d-obesite-infantile_6822157_1650684.html",
+   "pub": "2026-12-16T08:30:03+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/sciences/article/2026/12/16/l-alimentation-bio-au-cours-de-la-periode-de-diversification-du-nourrisson-reduirait-le-risque-d-obesite-infantile_6822157_1650684.html"
+    }
+   ],
+   "order": 111
+  },
+  {
    "id": "b-2026-12-16-730c6639",
    "date": "2026-12-16",
    "cat": "France",
