@@ -1,0 +1,299 @@
+{
+ "date": "2026-12-17",
+ "items": [
+  {
+   "id": "b-2026-12-17-372d151d",
+   "date": "2026-12-17",
+   "cat": "France",
+   "rub": "France",
+   "grp": "France",
+   "feed": "lemonde-politique",
+   "kind": "breve",
+   "title": "La Ville de Paris héberge en urgence 300 personnes, dont une partie dans la Halle des Blancs-Manteaux",
+   "body": "La mairie avait procédé à deux opérations similaires, lancées par des associations, au Conseil de Paris en octobre et en novembre, où elle avait mobilisé notamment l’Académie du climat pour y héberger en urgence 180 personnes.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/societe/article/2026/12/16/la-ville-de-paris-heberge-en-urgence-300-personnes-dont-une-partie-dans-la-halle-des-blancs-manteaux_6822282_3224.html",
+   "pub": "2026-12-16T23:02:47+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/societe/article/2026/12/16/la-ville-de-paris-heberge-en-urgence-300-personnes-dont-une-partie-dans-la-halle-des-blancs-manteaux_6822282_3224.html"
+    }
+   ],
+   "order": 100
+  },
+  {
+   "id": "b-2026-12-17-c7f94868",
+   "date": "2026-12-17",
+   "cat": "Monde",
+   "rub": "Monde",
+   "grp": "Monde",
+   "feed": "lemonde-international",
+   "kind": "breve",
+   "title": "L’économiste espagnol Pablo Hernandez de Cos formellement nommé à la présidence de la BCE",
+   "body": "L’actuel directeur de la Banque des règlements internationaux, âgé de 55 ans, prendra ses fonctions à la BCE le 8 février 2027, au lendemain du départ de Christine Lagarde.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/17/l-economiste-espagnol-pablo-hernandez-de-cos-formellement-nomme-a-la-presidence-de-la-bce_6822284_3234.html",
+   "pub": "2026-12-17T00:07:42+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/economie/article/2026/12/17/l-economiste-espagnol-pablo-hernandez-de-cos-formellement-nomme-a-la-presidence-de-la-bce_6822284_3234.html"
+    }
+   ],
+   "order": 101
+  },
+  {
+   "id": "b-2026-12-17-34129741",
+   "date": "2026-12-17",
+   "cat": "Paris",
+   "rub": "Paris",
+   "grp": "Paris",
+   "feed": "actu-paris",
+   "kind": "breve",
+   "title": "Épidémie de grippe en Île-de-France : ce danger méconnu pointé par Santé publique France",
+   "body": "Alors que l'épidémie de grippe s'intensifie en Île-de-France, Santé publique France rappelle que cette infection peut considérablement augmenter le risque d'infarctus.",
+   "source": "actu.fr",
+   "url": "https://actu.fr/societe/epidemie-de-grippe-en-ile-de-france-ce-danger-meconnu-pointe-par-sante-publique-france_65190244.html",
+   "pub": "2026-12-16T21:30:01+01:00",
+   "sources": [
+    {
+     "name": "actu.fr",
+     "url": "https://actu.fr/societe/epidemie-de-grippe-en-ile-de-france-ce-danger-meconnu-pointe-par-sante-publique-france_65190244.html"
+    }
+   ],
+   "order": 102
+  },
+  {
+   "id": "b-2026-12-17-2b2ff11f",
+   "date": "2026-12-17",
+   "cat": "Sciences",
+   "rub": "Sciences",
+   "grp": "Sciences",
+   "feed": "lemonde-sciences",
+   "kind": "breve",
+   "title": "Chez les néandertaliens, des techniques de boucherie différentes pour la viande humaine et celle de renne",
+   "body": "Sur le site des Pradelles, en Charente, il y a 60 000 ans, nos cousins disparus débitaient les rennes en lanières, probablement à des fins de conservation, alors que des ossements humains portent des traces de découpe distinctes.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/sciences/article/2026/12/16/chez-les-neandertaliens-des-techniques-de-boucherie-differentes-pour-la-viande-humaine-et-celle-de-renne_6822266_1650684.html",
+   "pub": "2026-12-16T20:00:05+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/sciences/article/2026/12/16/chez-les-neandertaliens-des-techniques-de-boucherie-differentes-pour-la-viande-humaine-et-celle-de-renne_6822266_1650684.html"
+    }
+   ],
+   "order": 103
+  },
+  {
+   "id": "b-2026-12-17-8286cb43",
+   "date": "2026-12-17",
+   "cat": "France",
+   "rub": "France",
+   "grp": "France",
+   "feed": "franceinfo-politique",
+   "kind": "breve",
+   "title": "Emmanuel Macron appelle tous les pays qui le peuvent à fournir des intercepteurs de missiles à l'Ukraine",
+   "body": "Le premier intercepteur antibalistique ukraino-européen sera testé \"au début de l'année 2027\", a aussi annoncé le chef de l'Etat lors d'une réunion avec Volodymyr Zelensky à Paris.",
+   "source": "franceinfo",
+   "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/emmanuel-macron-appelle-tous-les-pays-qui-le-peuvent-a-fournir-des-intercepteurs-de-missiles-a-l-ukraine_8332668.html#xtor=RSS-3-%5Bpolitique%5D",
+   "pub": "2026-12-16T23:32:46+01:00",
+   "sources": [
+    {
+     "name": "franceinfo",
+     "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/emmanuel-macron-appelle-tous-les-pays-qui-le-peuvent-a-fournir-des-intercepteurs-de-missiles-a-l-ukraine_8332668.html#xtor=RSS-3-%5Bpolitique%5D"
+    }
+   ],
+   "order": 104
+  },
+  {
+   "id": "b-2026-12-17-65bef7c2",
+   "date": "2026-12-17",
+   "cat": "Afrique",
+   "rub": "Monde",
+   "grp": "Afrique",
+   "feed": "lemonde-afrique",
+   "kind": "breve",
+   "title": "Soudan : des frappes de drones de paramilitaires à la frontière avec l’Ethiopie ; les pays du G7 et l’UE appellent à la « désescalade »",
+   "body": "L’Ethiopie, qui partage au nord-ouest une frontière de près de 750 kilomètres avec le Soudan, est régulièrement accusée d’être alliée aux paramilitaires soudanais des Forces de soutien rapide, contre l’armée soudanaise.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/afrique/article/2026/12/16/soudan-des-frappes-de-drones-de-paramilitaires-a-la-frontiere-avec-l-ethiopie-les-pays-du-g7-et-l-ue-appellent-a-la-desescalade_6822230_3212.html",
+   "pub": "2026-12-16T16:51:01+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/afrique/article/2026/12/16/soudan-des-frappes-de-drones-de-paramilitaires-a-la-frontiere-avec-l-ethiopie-les-pays-du-g7-et-l-ue-appellent-a-la-desescalade_6822230_3212.html"
+    }
+   ],
+   "order": 105
+  },
+  {
+   "id": "b-2026-12-17-171334ac",
+   "date": "2026-12-17",
+   "cat": "Agenda",
+   "rub": "Paris",
+   "grp": "Agenda",
+   "feed": "qfap",
+   "kind": "breve",
+   "title": "After work latino de Noël au 211 + petit Marché",
+   "body": "Le vendredi 18 décembre 2026 · de 18h00 à 23h59 · 211, Paris 19e · gratuit. After work latino de Noël au 211 : musique, humour, poésie, cuisine et marché de créateurs latinos, entrée gratuite.",
+   "source": "Que faire à Paris",
+   "url": "https://www.paris.fr/evenements/after-work-latino-de-noel-au-211-petit-marche-129390",
+   "pub": "",
+   "sources": [
+    {
+     "name": "Que faire à Paris",
+     "url": "https://www.paris.fr/evenements/after-work-latino-de-noel-au-211-petit-marche-129390"
+    }
+   ],
+   "order": 106
+  },
+  {
+   "id": "b-2026-12-17-6cd7ff29",
+   "date": "2026-12-17",
+   "cat": "Sciences",
+   "rub": "Sciences",
+   "grp": "Sciences",
+   "feed": "lemonde-sciences",
+   "kind": "breve",
+   "title": "Maladie des langes bleus : le mystère de la couche qui vire à l’indigo, résolu après six décennies",
+   "body": "Depuis plus de soixante ans, une maladie familiale intrigue les médecins. Chez les nourrissons atteints, les couches prennent une teinte bleutée, tandis que des dépôts de calcium s’accumulent dans leurs reins. Des chercheurs viennent d’en identifier la cause génétique.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/realites-biomedicales/article/2026/12/16/maladie-des-langes-bleus-le-mystere-de-la-couche-qui-vire-a-l-indigo-resolu-apres-six-decennies_6822245_6579630.html",
+   "pub": "2026-12-16T18:05:18+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/realites-biomedicales/article/2026/12/16/maladie-des-langes-bleus-le-mystere-de-la-couche-qui-vire-a-l-indigo-resolu-apres-six-decennies_6822245_6579630.html"
+    }
+   ],
+   "order": 107
+  },
+  {
+   "id": "b-2026-12-17-b07bba42",
+   "date": "2026-12-17",
+   "cat": "France",
+   "rub": "France",
+   "grp": "France",
+   "feed": "f24-france",
+   "kind": "breve",
+   "title": "Procès de Vincent Bolloré : quatre ans de prison avec sursis requis pour corruption au Togo",
+   "body": "Le parquet national financier a requis, mecredi, quatre ans de prison avec sursis contre Vincent Bolloré, l'accusant d'avoir pris en charge des frais de conseils en communication politique fournis au président togolais Faure Gnassingbé en 2010 en échange de concessions portuaires. Les procureurs ont également demandé cinq ans d'interdiction de gérer des affaires.",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/france/20261216-proc%C3%A8s-de-vincent-bollor%C3%A9-quatre-ans-de-prison-avec-sursis-requis-pour-corruption-au-togo",
+   "pub": "2026-12-16T21:19:45+00:00",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/fr/france/20261216-proc%C3%A8s-de-vincent-bollor%C3%A9-quatre-ans-de-prison-avec-sursis-requis-pour-corruption-au-togo"
+    }
+   ],
+   "order": 108
+  },
+  {
+   "id": "b-2026-12-17-9b59b394",
+   "date": "2026-12-17",
+   "cat": "Asie",
+   "rub": "Monde",
+   "grp": "Asie",
+   "feed": "lemonde-asie",
+   "kind": "breve",
+   "title": "Au Japon, un couple de franco-japonaises au cœur du combat pour la reconnaissance du mariage homosexuel",
+   "body": "La ville d’Amagasaki a décidé, mardi 15 décembre, de faire appel de la décision inédite, prononcée début décembre, qui l’obligeait à reconnaître le certificat de mariage de la Japonaise Rei Watanabe-Prosper et la Française Coralie Watanabe-Prosper.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/international/article/2026/12/16/au-japon-un-couple-de-franco-japonaises-au-c-ur-du-combat-pour-la-reconnaissance-du-mariage-homosexuel_6822211_3210.html",
+   "pub": "2026-12-16T16:00:01+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/international/article/2026/12/16/au-japon-un-couple-de-franco-japonaises-au-c-ur-du-combat-pour-la-reconnaissance-du-mariage-homosexuel_6822211_3210.html"
+    }
+   ],
+   "order": 109
+  },
+  {
+   "id": "b-2026-12-17-9d2a503b",
+   "date": "2026-12-17",
+   "cat": "Paris",
+   "rub": "Paris",
+   "grp": "Paris",
+   "feed": "france3-paris",
+   "kind": "breve",
+   "title": "\"On ne profite pas de la baisse démographique pour améliorer l'enseignement\" : des parents s'opposent à la fermeture d’une école maternelle à Paris",
+   "body": "Des parents d’élèves de l’école Rodier, dans le 9e arrondissement de la capitale, appellent le rectorat à revenir sur sa décision de fermer l’établissement \"au motif de la baisse démographique parisienne\". Les familles affichent leur incompréhension.",
+   "source": "France 3 Paris",
+   "url": "https://france3-regions.franceinfo.fr/paris-ile-de-france/paris/on-ne-profite-pas-de-la-baisse-demographique-pour-ameliorer-l-enseignement-des-parents-s-opposent-a-la-fermeture-d-une-ecole-maternelle-a-paris-3467396.html",
+   "pub": "2026-12-16T18:39:56+01:00",
+   "sources": [
+    {
+     "name": "France 3 Paris",
+     "url": "https://france3-regions.franceinfo.fr/paris-ile-de-france/paris/on-ne-profite-pas-de-la-baisse-demographique-pour-ameliorer-l-enseignement-des-parents-s-opposent-a-la-fermeture-d-une-ecole-maternelle-a-paris-3467396.html"
+    }
+   ],
+   "order": 110
+  },
+  {
+   "id": "b-2026-12-17-18d96a3a",
+   "date": "2026-12-17",
+   "cat": "France",
+   "rub": "France",
+   "grp": "France",
+   "feed": "figaro-politique",
+   "kind": "breve",
+   "title": "Malgré l’opposition de la famille, pourquoi le RN peut-il assister à l’hommage national à Ginette Kolinka ?",
+   "body": "DÉCRYPTAGE - Traditionnellement, le président de la République n’a pas à faire le tri des élus invités et le cadre juridique reste souple, mais les familles jouent un rôle prégnant dans l’organisation des hommages pensés comme ceux de la nation tout entière.",
+   "source": "Le Figaro",
+   "url": "https://www.lefigaro.fr/politique/malgre-l-opposition-de-la-famille-pourquoi-le-rn-peut-il-assister-a-l-hommage-national-a-ginette-kolinka-20261216",
+   "pub": "2026-12-16T19:11:18+01:00",
+   "sources": [
+    {
+     "name": "Le Figaro",
+     "url": "https://www.lefigaro.fr/politique/malgre-l-opposition-de-la-famille-pourquoi-le-rn-peut-il-assister-a-l-hommage-national-a-ginette-kolinka-20261216"
+    }
+   ],
+   "order": 112
+  },
+  {
+   "id": "b-2026-12-17-5e9ade63",
+   "date": "2026-12-17",
+   "cat": "Amériques",
+   "rub": "Monde",
+   "grp": "Amériques",
+   "feed": "lemonde-ameriques",
+   "kind": "breve",
+   "title": "IA : Donald Trump veut réguler seul ou avec les « véritables leaders » comme la Chine",
+   "body": "L’administration Trump ne veut pas d’une négociation avec les Européens, Britanniques compris, accusés d’adopter sans cesse des régulations faisant entrave à l’innovation et au commerce des géants américains de la tech.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/16/ia-donald-trump-veut-reguler-seul-ou-avec-les-veritables-leaders-comme-la-chine_6822158_3234.html",
+   "pub": "2026-12-16T08:55:42+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/economie/article/2026/12/16/ia-donald-trump-veut-reguler-seul-ou-avec-les-veritables-leaders-comme-la-chine_6822158_3234.html"
+    }
+   ],
+   "order": 113
+  },
+  {
+   "id": "b-2026-12-17-ffedf28f",
+   "date": "2026-12-17",
+   "cat": "Europe",
+   "rub": "Monde",
+   "grp": "Europe",
+   "feed": "f24-europe",
+   "kind": "breve",
+   "title": "Guerre hybride : l'arme de Moscou ?",
+   "body": "Les opérations attribuées à la Russie se multiplient en Europe : cyberattaques, sabotages et désinformation. Le Royaume-Uni et la Pologne accusent le Centre 16 du FSB de cibler leurs infrastructures énergétiques. En Estonie, une opération contre une entreprise de défense a également été déjouée. Ces événements renforcent les inquiétudes face aux menaces russes en Europe.",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/%C3%A9missions/le-d%C3%A9bat/20261216-guerre-hybride-l-arme-de-moscou",
+   "pub": "2026-12-16T19:34:50+00:00",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/fr/%C3%A9missions/le-d%C3%A9bat/20261216-guerre-hybride-l-arme-de-moscou"
+    }
+   ],
+   "order": 117
+  }
+ ]
+}
