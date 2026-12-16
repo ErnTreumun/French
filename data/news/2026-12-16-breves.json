@@ -275,6 +275,48 @@
    "order": 113
   },
   {
+   "id": "b-2026-12-16-137f217a",
+   "date": "2026-12-16",
+   "cat": "Agenda",
+   "rub": "Paris",
+   "grp": "Agenda",
+   "feed": "sortiraparis",
+   "kind": "breve",
+   "title": "Manifestation du 19 décembre à Paris : où et à quoi s'attendre ce samedi ?",
+   "body": "La manifestation du 19 décembre 2026 se précise à Paris et en Île-de-France, où gilets jaunes, lycéens et plusieurs organisations syndicales appellent à descendre dans la rue pour le premier samedi des vacances de Noël. Lieux, syndicats, transports : on fait le point.",
+   "source": "Sortir à Paris",
+   "url": "https://www.sortiraparis.com/actualites/a-paris/articles/360927-manifestation-du-19-decembre-a-paris-ou-et-a-quoi-s-attendre-ce-samedi",
+   "pub": "2026-12-16T08:19:17+01:00",
+   "sources": [
+    {
+     "name": "Sortir à Paris",
+     "url": "https://www.sortiraparis.com/actualites/a-paris/articles/360927-manifestation-du-19-decembre-a-paris-ou-et-a-quoi-s-attendre-ce-samedi"
+    }
+   ],
+   "order": 114
+  },
+  {
+   "id": "b-2026-12-16-cf054f0f",
+   "date": "2026-12-16",
+   "cat": "France",
+   "rub": "France",
+   "grp": "France",
+   "feed": "lemonde-politique",
+   "kind": "breve",
+   "title": "Hartmut Rosa : « Le rêve européen reste le meilleur antidote contre la guerre, même si l’Allemagne semble ne pas toujours le comprendre »",
+   "body": "Le philosophe allemand revient, dans un entretien au « Monde », sur l’accession au pouvoir de la formation d’extrême droite Alternative für Deutschland en Saxe-Anhalt, jugeant de façon très critique sa mise à l’écart par les grands partis. « On ne peut pas imiter l’extrême droite tout en refusant de lui parler », lance-t-il, dans une adresse à la CDU du chancelier Friedrich Merz.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/international/article/2026/12/16/hartmut-rosa-le-reve-europeen-reste-le-meilleur-antidote-contre-la-guerre-meme-si-l-allemagne-semble-ne-pas-toujours-le-comprendre_6822156_3210.html",
+   "pub": "2026-12-16T08:00:23+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/international/article/2026/12/16/hartmut-rosa-le-reve-europeen-reste-le-meilleur-antidote-contre-la-guerre-meme-si-l-allemagne-semble-ne-pas-toujours-le-comprendre_6822156_3210.html"
+    }
+   ],
+   "order": 116
+  },
+  {
    "id": "b-2026-12-16-1b4bfee4",
    "date": "2026-12-16",
    "cat": "Europe",
@@ -294,6 +336,174 @@
     }
    ],
    "order": 117
+  },
+  {
+   "id": "b-2026-12-16-52ef036c",
+   "date": "2026-12-16",
+   "cat": "Paris",
+   "rub": "Paris",
+   "grp": "Paris",
+   "feed": "20minutes-paris",
+   "kind": "breve",
+   "title": "PSG-Mamelodi : Sur quelle chaîne TV et à quelle heure voir la finale de la Coupe Intercontinentale ?",
+   "body": "Mercredi à 17 heures, les Parisiens affrontent les Sus-Africains au Qatar pour tenter de conserver leur titre",
+   "source": "20 Minutes",
+   "url": "https://www.20minutes.fr/sport/football/4270327-20261216-psg-mamelodi-chaine-tv-heure-voir-finale-coupe-intercontinentale?at_medium=display&at_campaign=149",
+   "pub": "2026-12-16T06:17:36+00:00",
+   "sources": [
+    {
+     "name": "20 Minutes",
+     "url": "https://www.20minutes.fr/sport/football/4270327-20261216-psg-mamelodi-chaine-tv-heure-voir-finale-coupe-intercontinentale?at_medium=display&at_campaign=149"
+    }
+   ],
+   "order": 118
+  },
+  {
+   "id": "b-2026-12-16-3ded1322",
+   "date": "2026-12-16",
+   "cat": "France",
+   "rub": "France",
+   "grp": "France",
+   "feed": "franceinfo-politique",
+   "kind": "breve",
+   "title": "Le député RN Julien Odoul associe la gauche à une \"idéologie pédophile\", les députés PS réclament des sanctions",
+   "body": "L'élu du Rassemblement national a fait un parallèle entre les affaires de violences sexuelles dans les écoles parisiennes et le refus de la gauche de voter une mesure rendant les viols en série sur des mineurs passibles de la réclusion criminelle à perpétuité.",
+   "source": "franceinfo",
+   "url": "https://www.franceinfo.fr/politique/front-national/le-depute-rn-julien-odoul-associe-la-gauche-a-une-ideologie-pedophile-les-deputes-ps-reclament-des-sanctions_8330940.html#xtor=RSS-3-%5Bpolitique%5D",
+   "pub": "2026-12-16T07:27:54+01:00",
+   "sources": [
+    {
+     "name": "franceinfo",
+     "url": "https://www.franceinfo.fr/politique/front-national/le-depute-rn-julien-odoul-associe-la-gauche-a-une-ideologie-pedophile-les-deputes-ps-reclament-des-sanctions_8330940.html#xtor=RSS-3-%5Bpolitique%5D"
+    }
+   ],
+   "order": 120
+  },
+  {
+   "id": "b-2026-12-16-f38b1279",
+   "date": "2026-12-16",
+   "cat": "Afrique",
+   "rub": "Monde",
+   "grp": "Afrique",
+   "feed": "f24-afrique",
+   "kind": "breve",
+   "title": "Au Soudan, l'armée dit avoir tué 150 combattants des FSR dans une frappe de drone.",
+   "body": "Au Soudan, une frappe de drone effectuée par l’armée sur un camp d’entrainement des forces de soutien rapide a fait de très nombreux morts. L’armée a partagé des images, on y voit plusieurs centaines d’hommes en formation tentant de prendre la fuite alors que de nombreux autres restent au sol",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261215-au-soudan-l-arm%C3%A9e-dit-avoir-tu%C3%A9-150-combattants-des-fsr-dans-une-frappe-de-drone",
+   "pub": "2026-12-15T21:10:02+00:00",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261215-au-soudan-l-arm%C3%A9e-dit-avoir-tu%C3%A9-150-combattants-des-fsr-dans-une-frappe-de-drone"
+    }
+   ],
+   "order": 121
+  },
+  {
+   "id": "b-2026-12-16-3b04ebf5",
+   "date": "2026-12-16",
+   "cat": "Agenda",
+   "rub": "Paris",
+   "grp": "Agenda",
+   "feed": "qfap",
+   "kind": "breve",
+   "title": "Un marché de Noël artistique à la piscine Thérèse et Jeanne Brûlé",
+   "body": "Le mercredi 16 décembre 2026 · de 13h30 à 20h00 · Piscine Thérèse et Jeanne Brulé, Paris 14e · gratuit. Le mercredi 16 décembre 2026, de 13h30 à 20h, la piscine Thérèse et Jeanne Brûlé vous invite à découvrir son marché de Noël. Une occasion originale de dénicher des cadeaux uniques, de découvrir des créations artistiques et de partager un moment convivial à l’approche des fêtes.",
+   "source": "Que faire à Paris",
+   "url": "https://www.paris.fr/evenements/un-marche-de-noel-artistique-a-la-piscine-therese-et-jeanne-brule-128638",
+   "pub": "",
+   "sources": [
+    {
+     "name": "Que faire à Paris",
+     "url": "https://www.paris.fr/evenements/un-marche-de-noel-artistique-a-la-piscine-therese-et-jeanne-brule-128638"
+    }
+   ],
+   "order": 122
+  },
+  {
+   "id": "b-2026-12-16-ca786776",
+   "date": "2026-12-16",
+   "cat": "France",
+   "rub": "France",
+   "grp": "France",
+   "feed": "f24-france",
+   "kind": "breve",
+   "title": "Changement climatique : la France lance une plaforme pour aider à prévenir les catastrophes",
+   "body": "Le gouvernement a dévoilé mardi un portail national des impacts du changement climatique. L'outil, développé par Météo-France, permet d'accéder à de nombreuses données afin de mieux connaître les risques liés au réchauffement climatique pour les territoires et de s'y adapter.",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/france/20261215-changement-climatique-la-france-lance-une-plaforme-pour-aider-%C3%A0-pr%C3%A9venir-les-catastrophes",
+   "pub": "2026-12-15T09:25:41+00:00",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/fr/france/20261215-changement-climatique-la-france-lance-une-plaforme-pour-aider-%C3%A0-pr%C3%A9venir-les-catastrophes"
+    }
+   ],
+   "order": 124
+  },
+  {
+   "id": "b-2026-12-16-ba448eb1",
+   "date": "2026-12-16",
+   "cat": "Amériques",
+   "rub": "Monde",
+   "grp": "Amériques",
+   "feed": "f24-ameriques",
+   "kind": "breve",
+   "title": "En Haïti, trois soldats salvadoriens trouvent la mort dans un affrontement avec des gangs",
+   "body": "L'armée du Salvador, qui a déployé 2 500 militaires en Haïti, a annoncé mardi que de ses trois soldats avaient été tués dans une opération contre des gangs, les premiers morts au combat pour ce contingent.",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/am%C3%A9riques/20261216-haiti-trois-soldats-salvadoriens-tues-affrontement-gangs",
+   "pub": "2026-12-16T03:07:12+00:00",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/fr/am%C3%A9riques/20261216-haiti-trois-soldats-salvadoriens-tues-affrontement-gangs"
+    }
+   ],
+   "order": 125
+  },
+  {
+   "id": "b-2026-12-16-3c0e7b48",
+   "date": "2026-12-16",
+   "cat": "Monde",
+   "rub": "Monde",
+   "grp": "Monde",
+   "feed": "franceinfo-monde",
+   "kind": "breve",
+   "title": "Un agent de la police aux frontières américaine inculpé pour le meurtre d'Alex Pretti, tué en janvier à Minneapolis",
+   "body": "L'infirmier de 37 ans avait été abattu par deux agents de la police aux frontières alors qu'il résistait à son interpellation.",
+   "source": "franceinfo",
+   "url": "https://www.franceinfo.fr/monde/usa/police-de-l-immigration-americaine/un-agent-de-la-police-aux-frontieres-americaine-inculpe-pour-le-meurtre-du-manifestant-anti-ice-alex-pretti-tue-en-janvier-a-minneapolis_8331315.html#xtor=RSS-3-%5Bmonde%5D",
+   "pub": "2026-12-16T08:10:07+01:00",
+   "sources": [
+    {
+     "name": "franceinfo",
+     "url": "https://www.franceinfo.fr/monde/usa/police-de-l-immigration-americaine/un-agent-de-la-police-aux-frontieres-americaine-inculpe-pour-le-meurtre-du-manifestant-anti-ice-alex-pretti-tue-en-janvier-a-minneapolis_8331315.html#xtor=RSS-3-%5Bmonde%5D"
+    }
+   ],
+   "order": 129
+  },
+  {
+   "id": "b-2026-12-16-44896ac8",
+   "date": "2026-12-16",
+   "cat": "Asie",
+   "rub": "Monde",
+   "grp": "Asie",
+   "feed": "lemonde-asie",
+   "kind": "breve",
+   "title": "En Birmanie, le « vénérable W » et les prêcheurs de haine sont de retour",
+   "body": "« Visage de la terreur bouddhiste », Wirathu a traité de « fanatiques » les juges de la Cour internationale de justice lors d’une manifestation d’ultranationalistes faisant suite au verdict reconnaissant Naypyidaw coupable de génocide envers les Rohingya.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/international/article/2026/12/15/en-birmanie-le-venerable-w-et-les-precheurs-de-haine-sont-de-retour_6821666_3210.html",
+   "pub": "2026-12-15T03:00:06+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/international/article/2026/12/15/en-birmanie-le-venerable-w-et-les-precheurs-de-haine-sont-de-retour_6821666_3210.html"
+    }
+   ],
+   "order": 133
   }
  ]
 }
