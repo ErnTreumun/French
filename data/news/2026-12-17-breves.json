@@ -317,6 +317,27 @@
    "order": 114
   },
   {
+   "id": "b-2026-12-17-29d7d362",
+   "date": "2026-12-17",
+   "cat": "Sciences",
+   "rub": "Sciences",
+   "grp": "Sciences",
+   "feed": "lemonde-sciences",
+   "kind": "breve",
+   "title": "La « fin » d’Anna’s Archive, l’un des plus gros sites de téléchargement illégal de livres et de documents",
+   "body": "Le portail rassemblait des centaines de millions d’ouvrages et de fichiers textes de toutes sortes, du roman à l’étude scientifique. Il a été désactivé mercredi à la suite d’une « action des autorités », sans que l’on sache lesquelles.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/pixels/article/2026/12/17/la-fin-d-anna-s-archive-l-un-des-plus-gros-sites-de-telechargement-illegal-de-livres-et-de-documents_6822580_4408996.html",
+   "pub": "2026-12-17T17:20:05+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/pixels/article/2026/12/17/la-fin-d-anna-s-archive-l-un-des-plus-gros-sites-de-telechargement-illegal-de-livres-et-de-documents_6822580_4408996.html"
+    }
+   ],
+   "order": 115
+  },
+  {
    "id": "b-2026-12-17-2a2754f5",
    "date": "2026-12-17",
    "cat": "France",
@@ -485,6 +506,48 @@
    "order": 125
   },
   {
+   "id": "b-2026-12-17-ac4372b7",
+   "date": "2026-12-17",
+   "cat": "Paris",
+   "rub": "Paris",
+   "grp": "Paris",
+   "feed": "leparisien-paris",
+   "kind": "breve",
+   "title": "« L’écran ne protège plus l’auteur » : le pédocriminel du XVIe, qui violait à distance, condamné à 12 ans de réclusion criminelle",
+   "body": "",
+   "source": "Le Parisien",
+   "url": "https://www.leparisien.fr/paris-75/lecran-ne-protege-plus-lauteur-le-pedocriminel-du-xvie-qui-violait-a-distance-condamne-a-12-ans-de-reclusion-criminelle-17-12-2026-Q5Y43OKFUBB2BL4QDHFT5BX2HY.php",
+   "pub": "2026-12-17T12:00:00+01:00",
+   "sources": [
+    {
+     "name": "Le Parisien",
+     "url": "https://www.leparisien.fr/paris-75/lecran-ne-protege-plus-lauteur-le-pedocriminel-du-xvie-qui-violait-a-distance-condamne-a-12-ans-de-reclusion-criminelle-17-12-2026-Q5Y43OKFUBB2BL4QDHFT5BX2HY.php"
+    }
+   ],
+   "order": 126
+  },
+  {
+   "id": "b-2026-12-17-2985ffd4",
+   "date": "2026-12-17",
+   "cat": "France",
+   "rub": "France",
+   "grp": "France",
+   "feed": "figaro-politique",
+   "kind": "breve",
+   "title": "« Une voix contre l’oubli » : aux Invalides, la France a rendu hommage à Ginette Kolinka en présence du RN",
+   "body": "REPORTAGE - La présence discrète de Sébastien Chenu et Edwige Diaz n’a pas empêché le bon déroulement de la cérémonie. Toute la classe politique était représentée.",
+   "source": "Le Figaro",
+   "url": "https://www.lefigaro.fr/politique/une-voix-contre-l-oubli-aux-invalides-la-france-a-rendu-hommage-a-ginette-kolinka-en-presence-du-rn-20261217",
+   "pub": "2026-12-17T18:27:32+01:00",
+   "sources": [
+    {
+     "name": "Le Figaro",
+     "url": "https://www.lefigaro.fr/politique/une-voix-contre-l-oubli-aux-invalides-la-france-a-rendu-hommage-a-ginette-kolinka-en-presence-du-rn-20261217"
+    }
+   ],
+   "order": 128
+  },
+  {
    "id": "b-2026-12-17-6d6499e8",
    "date": "2026-12-17",
    "cat": "Amériques",
@@ -506,6 +569,48 @@
    "order": 129
   },
   {
+   "id": "b-2026-12-17-13d1dd8b",
+   "date": "2026-12-17",
+   "cat": "Agenda",
+   "rub": "Paris",
+   "grp": "Agenda",
+   "feed": "sortiraparis",
+   "kind": "breve",
+   "title": "Nuits de la lecture 2027 : lecture-spectacle et jeux en famille au Grand Palais",
+   "body": "Installez-vous sous la tente aux histoires pour profiter des animations gratuites organisées au Grand Palais, à l'occasion des Nuits de la lecture, ces 23 et 24 janvier 2027.",
+   "source": "Sortir à Paris",
+   "url": "https://www.sortiraparis.com/arts-culture/balades/articles/339668-nuits-de-la-lecture-2027-lecture-spectacle-et-jeux-en-famille-au-grand-palais",
+   "pub": "2026-12-17T20:54:50+01:00",
+   "sources": [
+    {
+     "name": "Sortir à Paris",
+     "url": "https://www.sortiraparis.com/arts-culture/balades/articles/339668-nuits-de-la-lecture-2027-lecture-spectacle-et-jeux-en-famille-au-grand-palais"
+    }
+   ],
+   "order": 130
+  },
+  {
+   "id": "b-2026-12-17-a69e5a26",
+   "date": "2026-12-17",
+   "cat": "France",
+   "rub": "France",
+   "grp": "France",
+   "feed": "lemonde-politique",
+   "kind": "breve",
+   "title": "Présidentielle 2027 : Raphaël Glucksmann en « activiste de la réindustrialisation » à Florange, avant un ralliement de Bernard Cazeneuve",
+   "body": "En déplacement en Moselle, jeudi 17 décembre, dans un lieu hautement symbolique pour la gauche, le candidat du Parti socialiste et de Place publique a réaffirmé sa volonté de relancer l’industrie française. Avant de tenir, vendredi, une conférence de presse commune avec Bernard Cazeneuve pour acter leur rapprochement.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/politique/article/2026/12/17/presidentielle-2027-raphael-glucksmann-en-activiste-de-la-reindustrialisation-a-florange-avant-un-ralliement-de-bernard-cazeneuve_6822618_823448.html",
+   "pub": "2026-12-17T20:53:04+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/politique/article/2026/12/17/presidentielle-2027-raphael-glucksmann-en-activiste-de-la-reindustrialisation-a-florange-avant-un-ralliement-de-bernard-cazeneuve_6822618_823448.html"
+    }
+   ],
+   "order": 132
+  },
+  {
    "id": "b-2026-12-17-e09b11eb",
    "date": "2026-12-17",
    "cat": "Monde",
@@ -525,6 +630,132 @@
     }
    ],
    "order": 133
+  },
+  {
+   "id": "b-2026-12-17-a4e34f70",
+   "date": "2026-12-17",
+   "cat": "Paris",
+   "rub": "Paris",
+   "grp": "Paris",
+   "feed": "actu-paris",
+   "kind": "breve",
+   "title": "\"Hamza la Douane\" en stage à l'Élysée ? L'improbable rencontre avec Emmanuel et Brigitte Macron sur les Champs-Élysées",
+   "body": "L'ado viral du canal Saint-Martin a raconté sur BFMTV comment une rencontre avec le couple Macron sur les Champs-Élysées pourrait l'envoyer en stage à l'Élysée.",
+   "source": "actu.fr",
+   "url": "https://actu.fr/ile-de-france/paris_75056/hamza-la-douane-en-stage-a-l-elysee-l-improbable-rencontre-avec-emmanuel-et-brigitte-macron-sur-les-champs-elysees_65196064.html",
+   "pub": "2026-12-17T20:31:19+01:00",
+   "sources": [
+    {
+     "name": "actu.fr",
+     "url": "https://actu.fr/ile-de-france/paris_75056/hamza-la-douane-en-stage-a-l-elysee-l-improbable-rencontre-avec-emmanuel-et-brigitte-macron-sur-les-champs-elysees_65196064.html"
+    }
+   ],
+   "order": 134
+  },
+  {
+   "id": "b-2026-12-17-a9ba2efe",
+   "date": "2026-12-17",
+   "cat": "France",
+   "rub": "France",
+   "grp": "France",
+   "feed": "franceinfo-politique",
+   "kind": "breve",
+   "title": "Le jeune Hamza \"la douane\" affirme avoir obtenu un rendez-vous pour un stage à l'Elysée en croisant le président de la République et son épouse sur les Champs-Elysées",
+   "body": "L'adolescent de 14 ans, qui s'est fait connaître cet été dans des vidéos provocatrices sur le canal Saint-Martin, souhaite passer un CAP cuisine. Il a rendez-vous mardi au palais présidentiel pour tenter d'obtenir un stage dans ses cuisines.",
+   "source": "franceinfo",
+   "url": "https://www.franceinfo.fr/politique/emmanuel-macron/le-jeune-hamza-la-douane-affirme-avoir-obtenu-un-rendez-vous-pour-un-stage-a-l-elysee-en-croisant-le-president-de-la-republique-et-son-epouse-sur-les-champs-elysees_8334057.html#xtor=RSS-3-%5Bpolitique%5D",
+   "pub": "2026-12-17T20:44:48+01:00",
+   "sources": [
+    {
+     "name": "franceinfo",
+     "url": "https://www.franceinfo.fr/politique/emmanuel-macron/le-jeune-hamza-la-douane-affirme-avoir-obtenu-un-rendez-vous-pour-un-stage-a-l-elysee-en-croisant-le-president-de-la-republique-et-son-epouse-sur-les-champs-elysees_8334057.html#xtor=RSS-3-%5Bpolitique%5D"
+    }
+   ],
+   "order": 136
+  },
+  {
+   "id": "b-2026-12-17-b7480bab",
+   "date": "2026-12-17",
+   "cat": "Europe",
+   "rub": "Monde",
+   "grp": "Europe",
+   "feed": "f24-europe",
+   "kind": "breve",
+   "title": "Série Harry Potter: une première mondiale sans aucun fans ni J.K Rowling",
+   "body": "À neuf jours de son lancement prévu à Noël, la série \"Harry Potter\" s'est offert mercredi 16 décembre une avant-première à Londres, mais sans ses fans, qui n'y ont pas été invités, ni la créatrice de la saga, J.K. Rowling, au cœur de polémiques sur ses propos transphobes.",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/vid%C3%A9o/20261217-s%C3%A9rie-harry-potter-une-premi%C3%A8re-mondiale-sans-aucun-fans-ni-j-k-rowling",
+   "pub": "2026-12-17T17:20:58+00:00",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20261217-s%C3%A9rie-harry-potter-une-premi%C3%A8re-mondiale-sans-aucun-fans-ni-j-k-rowling"
+    }
+   ],
+   "order": 137
+  },
+  {
+   "id": "b-2026-12-17-3833c7aa",
+   "date": "2026-12-17",
+   "cat": "Monde",
+   "rub": "Monde",
+   "grp": "Monde",
+   "feed": "figaro-international",
+   "kind": "breve",
+   "title": "Affaire Epstein : Donald Trump subit un revers cinglant face au Congrès",
+   "body": "RÉCIT - Le Congrès américain a, ce jeudi, annulé par un vote massif le veto opposé par le président à une nouvelle loi sur l’ouverture des dossiers Epstein.",
+   "source": "Le Figaro",
+   "url": "https://www.lefigaro.fr/international/affaire-epstein-donald-trump-subit-un-revers-cinglant-face-au-congres-20261217",
+   "pub": "2026-12-17T20:14:22+01:00",
+   "sources": [
+    {
+     "name": "Le Figaro",
+     "url": "https://www.lefigaro.fr/international/affaire-epstein-donald-trump-subit-un-revers-cinglant-face-au-congres-20261217"
+    }
+   ],
+   "order": 141
+  },
+  {
+   "id": "b-2026-12-17-e175aa9f",
+   "date": "2026-12-17",
+   "cat": "Afrique",
+   "rub": "Monde",
+   "grp": "Afrique",
+   "feed": "lemonde-afrique",
+   "kind": "breve",
+   "title": "En République démocratique du Congo, les abords dangereusement radioactifs des mines de cobalt",
+   "body": "Des documents confidentiels, obtenus par « Le Monde » et ses partenaires de Lighthouse Reports et issues de cabinets d’audit congolais, attestent d’une pollution radioactive majeure liée à l’activité minière en RDC, comparable, à un endroit, à celle mesurée aujourd’hui autour de la centrale de Tchernobyl.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/17/en-republique-democratique-du-congo-les-abords-dangereusement-radioactifs-des-mines-de-cobalt_6822504_4355770.html",
+   "pub": "2026-12-17T06:00:16+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/17/en-republique-democratique-du-congo-les-abords-dangereusement-radioactifs-des-mines-de-cobalt_6822504_4355770.html"
+    }
+   ],
+   "order": 145
+  },
+  {
+   "id": "b-2026-12-17-35914c54",
+   "date": "2026-12-17",
+   "cat": "Asie",
+   "rub": "Monde",
+   "grp": "Asie",
+   "feed": "lemonde-asie",
+   "kind": "breve",
+   "title": "Comment Sheikh Hasina, ex-dirigeante honnie, menace de déstabiliser le Bangladesh",
+   "body": "Reconnue coupable de crimes contre l’humanité et condamnée à mort pour avoir ordonné à ses forces de sécurité d’ouvrir le feu sur des manifestants, l’ancienne première ministre bangladaise avait été chassée du pouvoir en 2024. La simple annonce de son hypothétique retour d’Inde met son pays sous tension.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/idees/article/2026/12/17/comment-sheikh-hasina-ex-dirigeante-honnie-menace-de-destabiliser-le-bangladesh_6822519_3232.html",
+   "pub": "2026-12-17T10:00:02+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/idees/article/2026/12/17/comment-sheikh-hasina-ex-dirigeante-honnie-menace-de-destabiliser-le-bangladesh_6822519_3232.html"
+    }
+   ],
+   "order": 149
   }
  ]
 }
