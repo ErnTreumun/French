@@ -233,6 +233,27 @@
    "order": 110
   },
   {
+   "id": "b-2026-12-17-44f87cf1",
+   "date": "2026-12-17",
+   "cat": "Sciences",
+   "rub": "Sciences",
+   "grp": "Sciences",
+   "feed": "lemonde-sciences",
+   "kind": "breve",
+   "title": "« La mise en péril financier du CNRS par l’Etat condamne de jeunes scientifiques à renoncer à une carrière dans la recherche publique française »",
+   "body": "La conférence des présidents du Comité national (CPCN), soit tous les présidents de sections et de commissions du CNRS, s’inquiète, dans une tribune au « Monde », de la réduction du nombre de postes ouverts au prochain concours chercheurs et alerte sur les conséquences durables des décisions budgétaires.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/idees/article/2026/12/16/la-mise-en-peril-financier-du-cnrs-par-l-etat-condamne-de-jeunes-scientifiques-a-renoncer-a-une-carriere-dans-la-recherche-publique-francaise_6822186_3232.html",
+   "pub": "2026-12-16T12:30:09+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/idees/article/2026/12/16/la-mise-en-peril-financier-du-cnrs-par-l-etat-condamne-de-jeunes-scientifiques-a-renoncer-a-une-carriere-dans-la-recherche-publique-francaise_6822186_3232.html"
+    }
+   ],
+   "order": 111
+  },
+  {
    "id": "b-2026-12-17-18d96a3a",
    "date": "2026-12-17",
    "cat": "France",
@@ -275,6 +296,48 @@
    "order": 113
   },
   {
+   "id": "b-2026-12-17-538cf0e6",
+   "date": "2026-12-17",
+   "cat": "Agenda",
+   "rub": "Paris",
+   "grp": "Agenda",
+   "feed": "sortiraparis",
+   "kind": "breve",
+   "title": "Alexandre Arcady : un ciné-concert symphonique au Palais des Congrès le 20 décembre",
+   "body": "Les musiques et les images des films d’Alexandre Arcady se retrouvent au Palais des Congrès de Paris le 20 décembre 2026. Un ciné-concert symphonique est annoncé à 20h, avec l’orchestre Iconic Symphonic. Le rendez-vous initialement prévu le 7 novembre a été reporté.",
+   "source": "Sortir à Paris",
+   "url": "https://www.sortiraparis.com/loisirs/cinema/articles/354145-alexandre-arcady-un-cine-concert-symphonique-au-palais-des-congres-le-20-decembre",
+   "pub": "2026-12-17T08:00:25+01:00",
+   "sources": [
+    {
+     "name": "Sortir à Paris",
+     "url": "https://www.sortiraparis.com/loisirs/cinema/articles/354145-alexandre-arcady-un-cine-concert-symphonique-au-palais-des-congres-le-20-decembre"
+    }
+   ],
+   "order": 114
+  },
+  {
+   "id": "b-2026-12-17-2a2754f5",
+   "date": "2026-12-17",
+   "cat": "France",
+   "rub": "France",
+   "grp": "France",
+   "feed": "lemonde-politique",
+   "kind": "breve",
+   "title": "Mobilisations sociales : la Ligue des droits de l’homme tente de faire le difficile recensement des victimes de violences policières",
+   "body": "La LDH a recueilli 431 témoignages de personnes disant avoir subi ou constaté des comportements problématiques des forces de l’ordre depuis le début du mouvement lycéen. Elle a aussi cherché à montrer des dimensions plus rarement mises en avant de la relation police-population, comme les propos insultants et les discriminations.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/societe/article/2026/12/17/violences-policieres-la-ligue-des-droits-de-l-homme-tente-de-faire-le-difficile-recensement-des-blesses-des-mobilisations-sociales_6822507_3224.html",
+   "pub": "2026-12-17T07:00:00+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/societe/article/2026/12/17/violences-policieres-la-ligue-des-droits-de-l-homme-tente-de-faire-le-difficile-recensement-des-blesses-des-mobilisations-sociales_6822507_3224.html"
+    }
+   ],
+   "order": 116
+  },
+  {
    "id": "b-2026-12-17-ffedf28f",
    "date": "2026-12-17",
    "cat": "Europe",
@@ -294,6 +357,174 @@
     }
    ],
    "order": 117
+  },
+  {
+   "id": "b-2026-12-17-333ee0b4",
+   "date": "2026-12-17",
+   "cat": "Paris",
+   "rub": "Paris",
+   "grp": "Paris",
+   "feed": "20minutes-paris",
+   "kind": "breve",
+   "title": "Grillons et odeurs nauséabondes… La tactique déployée pour faire annuler les partiels à l’université de Cergy",
+   "body": "Lundi, des insectes ont été lâchés dans les salles de l’université de Cergy pour perturber la tenue des examens, relate France Inter",
+   "source": "20 Minutes",
+   "url": "https://www.20minutes.fr/faits_divers/4270459-20261216-grillons-odeurs-nauseabondes-tactique-deployee-faire-annuler-partiels-universite-cergy?at_medium=display&at_campaign=149",
+   "pub": "2026-12-16T15:14:06+00:00",
+   "sources": [
+    {
+     "name": "20 Minutes",
+     "url": "https://www.20minutes.fr/faits_divers/4270459-20261216-grillons-odeurs-nauseabondes-tactique-deployee-faire-annuler-partiels-universite-cergy?at_medium=display&at_campaign=149"
+    }
+   ],
+   "order": 118
+  },
+  {
+   "id": "b-2026-12-17-358ef96e",
+   "date": "2026-12-17",
+   "cat": "France",
+   "rub": "France",
+   "grp": "France",
+   "feed": "franceinfo-politique",
+   "kind": "breve",
+   "title": "REPORTAGE. \"Le RN n'a pas sa place\" : l'UEJF colle des affiches au siège du parti pour dénoncer sa présence à l'hommage national rendu à Ginette Kolinka",
+   "body": "L'Union des étudiants juifs de France (UEJF) a mené une action de collage dans la nuit de mercredi à jeudi au siège du Rassemblement national, pour dénoncer la présence du parti d'extrême droite à la cérémonie d'hommage national à Ginette Kolinka.",
+   "source": "franceinfo",
+   "url": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/reportage-le-rn-n-a-pas-sa-place-l-uejf-colle-des-affiches-au-siege-du-parti-pour-denoncer-sa-presence-a-l-hommage-national-rendu-a-ginette-kolinka_8332956.html#xtor=RSS-3-%5Bpolitique%5D",
+   "pub": "2026-12-17T07:28:38+01:00",
+   "sources": [
+    {
+     "name": "franceinfo",
+     "url": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/reportage-le-rn-n-a-pas-sa-place-l-uejf-colle-des-affiches-au-siege-du-parti-pour-denoncer-sa-presence-a-l-hommage-national-rendu-a-ginette-kolinka_8332956.html#xtor=RSS-3-%5Bpolitique%5D"
+    }
+   ],
+   "order": 120
+  },
+  {
+   "id": "b-2026-12-17-0dbf26fe",
+   "date": "2026-12-17",
+   "cat": "Afrique",
+   "rub": "Monde",
+   "grp": "Afrique",
+   "feed": "f24-afrique",
+   "kind": "breve",
+   "title": "Au Sénégal, des travailleurs des JOJ protestent pour dénoncer des salaires impayés",
+   "body": "Au Sénégal, des centaines de salariés des Jeux olympiques de la jeunesse organises il y a un peu plus d'un mois réclament leurs salaires. Ces employés du comité d'organisation de l'événement attendent toujours le paiement de leurs émoluments du mois de novembre, ainsi que le versement de leurs indemnités de fin de contrat et le paiement de leurs congés non pris. Le comite d'organisation de coté son promet une prise en charge des revendications dans les plus brefs délais",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261216-au-s%C3%A9n%C3%A9gal-des-travailleurs-des-joj-protestent-pour-d%C3%A9noncer-des-salaires-impay%C3%A9s",
+   "pub": "2026-12-16T21:20:08+00:00",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261216-au-s%C3%A9n%C3%A9gal-des-travailleurs-des-joj-protestent-pour-d%C3%A9noncer-des-salaires-impay%C3%A9s"
+    }
+   ],
+   "order": 121
+  },
+  {
+   "id": "b-2026-12-17-741c053d",
+   "date": "2026-12-17",
+   "cat": "Agenda",
+   "rub": "Paris",
+   "grp": "Agenda",
+   "feed": "qfap",
+   "kind": "breve",
+   "title": "Concert jazz – Le Paname Big Band de Musique Ensemble 20e",
+   "body": "Le vendredi 18 décembre 2026 · de 20h00 à 21h00 · Médiathèque Marguerite Duras, Paris 20e · gratuit. Un concert festif et familial avant Noël à la médiathèque Marguerite Duras !",
+   "source": "Que faire à Paris",
+   "url": "https://www.paris.fr/evenements/concert-jazz-le-paname-big-band-de-musique-ensemble-20e-124088",
+   "pub": "",
+   "sources": [
+    {
+     "name": "Que faire à Paris",
+     "url": "https://www.paris.fr/evenements/concert-jazz-le-paname-big-band-de-musique-ensemble-20e-124088"
+    }
+   ],
+   "order": 122
+  },
+  {
+   "id": "b-2026-12-17-caae0dd1",
+   "date": "2026-12-17",
+   "cat": "France",
+   "rub": "France",
+   "grp": "France",
+   "feed": "f24-france",
+   "kind": "breve",
+   "title": "Essais nucléaires en Algérie : Abdelmadjid Tebboune relance la France sur les indemnisations",
+   "body": "Le président algérien Abdelmadjid Tebboune a assuré mercredi que \"le temps viendra où l'indemnisation aura lieu\", alors que le gouvernement français a saisi le Conseil constitutionnel après l'adoption d'une loi facilitant l'indemnisation des victimes des essais nucléaires menés en Algérie et en Polynésie entre 1960 et 1996.",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/france/20261217-algerie-essais-nucleaires-abdelmadjid-tebboune-relance-france-indemnisations-decontamination",
+   "pub": "2026-12-17T02:40:47+00:00",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/fr/france/20261217-algerie-essais-nucleaires-abdelmadjid-tebboune-relance-france-indemnisations-decontamination"
+    }
+   ],
+   "order": 124
+  },
+  {
+   "id": "b-2026-12-17-820f824e",
+   "date": "2026-12-17",
+   "cat": "Asie",
+   "rub": "Monde",
+   "grp": "Asie",
+   "feed": "f24-asie",
+   "kind": "breve",
+   "title": "Inde : Narendra Modi signe un traité de libre-échange majeur avec l'Union Européenne",
+   "body": "En déplacement officiel à Bruxelles pour deux jours dès ce mercredi 16 décembre, Narendra Modi a scellé un traité de libre-échange majeur, qualifié par l'Union européenne de plus important accord commercial jamais négocié. Arrêté en janvier 2026 après 20 ans de négociations, le traité prévoit la suppression ou la réduction progressive des droits de douane sur la majorité des biens échangés entre les deux entités.",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/vid%C3%A9o/20261216-inde-narendra-modi-signe-un-trait%C3%A9-de-libre-%C3%A9change-majeur-avec-l-union-europ%C3%A9enne",
+   "pub": "2026-12-16T13:27:54+00:00",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20261216-inde-narendra-modi-signe-un-trait%C3%A9-de-libre-%C3%A9change-majeur-avec-l-union-europ%C3%A9enne"
+    }
+   ],
+   "order": 125
+  },
+  {
+   "id": "b-2026-12-17-6d6499e8",
+   "date": "2026-12-17",
+   "cat": "Amériques",
+   "rub": "Monde",
+   "grp": "Amériques",
+   "feed": "f24-ameriques",
+   "kind": "breve",
+   "title": "Trump met son veto à une loi exigeant la publication de documents liés à Epstein",
+   "body": "Le président américain a bloqué mercredi une loi visant à contraindre le ministère américain de la Justice à plus de transparence dans l'affaire Epstein et à divulguer davantage de documents, une poignée de minutes avant la date butoir de promulgation à minuit.",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/am%C3%A9riques/20261217-trump-met-son-veto-%C3%A0-une-loi-sur-la-transparence-de-documents-li%C3%A9s-%C3%A0-epstein",
+   "pub": "2026-12-17T05:58:59+00:00",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/fr/am%C3%A9riques/20261217-trump-met-son-veto-%C3%A0-une-loi-sur-la-transparence-de-documents-li%C3%A9s-%C3%A0-epstein"
+    }
+   ],
+   "order": 129
+  },
+  {
+   "id": "b-2026-12-17-e09b11eb",
+   "date": "2026-12-17",
+   "cat": "Monde",
+   "rub": "Monde",
+   "grp": "Monde",
+   "feed": "franceinfo-monde",
+   "kind": "breve",
+   "title": "Donald Trump met son veto à une loi contraignant le ministère de la Justice à publier des documents dans l'affaire Epstein",
+   "body": "Le président des Etats-Unis en a informé les élus de la Chambre des représentants par une lettre, quelques minutes avant la promulgation automatique du texte.",
+   "source": "franceinfo",
+   "url": "https://www.franceinfo.fr/monde/usa/affaire-jeffrey-epstein/donald-trump-met-son-veto-a-une-loi-contraignant-le-ministere-de-la-justice-a-publier-des-documents-dans-l-affaire-epstein_8332989.html#xtor=RSS-3-%5Bmonde%5D",
+   "pub": "2026-12-17T07:38:53+01:00",
+   "sources": [
+    {
+     "name": "franceinfo",
+     "url": "https://www.franceinfo.fr/monde/usa/affaire-jeffrey-epstein/donald-trump-met-son-veto-a-une-loi-contraignant-le-ministere-de-la-justice-a-publier-des-documents-dans-l-affaire-epstein_8332989.html#xtor=RSS-3-%5Bmonde%5D"
+    }
+   ],
+   "order": 133
   }
  ]
 }
