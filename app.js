@@ -706,13 +706,14 @@ function srsNext(c, g, seed) {
   const t = TODAY(); const n = Object.assign({ ivl: 0, ease: 2.5, reps: 0, lapses: 0 }, c || {});
   const f = seed == null ? null : hash01(`${seed}|${n.reps}|${n.lapses}|${n.ivl}`);
   if (!n.reps) {
-    // new or learning : Bien → 1 day, Facile → 4 days (2 after a forgetting) ; À revoir, Difficile → again in the session.
-    // The ease and the forgotten count do not move (Anki). (n.step : older versions, two learning steps)
-    const relearn = !!n.last && n.lapses > 0;
-    if (g >= 2) { n.ivl = g === 2 ? 1 : relearn ? 2 : fuzzIvl(4, 1, f); n.reps = 1; n.due = t + n.ivl; }
-    else { n.ivl = 0; n.due = t; }
-    delete n.step;
-  } else if (g === 0) { n.lapses++; n.reps = 0; n.ivl = 0; delete n.step; n.ease = Math.max(1.3, n.ease - 0.2); n.due = t; }
+    // new or learning, two steps for a new word : « Bien » on the first one brings it back once more at the end of the
+    // session (step 1, 10 min at least), « Bien » on that one → 1 day. A forgotten word has only the second step.
+    // Facile → 4 days (2 after a forgetting) at once ; Difficile : the same step a few cards later ; À revoir : the first
+    // step again. The ease and the forgotten count do not move (Anki)
+    const relearn = !!n.last && n.lapses > 0, last = relearn || n.step === 1;
+    if (g === 3 || (g === 2 && last)) { n.ivl = g === 2 ? 1 : relearn ? 2 : fuzzIvl(4, 1, f); n.reps = 1; n.due = t + n.ivl; delete n.step; }
+    else { n.step = relearn || g === 2 || (g === 1 && n.step === 1) ? 1 : 0; n.ivl = 0; n.due = t; }
+  } else if (g === 0) { n.lapses++; n.reps = 0; n.ivl = 0; n.step = 1; n.ease = Math.max(1.3, n.ease - 0.2); n.due = t; }
   else {
     // Anki's SM-2 : days late count (half for Bien, all for Facile) ; Difficile > previous, Bien > Difficile, Facile > Bien
     const late = Math.max(0, t - (n.due == null ? t : n.due)), cur = Math.max(1, n.ivl);
@@ -727,7 +728,8 @@ function srsNext(c, g, seed) {
   }
   delete n.pull; n.last = t; if (!n.first) n.first = t; return n;
 }
-// what an answer brings back in the session : how many cards later a learning card comes back (À revoir 1 min, Difficile 10 min)
+// what an answer brings back in the session : how many cards later a learning card comes back (À revoir 1 min, Difficile 10 min ;
+// « Bien » on a new word : at the end of the session, and not before LATER_MIN minutes)
 // a word missed in « Pratiquer » or « Tout revoir » comes back today ; a review card not due yet keeps as interval only the days
 // really elapsed, so that « Bien » does not multiply an interval the word did not hold
 function pullToday(c) {
@@ -735,14 +737,19 @@ function pullToday(c) {
   if (c && c.reps && c.due > t) n.ivl = Math.max(1, Math.min(c.ivl || 1, t - (c.last == null ? t : c.last)));
   return n;
 }
-const learnGap = (before, g) => g === 0 ? 3 : 10;
-const gradeLabel = (st, g, seed) => { const n = srsNext(st, g, seed); return n.reps ? ivlLabel(n.ivl) : g === 0 ? '< 1 min' : '< 10 min'; };
+const LATER_MIN = 10;
+const learnGap = g => g === 0 ? 3 : g === 1 ? 10 : Infinity;
+const learnWait = g => g === 0 ? 1 : g === 1 ? 6 : LATER_MIN;
+const gradeLabel = (st, g, seed) => { const n = srsNext(st, g, seed); return n.reps ? ivlLabel(n.ivl) : g === 0 ? '< 1 min' : g === 1 ? '< 10 min' : 'plus tard'; };
 const dec1 = x => String(Math.round(x * 10) / 10).replace('.', ',');
 const ivlLabel = d => d <= 0 ? '< 1 j' : d < 30 ? d + ' j' : d < 365 ? dec1(d / 30) + ' mois' : dec1(d / 365) + (Math.round(d / 36.5) >= 20 ? ' ans' : ' an');
 function introducedToday() { const t = TODAY(); let n = 0; for (const w of liveWords()) for (const d of ['f', 'r']) { const c = cardState(w, d); if (c && c.first === t) n++; } return n; }
-// a learning card answered in a session : when it may come back (its step, 1 / 6 / 10 min, as in Anki). Older states : at once
+// a learning card answered in a session : when it may come back (its step, 1 / 6 / 10 min, as in Anki). Older states : at once.
+// held : a new word passed once (« Bien »), not shown again before its minutes are over, even at the end of the session
 const learnReady = c => !c.at || Date.now() - c.at >= (c.wait || 0) * 60000;
-const waitGap = c => (c.wait || 0) <= 1 ? 3 : c.wait <= 6 ? 6 : 10;
+const passedOnce = c => !!c && isLearning(c) && c.step === 1 && !c.lapses && (c.wait || 0) >= LATER_MIN;
+const isHeld = c => passedOnce(c) && !learnReady(c);
+const waitGap = c => (c.wait || 0) <= 1 ? 3 : passedOnce(c) ? Infinity : 10;
 // the cards that can be studied today : learning cards due today (ready ones first, the others a few cards later), reviews
 // most at risk first, and new ones in their order. count : only how many (the badge, the home page) — no sorting
 function gatherCards(onlyIds, count) {
@@ -765,7 +772,7 @@ function gatherCards(onlyIds, count) {
       } else {
         const c = cardState(w, d); if (c.due > t || (done && !today(c))) continue;
         // learning cards answered today come back in their session ; older ones are due like the others
-        if (isLearning(c) && c.last === t) { (learnReady(c) ? learn : wait).push({ id: w.id, d, g: waitGap(c) }); continue; }
+        if (isLearning(c) && c.last === t) { (learnReady(c) ? learn : wait).push({ id: w.id, d, g: waitGap(c), at: c.at || 0 }); continue; }
         const k = (t - c.due) / Math.max(1, c.ivl || 0), x = { id: w.id, d, k, l: isLearning(c) };
         if (done) due.push(x); else if (!best || best.k < k) best = { list: due, x, k };
       }
@@ -794,7 +801,7 @@ function gatherCards(onlyIds, count) {
   else if (ahead < 0) { nw.push(...fresh.slice(0, -ahead)); alt(fresh.slice(-ahead), sib); }
   else alt(fresh, sib);
   const ids = x => ({ id: x.id, d: x.d });
-  return { learn: learn.map(ids), wait: wait.map(x => ({ id: x.id, d: x.d, g: x.g })), due: due.map(ids), fresh: nw.map(ids) };
+  return { learn: learn.map(ids), wait: wait.map(x => ({ id: x.id, d: x.d, g: x.g, at: x.at })), due: due.map(ids), fresh: nw.map(ids) };
 }
 const newLeftFor = onlyIds => onlyIds ? S.state.settings.newPerDay : Math.max(0, S.state.settings.newPerDay - introducedToday());
 function dueCount() {
@@ -823,7 +830,8 @@ function buildQueue(onlyIds) {
   const out = [], ratio = (rev.length + 1) / (nw.length + 1); let i = 0, j = 0;
   while (i < rev.length || j < nw.length) out.push(j < nw.length && (i >= rev.length || (j + 1) * ratio < i + 1) ? nw[j++] : rev[i++]);
   out.unshift(...g.learn);
-  for (const c of g.wait) out.splice(Math.min(out.length, c.g), 0, { id: c.id, d: c.d });
+  // the cards still waiting for their step a few cards later ; a new word passed once (held) after all the others
+  for (const c of g.wait.sort((a, b) => a.g - b.g || a.at - b.at)) out.splice(Math.min(out.length, c.g), 0, { id: c.id, d: c.d });
   return keepApart(out);
 }
 
@@ -861,7 +869,6 @@ const isMarked = e => /\[[^\]]+\]/.test((e && e.fr) || '');
 const hasWord = fr => { const w = S.words[wordId(fr)]; return !!(w && !w.deleted); };
 const markBr = s => esc(typo(s)).replace(/\[([^\]]+)\]/g, '<mark>$1</mark>');
 const blankQ = s => esc(typo(s)).replace(/(\S*)___(\S*)/, '<span class="nw">$1<span class="blank">___</span>$2</span>');
-const blankBr = s => esc(typo(s)).replace(/\[([^\]]+)\]/g, '<span class="blank">___</span>');
 
 /* ================= TODAY ================= */
 function renderToday(v) {
@@ -1663,34 +1670,64 @@ function startReview(onlyIds, opts = {}) {
     const n = { steps: 0, new: 0, learn: 0, rev: 0 };
     for (const x of q) {
       const ww = S.words[liveId(x.id)]; if (!ww || ww.deleted) continue; const st = cardState(ww, x.d);
-      if (isNew(ww, x.d)) n.new++; else if (isLearning(st)) n.learn++; else n.rev++;
-      n.steps++;
+      // steps : a new word is seen twice (« Bien », then « Bien » at the end), once more when it is on its first step
+      if (isNew(ww, x.d)) { n.new++; n.steps += 2; } else if (isLearning(st)) { n.learn++; n.steps += !st.step && !st.lapses ? 2 : 1; } else { n.rev++; n.steps++; }
     }
     return n;
   };
   openPage(title, (root, tools) => {
+    // the context sentences and the note can be tapped (lookup sheet), as everywhere else ; ctxFor : the card whose
+    // context was asked for (kept when the sheet closes and the card is drawn again)
+    let R = null, ctxFor = null, ahead = false, timer = 0, paused = false, waiting = false;
+    bindTap(root, () => R);
+    // a new word passed once comes back after the others and not before its minutes ; when only such cards are left, a
+    // pause : wait (the page goes on by itself), come back later, or « revoir maintenant » (ahead, for this session)
+    const held = x => { const ww = S.words[liveId(x.id)]; return !ahead && !!ww && !ww.deleted && isHeld(cardState(ww, x.d)); };
+    // one pause only : it lasts until all the held cards are ready, then they all come (ahead) ; waiting for the first one
+    // only would bring a pause back before almost every card, the second looks going faster than the first ones
+    const pause = () => {
+      const ms = Math.max(...q.filter(held).map(x => { const st = cardState(S.words[liveId(x.id)], x.d); return st.at + st.wait * 60000 - Date.now(); }));
+      const n = q.filter(x => { const ww = S.words[liveId(x.id)]; return !!ww && !ww.deleted; }).length, m = Math.max(1, Math.ceil(ms / 60000));
+      root.innerHTML = `<div class="hero"><div class="kicker">Presque fini</div><div class="big">${done || n}<small>${done ? (done > 1 ? 'cartes révisées' : 'carte révisée') : n > 1 ? 'cartes en attente' : 'carte en attente'}</small></div><p class="lead">${n > 1 ? `Les ${n} nouvelles cartes reviennent` : 'Une nouvelle carte revient'} une dernière fois avant demain, dans ${m > 1 ? m + '\u00a0min' : 'une minute'}. Tu peux attendre ici, revenir plus tard dans la journée ou ${n > 1 ? 'les' : 'la'} revoir maintenant.</p><div class="row" style="margin-top:14px"><button class="btn primary" id="ahead">${n > 1 ? 'Les revoir maintenant' : 'La revoir maintenant'}</button><button class="btn" id="fin">Fermer</button></div></div>`;
+      tools.innerHTML = ''; paused = true; waiting = true;
+      $('#ahead', root).onclick = () => { ahead = true; draw(); };
+      $('#fin', root).onclick = closePage;
+      timer = setTimeout(() => { if (root.isConnected) draw(); }, Math.min(Math.max(1000, ms + 500), 60000));
+    };
     const draw = () => {
+      clearTimeout(timer); paused = false;
+      if (!free && q.length && (waiting || held(q[0]))) {
+        // (after the word sheet, the card on screen may have become a held one : the next card, its answer hidden)
+        shown = false; ctxFor = null;
+        const k = waiting ? -1 : q.findIndex(x => !held(x));
+        if (k >= 0) q.unshift(q.splice(k, 1)[0]);
+        else if (q.some(held)) { pause(); return; }
+        else { waiting = false; ahead = true; }
+      }
       if (!q.length) {
-        root.innerHTML = `<div class="hero"><div class="kicker">Terminé</div><div class="big">${done}<small>${free ? 'mots revus' : 'cartes révisées'}</small></div><p class="lead">${free ? 'Les mots marqués « À revoir » reviennent dans tes révisions d’aujourd’hui.' : 'Bravo. Reviens demain : les cartes reviendront juste avant que tu les oublies.'}</p><div class="row" style="margin-top:14px"><button class="btn primary" id="toQuiz">Mettre en pratique</button><button class="btn" id="fin">Fermer</button></div></div>`;
+        root.innerHTML = `<div class="hero"><div class="kicker">Terminé</div><div class="big">${done}<small>${free ? (done === 1 ? 'mot revu' : 'mots revus') : done === 1 ? 'carte révisée' : 'cartes révisées'}</small></div><p class="lead">${free ? 'Les mots marqués « À revoir » reviennent dans tes révisions d’aujourd’hui.' : 'Bravo. Reviens demain : les cartes reviendront juste avant que tu les oublies.'}</p><div class="row" style="margin-top:14px"><button class="btn primary" id="toQuiz">Mettre en pratique</button><button class="btn" id="fin">Fermer</button></div></div>`;
         tools.innerHTML = '';
         $('#fin', root).onclick = closePage; $('#toQuiz', root).onclick = () => { closePage(); (opts.onQuiz || startQuiz)(); }; return;
       }
       const c = q[0]; c.id = liveId(c.id); const w = S.words[c.id]; if (!w || w.deleted) { q.shift(); shown = false; draw(); return; }
       const ex = (w.ex || []).find(isMarked) || (w.ex || [])[0]; const st = cardState(w, c.d);
       const prev = [0, 1, 2, 3].map(g => gradeLabel(st, g, c.id + '|' + c.d));
+      R = tapCtx(w.fr); const src = (ex && ex.src) || w.fr, ctxOpen = ctxFor === c && !shown;
+      // the hint of an ES → FR card keeps the word hidden : the other words of the sentence can be tapped
+      const ctxHtml = () => `<div class="ex" style="margin-top:14px;text-align:left">${c.d === 'f' ? tapHtml(R, ex.fr, { br: true, src }) : tapHtml(R, ex.fr.replace(/\[[^\]]+\]/g, '___'), { src }).replace(/___/g, '<span class="blank">___</span>')}</div>`;
       const front = c.d === 'f'
-        ? `<div class="dirl">Français → espagnol</div><div class="q">${esc(w.fr)}</div><div class="pos" style="margin-top:6px">${esc(w.pos || '')}</div>${ex && !shown ? `<div style="margin-top:12px"><button class="btn small ghost" id="ctx">Voir le contexte</button></div>` : ''}`
-        : `<div class="dirl">Espagnol → français</div><div class="q" style="font-family:var(--ui)">${esc(w.es || '—')}</div><div class="pos" style="margin-top:6px">${esc(w.pos || '')}</div>${ex && !shown && isMarked(ex) ? `<div style="margin-top:12px"><button class="btn small ghost" id="ctx">Indice</button></div>` : ''}`;
+        ? `<div class="dirl">Français → espagnol</div><div class="q">${esc(w.fr)}</div><div class="pos" style="margin-top:6px">${esc(w.pos || '')}</div>${ex && !shown && !ctxOpen ? `<div style="margin-top:12px"><button class="btn small ghost" id="ctx">Voir le contexte</button></div>` : ''}`
+        : `<div class="dirl">Espagnol → français</div><div class="q" style="font-family:var(--ui)">${esc(w.es || '—')}</div><div class="pos" style="margin-top:6px">${esc(w.pos || '')}</div>${ex && !shown && !ctxOpen && isMarked(ex) ? `<div style="margin-top:12px"><button class="btn small ghost" id="ctx">Indice</button></div>` : ''}`;
       const back = shown ? (c.d === 'f'
         ? `<div class="a">${esc(w.es || '—')}</div>`
         : `<div class="a" style="font-family:var(--read)">${esc(w.fr)}</div>`) +
-        (ex ? `<div class="ex" style="margin-top:14px;text-align:left">${markBr(ex.fr)}${ex.es ? `<span class="es">${esc(ex.es)}</span>` : ''}</div>` : '') +
-        (w.note ? `<div class="tiny muted" style="margin-top:8px;text-align:left">${esc(w.note)}</div>` : '') : '';
+        (ex ? `<div class="ex" style="margin-top:14px;text-align:left">${tapHtml(R, ex.fr, { br: true, src })}${ex.es ? `<span class="es">${esc(ex.es)}</span>` : ''}</div>` : '') +
+        (w.note ? `<div class="tiny muted" style="margin-top:8px;text-align:left">${tapHtml(R, w.note, { src })}</div>` : '') : '';
       const L = free ? null : left(), pct = free ? done / (done + q.length || 1) : answered / (answered + L.steps || 1);
       const tag = isNew(w, c.d) ? 'nouvelle carte' : isLearning(st) ? (st.lapses ? 'à réapprendre' : 'en apprentissage') : '';
       const counts = free ? '' : countsLine(L.rev, L.learn, L.new);
       root.innerHTML = `<div class="progress"><i style="width:${Math.round(100 * pct)}%"></i></div>
-        <div class="card flash" id="fc">${front}<div id="ctxBox"></div>${back}</div>
+        <div class="card flash" id="fc">${front}<div id="ctxBox">${ctxOpen && ex ? ctxHtml() : ''}</div>${back}</div>
         ${shown ? (free ? `<div class="grades free"><button class="g0" data-g="0">À revoir<small>aujourd’hui</small></button><button class="g2" data-g="2">Je savais<small>sans changer</small></button></div>`
           : `<div class="grades">${['À revoir', 'Difficile', 'Bien', 'Facile'].map((l, g) => `<button class="g${g}" data-g="${g}">${l}<small>${prev[g]}</small></button>`).join('')}</div>`)
           : `<button class="btn primary" id="show" style="width:100%;margin-top:14px;min-height:56px">Voir la réponse</button>`}
@@ -1698,12 +1735,13 @@ function startReview(onlyIds, opts = {}) {
       tools.innerHTML = `<button class="iconbtn" id="rEdit" aria-label="Modifier la carte" title="Modifier la carte (E)">${ico.edit}</button>` + speakBtn('id="rSpeak"');
       $('#rEdit', tools).addEventListener('click', () => { const v = S.words[liveId(c.id)]; if (v && !v.deleted) openWord(v); });
       $('#rSpeak', tools)?.addEventListener('click', e => speak(shown || c.d === 'f' ? w.fr : '', e.currentTarget));
-      $('#ctx', root)?.addEventListener('click', () => { $('#ctxBox', root).innerHTML = `<div class="ex" style="margin-top:14px;text-align:left">${c.d === 'f' ? markBr(ex.fr) : blankBr(ex.fr)}</div>`; $('#ctx', root).remove(); });
+      $('#ctx', root)?.addEventListener('click', () => { ctxFor = c; draw(); });
       // no sound unless the speaker is tapped (the user's choice)
       $('#show', root)?.addEventListener('click', () => { shown = true; draw(); });
       for (const b of $$('[data-g]', root)) b.addEventListener('click', () => grade(+b.dataset.g));
     };
     const grade = g => {
+      ctxFor = null;
       if (free) {
         const c = q.shift(); c.id = liveId(c.id); const w = S.words[c.id];
         // the direction missed comes back today, marked so that the other direction answered today does not hide it
@@ -1720,21 +1758,21 @@ function startReview(onlyIds, opts = {}) {
       }
       const c = q.shift(); c.id = liveId(c.id); const w0 = S.words[c.id]; if (!w0 || w0.deleted) { shown = false; draw(); return; } const w = clone(w0); w.srs = w.srs || {};
       const before = cardState(w, c.d), n = w.srs[c.d] = srsNext(before, g, c.id + '|' + c.d);
-      if (!n.reps) { const gap = learnGap(before, g); n.at = Date.now(); n.wait = gap === 3 ? 1 : gap; } else { delete n.at; delete n.wait; }
+      if (!n.reps) { n.at = Date.now(); n.wait = learnWait(g); } else { delete n.at; delete n.wait; }
       saveWord(w); touch();
       // the other direction of the word waits for tomorrow, unless it was answered today too (Anki : bury siblings)
       for (let k = q.length - 1; k >= 0; k--) { const o = cardState(w, q[k].d) || {}; if (liveId(q[k].id) === c.id && q[k].d !== c.d && o.last !== TODAY() && o.pull !== TODAY()) q.splice(k, 1); }
-      // still learning : back a few cards later (right away when the queue is short)
+      // still learning : back a few cards later (right away when the queue is short) ; « Bien » on a new word : last
       if (!n.reps) {
-        const p = Math.min(learnGap(before, g), q.length); q.splice(p, 0, c);
+        const p = Math.min(learnGap(g), q.length); q.splice(p, 0, c);
         const s = q.findIndex((x, k) => k !== p && x.id === c.id && x.d !== c.d);
         if (s >= 0 && Math.abs(s - p) < 5) { const [sb] = q.splice(s, 1); const at = q.indexOf(c); q.splice(Math.min(q.length, at + 5), 0, sb); }
       } else done++;
       answered++;
       shown = false; draw();
     };
-    const key = e => { if (!$('#sheet').hidden || PAGES[PAGES.length - 1]?.title !== title || !root.isConnected) return; if (e.target.matches('input,textarea,select')) return; if ((e.key === 'e' || e.key === 'E') && q.length && !e.ctrlKey && !e.metaKey && !e.altKey) { $('#rEdit')?.click(); return; } if (!shown && (e.key === ' ' || e.key === 'Enter')) { e.preventDefault(); shown = true; draw(); } else if (shown && (free ? /^[12]$/ : /^[1-4]$/).test(e.key)) grade(free ? (e.key === '1' ? 0 : 2) : +e.key - 1); };
-    document.addEventListener('keydown', key); PAGES[PAGES.length - 1].cleanup = () => document.removeEventListener('keydown', key);
+    const key = e => { if (paused || !$('#sheet').hidden || PAGES[PAGES.length - 1]?.title !== title || !root.isConnected) return; if (e.target.matches('input,textarea,select')) return; if ((e.key === 'e' || e.key === 'E') && q.length && !e.ctrlKey && !e.metaKey && !e.altKey) { $('#rEdit')?.click(); return; } if (!shown && (e.key === ' ' || e.key === 'Enter')) { e.preventDefault(); shown = true; draw(); } else if (shown && (free ? /^[12]$/ : /^[1-4]$/).test(e.key)) grade(free ? (e.key === '1' ? 0 : 2) : +e.key - 1); };
+    document.addEventListener('keydown', key); PAGES[PAGES.length - 1].cleanup = () => { document.removeEventListener('keydown', key); clearTimeout(timer); };
     // after the word sheet (edit, delete), the same card again, with what changed
     PAGES[PAGES.length - 1].onSheetClose = () => {
       if (!root.isConnected) return;
