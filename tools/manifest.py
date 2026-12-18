@@ -4,7 +4,7 @@ Run from the repository root: python3 tools/manifest.py"""
 import datetime, hashlib, json, os, re, sys
 KEEP_DAYS = 21
 ROOT = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'data')
-ORDER = ['escalade', 'corps-sport', 'sports', 'maths-ot', 'labo', 'politique', 'voyages', 'cuisine', 'maison', 'personnes', 'verbes', 'familier', 'pieges']
+ORDER = ['escalade', 'ski', 'corps-sport', 'sports', 'maths-ot', 'labo', 'politique', 'voyages', 'cuisine', 'maison', 'personnes', 'verbes', 'familier', 'pieges']
 bad = []
 def ok(path, key):
     try:
