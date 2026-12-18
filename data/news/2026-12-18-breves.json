@@ -1,0 +1,299 @@
+{
+ "date": "2026-12-18",
+ "items": [
+  {
+   "id": "b-2026-12-18-3f428e0e",
+   "date": "2026-12-18",
+   "cat": "France",
+   "rub": "France",
+   "grp": "France",
+   "feed": "lemonde-politique",
+   "kind": "breve",
+   "title": "Paris-Toulouse : des « dégâts très importants » sur 200 kilomètres de voies sur la ligne Intercités, selon la SNCF",
+   "body": "Trois enquêtes ont été ordonnées, selon le ministère des transports, pour connaître les raisons du déraillement d’une rame d’essai sur la ligne Paris-Toulouse, le 10 décembre. « Je ne dispose pas à ce jour des conclusions », a affirmé le PDG de la SNCF, Jean Castex.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/17/paris-toulouse-des-degats-tres-importants-sur-200-kilometres-de-voies-sur-la-ligne-intercites-selon-la-sncf_6822617_3234.html",
+   "pub": "2026-12-17T20:51:44+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/economie/article/2026/12/17/paris-toulouse-des-degats-tres-importants-sur-200-kilometres-de-voies-sur-la-ligne-intercites-selon-la-sncf_6822617_3234.html"
+    }
+   ],
+   "order": 100
+  },
+  {
+   "id": "b-2026-12-18-ab6976f4",
+   "date": "2026-12-18",
+   "cat": "Monde",
+   "rub": "Monde",
+   "grp": "Monde",
+   "feed": "lemonde-international",
+   "kind": "breve",
+   "title": "Le Congrès américain interdit l’importation de voitures chinoises",
+   "body": "Les voitures importées de Chine sont déjà, dans les faits, exclues du marché américain en raison des droits de douane prohibitifs imposés par les Etats-Unis",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/international/article/2026/12/17/le-congres-americain-interdit-l-importation-de-voitures-chinoises_6822625_3210.html",
+   "pub": "2026-12-17T23:50:15+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/international/article/2026/12/17/le-congres-americain-interdit-l-importation-de-voitures-chinoises_6822625_3210.html"
+    }
+   ],
+   "order": 101
+  },
+  {
+   "id": "b-2026-12-18-20078a15",
+   "date": "2026-12-18",
+   "cat": "Paris",
+   "rub": "Paris",
+   "grp": "Paris",
+   "feed": "actu-paris",
+   "kind": "breve",
+   "title": "Uniqlo prépare l'ouverture d'un immense magasin à Paris, encore plus grand que celui d'Opéra",
+   "body": "L'enseigne japonaise projette d'ouvrir un magasin de plus de 2 400 m² dans un ancien immeuble de la Banque de France, face au Bon Marché, à Paris.",
+   "source": "actu.fr",
+   "url": "https://actu.fr/ile-de-france/paris_75056/uniqlo-prepare-l-ouverture-d-un-immense-magasin-a-paris-encore-plus-grand-que-celui-d-opera_65194811.html",
+   "pub": "2026-12-17T21:56:02+01:00",
+   "sources": [
+    {
+     "name": "actu.fr",
+     "url": "https://actu.fr/ile-de-france/paris_75056/uniqlo-prepare-l-ouverture-d-un-immense-magasin-a-paris-encore-plus-grand-que-celui-d-opera_65194811.html"
+    }
+   ],
+   "order": 102
+  },
+  {
+   "id": "b-2026-12-18-c2d5c5f7",
+   "date": "2026-12-18",
+   "cat": "Sciences",
+   "rub": "Sciences",
+   "grp": "Sciences",
+   "feed": "lemonde-sciences",
+   "kind": "breve",
+   "title": "Jacqueline Bloch, la physicienne qui habille la lumière de matière",
+   "body": "La directrice de recherche au CNRS, qui reçoit jeudi la médaille d’or de l’organisme, s’est spécialisée dans les polaritons, de curieux objets microscopiques.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/sciences/article/2026/12/17/jacqueline-bloch-la-physicienne-qui-habille-la-lumiere-de-matiere_6822576_1650684.html",
+   "pub": "2026-12-17T17:00:25+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/sciences/article/2026/12/17/jacqueline-bloch-la-physicienne-qui-habille-la-lumiere-de-matiere_6822576_1650684.html"
+    }
+   ],
+   "order": 103
+  },
+  {
+   "id": "b-2026-12-18-76a9c96f",
+   "date": "2026-12-18",
+   "cat": "France",
+   "rub": "France",
+   "grp": "France",
+   "feed": "franceinfo-politique",
+   "kind": "breve",
+   "title": "Après le déraillement d'une rame d'essai sur la ligne Paris-Toulouse, Jean Castex parle de \"dégâts très importants\" sur 200 km de voies",
+   "body": "A l'attention des usagers exaspérés par ce nouvel incident, le PDG de la SNCF s'est dit \"extrêmement désolé de tout ce qui se passe sur cette ligne qui cumule les problèmes depuis des années\".",
+   "source": "franceinfo",
+   "url": "https://www.franceinfo.fr/economie/transports/sncf/apres-le-deraillement-d-une-rame-d-essai-sur-la-ligne-paris-toulouse-jean-castex-parle-de-degats-tres-importants-sur-200-km-de-voies_8334219.html#xtor=RSS-3-%5Bpolitique%5D",
+   "pub": "2026-12-17T23:58:45+01:00",
+   "sources": [
+    {
+     "name": "franceinfo",
+     "url": "https://www.franceinfo.fr/economie/transports/sncf/apres-le-deraillement-d-une-rame-d-essai-sur-la-ligne-paris-toulouse-jean-castex-parle-de-degats-tres-importants-sur-200-km-de-voies_8334219.html#xtor=RSS-3-%5Bpolitique%5D"
+    }
+   ],
+   "order": 104
+  },
+  {
+   "id": "b-2026-12-18-bf2ccbbb",
+   "date": "2026-12-18",
+   "cat": "Afrique",
+   "rub": "Monde",
+   "grp": "Afrique",
+   "feed": "lemonde-afrique",
+   "kind": "breve",
+   "title": "« L’Afrique, ce jeune continent qui borde le Vieux Continent, devrait être une priorité pour l’Europe »",
+   "body": "L’Europe doit développer une stratégie à moyen et à long terme en Afrique et non plus être dans la défiance croissante sur le sujet de l’immigration, observe le chroniqueur Alain Frachon.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/idees/article/2026/12/17/l-afrique-ce-jeune-continent-qui-borde-le-vieux-continent-devrait-etre-une-priorite-pour-l-europe_6822494_3232.html",
+   "pub": "2026-12-17T05:00:20+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/idees/article/2026/12/17/l-afrique-ce-jeune-continent-qui-borde-le-vieux-continent-devrait-etre-une-priorite-pour-l-europe_6822494_3232.html"
+    }
+   ],
+   "order": 105
+  },
+  {
+   "id": "b-2026-12-18-a2651f7a",
+   "date": "2026-12-18",
+   "cat": "Agenda",
+   "rub": "Paris",
+   "grp": "Agenda",
+   "feed": "qfap",
+   "kind": "breve",
+   "title": "Marché solidaire de Paris Centre : Quand l’Economie Sociale et Solidaire s’invite pour les Fêtes !",
+   "body": "Du samedi 19 décembre 2026 au dimanche 20 décembre 2026 : · samedi, dimanche · de 11h30 à 18h00 · Mairie de Paris Centre, Paris 3e · gratuit. Et si on revoyait notre routine d’achat pour les Fêtes ? Et si on redécouvrait le plaisir d’acheter une pièce unique, faite à la main ? Et si on décidait qu’en 2027 notre budget-cadeaux allait contribuer à faire grandir un projet solidaire ? Prêt.e.s pour cette nouvelle expérience ?",
+   "source": "Que faire à Paris",
+   "url": "https://www.paris.fr/evenements/marche-solidaire-de-paris-centre-quand-l-economie-sociale-et-solidaire-s-invite-pour-les-fetes-129867",
+   "pub": "",
+   "sources": [
+    {
+     "name": "Que faire à Paris",
+     "url": "https://www.paris.fr/evenements/marche-solidaire-de-paris-centre-quand-l-economie-sociale-et-solidaire-s-invite-pour-les-fetes-129867"
+    }
+   ],
+   "order": 106
+  },
+  {
+   "id": "b-2026-12-18-168bc02c",
+   "date": "2026-12-18",
+   "cat": "Sciences",
+   "rub": "Sciences",
+   "grp": "Sciences",
+   "feed": "lemonde-sciences",
+   "kind": "breve",
+   "title": "« Pour vacciner contre les papillomavirus, il faut des soignants au collège toute l’année ! »",
+   "body": "Afin d’atteindre l’objectif de 80 % de couverture vaccinale fixé pour 2030 contre les HPV, responsables de plus de 7 000 cas de cancer en France chaque année, il est nécessaire de refonder la santé scolaire, appelle, dans une tribune au « Monde », l’hématologiste David Smadja.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/sciences/article/2026/12/17/pour-vacciner-contre-les-papillomavirus-il-faut-des-soignants-au-college-toute-l-annee_6822528_1650684.html",
+   "pub": "2026-12-17T11:30:07+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/sciences/article/2026/12/17/pour-vacciner-contre-les-papillomavirus-il-faut-des-soignants-au-college-toute-l-annee_6822528_1650684.html"
+    }
+   ],
+   "order": 107
+  },
+  {
+   "id": "b-2026-12-18-1a26aa21",
+   "date": "2026-12-18",
+   "cat": "France",
+   "rub": "France",
+   "grp": "France",
+   "feed": "f24-france",
+   "kind": "breve",
+   "title": "Hommage national à Ginette Kolinka : Le Rassemblement National rattrapé par son passé",
+   "body": "En 2018, le Front national change de nom pour devenir le Rassemblement National, mais son passé de parti antisémite continue, malgré la stratégie de dédiabolisation, de le poursuivre. Et quand la France rend un hommage national à Ginette Kolinka, l'une des dernières rescapée du camp d'extermination d'Auschwitz, sa famille s'oppose à la présence du RN, invité au titre de sa représentation nationale. Une illustration de la difficulté de solder son héritage.",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/%C3%A9missions/politique/20261217-hommage-national-%C3%A0-ginette-kolinka-le-rassemblement-national-rattrap%C3%A9-par-son-pass%C3%A9",
+   "pub": "2026-12-17T17:42:30+00:00",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/fr/%C3%A9missions/politique/20261217-hommage-national-%C3%A0-ginette-kolinka-le-rassemblement-national-rattrap%C3%A9-par-son-pass%C3%A9"
+    }
+   ],
+   "order": 108
+  },
+  {
+   "id": "b-2026-12-18-d1632168",
+   "date": "2026-12-18",
+   "cat": "Asie",
+   "rub": "Monde",
+   "grp": "Asie",
+   "feed": "lemonde-asie",
+   "kind": "breve",
+   "title": "Howard Lutnick, secrétaire au commerce et financier proche de Donald Trump, dans le cyclone de l’affaire Nvidia",
+   "body": "Attendu le 17 décembre devant une commission parlementaire, il doit répondre du contournement des restrictions imposées aux entreprises américaines, en matière d’exportation de puces dernier cri.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/international/article/2026/12/17/howard-lutnick-secretaire-au-commerce-de-l-administration-americaine-dans-le-cyclone-de-l-affaire-nvidia_6822495_3210.html",
+   "pub": "2026-12-17T05:30:03+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/international/article/2026/12/17/howard-lutnick-secretaire-au-commerce-de-l-administration-americaine-dans-le-cyclone-de-l-affaire-nvidia_6822495_3210.html"
+    }
+   ],
+   "order": 109
+  },
+  {
+   "id": "b-2026-12-18-9ea672c0",
+   "date": "2026-12-18",
+   "cat": "Paris",
+   "rub": "Paris",
+   "grp": "Paris",
+   "feed": "france3-paris",
+   "kind": "breve",
+   "title": "\"Elle m'a donné envie d'être un témoin de mémoire\", quand les jeunes générations saluent le courage exceptionnel de Ginette Kolinka",
+   "body": "En parallèle de l'hommage national rendu aux Invalides, près de 650 personnes sont venues au Mémorial de la Shoah ce jeudi 17 décembre, où une retransmission en direct de la cérémonie était organisée. De nombreux jeunes avaient fait le déplacement, soucieux de transmettre aussi à leur tour l'horreur des camps de la mort.",
+   "source": "France 3 Paris",
+   "url": "https://france3-regions.franceinfo.fr/paris-ile-de-france/elle-m-a-donne-envie-d-etre-un-temoin-de-memoire-quand-les-jeunes-generations-saluent-le-courage-exceptionnel-de-ginette-kolinka-3468017.html",
+   "pub": "2026-12-17T18:58:09+01:00",
+   "sources": [
+    {
+     "name": "France 3 Paris",
+     "url": "https://france3-regions.franceinfo.fr/paris-ile-de-france/elle-m-a-donne-envie-d-etre-un-temoin-de-memoire-quand-les-jeunes-generations-saluent-le-courage-exceptionnel-de-ginette-kolinka-3468017.html"
+    }
+   ],
+   "order": 110
+  },
+  {
+   "id": "b-2026-12-18-02525907",
+   "date": "2026-12-18",
+   "cat": "France",
+   "rub": "France",
+   "grp": "France",
+   "feed": "figaro-politique",
+   "kind": "breve",
+   "title": "Guillaume Tabard : «Ginette Kolinka mérite un hommage sans exclusives»",
+   "body": "CONTRE-POINT - Pour un hommage national ou une panthéonisation, la personnalité honorée n’appartient plus aux siens seulement ; elle appartient à tout le monde, ou du moins à tous ceux qui veulent lui rendre hommage. Et faire le tri peut trahir des arrière-pensées moins nobles.",
+   "source": "Le Figaro",
+   "url": "https://www.lefigaro.fr/politique/guillaume-tabard-ginette-kolinka-merite-un-hommage-sans-exclusives-20261217",
+   "pub": "2026-12-17T14:20:58+01:00",
+   "sources": [
+    {
+     "name": "Le Figaro",
+     "url": "https://www.lefigaro.fr/politique/guillaume-tabard-ginette-kolinka-merite-un-hommage-sans-exclusives-20261217"
+    }
+   ],
+   "order": 112
+  },
+  {
+   "id": "b-2026-12-18-13d22bf4",
+   "date": "2026-12-18",
+   "cat": "Amériques",
+   "rub": "Monde",
+   "grp": "Amériques",
+   "feed": "lemonde-ameriques",
+   "kind": "breve",
+   "title": "Au Brésil, Lula dégaine sa taxe contre les plateformes numériques",
+   "body": "Le gouvernement a promulgué, mercredi 16 décembre, une taxe permettant de prélever jusqu’à 5 % des revenus des réseaux sociaux réalisés au Brésil.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/17/au-bresil-lula-degaine-sa-taxe-contre-les-plateformes-numeriques_6822545_3234.html",
+   "pub": "2026-12-17T14:00:04+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/economie/article/2026/12/17/au-bresil-lula-degaine-sa-taxe-contre-les-plateformes-numeriques_6822545_3234.html"
+    }
+   ],
+   "order": 113
+  },
+  {
+   "id": "b-2026-12-18-c34ffd22",
+   "date": "2026-12-18",
+   "cat": "Europe",
+   "rub": "Monde",
+   "grp": "Europe",
+   "feed": "f24-europe",
+   "kind": "breve",
+   "title": "Ce qu'il faut savoir sur la Chambre des Lords, que le Premier ministre britannique veut abolir",
+   "body": "Le Premier ministre britannique Andy Burnham a annoncé jeudi vouloir remplacer la Chambre des lords, chambre haute du Royaume-Uni, par un Sénat élu. Le point d'orgue de plusieurs décennies de réformes. Cinq choses à savoir sur ce corps du Parlement britannique, institué en 1801 dans sa forme actuelle.",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/ce-qu-il-faut-savoir-sur-chambre-lords-premier-ministre-britannique-veut-abolir",
+   "pub": "2026-12-17T21:03:43+00:00",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/fr/ce-qu-il-faut-savoir-sur-chambre-lords-premier-ministre-britannique-veut-abolir"
+    }
+   ],
+   "order": 117
+  }
+ ]
+}
