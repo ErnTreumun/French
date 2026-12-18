@@ -317,6 +317,27 @@
    "order": 114
   },
   {
+   "id": "b-2026-12-18-ff05da93",
+   "date": "2026-12-18",
+   "cat": "Sciences",
+   "rub": "Sciences",
+   "grp": "Sciences",
+   "feed": "lemonde-sciences",
+   "kind": "breve",
+   "title": "« Les exigences de preuve s’appliquent à tous les produits de santé, et il n’y a aucune raison d’en dispenser l’IA et les outils numériques destinés aux soins »",
+   "body": "Dans une tribune au « Monde », neuf professeurs déplorent la mise sur le marché de dispositifs d’intelligence artificielle n’ayant pas démontré leur efficacité. La France, disent-ils, peut devenir « pionnière » dans ce domaine.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/sciences/article/2026/12/18/les-exigences-de-preuve-s-appliquent-a-tous-les-produits-de-sante-et-il-n-y-a-aucune-raison-d-en-dispenser-l-ia-et-les-outils-numeriques-destines-aux-soins_6822808_1650684.html",
+   "pub": "2026-12-18T11:30:10+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/sciences/article/2026/12/18/les-exigences-de-preuve-s-appliquent-a-tous-les-produits-de-sante-et-il-n-y-a-aucune-raison-d-en-dispenser-l-ia-et-les-outils-numeriques-destines-aux-soins_6822808_1650684.html"
+    }
+   ],
+   "order": 115
+  },
+  {
    "id": "b-2026-12-18-8a358117",
    "date": "2026-12-18",
    "cat": "France",
@@ -485,6 +506,48 @@
    "order": 125
   },
   {
+   "id": "b-2026-12-18-9f915a94",
+   "date": "2026-12-18",
+   "cat": "Paris",
+   "rub": "Paris",
+   "grp": "Paris",
+   "feed": "leparisien-paris",
+   "kind": "breve",
+   "title": "Vacances de Noël : à Paris, on s’invite dans les maisons de Victor Hugo et d’Honoré de Balzac",
+   "body": "",
+   "source": "Le Parisien",
+   "url": "https://www.leparisien.fr/culture-loisirs/expositions/vacances-de-noel-a-paris-on-sinvite-dans-les-maisons-de-victor-hugo-et-dhonore-de-balzac-18-12-2026-AOLG7TUDNNCCRBKAIGC7CS5SA4.php",
+   "pub": "2026-12-18T12:00:00+01:00",
+   "sources": [
+    {
+     "name": "Le Parisien",
+     "url": "https://www.leparisien.fr/culture-loisirs/expositions/vacances-de-noel-a-paris-on-sinvite-dans-les-maisons-de-victor-hugo-et-dhonore-de-balzac-18-12-2026-AOLG7TUDNNCCRBKAIGC7CS5SA4.php"
+    }
+   ],
+   "order": 126
+  },
+  {
+   "id": "b-2026-12-18-10e33930",
+   "date": "2026-12-18",
+   "cat": "France",
+   "rub": "France",
+   "grp": "France",
+   "feed": "figaro-politique",
+   "kind": "breve",
+   "title": "«Ça le rend presque sympathique» : comment David Lisnard a transformé ses vieux tweets déterrés par le RN en argument de campagne",
+   "body": "Refusant de supprimer des messages à l’humour jugé douteux ciblant Marine Le Pen, exhumés par les cadres RN, David Lisnard assume de se présenter face aux Français «tel qu’il est». «Mes œuvres complètes ont d’ailleurs trouvé des lecteurs inattendus», a-t-il ironisé.",
+   "source": "Le Figaro",
+   "url": "https://www.lefigaro.fr/elections/presidentielles/ca-le-rend-presque-sympathique-comment-david-lisnard-a-transforme-ses-vieux-tweets-deterres-par-le-rn-en-argument-de-campagne-20261218",
+   "pub": "2026-12-18T14:46:05+01:00",
+   "sources": [
+    {
+     "name": "Le Figaro",
+     "url": "https://www.lefigaro.fr/elections/presidentielles/ca-le-rend-presque-sympathique-comment-david-lisnard-a-transforme-ses-vieux-tweets-deterres-par-le-rn-en-argument-de-campagne-20261218"
+    }
+   ],
+   "order": 128
+  },
+  {
    "id": "b-2026-12-18-c088e22f",
    "date": "2026-12-18",
    "cat": "Amériques",
@@ -506,6 +569,48 @@
    "order": 129
   },
   {
+   "id": "b-2026-12-18-b05c8059",
+   "date": "2026-12-18",
+   "cat": "Agenda",
+   "rub": "Paris",
+   "grp": "Agenda",
+   "feed": "sortiraparis",
+   "kind": "breve",
+   "title": "Le saviez-vous ? Cette église parisienne s'inspire d'un célèbre monument d'Istanbul",
+   "body": "Un petit air de Constantinople souffle sur le 12e arrondissement de Paris. Du côté de l'avenue Daumesnil, l'église du Saint-Esprit dissimule derrière sa façade en briques une architecture spectaculaire directement inspirée de la célèbre basilique Sainte-Sophie d'Istanbul. Une curiosité à découvrir gratuitement dans la capitale.",
+   "source": "Sortir à Paris",
+   "url": "https://www.sortiraparis.com/arts-culture/histoire-patrimoine/articles/361729-le-saviez-vous-cette-eglise-parisienne-s-inspire-d-un-celebre-monument-d-istanbul",
+   "pub": "2026-12-18T16:02:04+01:00",
+   "sources": [
+    {
+     "name": "Sortir à Paris",
+     "url": "https://www.sortiraparis.com/arts-culture/histoire-patrimoine/articles/361729-le-saviez-vous-cette-eglise-parisienne-s-inspire-d-un-celebre-monument-d-istanbul"
+    }
+   ],
+   "order": 130
+  },
+  {
+   "id": "b-2026-12-18-2ea2258a",
+   "date": "2026-12-18",
+   "cat": "France",
+   "rub": "France",
+   "grp": "France",
+   "feed": "lemonde-politique",
+   "kind": "breve",
+   "title": "Présidentielle 2027 : entre Thierry Breton et le RN, un dialogue courtois qui fait fantasmer certains milieux d’affaires",
+   "body": "Plusieurs patrons voient dans l’ancien commissaire européen un homme capable de canaliser une présidence de Marine Le Pen. Malgré plusieurs rencontres entre Thierry Breton et des cadres du Rassemblement national, toute collaboration semble pour l’heure exclue.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/politique/article/2026/12/18/presidentielle-2027-entre-thierry-breton-et-le-rn-un-dialogue-courtois-qui-fait-fantasmer-certains-milieux-d-affaires_6822840_823448.html",
+   "pub": "2026-12-18T15:42:49+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/politique/article/2026/12/18/presidentielle-2027-entre-thierry-breton-et-le-rn-un-dialogue-courtois-qui-fait-fantasmer-certains-milieux-d-affaires_6822840_823448.html"
+    }
+   ],
+   "order": 132
+  },
+  {
    "id": "b-2026-12-18-662885a9",
    "date": "2026-12-18",
    "cat": "Monde",
@@ -525,6 +630,132 @@
     }
    ],
    "order": 133
+  },
+  {
+   "id": "b-2026-12-18-359cae07",
+   "date": "2026-12-18",
+   "cat": "Paris",
+   "rub": "Paris",
+   "grp": "Paris",
+   "feed": "actu-paris",
+   "kind": "breve",
+   "title": "Blocus des lycées : la justice suspend le dispositif \"casseurs payeurs\" de Valérie Pécresse",
+   "body": "Le tribunal administratif de Montreuil suspend le dispositif « casseurs payeurs » de Valérie Pécresse visant les lycéens auteurs de dégradations en Île-de-France.",
+   "source": "actu.fr",
+   "url": "https://actu.fr/ile-de-france/saint-ouen-sur-seine_93070/blocus-des-lycees-la-justice-suspend-le-dispositif-casseurs-payeurs-de-valerie-pecresse_65199228.html",
+   "pub": "2026-12-18T15:50:15+01:00",
+   "sources": [
+    {
+     "name": "actu.fr",
+     "url": "https://actu.fr/ile-de-france/saint-ouen-sur-seine_93070/blocus-des-lycees-la-justice-suspend-le-dispositif-casseurs-payeurs-de-valerie-pecresse_65199228.html"
+    }
+   ],
+   "order": 134
+  },
+  {
+   "id": "b-2026-12-18-c0b1d976",
+   "date": "2026-12-18",
+   "cat": "France",
+   "rub": "France",
+   "grp": "France",
+   "feed": "franceinfo-politique",
+   "kind": "breve",
+   "title": "Détournement de fonds publics : 15 mois de prison avec sursis et trois ans de peine d'inéligibilité requis contre l'ancien maire de Toulon, Hubert Falco",
+   "body": "Il comparaît vendredi devant le tribunal correctionnel de Toulon pour \"prise illégale d'intérêts\" et \"détournement de fonds publics\" aux côtés de son beau-fils et de la compagne de celui-ci.",
+   "source": "franceinfo",
+   "url": "https://www.franceinfo.fr/faits-divers/justice-proces/detournement-de-fonds-publics-15-mois-de-prison-avec-sursis-et-trois-ans-de-peine-d-ineligibilite-requis-contre-l-ancien-maire-de-toulon-hubert-falco_8335212.html#xtor=RSS-3-%5Bpolitique%5D",
+   "pub": "2026-12-18T15:50:13+01:00",
+   "sources": [
+    {
+     "name": "franceinfo",
+     "url": "https://www.franceinfo.fr/faits-divers/justice-proces/detournement-de-fonds-publics-15-mois-de-prison-avec-sursis-et-trois-ans-de-peine-d-ineligibilite-requis-contre-l-ancien-maire-de-toulon-hubert-falco_8335212.html#xtor=RSS-3-%5Bpolitique%5D"
+    }
+   ],
+   "order": 136
+  },
+  {
+   "id": "b-2026-12-18-f634ee3a",
+   "date": "2026-12-18",
+   "cat": "Europe",
+   "rub": "Monde",
+   "grp": "Europe",
+   "feed": "f24-europe",
+   "kind": "breve",
+   "title": "Adhésion à l'Union européenne : l'Ukraine et la Moldavie franchissent une étape clé",
+   "body": "L'Ukraine et la Moldavie ont obtenu vendredi l'ouverture de l'ensemble des chapitres de négociation en vue de leur adhésion à l'UE. Cela marque une étape importante pour les deux pays, officiellement candidats depuis 2022, mais les longues négociations sur le fond des chapitres ouverts pourraient prendre encore plusieurs années.",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/europe/20261218-adh%C3%A9sion-ue-union-europ%C3%A9enne-ukraine-moldavie-franchissent-%C3%A9tape-cl%C3%A9",
+   "pub": "2026-12-18T14:46:46+00:00",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/fr/europe/20261218-adh%C3%A9sion-ue-union-europ%C3%A9enne-ukraine-moldavie-franchissent-%C3%A9tape-cl%C3%A9"
+    }
+   ],
+   "order": 137
+  },
+  {
+   "id": "b-2026-12-18-9ba6dc26",
+   "date": "2026-12-18",
+   "cat": "Monde",
+   "rub": "Monde",
+   "grp": "Monde",
+   "feed": "figaro-international",
+   "kind": "breve",
+   "title": "Chez les masculinistes d’Austin, porte-voix de l’Amérique Maga, le trumpisme n’est plus à la mode",
+   "body": "LA BASCULE DU TEXAS (1/4) - Le podcaster star Joe Rogan, très écouté par l’électorat jeune et masculin, cœur de cible du mouvement Maga, avait soutenu Trump en 2024. Il a acté après les midterms son divorce avec la politique.",
+   "source": "Le Figaro",
+   "url": "https://www.lefigaro.fr/international/chez-les-masculinistes-d-austin-porte-voix-de-l-amerique-maga-le-trumpisme-n-est-plus-a-la-mode-20261218",
+   "pub": "2026-12-18T14:57:53+01:00",
+   "sources": [
+    {
+     "name": "Le Figaro",
+     "url": "https://www.lefigaro.fr/international/chez-les-masculinistes-d-austin-porte-voix-de-l-amerique-maga-le-trumpisme-n-est-plus-a-la-mode-20261218"
+    }
+   ],
+   "order": 141
+  },
+  {
+   "id": "b-2026-12-18-22083ea5",
+   "date": "2026-12-18",
+   "cat": "Afrique",
+   "rub": "Monde",
+   "grp": "Afrique",
+   "feed": "lemonde-afrique",
+   "kind": "breve",
+   "title": "Au procès de Vincent Bolloré, la défense plaide « l’absence d’offre corruptrice » et demande la relaxe",
+   "body": "Les conseils de Vincent Bolloré et de deux de ses ex-subordonnés ont estimé qu’« il n’y a pas de faisceaux d’indices graves et concordants », jeudi, au dernier jour du procès à Paris de l’homme d’affaires, jugé notamment pour « corruption d’agent public étranger » au Togo.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/societe/article/2026/12/18/au-proces-bollore-la-defense-plaide-l-absence-d-offre-corruptrice-et-demande-la-relaxe_6822755_3224.html",
+   "pub": "2026-12-18T05:30:07+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/societe/article/2026/12/18/au-proces-bollore-la-defense-plaide-l-absence-d-offre-corruptrice-et-demande-la-relaxe_6822755_3224.html"
+    }
+   ],
+   "order": 145
+  },
+  {
+   "id": "b-2026-12-18-f1a60732",
+   "date": "2026-12-18",
+   "cat": "Asie",
+   "rub": "Monde",
+   "grp": "Asie",
+   "feed": "lemonde-asie",
+   "kind": "breve",
+   "title": "Attentat antisémite de Sydney : un raté dans le port d’armes octroyé à l’un des auteurs, selon l’enquête",
+   "body": "La commission royale fédérale appelle par ailleurs à renforcer la sécurité des institutions juives australiennes et alerte sur la menace persistante visant la population juive.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/international/article/2026/12/18/attentat-antisemite-de-sydney-un-rate-dans-le-port-d-armes-octroye-a-l-un-des-auteurs-selon-l-enquete_6822690_3210.html",
+   "pub": "2026-12-18T03:38:19+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/international/article/2026/12/18/attentat-antisemite-de-sydney-un-rate-dans-le-port-d-armes-octroye-a-l-un-des-auteurs-selon-l-enquete_6822690_3210.html"
+    }
+   ],
+   "order": 149
   }
  ]
 }
