@@ -233,6 +233,27 @@
    "order": 110
   },
   {
+   "id": "b-2026-12-18-43cafd2c",
+   "date": "2026-12-18",
+   "cat": "Sciences",
+   "rub": "Sciences",
+   "grp": "Sciences",
+   "feed": "lemonde-sciences",
+   "kind": "breve",
+   "title": "IA : Anthropic publie des pistes de découvertes en biologie moléculaire et offre jusqu’à 100 millions de dollars pour des chercheurs prêts à les tester",
+   "body": "La start-up californienne a présenté, jeudi, 270 « conjectures », et prévoit d’attribuer aux chercheurs qui souhaitent les tester à une bourse de 120 000 dollars en numéraire, assortie de 100 000 dollars en crédits d’utilisation de son intelligence artificielle.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/pixels/article/2026/12/18/ia-anthropic-publie-des-pistes-de-decouvertes-en-biologie-moleculaire-et-offre-jusqu-a-100-millions-de-dollars-pour-des-chercheurs-prets-a-les-tester_6822689_4408996.html",
+   "pub": "2026-12-18T03:14:16+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/pixels/article/2026/12/18/ia-anthropic-publie-des-pistes-de-decouvertes-en-biologie-moleculaire-et-offre-jusqu-a-100-millions-de-dollars-pour-des-chercheurs-prets-a-les-tester_6822689_4408996.html"
+    }
+   ],
+   "order": 111
+  },
+  {
    "id": "b-2026-12-18-02525907",
    "date": "2026-12-18",
    "cat": "France",
@@ -275,6 +296,48 @@
    "order": 113
   },
   {
+   "id": "b-2026-12-18-ab9a9a0c",
+   "date": "2026-12-18",
+   "cat": "Agenda",
+   "rub": "Paris",
+   "grp": "Agenda",
+   "feed": "sortiraparis",
+   "kind": "breve",
+   "title": "Un stupéfiant Noël ce soir sur TMC : Éric Judor dans la peau d’un policier",
+   "body": "TMC diffuse Un stupéfiant Noël, la comédie d’Arthur Sanigou avec Éric Judor et Ragnar Le Breton, le vendredi 18 décembre 2026 à 21h25. Un policier doit sauver une maison familiale, tandis qu’un père modèle hérite de son enquête.",
+   "source": "Sortir à Paris",
+   "url": "https://www.sortiraparis.com/loisirs/cinema/articles/360923-un-stupefiant-noel-ce-soir-sur-tmc-eric-judor-dans-la-peau-d-un-policier",
+   "pub": "2026-12-18T06:00:01+01:00",
+   "sources": [
+    {
+     "name": "Sortir à Paris",
+     "url": "https://www.sortiraparis.com/loisirs/cinema/articles/360923-un-stupefiant-noel-ce-soir-sur-tmc-eric-judor-dans-la-peau-d-un-policier"
+    }
+   ],
+   "order": 114
+  },
+  {
+   "id": "b-2026-12-18-8a358117",
+   "date": "2026-12-18",
+   "cat": "France",
+   "rub": "France",
+   "grp": "France",
+   "feed": "lemonde-politique",
+   "kind": "breve",
+   "title": "Présidentielle 2027 : avec une crédibilité en baisse, l’image du RN marque le pas dans l’opinion à l’approche des scrutins électoraux",
+   "body": "Le baromètre annuel du cabinet d’études et de conseil Verian pour « Le Monde » sur l’image du Rassemblement national publié vendredi 18 décembre dénote, pour la première fois depuis 2022, un retournement de tendance, même si cela ne se reflète pas dans les intentions de vote de Marine Le Pen.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/politique/article/2026/12/18/presidentielle-2027-avec-une-credibilite-en-baisse-l-image-du-rn-marque-le-pas-dans-l-opinion-a-l-approche-des-scrutins-electoraux_6822774_823448.html",
+   "pub": "2026-12-18T06:55:01+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/politique/article/2026/12/18/presidentielle-2027-avec-une-credibilite-en-baisse-l-image-du-rn-marque-le-pas-dans-l-opinion-a-l-approche-des-scrutins-electoraux_6822774_823448.html"
+    }
+   ],
+   "order": 116
+  },
+  {
    "id": "b-2026-12-18-c34ffd22",
    "date": "2026-12-18",
    "cat": "Europe",
@@ -294,6 +357,174 @@
     }
    ],
    "order": 117
+  },
+  {
+   "id": "b-2026-12-18-308455db",
+   "date": "2026-12-18",
+   "cat": "Paris",
+   "rub": "Paris",
+   "grp": "Paris",
+   "feed": "20minutes-paris",
+   "kind": "breve",
+   "title": "Rompant avec Monoprix, Amazon se lance seul pour livrer des produits frais",
+   "body": "Le géant de l’e-commerce compte livrer en quatre heures maximum fruits, légumes, lait ou viande, d’abord en Île-de-France, avant de s’étendre en 2027",
+   "source": "20 Minutes",
+   "url": "https://www.20minutes.fr/economie/4270851-20261218-rompant-monoprix-amazon-lance-seul-livrer-produits-frais?at_medium=display&at_campaign=149",
+   "pub": "2026-12-18T05:18:01+00:00",
+   "sources": [
+    {
+     "name": "20 Minutes",
+     "url": "https://www.20minutes.fr/economie/4270851-20261218-rompant-monoprix-amazon-lance-seul-livrer-produits-frais?at_medium=display&at_campaign=149"
+    }
+   ],
+   "order": 118
+  },
+  {
+   "id": "b-2026-12-18-c26c4203",
+   "date": "2026-12-18",
+   "cat": "France",
+   "rub": "France",
+   "grp": "France",
+   "feed": "franceinfo-politique",
+   "kind": "breve",
+   "title": "REPORTAGE. \"À la fin ça se jouera entre eux et nous\" : Jean-Luc Mélenchon cible le RN lors de son dernier meeting en Guadeloupe",
+   "body": "Dans une salle bondée, jeudi à Capesterre-Belle-Eau, le candidat insoumis a multiplié les attaques contre Marine Le Pen. Il a présenté l'élection présidentielle de 2027 comme un affrontement entre deux visions opposées de la société.",
+   "source": "franceinfo",
+   "url": "https://www.franceinfo.fr/politique/melenchon/reportage-a-la-fin-ca-se-jouera-entre-eux-et-nous-jean-luc-melenchon-cible-le-rn-lors-de-son-dernier-meeting-en-guadeloupe_8334507.html#xtor=RSS-3-%5Bpolitique%5D",
+   "pub": "2026-12-18T07:03:04+01:00",
+   "sources": [
+    {
+     "name": "franceinfo",
+     "url": "https://www.franceinfo.fr/politique/melenchon/reportage-a-la-fin-ca-se-jouera-entre-eux-et-nous-jean-luc-melenchon-cible-le-rn-lors-de-son-dernier-meeting-en-guadeloupe_8334507.html#xtor=RSS-3-%5Bpolitique%5D"
+    }
+   ],
+   "order": 120
+  },
+  {
+   "id": "b-2026-12-18-b0c85c0d",
+   "date": "2026-12-18",
+   "cat": "Afrique",
+   "rub": "Monde",
+   "grp": "Afrique",
+   "feed": "f24-afrique",
+   "kind": "breve",
+   "title": "Des milliers de personnes ont manifesté à Tunis pour dénoncer la politique du pouvoir",
+   "body": "En Tunisie, entre 2000 et 3000 personnes ont répondu à l'appel de la centrale syndicale l'UGTT et neuf organisations de la société civile pour commémorer le 16ème anniversaire de la révolution mais aussi exprimer une colère face au manque de dialogue avec les autorités et l'absence de perspectives pour la situation économique du pays. Une démonstration de la rue pacifique qui s'est déroulée sous haute surveillance policière dans le centre-ville de Tunis.",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261217-des-milliers-de-personnes-ont-manifest%C3%A9-%C3%A0-tunis-pour-d%C3%A9noncer-la-politique-du-pouvoir",
+   "pub": "2026-12-17T21:45:24+00:00",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261217-des-milliers-de-personnes-ont-manifest%C3%A9-%C3%A0-tunis-pour-d%C3%A9noncer-la-politique-du-pouvoir"
+    }
+   ],
+   "order": 121
+  },
+  {
+   "id": "b-2026-12-18-815d4a69",
+   "date": "2026-12-18",
+   "cat": "Agenda",
+   "rub": "Paris",
+   "grp": "Agenda",
+   "feed": "qfap",
+   "kind": "breve",
+   "title": "Le Cinéma de Virginia : Cinématch, le foot au cinéma",
+   "body": "Le samedi 19 décembre 2026 · de 15h00 à 17h00 · Médiathèque Virginia Woolf, Paris 13e · gratuit. Le cinéma de Virginia, un nouveau format dans une médiathèque à soi : des extraits de films et de séries sur un thème original, commentés par les bibliothécaires.",
+   "source": "Que faire à Paris",
+   "url": "https://www.paris.fr/evenements/le-cinema-de-virginia-cinematch-le-foot-au-cinema-123752",
+   "pub": "",
+   "sources": [
+    {
+     "name": "Que faire à Paris",
+     "url": "https://www.paris.fr/evenements/le-cinema-de-virginia-cinematch-le-foot-au-cinema-123752"
+    }
+   ],
+   "order": 122
+  },
+  {
+   "id": "b-2026-12-18-887e3a54",
+   "date": "2026-12-18",
+   "cat": "France",
+   "rub": "France",
+   "grp": "France",
+   "feed": "f24-france",
+   "kind": "breve",
+   "title": "\"Emily in Paris\" : quel impact économique et culturel pour la France ?",
+   "body": "Emily, la plus américaine des Parisiennes, est de retour pour une sixième et dernière saison. Depuis ses débuts en 2020, la série est devenue un succès mondial. Avec ses clichés et ses tenues colorées, Emily a transformé le Ve arrondissement de Paris et boosté le commerce local. La série est aussi devenue un précieux outil de soft power pour la France. Alors qu'Emily dit aurevoir à Paris, Sonia Baritello et Aurore Dupuis se sont rendues sur ses traces pour comprendre l'impact que la série a eu sur la capitale.",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/%C3%A9missions/c-est-en-france/20261217-emily-in-paris-quel-impact-%C3%A9conomique-et-culturel-pour-la-france",
+   "pub": "2026-12-17T16:01:43+00:00",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/fr/%C3%A9missions/c-est-en-france/20261217-emily-in-paris-quel-impact-%C3%A9conomique-et-culturel-pour-la-france"
+    }
+   ],
+   "order": 124
+  },
+  {
+   "id": "b-2026-12-18-7066e21f",
+   "date": "2026-12-18",
+   "cat": "Asie",
+   "rub": "Monde",
+   "grp": "Asie",
+   "feed": "f24-asie",
+   "kind": "breve",
+   "title": "Attentat de Sydney : l'enquête pointe un raté de la police et appelle à mieux protéger les juifs",
+   "body": "Un an après l'attentat antisémite qui a fait 16 morts à Bondi Beach, près de Sydney, la commission d'enquête australienne a pointé vendredi un raté de la police locale dans l'octroi d'un permis de port d'armes à l'un des tireurs. Tout en dédouanant les services de renseignement, le rapport alerte sur la persistance de la menace pesant sur la communauté juive.",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/asie-pacifique/20261218-australie-attentat-sydney-bondi-beach-enquete-pointe-rate-de-police-appelle-mieux-proteger-juifs-antisemitisme",
+   "pub": "2026-12-18T03:16:21+00:00",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/fr/asie-pacifique/20261218-australie-attentat-sydney-bondi-beach-enquete-pointe-rate-de-police-appelle-mieux-proteger-juifs-antisemitisme"
+    }
+   ],
+   "order": 125
+  },
+  {
+   "id": "b-2026-12-18-c088e22f",
+   "date": "2026-12-18",
+   "cat": "Amériques",
+   "rub": "Monde",
+   "grp": "Amériques",
+   "feed": "f24-ameriques",
+   "kind": "breve",
+   "title": "Un responsable américain assure que des dirigeants cubains ont requis l'aide de Washington pour fuir",
+   "body": "Alors que grandit la menace d'une intervention des États-Unis contre La Havane, un responsable américain a affirmé jeudi à l'AFP que plusieurs membres du gouvernement cubain avaient demandé de l'aide aux Américains pour quitter l'île. Si le président Donald Trump a tempéré ces rumeurs d'un potentiel renversement du régime communiste, il a affirmé que le pays était \"dans une situation désespérée\".",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/am%C3%A9riques/20261217-cuba-dirigeants-cubains-demande-aide-etats-unis-fuir-miguel-diaz-canel-marco-rubio-donald-trump-intervention",
+   "pub": "2026-12-17T23:38:22+00:00",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/fr/am%C3%A9riques/20261217-cuba-dirigeants-cubains-demande-aide-etats-unis-fuir-miguel-diaz-canel-marco-rubio-donald-trump-intervention"
+    }
+   ],
+   "order": 129
+  },
+  {
+   "id": "b-2026-12-18-662885a9",
+   "date": "2026-12-18",
+   "cat": "Monde",
+   "rub": "Monde",
+   "grp": "Monde",
+   "feed": "franceinfo-monde",
+   "kind": "breve",
+   "title": "Une influenceuse chasse fait polémique en Ukraine",
+   "body": "De nombreux Ukrainiens ont été offusqués par la publication de “l’influenceuse chasse” française Johanna Clermont, posant fièrement devant un cerf abattu, dans une région où la chasse est strictement interdite. Une enquête a été ouverte le 15 décembre par la police locale.",
+   "source": "franceinfo",
+   "url": "https://www.franceinfo.fr/environnement/biodiversite/chasse-et-braconnage/une-influenceuse-chasse-fait-polemique-en-ukraine_8333859.html#xtor=RSS-3-%5Bmonde%5D",
+   "pub": "2026-12-18T07:00:02+01:00",
+   "sources": [
+    {
+     "name": "franceinfo",
+     "url": "https://www.franceinfo.fr/environnement/biodiversite/chasse-et-braconnage/une-influenceuse-chasse-fait-polemique-en-ukraine_8333859.html#xtor=RSS-3-%5Bmonde%5D"
+    }
+   ],
+   "order": 133
   }
  ]
 }
