@@ -678,12 +678,14 @@ document.addEventListener('keydown', e => {
    - One learning step (Anki with a single 10 min step) : « Bien » on a new or forgotten card sends it to tomorrow,
      « Facile » further ; only « À revoir » and « Difficile » bring it back in the session, a few cards later.
    - One direction of a word a day (Anki's burying of siblings) : once a direction is answered, the other one waits for
-     tomorrow ; when both are due, the more overdue one comes.
+     tomorrow ; when both are due, the more overdue one comes (the shorter interval when they are even).
    - Review intervals get Anki's fuzz, so the words added on the same day do not keep coming back together.
    - Order : reviews by relative overdueness (the cards most likely forgotten first), at random among equals ;
      new cards in the order chosen in the settings (by default the words added today or yesterday, then at random,
-     the same draw all day long ; the reverse cards of words already started take one slot in two), spread evenly
-     among the reviews ; learning cards due today first ; the two directions of a word kept apart. */
+     the same draw all day long), spread evenly among the reviews ; learning cards due today first ; the two directions
+     of a word kept apart.
+   - The two directions kept even : each new card goes to the direction with less to do today (the reverse card of a
+     word already started when ES → FR is behind, a new word when FR → ES is), new words keeping one new card in three. */
 const DIRS = () => S.state.settings.dir === 'both' ? ['f', 'r'] : [S.state.settings.dir];
 function cardState(w, d) { return (w.srs && w.srs[d]) || null; }
 function isNew(w, d) { const c = cardState(w, d); return !c || !c.reps && !c.last; }
@@ -753,12 +755,12 @@ const waitGap = c => (c.wait || 0) <= 1 ? 3 : passedOnce(c) ? Infinity : 10;
 // the cards that can be studied today : learning cards due today (ready ones first, the others a few cards later), reviews
 // most at risk first, and new ones in their order. count : only how many (the badge, the home page) — no sorting
 function gatherCards(onlyIds, count) {
-  const t = TODAY(), dirs = DIRS(), both = dirs.length === 2, learn = [], wait = [], due = [], fresh = [], sib = [];
-  let sibToday = 0, freshToday = 0;
+  const t = TODAY(), dirs = DIRS(), both = dirs.length === 2, learn = [], wait = [], due = [], fresh = [], sib = [], load = { f: 0, r: 0 }, met = { f: 0, r: 0 };
   for (const w of liveWords()) {
-    // today's new cards, all words : reverse cards of words started earlier vs the others (to share the day's slots)
-    for (const d of dirs) { const c = cardState(w, d); if (c && c.first === t) { const cf = d === 'r' && both ? cardState(w, 'f') : null; if (cf && cf.first < t) sibToday++; else freshToday++; } }
     if (onlyIds && !onlyIds.has(w.id)) continue;
+    // today's load of each direction : the cards answered today (a card met for the first time today counts twice : it is
+    // seen twice), and below the reviews waiting ; met : the cards met for the first time today
+    for (const d of dirs) { const c = cardState(w, d); if (c && c.last === t) load[d] += c.first === t ? 2 : 1; if (c && c.first === t) met[d]++; }
     // one direction of a word a day (Anki : bury siblings) : a direction answered today (or missed in « Tout revoir » today,
     // pull) keeps only those cards ; otherwise the most urgent one : a due card before a new one, the more overdue of two
     const today = c => !!c && (c.last === t || c.pull === t), done = dirs.some(d => today(cardState(w, d)));
@@ -773,11 +775,13 @@ function gatherCards(onlyIds, count) {
         const c = cardState(w, d); if (c.due > t || (done && !today(c))) continue;
         // learning cards answered today come back in their session ; older ones are due like the others
         if (isLearning(c) && c.last === t) { (learnReady(c) ? learn : wait).push({ id: w.id, d, g: waitGap(c), at: c.at || 0 }); continue; }
-        const k = (t - c.due) / Math.max(1, c.ivl || 0), x = { id: w.id, d, k, l: isLearning(c) };
-        if (done) due.push(x); else if (!best || best.k < k) best = { list: due, x, k };
+        // even : the shorter interval (one day late costs it more ; usually ES → FR, started later), then a draw of the day
+        const k = (t - c.due) / Math.max(1, c.ivl || 0), x = { id: w.id, d, k, l: isLearning(c) }, iv = c.ivl || 0;
+        if (done) { due.push(x); load[d]++; }
+        else if (!best || best.k < k || (best.k === k && best.list === due && (iv < best.iv || (iv === best.iv && hash01(`${w.id}|${t}`) < 0.5)))) best = { list: due, x, k, iv };
       }
     }
-    if (best) best.list.push(best.x);
+    if (best) { best.list.push(best.x); if (best.list === due) load[best.x.d]++; }
   }
   if (count) { const l = due.filter(x => x.l).length; return { learn: learn.length + wait.length + l, due: due.length - l, fresh: fresh.length + sib.length }; }
   for (const c of due) c.r = Math.random();
@@ -791,15 +795,18 @@ function gatherCards(onlyIds, count) {
     const keyed = fresh.map(c => [recent(c) + hash01(`${c.id}|${t}`), c]).sort((a, b) => a[0] - b[0]);
     fresh.length = 0; for (const [, c] of keyed) fresh.push(c);
   }
-  // reverse cards of words already started : oldest started first, half of the day's new cards (counted over the whole
-  // day, so that stopping and coming back does not tilt it) ; what one list cannot use goes to the other
+  // the two directions kept even : one by one, each new card goes to the direction with less to do today (reviews waiting,
+  // cards already answered today, so that stopping and coming back does not tilt it ; a new card counts twice) : the
+  // reverse card of a word already started (the oldest first) when ES → FR is behind, a new word when FR → ES is behind
+  // or even ; but new words keep one new card in three over the day (at most two reverse cards for one new word, so that
+  // many words started in FR → ES only do not stop the new ones for days) ; what one list cannot give comes from the other.
+  // Any number of them taken from the start stays even.
   sib.sort((a, b) => a.k - b.k);
-  const half = S.state.settings.newPerDay / 2, needS = Math.max(0, Math.ceil(half) - sibToday), needF = Math.max(0, Math.floor(half) - freshToday);
-  const nw = [], alt = (A, B) => { for (let i = 0, j = 0; i < A.length || j < B.length;) { if (i < A.length) nw.push(A[i++]); if (j < B.length) nw.push(B[j++]); } };
-  const ahead = needS - needF;
-  if (ahead > 0) { nw.push(...sib.slice(0, ahead)); alt(fresh, sib.slice(ahead)); }
-  else if (ahead < 0) { nw.push(...fresh.slice(0, -ahead)); alt(fresh.slice(-ahead), sib); }
-  else alt(fresh, sib);
+  const nw = [];
+  for (let i = 0, j = 0; i < fresh.length || j < sib.length;) {
+    if (j < sib.length && (i >= fresh.length || (load.r < load.f && met.r < 2 * met.f + 2))) { nw.push(sib[j++]); load.r += 2; met.r++; }
+    else { nw.push(fresh[i++]); load.f += 2; met.f++; }
+  }
   const ids = x => ({ id: x.id, d: x.d });
   return { learn: learn.map(ids), wait: wait.map(x => ({ id: x.id, d: x.d, g: x.g, at: x.at })), due: due.map(ids), fresh: nw.map(ids) };
 }
