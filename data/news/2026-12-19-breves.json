@@ -65,6 +65,27 @@
    "order": 102
   },
   {
+   "id": "b-2026-12-19-187562ce",
+   "date": "2026-12-19",
+   "cat": "Sciences",
+   "rub": "Sciences",
+   "grp": "Sciences",
+   "feed": "lemonde-sciences",
+   "kind": "breve",
+   "title": "Les dominombres, l’énigme maths du « Monde » nᵒ 124",
+   "body": "Jouer aux dominos peut parfois s’avérer particulièrement ennuyeux. Heureusement, on peut toujours compter sur Mickaël Launay pour corser les jeux les plus basiques.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/sciences/article/2026/12/19/les-dominombres-l-enigme-maths-du-monde-n-124_6823401_1650684.html",
+   "pub": "2026-12-19T10:00:11+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/sciences/article/2026/12/19/les-dominombres-l-enigme-maths-du-monde-n-124_6823401_1650684.html"
+    }
+   ],
+   "order": 103
+  },
+  {
    "id": "b-2026-12-19-0f0a26f2",
    "date": "2026-12-19",
    "cat": "France",
