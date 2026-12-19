@@ -1,0 +1,467 @@
+{
+ "date": "2026-12-19",
+ "items": [
+  {
+   "id": "b-2026-12-19-39a563b6",
+   "date": "2026-12-19",
+   "cat": "France",
+   "rub": "France",
+   "grp": "France",
+   "feed": "lemonde-politique",
+   "kind": "breve",
+   "title": "Patrimoine d’Emmanuel Macron : le président a perçu près de 975 000 euros de revenus depuis le début de son second mandat",
+   "body": "Selon sa déclaration de situation patrimoniale, le chef de l’Etat dispose également de deux contrats d’assurance-vie dont le rachat serait actuellement d’environ 470 000 euros. Il possède aussi une maison de 420 m² via une société civile immobilière.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/politique/article/2026/12/19/patrimoine-d-emmanuel-macron-le-president-a-percu-pres-de-975-000-euros-de-revenus-depuis-le-debut-de-son-second-mandat_6823383_823448.html",
+   "pub": "2026-12-19T06:30:20+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/politique/article/2026/12/19/patrimoine-d-emmanuel-macron-le-president-a-percu-pres-de-975-000-euros-de-revenus-depuis-le-debut-de-son-second-mandat_6823383_823448.html"
+    }
+   ],
+   "order": 100
+  },
+  {
+   "id": "b-2026-12-19-c047ad43",
+   "date": "2026-12-19",
+   "cat": "Monde",
+   "rub": "Monde",
+   "grp": "Monde",
+   "feed": "lemonde-international",
+   "kind": "breve",
+   "title": "Entre la France et Israël, l’amorce d’un dégel diplomatique",
+   "body": "Jean-Noël Barrot, le ministre des affaires étrangères français, effectue une visite de quarante-huit heures dans le pays. Paris n’a pas souhaité poser de conditions préalables, notamment sur le dossier palestinien, à la reprise du dialogue avec l’Etat hébreu après l’arrivée au pouvoir du gouvernement Eisenkot.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/international/article/2026/12/19/entre-la-france-et-israel-l-amorce-d-un-degel-diplomatique_6823352_3210.html",
+   "pub": "2026-12-19T06:00:29+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/international/article/2026/12/19/entre-la-france-et-israel-l-amorce-d-un-degel-diplomatique_6823352_3210.html"
+    }
+   ],
+   "order": 101
+  },
+  {
+   "id": "b-2026-12-19-61271579",
+   "date": "2026-12-19",
+   "cat": "Paris",
+   "rub": "Paris",
+   "grp": "Paris",
+   "feed": "actu-paris",
+   "kind": "breve",
+   "title": "Du jamais-vu à l'échographie : à Paris, des chercheurs réalisent une première mondiale",
+   "body": "Des chercheurs parisiens sont parvenus à observer la circulation sanguine d'un rein humain entier avec une précision inédite. Une avancée prometteuse pour le diagnostic.",
+   "source": "actu.fr",
+   "url": "https://actu.fr/ile-de-france/paris_75056/du-jamais-vu-a-l-echographie-a-paris-des-chercheurs-realisent-une-premiere-mondiale_65199363.html",
+   "pub": "2026-12-19T07:00:02+01:00",
+   "sources": [
+    {
+     "name": "actu.fr",
+     "url": "https://actu.fr/ile-de-france/paris_75056/du-jamais-vu-a-l-echographie-a-paris-des-chercheurs-realisent-une-premiere-mondiale_65199363.html"
+    }
+   ],
+   "order": 102
+  },
+  {
+   "id": "b-2026-12-19-0f0a26f2",
+   "date": "2026-12-19",
+   "cat": "France",
+   "rub": "France",
+   "grp": "France",
+   "feed": "franceinfo-politique",
+   "kind": "breve",
+   "title": "Abattement fiscal des retraités, gel des APL, moyens pour les lycéens et étudiants… Voici les principales mesures qui vous concernent dans le budget 2027 adopté vendredi",
+   "body": "Les budgets de l'Etat et de la Sécurité sociale pour 2027, adoptés vendredi soir, comportent près de 60 milliards d'euros d'économies pour ramener le déficit à 5% en 2027.",
+   "source": "franceinfo",
+   "url": "https://www.franceinfo.fr/economie/budget/abattement-fiscal-des-retraites-gel-des-apl-moyens-pour-les-lyceens-et-etudiants-voici-les-principales-mesures-qui-vous-concernent-dans-le-budget-2027_8334747.html#xtor=RSS-3-%5Bpolitique%5D",
+   "pub": "2026-12-19T00:04:54+01:00",
+   "sources": [
+    {
+     "name": "franceinfo",
+     "url": "https://www.franceinfo.fr/economie/budget/abattement-fiscal-des-retraites-gel-des-apl-moyens-pour-les-lyceens-et-etudiants-voici-les-principales-mesures-qui-vous-concernent-dans-le-budget-2027_8334747.html#xtor=RSS-3-%5Bpolitique%5D"
+    }
+   ],
+   "order": 104
+  },
+  {
+   "id": "b-2026-12-19-fa25d4da",
+   "date": "2026-12-19",
+   "cat": "Afrique",
+   "rub": "Monde",
+   "grp": "Afrique",
+   "feed": "lemonde-afrique",
+   "kind": "breve",
+   "title": "En Afrique du Sud, la loi sur le viol, trop favorable aux agresseurs, jugée contraire à la Constitution",
+   "body": "La Cour constitutionnelle a donné deux ans au Parlement pour modifier la loi, qui permet d’acquitter un accusé se disant persuadé, sans raison valable, du consentement de la plaignante.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/afrique/article/2026/12/18/en-afrique-du-sud-la-loi-sur-le-viol-trop-favorable-aux-agresseurs-jugee-contraire-a-la-constitution_6822848_3212.html",
+   "pub": "2026-12-18T16:30:01+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/afrique/article/2026/12/18/en-afrique-du-sud-la-loi-sur-le-viol-trop-favorable-aux-agresseurs-jugee-contraire-a-la-constitution_6822848_3212.html"
+    }
+   ],
+   "order": 105
+  },
+  {
+   "id": "b-2026-12-19-1fda2643",
+   "date": "2026-12-19",
+   "cat": "Agenda",
+   "rub": "Paris",
+   "grp": "Agenda",
+   "feed": "qfap",
+   "kind": "breve",
+   "title": "Oona raconte Abbey Lincoln, Velours, velours - A kind of cab",
+   "body": "Le samedi 19 décembre 2026 · de 17h00 à 18h00 · Le samedi 19 décembre 2026 · de 15h00 à 16h00 · 38Riv Jazz Club, Paris 4e · payant. Jazz vocal - Oona, Tiffany et Salma rendent hommage à la légende Abbey Lincoln, alliant passion musicale et engagement pour les droits civiques dans un concert captivant.",
+   "source": "Que faire à Paris",
+   "url": "https://www.paris.fr/evenements/oona-tiffany-racontent-abbey-lincoln-velours-velours-a-126315",
+   "pub": "",
+   "sources": [
+    {
+     "name": "Que faire à Paris",
+     "url": "https://www.paris.fr/evenements/oona-tiffany-racontent-abbey-lincoln-velours-velours-a-126315"
+    }
+   ],
+   "order": 106
+  },
+  {
+   "id": "b-2026-12-19-8eeaee06",
+   "date": "2026-12-19",
+   "cat": "France",
+   "rub": "France",
+   "grp": "France",
+   "feed": "f24-france",
+   "kind": "breve",
+   "title": "Manifestation à Paris : le recours contre l'interdiction du parcours République-Nation rejeté",
+   "body": "Le recours des organisateurs contre l’interdiction du parcours République-Nation, prévu samedi 19 décembre dans le cadre de la mobilisation contre la vie chère a été rejeté. La préfecture a proposé un rassemblement statique au cours de Vincennes, une alternative vivement contestée par les Gilets jaunes qui dénoncent \"une nasse étatique\".",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/france/20261218-manifestation-samedi-paris-recours-contre-interdiction-parcours-r%C3%A9publique-nation-rejet%C3%A9-cours-vincennes-19-d%C3%A9cembre",
+   "pub": "2026-12-18T20:32:07+00:00",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/fr/france/20261218-manifestation-samedi-paris-recours-contre-interdiction-parcours-r%C3%A9publique-nation-rejet%C3%A9-cours-vincennes-19-d%C3%A9cembre"
+    }
+   ],
+   "order": 108
+  },
+  {
+   "id": "b-2026-12-19-f1df6ea7",
+   "date": "2026-12-19",
+   "cat": "Asie",
+   "rub": "Monde",
+   "grp": "Asie",
+   "feed": "lemonde-asie",
+   "kind": "breve",
+   "title": "Le Danemark a entamé des discussions « techniques » avec les autorités talibanes pour expulser des Afghans",
+   "body": "Le Danemark s’inscrit dans un courant d’autres pays européens comme la France, l’Allemagne, et la Suède, qui mènent aussi des discussions techniques à ce sujet.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/international/article/2026/12/18/le-danemark-a-entame-des-discussions-techniques-avec-les-autorites-talibanes-pour-expulser-des-afghans_6822861_3210.html",
+   "pub": "2026-12-18T17:35:14+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/international/article/2026/12/18/le-danemark-a-entame-des-discussions-techniques-avec-les-autorites-talibanes-pour-expulser-des-afghans_6822861_3210.html"
+    }
+   ],
+   "order": 109
+  },
+  {
+   "id": "b-2026-12-19-b7a0c7f4",
+   "date": "2026-12-19",
+   "cat": "Paris",
+   "rub": "Paris",
+   "grp": "Paris",
+   "feed": "france3-paris",
+   "kind": "breve",
+   "title": "Justice : Marie-Hélène Fabiani, la première femme corse élue bâtonnière du barreau de Paris",
+   "body": "Marie-Hélène Fabiani est la première avocate corse élue à la tête du barreau de Paris. À compter du 1er janvier 2028, elle deviendra la cinquième femme à occuper cette fonction dans l'histoire de l'institution. 👉 Lire notre article : https://france3-regions.franceinfo.fr/corse/haute-corse/bastia/marie-helene-fabiani-la-premiere-femme-corse-elue-batonniere-du-barreau-de-paris-3468338.html",
+   "source": "France 3 Paris",
+   "url": "https://france3-regions.franceinfo.fr/corse/corse-du-sud/ajaccio/justice-marie-helene-fabiani-la-premiere-femme-corse-elue-batonniere-du-barreau-de-paris-3468902.html",
+   "pub": "2026-12-18T19:08:07+01:00",
+   "sources": [
+    {
+     "name": "France 3 Paris",
+     "url": "https://france3-regions.franceinfo.fr/corse/corse-du-sud/ajaccio/justice-marie-helene-fabiani-la-premiere-femme-corse-elue-batonniere-du-barreau-de-paris-3468902.html"
+    }
+   ],
+   "order": 110
+  },
+  {
+   "id": "b-2026-12-19-5a4e4524",
+   "date": "2026-12-19",
+   "cat": "France",
+   "rub": "France",
+   "grp": "France",
+   "feed": "figaro-politique",
+   "kind": "breve",
+   "title": "« Personne n’ose lui parler » : Hamza « la Douane » à l’Élysée, un psychodrame qui divise jusque dans l’entourage d’Emmanuel Macron",
+   "body": "DÉCRYPTAGE - Le chef de l’État a validé un rendez-vous entre ses services et le jeune homme qui semait la pagaille sur le canal Saint-Martin, en vue d’un éventuel stage dans les cuisines du palais présidentiel.",
+   "source": "Le Figaro",
+   "url": "https://www.lefigaro.fr/politique/personne-n-ose-lui-parler-hamza-la-douane-a-l-elysee-un-psychodrame-qui-divise-jusque-dans-l-entourage-d-emmanuel-macron-20261218",
+   "pub": "2026-12-18T19:02:17+01:00",
+   "sources": [
+    {
+     "name": "Le Figaro",
+     "url": "https://www.lefigaro.fr/politique/personne-n-ose-lui-parler-hamza-la-douane-a-l-elysee-un-psychodrame-qui-divise-jusque-dans-l-entourage-d-emmanuel-macron-20261218"
+    }
+   ],
+   "order": 112
+  },
+  {
+   "id": "b-2026-12-19-23f4d2b3",
+   "date": "2026-12-19",
+   "cat": "Amériques",
+   "rub": "Monde",
+   "grp": "Amériques",
+   "feed": "lemonde-ameriques",
+   "kind": "breve",
+   "title": "Au Venezuela, la drôle de campagne de l’opposante rentrée d’exil, Maria Corina Machado",
+   "body": "La principale figure de l’opposition vénézuélienne, incarnation d’une droite radicale, bénéficie d’un large soutien populaire. Alors qu’elle réclame la tenue d’une élection présidentielle en 2027, sa posture irrite les Etats-Unis et une partie de l’opposition.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/international/article/2026/12/18/au-venezuela-la-drole-de-campagne-de-l-opposante-rentree-d-exil-maria-corina-machado_6822835_3210.html",
+   "pub": "2026-12-18T15:00:09+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/international/article/2026/12/18/au-venezuela-la-drole-de-campagne-de-l-opposante-rentree-d-exil-maria-corina-machado_6822835_3210.html"
+    }
+   ],
+   "order": 113
+  },
+  {
+   "id": "b-2026-12-19-bafa6004",
+   "date": "2026-12-19",
+   "cat": "Agenda",
+   "rub": "Paris",
+   "grp": "Agenda",
+   "feed": "sortiraparis",
+   "kind": "breve",
+   "title": "Vacances de Noël au musée d’Orsay : des masques et des défis pour ses 40 ans",
+   "body": "Entre un jeu de l’oie géant et des défis à relever dans les salles, les enfants découvrent les collections en jouant du 19 décembre 2026 au 3 janvier 2027. Les animations sont accessibles sans réservation avec le billet du musée ou un justificatif de gratuité.",
+   "source": "Sortir à Paris",
+   "url": "https://www.sortiraparis.com/enfant-famille/articles/306529-vacances-de-noel-au-musee-d-orsay-des-masques-et-des-defis-pour-ses-40-ans",
+   "pub": "2026-12-19T06:00:01+01:00",
+   "sources": [
+    {
+     "name": "Sortir à Paris",
+     "url": "https://www.sortiraparis.com/enfant-famille/articles/306529-vacances-de-noel-au-musee-d-orsay-des-masques-et-des-defis-pour-ses-40-ans"
+    }
+   ],
+   "order": 114
+  },
+  {
+   "id": "b-2026-12-19-ebb7cc01",
+   "date": "2026-12-19",
+   "cat": "France",
+   "rub": "France",
+   "grp": "France",
+   "feed": "lemonde-politique",
+   "kind": "breve",
+   "title": "« Sois jeune et tais-toi ! » Pourquoi l’expression démocratique des jeunes est trop souvent disqualifiée dans le débat politique",
+   "body": "La Convention internationale des droits de l’enfant inscrit comme un droit fondamental la participation des mineurs aux décisions qui les concernent, mais la France reste un pays où la hiérarchie des âges conduit à minimiser, voire à dévaloriser la parole des plus jeunes.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/idees/article/2026/12/19/sois-jeune-et-tais-toi-pourquoi-l-expression-democratique-des-jeunes-est-trop-souvent-disqualifiee-dans-le-debat-politique_6823382_3232.html",
+   "pub": "2026-12-19T06:30:07+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/idees/article/2026/12/19/sois-jeune-et-tais-toi-pourquoi-l-expression-democratique-des-jeunes-est-trop-souvent-disqualifiee-dans-le-debat-politique_6823382_3232.html"
+    }
+   ],
+   "order": 116
+  },
+  {
+   "id": "b-2026-12-19-4e066f9b",
+   "date": "2026-12-19",
+   "cat": "Europe",
+   "rub": "Monde",
+   "grp": "Europe",
+   "feed": "f24-europe",
+   "kind": "breve",
+   "title": "Sapins effacés, marchés attaqués : comment la désinformation détourne les fêtes de Noël",
+   "body": "Noël approche, et n'échappe pas à la désormais traditionnelle vague de fausses informations. Des publications virales affirment que les traditions de Noël seraient menacées, voire effacées en Occident. Entre photos sorties de leur contexte, vidéos générées par intelligence artificielle et citations détournées, la rédaction d’Info/Intox debunke ces rumeurs tenaces.",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/%C3%A9missions/info-ou-intox/20261218-sapins-effac%C3%A9s-march%C3%A9s-attaqu%C3%A9s-comment-la-d%C3%A9sinformation-d%C3%A9tourne-les-f%C3%AAtes-de-fin-d-ann%C3%A9e",
+   "pub": "2026-12-18T22:12:23+00:00",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/fr/%C3%A9missions/info-ou-intox/20261218-sapins-effac%C3%A9s-march%C3%A9s-attaqu%C3%A9s-comment-la-d%C3%A9sinformation-d%C3%A9tourne-les-f%C3%AAtes-de-fin-d-ann%C3%A9e"
+    }
+   ],
+   "order": 117
+  },
+  {
+   "id": "b-2026-12-19-c136287a",
+   "date": "2026-12-19",
+   "cat": "Paris",
+   "rub": "Paris",
+   "grp": "Paris",
+   "feed": "20minutes-paris",
+   "kind": "breve",
+   "title": "Paris : « Un immense gâchis »… Le magasin BHV file vers la liquidation judiciaire après 170 ans d’existence",
+   "body": "Le Bazar de l’Hôtel de Ville avait fait l’objet de trois offres de reprise qui ne sont pas parvenues à remplir toutes les conditions nécessaires",
+   "source": "20 Minutes",
+   "url": "https://www.20minutes.fr/economie/4271044-20261218-paris-redressement-magasin-bhv-file-vers-liquidation-judiciaire-apres-170-ans-existence?at_medium=display&at_campaign=149",
+   "pub": "2026-12-18T18:26:45+00:00",
+   "sources": [
+    {
+     "name": "20 Minutes",
+     "url": "https://www.20minutes.fr/economie/4271044-20261218-paris-redressement-magasin-bhv-file-vers-liquidation-judiciaire-apres-170-ans-existence?at_medium=display&at_campaign=149"
+    }
+   ],
+   "order": 118
+  },
+  {
+   "id": "b-2026-12-19-7e576197",
+   "date": "2026-12-19",
+   "cat": "France",
+   "rub": "France",
+   "grp": "France",
+   "feed": "franceinfo-politique",
+   "kind": "breve",
+   "title": "\"Le fait de rencontrer le président ne donne aucun passe-droit\", affirme l'Elysée au sujet d'un éventuel stage d'Hamza \"La Douane\" dans les cuisines présidentielles",
+   "body": "Jeudi soir, le collégien a raconté avoir obtenu un rendez-vous à l'Élysée le 22 décembre après avoir croisé Emmanuel et Brigitte Macron sur les Champs-Elysées, aux abords du marché de Noël. Il a affirmé que le président lui avait proposé un stage dans les cuisines du palais.",
+   "source": "franceinfo",
+   "url": "https://www.franceinfo.fr/politique/le-fait-de-rencontrer-le-president-ne-donne-aucun-passe-droit-affirme-l-elysee-au-sujet-d-un-eventuel-stage-d-hamza-la-douane-dans-les-cuisines-presidentielles_8335854.html#xtor=RSS-3-%5Bpolitique%5D",
+   "pub": "2026-12-18T23:27:44+01:00",
+   "sources": [
+    {
+     "name": "franceinfo",
+     "url": "https://www.franceinfo.fr/politique/le-fait-de-rencontrer-le-president-ne-donne-aucun-passe-droit-affirme-l-elysee-au-sujet-d-un-eventuel-stage-d-hamza-la-douane-dans-les-cuisines-presidentielles_8335854.html#xtor=RSS-3-%5Bpolitique%5D"
+    }
+   ],
+   "order": 120
+  },
+  {
+   "id": "b-2026-12-19-b2f10a92",
+   "date": "2026-12-19",
+   "cat": "Afrique",
+   "rub": "Monde",
+   "grp": "Afrique",
+   "feed": "f24-afrique",
+   "kind": "breve",
+   "title": "En Côte d’Ivoire, la justice invalide la réélection de Tidjane Thiam à la tête du PDCI-RDA",
+   "body": "En Côte d’Ivoire, nouveau revers judiciaire pour Tidjane Thiam : le tribunal d’Abidjan-Plateau a annulé sa réélection à la tête du PDCI-RDA, plongeant le plus ancien parti politique ivoirien dans l’incertitude. Au Nigeria, deux effondrements du réseau électrique national en deux jours ont plongé une grande partie du pays dans le noir. Le gestionnaire du réseau n’exclut pas la piste du sabotage, alors que la crise énergétique accentue la pression sur le président Bola Tinubu. Enfin, place à la culture avec deux figures de l’humour africain : le Nigérien Mamane et l’Ivoirien Michel Gohou.",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261218-en-c%C3%B4te-d-ivoire-la-justice-invalide-la-r%C3%A9%C3%A9lection-de-tidjane-thiam-%C3%A0-la-t%C3%AAte-du-pdci-rda",
+   "pub": "2026-12-18T23:56:02+00:00",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261218-en-c%C3%B4te-d-ivoire-la-justice-invalide-la-r%C3%A9%C3%A9lection-de-tidjane-thiam-%C3%A0-la-t%C3%AAte-du-pdci-rda"
+    }
+   ],
+   "order": 121
+  },
+  {
+   "id": "b-2026-12-19-e087aef2",
+   "date": "2026-12-19",
+   "cat": "Agenda",
+   "rub": "Paris",
+   "grp": "Agenda",
+   "feed": "qfap",
+   "kind": "breve",
+   "title": "Trompette !",
+   "body": "Le samedi 19 décembre 2026 · de 10h30 à 11h30 · Conservatoire Municipal Charles Munch, Paris 11e · gratuit. Présentation didactique de l'instrument illustrée musicalement par les élèves en classe de trompette",
+   "source": "Que faire à Paris",
+   "url": "https://www.paris.fr/evenements/trompette-127901",
+   "pub": "",
+   "sources": [
+    {
+     "name": "Que faire à Paris",
+     "url": "https://www.paris.fr/evenements/trompette-127901"
+    }
+   ],
+   "order": 122
+  },
+  {
+   "id": "b-2026-12-19-bdce38b0",
+   "date": "2026-12-19",
+   "cat": "France",
+   "rub": "France",
+   "grp": "France",
+   "feed": "f24-france",
+   "kind": "breve",
+   "title": "Des faux portraits des suspects du meurtre de Valentin Rey relayés en masse par l’extrême droite",
+   "body": "Depuis le 12 décembre, un visuel généré par l’intelligence artificielle censé représenter les visages et indiquer les noms des deux suspects du meurtre de Valentin Rey à Nîmes, une semaine plus tôt, circule sur les réseaux sociaux et des sites d’extrême droite. Mais hormis les prénoms, aucun élément n'est factuel.",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/france/20261218-faux-portraits-suspects-meurtre-valentin-rey-relay%C3%A9s-en-masse-par-extr%C3%AAme-droite",
+   "pub": "2026-12-18T17:16:04+00:00",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/fr/france/20261218-faux-portraits-suspects-meurtre-valentin-rey-relay%C3%A9s-en-masse-par-extr%C3%AAme-droite"
+    }
+   ],
+   "order": 124
+  },
+  {
+   "id": "b-2026-12-19-ac095a5d",
+   "date": "2026-12-19",
+   "cat": "Asie",
+   "rub": "Monde",
+   "grp": "Asie",
+   "feed": "f24-asie",
+   "kind": "breve",
+   "title": "Philippines : vers la fin de la dynastie Duterte ?",
+   "body": "La ​vice-présidente des Philippines Sara Duterte a été condamnée à une inéligibilité à vie jeudi 17 décembre pour enrichissement inexpliqué, mettant fin à ses espoirs de devenir la prochaine dirigeante de l'archipel. Absente ⁠de son procès, Sara Duterte a été destituée par un tribunal composé de 20 sénateurs qui l'accusent d'avoir ‌perçu plus de 12,8 millions de dollars de façon inexpliquée. Les précisions de David Camroux, chercheur associé au CERI à Paris.",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/vid%C3%A9o/20261218-philippines-vers-la-fin-de-la-dynastie-duterte",
+   "pub": "2026-12-18T15:37:09+00:00",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20261218-philippines-vers-la-fin-de-la-dynastie-duterte"
+    }
+   ],
+   "order": 125
+  },
+  {
+   "id": "b-2026-12-19-0bd4276a",
+   "date": "2026-12-19",
+   "cat": "Amériques",
+   "rub": "Monde",
+   "grp": "Amériques",
+   "feed": "f24-ameriques",
+   "kind": "breve",
+   "title": "États-Unis : Luigi Mangione condamné à 35 ans de prison pour le meurtre d'un patron d'assurance",
+   "body": "Aux États-Unis, Luigi Mangione a été condamné à plus de 35 ans de prison pour le meurtre de Brian Thompson, PDG d'UnitedHealthcare à New York en 2024.",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/am%C3%A9riques/20261218-%C3%A9tats-unis-luigi-mangione-condamn%C3%A9-35-ans-prison-pour-meurtre-patron-assurance",
+   "pub": "2026-12-18T22:03:33+00:00",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/fr/am%C3%A9riques/20261218-%C3%A9tats-unis-luigi-mangione-condamn%C3%A9-35-ans-prison-pour-meurtre-patron-assurance"
+    }
+   ],
+   "order": 129
+  },
+  {
+   "id": "b-2026-12-19-8509e5ce",
+   "date": "2026-12-19",
+   "cat": "Monde",
+   "rub": "Monde",
+   "grp": "Monde",
+   "feed": "franceinfo-monde",
+   "kind": "breve",
+   "title": "Huit femmes et sept enfants ont perdu la vie lors d'un naufrage à Lampedusa",
+   "body": "Une embarcation de migrants partie de Libye a été projetée sur l'île italienne de Lampedusa dans la nuit du jeudi 17 au vendredi 18 décembre. Parmi les 49 passagers, 15 ont perdu la vie.",
+   "source": "franceinfo",
+   "url": "https://www.franceinfo.fr/monde/europe/migrants/huit-femmes-et-sept-enfants-ont-perdu-la-vie-lors-d-un-naufrage-a-lampedusa_8335764.html#xtor=RSS-3-%5Bmonde%5D",
+   "pub": "2026-12-18T23:26:20+01:00",
+   "sources": [
+    {
+     "name": "franceinfo",
+     "url": "https://www.franceinfo.fr/monde/europe/migrants/huit-femmes-et-sept-enfants-ont-perdu-la-vie-lors-d-un-naufrage-a-lampedusa_8335764.html#xtor=RSS-3-%5Bmonde%5D"
+    }
+   ],
+   "order": 133
+  }
+ ]
+}
