@@ -149,6 +149,27 @@
    "order": 106
   },
   {
+   "id": "b-2026-12-19-25845101",
+   "date": "2026-12-19",
+   "cat": "Sciences",
+   "rub": "Sciences",
+   "grp": "Sciences",
+   "feed": "lemonde-sciences",
+   "kind": "breve",
+   "title": "Addiction à l’alcool : « Les études menées chez les femmes sont traitées par les revues scientifiques comme des anomalies »",
+   "body": "La recherche médicale sur l’addiction à l’alcool reproduit des biais sexistes dénonce, dans une tribune au « Monde », l’addictologue Mickael Naassila, qui déplore l’absence de traitements adaptés aux femmes.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/idees/article/2026/12/19/addiction-a-l-alcool-les-etudes-menees-chez-les-femmes-sont-traitees-par-les-revues-scientifiques-comme-des-anomalies_6823437_3232.html",
+   "pub": "2026-12-19T18:00:08+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/idees/article/2026/12/19/addiction-a-l-alcool-les-etudes-menees-chez-les-femmes-sont-traitees-par-les-revues-scientifiques-comme-des-anomalies_6823437_3232.html"
+    }
+   ],
+   "order": 107
+  },
+  {
    "id": "b-2026-12-19-8eeaee06",
    "date": "2026-12-19",
    "cat": "France",
@@ -210,6 +231,27 @@
     }
    ],
    "order": 110
+  },
+  {
+   "id": "b-2026-12-19-4b41ae0e",
+   "date": "2026-12-19",
+   "cat": "Sciences",
+   "rub": "Sciences",
+   "grp": "Sciences",
+   "feed": "lemonde-sciences",
+   "kind": "breve",
+   "title": "IA et mathématiques : « Un résultat n’existe vraiment que s’il est adopté par la communauté scientifique »",
+   "body": "L’intelligence artificielle multiplie régulièrement les prouesses de calcul. Or, rappelle le physicien Jean-Philippe Bouchaud dans une tribune au « Monde », la vérité en sciences se construit d’abord par l’engagement et le débat des chercheurs face aux surprises de la nature.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/idees/article/2026/12/19/ia-et-mathematiques-un-resultat-n-existe-vraiment-que-s-il-est-adopte-par-la-communaute-scientifique_6823422_3232.html",
+   "pub": "2026-12-19T14:00:09+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/idees/article/2026/12/19/ia-et-mathematiques-un-resultat-n-existe-vraiment-que-s-il-est-adopte-par-la-communaute-scientifique_6823422_3232.html"
+    }
+   ],
+   "order": 111
   },
   {
    "id": "b-2026-12-19-5a4e4524",
@@ -443,6 +485,48 @@
    "order": 125
   },
   {
+   "id": "b-2026-12-19-3c7f3c81",
+   "date": "2026-12-19",
+   "cat": "Paris",
+   "rub": "Paris",
+   "grp": "Paris",
+   "feed": "leparisien-paris",
+   "kind": "breve",
+   "title": "Quatre suspects présentés à un juge pour l’exécution à Nîmes de Fakri A., figure du grand banditisme francilien",
+   "body": "",
+   "source": "Le Parisien",
+   "url": "https://www.leparisien.fr/faits-divers/le-braqueur-multirecidiviste-etait-tombe-sous-les-balles-dun-commando-a-nimes-quatre-suspects-de-petites-mains-devant-le-juge-19-12-2026-RS37TE5UJVAFRL7B7PDGKXDMOU.php",
+   "pub": "2026-12-19T12:00:00+01:00",
+   "sources": [
+    {
+     "name": "Le Parisien",
+     "url": "https://www.leparisien.fr/faits-divers/le-braqueur-multirecidiviste-etait-tombe-sous-les-balles-dun-commando-a-nimes-quatre-suspects-de-petites-mains-devant-le-juge-19-12-2026-RS37TE5UJVAFRL7B7PDGKXDMOU.php"
+    }
+   ],
+   "order": 126
+  },
+  {
+   "id": "b-2026-12-19-aca7046a",
+   "date": "2026-12-19",
+   "cat": "France",
+   "rub": "France",
+   "grp": "France",
+   "feed": "figaro-politique",
+   "kind": "breve",
+   "title": "Guillaume Tabard : « Rencontre entre Emmanuel Macron et Hamza “la Douane”, la fonction présidentielle humiliée »",
+   "body": "CONTRE-POINT - Le président de la République a facilité l’accès à un éventuel stage dans les cuisines de l’Élysée au jeune homme qui s’est fait connaître en imposant sa loi sur le canal Saint-Martin, alors même que des apprentis bien mieux qualifiés rêveraient d’une telle opportunité.",
+   "source": "Le Figaro",
+   "url": "https://www.lefigaro.fr/politique/guillaume-tabard-rencontre-entre-emmanuel-macron-et-hamza-la-douane-la-fonction-presidentielle-humiliee-20261218",
+   "pub": "2026-12-18T18:45:00+01:00",
+   "sources": [
+    {
+     "name": "Le Figaro",
+     "url": "https://www.lefigaro.fr/politique/guillaume-tabard-rencontre-entre-emmanuel-macron-et-hamza-la-douane-la-fonction-presidentielle-humiliee-20261218"
+    }
+   ],
+   "order": 128
+  },
+  {
    "id": "b-2026-12-19-0bd4276a",
    "date": "2026-12-19",
    "cat": "Amériques",
@@ -464,6 +548,48 @@
    "order": 129
   },
   {
+   "id": "b-2026-12-19-55dff1e9",
+   "date": "2026-12-19",
+   "cat": "Agenda",
+   "rub": "Paris",
+   "grp": "Agenda",
+   "feed": "sortiraparis",
+   "kind": "breve",
+   "title": "Football féminin : où voir gratuitement le Paris FC face à Lens ?",
+   "body": "Le Paris FC féminin affronte Lens ce samedi 19 décembre 2026 à 18h, à Avion, en Arkema Première Ligue. Le match est à suivre gratuitement sur YouTube. Paris aborde cette journée en troisième position.",
+   "source": "Sortir à Paris",
+   "url": "https://www.sortiraparis.com/loisirs/sport/articles/361949-football-feminin-ou-voir-gratuitement-le-paris-fc-face-a-lens",
+   "pub": "2026-12-19T16:16:51+01:00",
+   "sources": [
+    {
+     "name": "Sortir à Paris",
+     "url": "https://www.sortiraparis.com/loisirs/sport/articles/361949-football-feminin-ou-voir-gratuitement-le-paris-fc-face-a-lens"
+    }
+   ],
+   "order": 130
+  },
+  {
+   "id": "b-2026-12-19-84c5cc4c",
+   "date": "2026-12-19",
+   "cat": "France",
+   "rub": "France",
+   "grp": "France",
+   "feed": "lemonde-politique",
+   "kind": "breve",
+   "title": "Présidentielle 2027 : « Si le vieillissement électoral s’impose à l’ensemble des partis, c’est à la gauche qu’il porte plus préjudice »",
+   "body": "En protégeant à grands frais l’électorat retraité qui vote assez peu pour elle, la gauche risque d’affaiblir sa capacité à porter les politiques publiques dont dépendent l’amélioration des conditions d’existence de son propre électorat, soulignent les chercheurs Cyril Benoît et Tim Vlandas dans une tribune au « Monde ».",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/idees/article/2026/12/19/presidentielle-2027-si-le-vieillissement-electoral-s-impose-a-l-ensemble-des-partis-c-est-a-la-gauche-qu-il-porte-plus-prejudice_6823429_3232.html",
+   "pub": "2026-12-19T17:00:06+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/idees/article/2026/12/19/presidentielle-2027-si-le-vieillissement-electoral-s-impose-a-l-ensemble-des-partis-c-est-a-la-gauche-qu-il-porte-plus-prejudice_6823429_3232.html"
+    }
+   ],
+   "order": 132
+  },
+  {
    "id": "b-2026-12-19-8509e5ce",
    "date": "2026-12-19",
    "cat": "Monde",
@@ -483,6 +609,132 @@
     }
    ],
    "order": 133
+  },
+  {
+   "id": "b-2026-12-19-982b8c44",
+   "date": "2026-12-19",
+   "cat": "Paris",
+   "rub": "Paris",
+   "grp": "Paris",
+   "feed": "actu-paris",
+   "kind": "breve",
+   "title": "Près de Strasbourg, un médecin soupçonné d'avoir voulu assassiner sa femme tente de suicider",
+   "body": "Un médecin de 65 ans a été mis en examen pour tentative d'assassinat et placé en détention provisoire. Son épouse a réussi à prendre la fuite.",
+   "source": "actu.fr",
+   "url": "https://actu.fr/grand-est/ergersheim_67127/pres-de-strasbourg-un-medecin-soupconne-d-avoir-voulu-assassiner-sa-femme-tente-de-suicider_65203411.html",
+   "pub": "2026-12-19T19:10:55+01:00",
+   "sources": [
+    {
+     "name": "actu.fr",
+     "url": "https://actu.fr/grand-est/ergersheim_67127/pres-de-strasbourg-un-medecin-soupconne-d-avoir-voulu-assassiner-sa-femme-tente-de-suicider_65203411.html"
+    }
+   ],
+   "order": 134
+  },
+  {
+   "id": "b-2026-12-19-54e01841",
+   "date": "2026-12-19",
+   "cat": "France",
+   "rub": "France",
+   "grp": "France",
+   "feed": "franceinfo-politique",
+   "kind": "breve",
+   "title": "Le patrimoine du président de la République dévoilé",
+   "body": "Emmanuel Macron a perçu près de 975 000 euros de revenus au cours de son second mandat à l'Elysée, de mai 2022 à fin novembre 2026, selon sa déclaration de situation patrimoniale publiée samedi 19 décembre au Journal officiel. L'essentiel de ses revenus provient de ses indemnités présidentielles.",
+   "source": "franceinfo",
+   "url": "https://www.franceinfo.fr/politique/emmanuel-macron/le-patrimoine-du-president-de-la-republique-devoile_8336670.html#xtor=RSS-3-%5Bpolitique%5D",
+   "pub": "2026-12-19T17:07:24+01:00",
+   "sources": [
+    {
+     "name": "franceinfo",
+     "url": "https://www.franceinfo.fr/politique/emmanuel-macron/le-patrimoine-du-president-de-la-republique-devoile_8336670.html#xtor=RSS-3-%5Bpolitique%5D"
+    }
+   ],
+   "order": 136
+  },
+  {
+   "id": "b-2026-12-19-8e106aa8",
+   "date": "2026-12-19",
+   "cat": "Europe",
+   "rub": "Monde",
+   "grp": "Europe",
+   "feed": "f24-europe",
+   "kind": "breve",
+   "title": "La Roumanie accuse la Russie d'avoir attaqué des navires marchands en mer Noire, l'UE condamne",
+   "body": "Après des attaques de drones contre trois navires marchands près des côtes roumaines en mer Noire, le président roumain, Nicusor Sur, a accusé la Russie d'être responsable des frappes, samedi matin, lors d'une conférence de presse. L'Union européenne \"condamne fermement\" ces incidents, qui constituent une \"grave menace\" pour la sécurité maritime.",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/europe/20261219-la-roumanie-accuse-la-russie-d-avoir-attaqu%C3%A9-des-navires-marchands-en-mer-noire-l-ue-condamne",
+   "pub": "2026-12-19T14:43:55+00:00",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/fr/europe/20261219-la-roumanie-accuse-la-russie-d-avoir-attaqu%C3%A9-des-navires-marchands-en-mer-noire-l-ue-condamne"
+    }
+   ],
+   "order": 137
+  },
+  {
+   "id": "b-2026-12-19-58024e90",
+   "date": "2026-12-19",
+   "cat": "Monde",
+   "rub": "Monde",
+   "grp": "Monde",
+   "feed": "figaro-international",
+   "kind": "breve",
+   "title": "Yasmine Murat, la princesse du rayonnement français dans le monde",
+   "body": "PORTRAIT - Elle est née sur l’autre rive de la Méditerranée à Annaba, en Algérie. Devenue princesse par son mariage avec le descendant du maréchal d’Empire et roi de Naples Joachim Murat, elle préside le prix qui célèbre celles et ceux qui portent l’excellence française dans le monde.",
+   "source": "Le Figaro",
+   "url": "https://www.lefigaro.fr/international/yasmine-murat-la-princesse-du-rayonnement-francais-dans-le-monde-20261219",
+   "pub": "2026-12-19T15:00:00+01:00",
+   "sources": [
+    {
+     "name": "Le Figaro",
+     "url": "https://www.lefigaro.fr/international/yasmine-murat-la-princesse-du-rayonnement-francais-dans-le-monde-20261219"
+    }
+   ],
+   "order": 141
+  },
+  {
+   "id": "b-2026-12-19-21301451",
+   "date": "2026-12-19",
+   "cat": "Afrique",
+   "rub": "Monde",
+   "grp": "Afrique",
+   "feed": "lemonde-afrique",
+   "kind": "breve",
+   "title": "En RDC, TV5Monde suspendue pour sa couverture de l’enquête belge visant des proches de Félix Tshisekedi",
+   "body": "L’autorité congolaise de régulation des médias reproche à la chaîne francophone des chiffres « non vérifiés », sur des perquisitions menées en Belgique, dans des résidences liées à la famille du président. Cette suspension est un nouvel avertissement adressé aux médias, intimés de mettre en valeur la « cohésion nationale » en RDC.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/afrique/article/2026/12/18/en-rdc-tv5monde-suspendue-pour-sa-couverture-de-l-enquete-belge-visant-des-proches-de-felix-tshisekedi_6822867_3212.html",
+   "pub": "2026-12-18T18:00:18+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/afrique/article/2026/12/18/en-rdc-tv5monde-suspendue-pour-sa-couverture-de-l-enquete-belge-visant-des-proches-de-felix-tshisekedi_6822867_3212.html"
+    }
+   ],
+   "order": 145
+  },
+  {
+   "id": "b-2026-12-19-7910751e",
+   "date": "2026-12-19",
+   "cat": "Asie",
+   "rub": "Monde",
+   "grp": "Asie",
+   "feed": "lemonde-asie",
+   "kind": "breve",
+   "title": "Le Japon dévoile une refonte de sa politique sécuritaire, qu’il présente comme « défensive »",
+   "body": "Dans un contexte géopolitique troublé par la guerre en Ukraine et par la coopération renforcée entre la Chine, la Russie et la Corée du Nord, le Japon va investir massivement dans ses forces armées et dans l’adaptation aux nouvelles formes de conflit.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/international/article/2026/12/18/le-japon-devoile-une-refonte-de-sa-politique-securitaire-qu-il-presente-comme-defensive_6822838_3210.html",
+   "pub": "2026-12-18T15:30:01+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/international/article/2026/12/18/le-japon-devoile-une-refonte-de-sa-politique-securitaire-qu-il-presente-comme-defensive_6822838_3210.html"
+    }
+   ],
+   "order": 149
   }
  ]
 }
