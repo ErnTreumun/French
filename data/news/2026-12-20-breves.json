@@ -1,0 +1,488 @@
+{
+ "date": "2026-12-20",
+ "items": [
+  {
+   "id": "b-2026-12-20-db398292",
+   "date": "2026-12-20",
+   "cat": "France",
+   "rub": "France",
+   "grp": "France",
+   "feed": "lemonde-politique",
+   "kind": "breve",
+   "title": "Présidentielle 2027 : « David Lisnard surjoue l’écolophobie en sacrifiant aux mises en scène caractéristiques des droites extrêmes »",
+   "body": "Les postures sur la question environnementale adoptées par le candidat Nouvelle Energie sont le fruit de vingt ans d’un lent basculement à droite, observe dans sa chronique Stéphane Foucart, journaliste au « Monde ».",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/idees/article/2026/12/20/presidentielle-2027-david-lisnard-surjoue-l-ecolophobie-en-sacrifiant-aux-mises-en-scene-caracteristiques-des-droites-extremes_6823682_3232.html",
+   "pub": "2026-12-20T06:00:30+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/idees/article/2026/12/20/presidentielle-2027-david-lisnard-surjoue-l-ecolophobie-en-sacrifiant-aux-mises-en-scene-caracteristiques-des-droites-extremes_6823682_3232.html"
+    }
+   ],
+   "order": 100
+  },
+  {
+   "id": "b-2026-12-20-0a33f050",
+   "date": "2026-12-20",
+   "cat": "Monde",
+   "rub": "Monde",
+   "grp": "Monde",
+   "feed": "lemonde-international",
+   "kind": "breve",
+   "title": "« Le Moyen-Orient a été en partie recomposé à partir d’enclaves assiégées »",
+   "body": "Les puissances régionales et internationales se sont montrées incapables d’anticiper les chocs générés depuis 2023 à partir de la bande de Gaza, de la région syrienne d’Idlib ou du nord du Yémen, estime l’historien Jean-Pierre Filiu, dans sa chronique au « Monde ».",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/un-si-proche-orient/article/2026/12/20/le-moyen-orient-a-ete-en-partie-recompose-a-partir-d-enclaves-assiegees_6823715_6116995.html",
+   "pub": "2026-12-20T07:00:11+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/un-si-proche-orient/article/2026/12/20/le-moyen-orient-a-ete-en-partie-recompose-a-partir-d-enclaves-assiegees_6823715_6116995.html"
+    }
+   ],
+   "order": 101
+  },
+  {
+   "id": "b-2026-12-20-199fa528",
+   "date": "2026-12-20",
+   "cat": "Paris",
+   "rub": "Paris",
+   "grp": "Paris",
+   "feed": "actu-paris",
+   "kind": "breve",
+   "title": "À deux pas des Champs-Élysées, cet appartement de 31 m² est mis aux enchères pour moins de 5 000 euros",
+   "body": "Un appartement situé dans un immeuble de standing du 8e arrondissement de Paris sera mis aux enchères le 21 janvier 2027 à un prix défiant toute concurrence.",
+   "source": "actu.fr",
+   "url": "https://actu.fr/ile-de-france/paris_75056/a-deux-pas-des-champs-elysees-cet-appartement-de-31-m-est-mis-aux-encheres-pour-moins-de-5-000-euros_65203008.html",
+   "pub": "2026-12-20T06:34:02+01:00",
+   "sources": [
+    {
+     "name": "actu.fr",
+     "url": "https://actu.fr/ile-de-france/paris_75056/a-deux-pas-des-champs-elysees-cet-appartement-de-31-m-est-mis-aux-encheres-pour-moins-de-5-000-euros_65203008.html"
+    }
+   ],
+   "order": 102
+  },
+  {
+   "id": "b-2026-12-20-89366247",
+   "date": "2026-12-20",
+   "cat": "Sciences",
+   "rub": "Sciences",
+   "grp": "Sciences",
+   "feed": "lemonde-sciences",
+   "kind": "breve",
+   "title": "Chaînes télé pour chiens et chats, jeux sur tablette… Nos animaux peuvent-ils devenir accros aux écrans ?",
+   "body": "Utilisés à bon escient, les écrans pourraient stimuler les facultés cognitives des animaux, sans risque de dépendance. Mais ils ne doivent pas remplacer le jeu traditionnel, avec les odeurs et les sensations dont nos compagnons ont (vraiment) besoin.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/m-perso/article/2026/12/20/chaines-tele-pour-chiens-et-chats-jeux-sur-tablette-nos-animaux-peuvent-ils-devenir-accros-aux-ecrans_6823684_4497916.html",
+   "pub": "2026-12-20T06:00:35+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/m-perso/article/2026/12/20/chaines-tele-pour-chiens-et-chats-jeux-sur-tablette-nos-animaux-peuvent-ils-devenir-accros-aux-ecrans_6823684_4497916.html"
+    }
+   ],
+   "order": 103
+  },
+  {
+   "id": "b-2026-12-20-1d69dc76",
+   "date": "2026-12-20",
+   "cat": "France",
+   "rub": "France",
+   "grp": "France",
+   "feed": "franceinfo-politique",
+   "kind": "breve",
+   "title": "TÉMOIGNAGES. \"On se voit trop peu pour se prendre la tête\" : à l'approche de la présidentielle, ces Français ont décidé de ne pas parler politique à Noël",
+   "body": "Par crainte de mettre en lumière des fractures familiales, Simon, Marie-Dominique ou Pascal comptent boycotter les sujets politiques lors des fêtes de fin d'année. Un choix qui offre des moments apaisés, mais empêche aussi de se relâcher entièrement, témoignent-ils.",
+   "source": "franceinfo",
+   "url": "https://www.franceinfo.fr/decouverte/noel/temoignages-on-se-voit-trop-peu-pour-se-prendre-la-tete-a-l-approche-de-la-presidentielle-ces-francais-ont-decide-de-ne-pas-parler-politique-a-noel_8321700.html#xtor=RSS-3-%5Bpolitique%5D",
+   "pub": "2026-12-20T07:01:17+01:00",
+   "sources": [
+    {
+     "name": "franceinfo",
+     "url": "https://www.franceinfo.fr/decouverte/noel/temoignages-on-se-voit-trop-peu-pour-se-prendre-la-tete-a-l-approche-de-la-presidentielle-ces-francais-ont-decide-de-ne-pas-parler-politique-a-noel_8321700.html#xtor=RSS-3-%5Bpolitique%5D"
+    }
+   ],
+   "order": 104
+  },
+  {
+   "id": "b-2026-12-20-4688b949",
+   "date": "2026-12-20",
+   "cat": "Afrique",
+   "rub": "Monde",
+   "grp": "Afrique",
+   "feed": "lemonde-afrique",
+   "kind": "breve",
+   "title": "Le Rwanda va accueillir des migrants expulsés d’Europe : « L’idée est de leur montrer qu’emprunter ces routes dangereuses ne sert plus à rien »",
+   "body": "Fort d’une expérience ancienne dans les « deals migratoires », le Rwanda s’apprête à franchir une nouvelle étape en recevant des déboutés de l’asile renvoyés par cinq pays européens. Kigali entend faire de ce projet de « plateforme de retour » un levier pour son développement économique.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/afrique/article/2026/12/19/le-rwanda-va-accueillir-des-migrants-expulses-d-europe-l-idee-est-de-leur-montrer-qu-emprunter-ces-routes-dangereuses-ne-sert-plus-a-rien_6823284_3212.html",
+   "pub": "2026-12-19T05:30:11+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/afrique/article/2026/12/19/le-rwanda-va-accueillir-des-migrants-expulses-d-europe-l-idee-est-de-leur-montrer-qu-emprunter-ces-routes-dangereuses-ne-sert-plus-a-rien_6823284_3212.html"
+    }
+   ],
+   "order": 105
+  },
+  {
+   "id": "b-2026-12-20-a71f4853",
+   "date": "2026-12-20",
+   "cat": "Agenda",
+   "rub": "Paris",
+   "grp": "Agenda",
+   "feed": "qfap",
+   "kind": "breve",
+   "title": "Hugo Guezbar trio, Django afternoon au 38Riv Jazz Club",
+   "body": "Le dimanche 20 décembre 2026 · de 15h00 à 16h00 · Le dimanche 20 décembre 2026 · de 17h00 à 18h00 · 38Riv Jazz Club, Paris 4e · payant. Jazz manouche - Hugo Guezbar, virtuose de la guitare influencé par Django Reinhardt, vous invite à une après-midi musicale inoubliable avec son trio talentueux.",
+   "source": "Que faire à Paris",
+   "url": "https://www.paris.fr/evenements/hugo-guezbar-trio-django-afternoon-au-38riv-jazz-club-126927",
+   "pub": "",
+   "sources": [
+    {
+     "name": "Que faire à Paris",
+     "url": "https://www.paris.fr/evenements/hugo-guezbar-trio-django-afternoon-au-38riv-jazz-club-126927"
+    }
+   ],
+   "order": 106
+  },
+  {
+   "id": "b-2026-12-20-e77525ed",
+   "date": "2026-12-20",
+   "cat": "France",
+   "rub": "France",
+   "grp": "France",
+   "feed": "f24-france",
+   "kind": "breve",
+   "title": "Mobilisation du 19 décembre : 73 000 manifestants, des tensions dans plusieurs villes de France",
+   "body": "73 000 personnes se sont mobilisées samedi sur tout le territoire, dont 5 500 à Paris. En fin d'après-midi, des tensions persistaient dans plusieurs grandes villes entre des cortèges sauvages et les forces de l'ordre. Le ministère de l'Intérieur a annoncé avoir procédé à 662 interpellations. Retrouvez le fil de la journée du 19 décembre.",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/france/20261219-manifestations-en-direct-important-dispositif-de-s%C3%A9curit%C3%A9-face-%C3%A0-la-crainte-d-un-nouveau-17-octobre",
+   "pub": "2026-12-19T06:57:53+00:00",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/fr/france/20261219-manifestations-en-direct-important-dispositif-de-s%C3%A9curit%C3%A9-face-%C3%A0-la-crainte-d-un-nouveau-17-octobre"
+    }
+   ],
+   "order": 108
+  },
+  {
+   "id": "b-2026-12-20-d939c187",
+   "date": "2026-12-20",
+   "cat": "Asie",
+   "rub": "Monde",
+   "grp": "Asie",
+   "feed": "lemonde-asie",
+   "kind": "breve",
+   "title": "« Dune. Troisième partie » : l’avant-première officielle annulée en Chine après une polémique sur un costume inspiré du dalaï-lama",
+   "body": "De nombreux cinémas chinois avaient déjà annoncé l’annulation d’avant-premières de la superproduction américaine, dont la sortie est prévue le 31 décembre, au motif que la « ligne rouge » avait été franchie, selon le magazine « The Hollywood Reporter ».",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/culture/article/2026/12/19/dune-troisieme-partie-l-avant-premiere-officielle-annulee-en-chine-apres-une-polemique-sur-un-costume-inspire-du-dalai-lama_6823396_3246.html",
+   "pub": "2026-12-19T09:24:39+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/culture/article/2026/12/19/dune-troisieme-partie-l-avant-premiere-officielle-annulee-en-chine-apres-une-polemique-sur-un-costume-inspire-du-dalai-lama_6823396_3246.html"
+    }
+   ],
+   "order": 109
+  },
+  {
+   "id": "b-2026-12-20-d37e211a",
+   "date": "2026-12-20",
+   "cat": "Paris",
+   "rub": "Paris",
+   "grp": "Paris",
+   "feed": "france3-paris",
+   "kind": "breve",
+   "title": "\"Ça fera moins d'accidents, plus de tranquillité pour tout le monde\", 4 décès et 70 collisions en 15 ans, le passage à niveau le plus dangereux de France ferme",
+   "body": "C'est un soulagement pour les riverains. Le passage à niveau situé à Deuil-la-Barre (Val-d'Oise) est fermé. Le bilan de ses quinze dernières années est lourd : 4 décès et 70 collisions. D'importants travaux d'aménagements ont débuté.",
+   "source": "France 3 Paris",
+   "url": "https://france3-regions.franceinfo.fr/paris-ile-de-france/ca-fera-moins-d-accidents-plus-de-tranquillite-pour-tout-le-monde-4-deces-et-70-collisions-en-15-ans-le-passage-a-niveau-le-plus-dangereux-de-france-ferme-3469073.html",
+   "pub": "2026-12-19T15:26:02+01:00",
+   "sources": [
+    {
+     "name": "France 3 Paris",
+     "url": "https://france3-regions.franceinfo.fr/paris-ile-de-france/ca-fera-moins-d-accidents-plus-de-tranquillite-pour-tout-le-monde-4-deces-et-70-collisions-en-15-ans-le-passage-a-niveau-le-plus-dangereux-de-france-ferme-3469073.html"
+    }
+   ],
+   "order": 110
+  },
+  {
+   "id": "b-2026-12-20-7e75acfe",
+   "date": "2026-12-20",
+   "cat": "France",
+   "rub": "France",
+   "grp": "France",
+   "feed": "lemonde-politique",
+   "kind": "breve",
+   "title": "Présidentielle 2027 : d’Edouard Philippe à David Lisnard, l’errance des patrons en quête de leur champion",
+   "body": "Le CAC 40 cherche depuis un an une option libérale susceptible d’éviter le duel entre Marine Le Pen et Jean-Luc Mélenchon au second tour de la présidentielle. Edouard Philippe a déçu. Jordan Bardella a été testé. C’est désormais le tour de David Lisnard.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/20/presidentielle-2027-d-edouard-philippe-a-david-lisnard-l-errance-des-patrons-en-quete-de-leur-champion_6823681_3234.html",
+   "pub": "2026-12-20T06:00:26+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/economie/article/2026/12/20/presidentielle-2027-d-edouard-philippe-a-david-lisnard-l-errance-des-patrons-en-quete-de-leur-champion_6823681_3234.html"
+    }
+   ],
+   "order": 112
+  },
+  {
+   "id": "b-2026-12-20-f42cb092",
+   "date": "2026-12-20",
+   "cat": "Amériques",
+   "rub": "Monde",
+   "grp": "Amériques",
+   "feed": "lemonde-ameriques",
+   "kind": "breve",
+   "title": "L’administration Trump approuve la vente d’armes à Israël pour près de 7 milliards de dollars",
+   "body": "La sénatrice démocrate Jeanne Shaheen affirme que la Maison Blanche a attendu la fin de la session parlementaire pour annoncer cette vente et limiter une possible opposition des élus à la transaction.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/international/article/2026/12/19/l-administration-trump-approuve-la-vente-d-armes-a-israel-pour-pres-de-7-milliards-de-dollars_6823315_3210.html",
+   "pub": "2026-12-19T05:42:19+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/international/article/2026/12/19/l-administration-trump-approuve-la-vente-d-armes-a-israel-pour-pres-de-7-milliards-de-dollars_6823315_3210.html"
+    }
+   ],
+   "order": 113
+  },
+  {
+   "id": "b-2026-12-20-a8bcac94",
+   "date": "2026-12-20",
+   "cat": "Agenda",
+   "rub": "Paris",
+   "grp": "Agenda",
+   "feed": "sortiraparis",
+   "kind": "breve",
+   "title": "Ligne 4 du métro : la station Saint-Michel rouvre ce 20 décembre après trois mois de travaux",
+   "body": "Bonne nouvelle pour les usagers de la ligne 4 du métro parisien : la station Saint-Michel rouvre ce 20 décembre 2026. Fermée depuis le 14 septembre pour d’importants travaux de rénovation, cette station située au cœur de Paris accueille de nouveau les voyageurs à compter de ce dimanche, juste à temps pour les fêtes de fin d’année.",
+   "source": "Sortir à Paris",
+   "url": "https://www.sortiraparis.com/actualites/a-paris/articles/361377-ligne-4-du-metro-la-station-saint-michel-rouvre-ce-20-decembre-apres-trois-mois-de-travaux",
+   "pub": "2026-12-20T01:00:02+01:00",
+   "sources": [
+    {
+     "name": "Sortir à Paris",
+     "url": "https://www.sortiraparis.com/actualites/a-paris/articles/361377-ligne-4-du-metro-la-station-saint-michel-rouvre-ce-20-decembre-apres-trois-mois-de-travaux"
+    }
+   ],
+   "order": 114
+  },
+  {
+   "id": "b-2026-12-20-340231ad",
+   "date": "2026-12-20",
+   "cat": "France",
+   "rub": "France",
+   "grp": "France",
+   "feed": "franceinfo-politique",
+   "kind": "breve",
+   "title": "Attaqué par David Lisnard, François Bayrou accuse le candidat Nouvelle Energie de vouloir donner le \"pouvoir\" à \"l'argent\"",
+   "body": "Le candidat à la présidentielle n'a pas apprécié que l'ancien Premier ministre l'accuse d'ouvrir \"la porte à une entente avec l'extrême droite\".",
+   "source": "franceinfo",
+   "url": "https://www.franceinfo.fr/elections/attaque-par-david-lisnard-francois-bayrou-accuse-le-candidat-nouvelle-energie-de-vouloir-donner-le-pouvoir-a-l-argent_8336820.html#xtor=RSS-3-%5Bpolitique%5D",
+   "pub": "2026-12-19T20:27:39+01:00",
+   "sources": [
+    {
+     "name": "franceinfo",
+     "url": "https://www.franceinfo.fr/elections/attaque-par-david-lisnard-francois-bayrou-accuse-le-candidat-nouvelle-energie-de-vouloir-donner-le-pouvoir-a-l-argent_8336820.html#xtor=RSS-3-%5Bpolitique%5D"
+    }
+   ],
+   "order": 116
+  },
+  {
+   "id": "b-2026-12-20-1261c80a",
+   "date": "2026-12-20",
+   "cat": "Europe",
+   "rub": "Monde",
+   "grp": "Europe",
+   "feed": "f24-europe",
+   "kind": "breve",
+   "title": "À Kharkiv, le collectif Some People fait revivre la culture malgré la guerre",
+   "body": "À Kharkiv, à moins de 30 kilomètres du front avec la Russie, la guerre a poussé de nombreux habitants à l'exode. En 2023, pour retenir la jeunesse créative de la deuxième plus grande ville d'Ukraine, le collectif Some People a ouvert le Centre pour la nouvelle culture dans une ancienne usine soviétique. Formations, concerts, expositions, raves : tout un écosystème culturel a été rebâti.",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/europe/20261220-kharkiv-some-people-culture-guerre-ukraine",
+   "pub": "2026-12-20T05:46:53+00:00",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/fr/europe/20261220-kharkiv-some-people-culture-guerre-ukraine"
+    }
+   ],
+   "order": 117
+  },
+  {
+   "id": "b-2026-12-20-5640f628",
+   "date": "2026-12-20",
+   "cat": "Paris",
+   "rub": "Paris",
+   "grp": "Paris",
+   "feed": "20minutes-paris",
+   "kind": "breve",
+   "title": "Mobilisation du 19 décembre : Quelques tensions mais pas d’incidents du niveau du 17 octobre",
+   "body": "La mobilisation est dans la fourchette basse des précédents samedis de contestation. Pour éviter les débordements, le gouvernement avait mis le paquet sur la sécurité",
+   "source": "20 Minutes",
+   "url": "https://www.20minutes.fr/societe/4271140-20261220-mobilisation-19-decembre-quelques-tensions-incidents-niveau-17-octobre?at_medium=display&at_campaign=149",
+   "pub": "2026-12-20T01:35:37+00:00",
+   "sources": [
+    {
+     "name": "20 Minutes",
+     "url": "https://www.20minutes.fr/societe/4271140-20261220-mobilisation-19-decembre-quelques-tensions-incidents-niveau-17-octobre?at_medium=display&at_campaign=149"
+    }
+   ],
+   "order": 118
+  },
+  {
+   "id": "b-2026-12-20-927e7127",
+   "date": "2026-12-20",
+   "cat": "France",
+   "rub": "France",
+   "grp": "France",
+   "feed": "lemonde-politique",
+   "kind": "breve",
+   "title": "Pierre Lemaitre écrit aux « boomeurs » : « La jeunesse est en grande partie révoltée contre le monde que nous avons fabriqué »",
+   "body": "Dans une tribune au « Monde », l’écrivain demande aux membres de sa génération de se ranger du côté des jeunes qui manifestent et qui devront vivre dans le monde plus chaotique que leur laissent les plus âgés.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/idees/article/2026/12/20/pierre-lemaitre-ecrit-aux-boomeurs-la-jeunesse-est-en-grande-partie-revoltee-contre-le-monde-que-nous-avons-fabrique_6823678_3232.html",
+   "pub": "2026-12-20T06:00:11+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/idees/article/2026/12/20/pierre-lemaitre-ecrit-aux-boomeurs-la-jeunesse-est-en-grande-partie-revoltee-contre-le-monde-que-nous-avons-fabrique_6823678_3232.html"
+    }
+   ],
+   "order": 120
+  },
+  {
+   "id": "b-2026-12-20-8ae7b295",
+   "date": "2026-12-20",
+   "cat": "Afrique",
+   "rub": "Monde",
+   "grp": "Afrique",
+   "feed": "f24-afrique",
+   "kind": "breve",
+   "title": "Le mandat de la Monusco prolongé d’un an",
+   "body": "L'ONU prolonge d'un an le mandat de ses Casques bleus en République démocratique du Congo.",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261219-le-mandat-de-la-monusco-prolong%C3%A9-d-un-an",
+   "pub": "2026-12-19T21:30:34+00:00",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261219-le-mandat-de-la-monusco-prolong%C3%A9-d-un-an"
+    }
+   ],
+   "order": 121
+  },
+  {
+   "id": "b-2026-12-20-789727f8",
+   "date": "2026-12-20",
+   "cat": "Agenda",
+   "rub": "Paris",
+   "grp": "Agenda",
+   "feed": "qfap",
+   "kind": "breve",
+   "title": "Stages de Kung Fu",
+   "body": "Du dimanche 20 décembre 2026 au dimanche 28 février 2027 : · Centre Paris Anim' Mercoeur, Paris 11e · gratuit. Découverte des bases du Kung Fu pour les jeunes animés par Nathalie Crocetti",
+   "source": "Que faire à Paris",
+   "url": "https://www.paris.fr/evenements/stages-de-kung-fu-126145",
+   "pub": "",
+   "sources": [
+    {
+     "name": "Que faire à Paris",
+     "url": "https://www.paris.fr/evenements/stages-de-kung-fu-126145"
+    }
+   ],
+   "order": 122
+  },
+  {
+   "id": "b-2026-12-20-59835154",
+   "date": "2026-12-20",
+   "cat": "France",
+   "rub": "France",
+   "grp": "France",
+   "feed": "franceinfo-politique",
+   "kind": "breve",
+   "title": "Emmanuel Macron a perçu près de 975 000 euros de revenus depuis mai 2022",
+   "body": "L'essentiel de ses revenus provient de ses indemnités présidentielles.",
+   "source": "franceinfo",
+   "url": "https://www.franceinfo.fr/politique/emmanuel-macron/emmanuel-macron-a-percu-pres-de-975-000-euros-de-revenus-depuis-mai-2022_8336199.html#xtor=RSS-3-%5Bpolitique%5D",
+   "pub": "2026-12-19T09:00:02+01:00",
+   "sources": [
+    {
+     "name": "franceinfo",
+     "url": "https://www.franceinfo.fr/politique/emmanuel-macron/emmanuel-macron-a-percu-pres-de-975-000-euros-de-revenus-depuis-mai-2022_8336199.html#xtor=RSS-3-%5Bpolitique%5D"
+    }
+   ],
+   "order": 124
+  },
+  {
+   "id": "b-2026-12-20-38f5f6f4",
+   "date": "2026-12-20",
+   "cat": "Asie",
+   "rub": "Monde",
+   "grp": "Asie",
+   "feed": "f24-asie",
+   "kind": "breve",
+   "title": "Guerre d’Indochine : 80 ans après, retour sur un conflit oublié",
+   "body": "Il y a 80 ans, alors que la France se relève à peine de la Seconde Guerre mondiale, éclate la guerre d'Indochine qui va durer huit ans et s'achever sur une cuisante défaite militaire française. Malgré une supériorité matérielle initiale, l'armée française va s'enliser dans un conflit colonial long et coûteux. Aujourd'hui, la mémoire de cet évènement décisif de l'après-guerre en France reste méconnue.",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/asie-pacifique/20261219-guerre-indochine-conflit-oublie-80-ans-vietnam-histoire",
+   "pub": "2026-12-19T10:35:20+00:00",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/fr/asie-pacifique/20261219-guerre-indochine-conflit-oublie-80-ans-vietnam-histoire"
+    }
+   ],
+   "order": 125
+  },
+  {
+   "id": "b-2026-12-20-a94fc129",
+   "date": "2026-12-20",
+   "cat": "Amériques",
+   "rub": "Monde",
+   "grp": "Amériques",
+   "feed": "f24-ameriques",
+   "kind": "breve",
+   "title": "L'Équateur frappé par des pluies et des crues meurtrières liées à El Niño",
+   "body": "Au moins 11 personnes sont mortes, vendredi, dans l'ouest de l'Équateur, et 12 sont toujours portées disparues après les crues et glissements de terrain provoqués par le phénomène El Niño, ont déclaré les autorités. L'état d'urgence a été décrété pour renforcer les moyens face aux intempéries.",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/am%C3%A9riques/20261219-plusieurs-morts-et-disparus-en-%C3%A9quateur-apr%C3%A8s-les-pluies-et-crues-li%C3%A9es-au-ph%C3%A9nom%C3%A8ne-el-ni%C3%B1o",
+   "pub": "2026-12-19T06:15:50+00:00",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/fr/am%C3%A9riques/20261219-plusieurs-morts-et-disparus-en-%C3%A9quateur-apr%C3%A8s-les-pluies-et-crues-li%C3%A9es-au-ph%C3%A9nom%C3%A8ne-el-ni%C3%B1o"
+    }
+   ],
+   "order": 129
+  },
+  {
+   "id": "b-2026-12-20-3ba38e2e",
+   "date": "2026-12-20",
+   "cat": "Monde",
+   "rub": "Monde",
+   "grp": "Monde",
+   "feed": "franceinfo-monde",
+   "kind": "breve",
+   "title": "La koutia, une dessert typique des fêtes de Noël ukrainienne",
+   "body": "En Ukraine, le réveillon de Noël se concentre autour de 12 plats. Et celui qui ouvre et ferme le repas c'est la koutia, un dessert à base de blé, pavot, noix et miel. Dans son restaurant @oranta.paris, Alina Wolf nous raconte ces traditions, qui ne sont d'ailleurs pas seulement culinaires. La veillée de Noël en Ukraine a d'ailleurs été inscrite cette année par l'UNESCO au patrimoine culturel immatériel de l’humanité (conjointement avec la Pologne et la Lituanie).",
+   "source": "franceinfo",
+   "url": "https://www.franceinfo.fr/monde/la-koutia-une-dessert-typique-des-fetes-de-noel-ukrainienne_8335608.html#xtor=RSS-3-%5Bmonde%5D",
+   "pub": "2026-12-20T06:00:12+01:00",
+   "sources": [
+    {
+     "name": "franceinfo",
+     "url": "https://www.franceinfo.fr/monde/la-koutia-une-dessert-typique-des-fetes-de-noel-ukrainienne_8335608.html#xtor=RSS-3-%5Bmonde%5D"
+    }
+   ],
+   "order": 133
+  }
+ ]
+}
