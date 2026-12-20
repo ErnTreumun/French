@@ -149,6 +149,27 @@
    "order": 106
   },
   {
+   "id": "b-2026-12-20-3f1189b0",
+   "date": "2026-12-20",
+   "cat": "Sciences",
+   "rub": "Sciences",
+   "grp": "Sciences",
+   "feed": "lemonde-sciences",
+   "kind": "breve",
+   "title": "Les escargots de mer, tels des décorateurs attentifs, choisissent eux-mêmes leurs plus beaux atours",
+   "body": "Une étude américaine établit que les xénophores sélectionnent les éléments qu’ils agrègent à leur coquille.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/sciences/article/2026/12/20/les-escargots-de-mer-tels-des-decorateurs-attentifs-choisissent-eux-memes-leurs-plus-beaux-atours_6823752_1650684.html",
+   "pub": "2026-12-20T15:30:01+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/sciences/article/2026/12/20/les-escargots-de-mer-tels-des-decorateurs-attentifs-choisissent-eux-memes-leurs-plus-beaux-atours_6823752_1650684.html"
+    }
+   ],
+   "order": 107
+  },
+  {
    "id": "b-2026-12-20-e77525ed",
    "date": "2026-12-20",
    "cat": "France",
@@ -443,6 +464,48 @@
    "order": 125
   },
   {
+   "id": "b-2026-12-20-99e33a6a",
+   "date": "2026-12-20",
+   "cat": "Paris",
+   "rub": "Paris",
+   "grp": "Paris",
+   "feed": "leparisien-paris",
+   "kind": "breve",
+   "title": "« On a pris une leçon d’humilité » : éliminé de la Coupe de France par Sochaux, le Paris FC doit se remettre en question",
+   "body": "",
+   "source": "Le Parisien",
+   "url": "https://www.leparisien.fr/sports/football/paris-fc/on-a-pris-une-lecon-dhumilite-elimine-de-la-coupe-de-france-par-sochaux-le-paris-fc-doit-se-remettre-en-question-20-12-2026-QIMKPXZOPVGGZOMDSXUIA33CXM.php",
+   "pub": "2026-12-20T12:00:00+01:00",
+   "sources": [
+    {
+     "name": "Le Parisien",
+     "url": "https://www.leparisien.fr/sports/football/paris-fc/on-a-pris-une-lecon-dhumilite-elimine-de-la-coupe-de-france-par-sochaux-le-paris-fc-doit-se-remettre-en-question-20-12-2026-QIMKPXZOPVGGZOMDSXUIA33CXM.php"
+    }
+   ],
+   "order": 126
+  },
+  {
+   "id": "b-2026-12-20-1a7f8728",
+   "date": "2026-12-20",
+   "cat": "France",
+   "rub": "France",
+   "grp": "France",
+   "feed": "f24-france",
+   "kind": "breve",
+   "title": "Laurent Nuñez confirme un projet d’attentat déjoué visant des politiques et des médias",
+   "body": "Deux jeunes hommes de 17 et 18 ans ont été mis en examen et écroués pour association de malfaiteurs terroriste, a indiqué dimanche le Pnat. Suspectés d'avoir préparé des actions violentes visant notamment des médias et des personnalités politiques, dont La France insoumise, ils appartiendraient à la mouvance du \"nihilisme violent\", selon Laurent Nuñez.",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/france/20261220-france-laurent-nu%C3%B1ez-confirme-un-projet-d-attentat-d%C3%A9jou%C3%A9-visant-des-politiques-et-des-m%C3%A9dias",
+   "pub": "2026-12-20T13:27:12+00:00",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/fr/france/20261220-france-laurent-nu%C3%B1ez-confirme-un-projet-d-attentat-d%C3%A9jou%C3%A9-visant-des-politiques-et-des-m%C3%A9dias"
+    }
+   ],
+   "order": 128
+  },
+  {
    "id": "b-2026-12-20-a94fc129",
    "date": "2026-12-20",
    "cat": "Amériques",
@@ -464,6 +527,48 @@
    "order": 129
   },
   {
+   "id": "b-2026-12-20-ea0b13f8",
+   "date": "2026-12-20",
+   "cat": "Agenda",
+   "rub": "Paris",
+   "grp": "Agenda",
+   "feed": "sortiraparis",
+   "kind": "breve",
+   "title": "Bouillon sur Seine : que vaut ce restaurant de 570 places avec vue sur la Seine, sur l'île Seguin ?",
+   "body": "À Boulogne-Billancourt (92), Bouillon sur Seine transpose les classiques des bouillons parisiens au bord de l'eau, sur l'île Seguin. Cadre, cuisine, addition, placement dans la salle… On a testé cette adresse de 570 places et on vous livre notre avis.",
+   "source": "Sortir à Paris",
+   "url": "https://www.sortiraparis.com/hotel-restaurant/restaurant/articles/349384-bouillon-sur-seine-que-vaut-ce-restaurant-de-570-places-avec-vue-sur-la-seine-sur-l-ile-seguin",
+   "pub": "2026-12-20T18:58:16+01:00",
+   "sources": [
+    {
+     "name": "Sortir à Paris",
+     "url": "https://www.sortiraparis.com/hotel-restaurant/restaurant/articles/349384-bouillon-sur-seine-que-vaut-ce-restaurant-de-570-places-avec-vue-sur-la-seine-sur-l-ile-seguin"
+    }
+   ],
+   "order": 130
+  },
+  {
+   "id": "b-2026-12-20-98d8598d",
+   "date": "2026-12-20",
+   "cat": "France",
+   "rub": "France",
+   "grp": "France",
+   "feed": "lemonde-politique",
+   "kind": "breve",
+   "title": "Ce que coûtent et rapportent les trottoirs et les rues de Paris, qui les financent et comment : un casse-tête exposé au grand jour",
+   "body": "A Paris, la hausse récente du prix du stationnement met en lumière la fragilité du modèle de financement de l’espace public, à l’heure où l’adaptation au changement climatique fait vaciller des équilibres budgétaires ancestraux. Une étude de L’Atelier parisien d’urbanisme recompose de façon inédite la structure du financement et suggère des pistes d’évolution.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/20/ce-que-coutent-et-rapportent-les-trottoirs-et-les-rues-de-paris-qui-les-financent-et-comment-un-casse-tete-expose-au-grand-jour_6823777_3234.html",
+   "pub": "2026-12-20T18:30:04+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/economie/article/2026/12/20/ce-que-coutent-et-rapportent-les-trottoirs-et-les-rues-de-paris-qui-les-financent-et-comment-un-casse-tete-expose-au-grand-jour_6823777_3234.html"
+    }
+   ],
+   "order": 132
+  },
+  {
    "id": "b-2026-12-20-3ba38e2e",
    "date": "2026-12-20",
    "cat": "Monde",
@@ -483,6 +588,132 @@
     }
    ],
    "order": 133
+  },
+  {
+   "id": "b-2026-12-20-a18e17f7",
+   "date": "2026-12-20",
+   "cat": "Paris",
+   "rub": "Paris",
+   "grp": "Paris",
+   "feed": "actu-paris",
+   "kind": "breve",
+   "title": "Anne-Sophie Pic séduit le Michelin, un brunch aux saveurs de Noël à Montmartre... les 5 actus food à Paris",
+   "body": "Des pancakes aux saveurs des marchés de Noël, une escapade gourmande en Colombie et une belle découverte à deux pas de l'Élysée : de quoi se régaler pendant les fêtes.",
+   "source": "actu.fr",
+   "url": "https://actu.fr/ile-de-france/paris_75056/anne-sophie-pic-seduit-le-michelin-un-brunch-aux-saveurs-de-noel-a-montmartre-les-5-actus-food-a-paris_65204678.html",
+   "pub": "2026-12-20T19:30:02+01:00",
+   "sources": [
+    {
+     "name": "actu.fr",
+     "url": "https://actu.fr/ile-de-france/paris_75056/anne-sophie-pic-seduit-le-michelin-un-brunch-aux-saveurs-de-noel-a-montmartre-les-5-actus-food-a-paris_65204678.html"
+    }
+   ],
+   "order": 134
+  },
+  {
+   "id": "b-2026-12-20-d486bbc1",
+   "date": "2026-12-20",
+   "cat": "France",
+   "rub": "France",
+   "grp": "France",
+   "feed": "franceinfo-politique",
+   "kind": "breve",
+   "title": "Projet d'attaque terroriste : \"Certains jeunes n'ont plus besoin de justification idéologique pour recourir à la violence\", explique une psychologue",
+   "body": "Deux jeunes, dont un mineur, ont été mis en examen pour un projet d'attentat visant \"des personnalités de La France insoumise et de tout autre bord politique\", a annoncé le ministre de l'Intérieur.",
+   "source": "franceinfo",
+   "url": "https://www.franceinfo.fr/faits-divers/terrorisme/projet-d-attaque-terroriste-certains-jeunes-n-ont-plus-besoin-de-justification-ideologique-pour-recourir-a-la-violence-explique-une-psychologue_8337843.html#xtor=RSS-3-%5Bpolitique%5D",
+   "pub": "2026-12-20T20:24:29+01:00",
+   "sources": [
+    {
+     "name": "franceinfo",
+     "url": "https://www.franceinfo.fr/faits-divers/terrorisme/projet-d-attaque-terroriste-certains-jeunes-n-ont-plus-besoin-de-justification-ideologique-pour-recourir-a-la-violence-explique-une-psychologue_8337843.html#xtor=RSS-3-%5Bpolitique%5D"
+    }
+   ],
+   "order": 136
+  },
+  {
+   "id": "b-2026-12-20-286f0fe8",
+   "date": "2026-12-20",
+   "cat": "Europe",
+   "rub": "Monde",
+   "grp": "Europe",
+   "feed": "f24-europe",
+   "kind": "breve",
+   "title": "L'Ukraine revendique une nouvelle attaque \"massive\" sur le pont de Crimée",
+   "body": "L'Ukraine a déclaré, dimanche, vouloir voir le pont de Crimée finir \"au fond de la mer Noire\" après une nouvelle \"attaque massive\" contre cet ouvrage reliant la péninsule annexée à la Russie. Dans la région de Donetsk, alors que les combats se poursuivent, le maire de Sloviansk a appelé les familles à évacuer durant le cessez-le-feu des fêtes de fin d'année.",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/europe/20261220-l-ukraine-revendique-une-nouvelle-attaque-massive-sur-le-pont-de-crim%C3%A9e",
+   "pub": "2026-12-20T14:39:48+00:00",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/fr/europe/20261220-l-ukraine-revendique-une-nouvelle-attaque-massive-sur-le-pont-de-crim%C3%A9e"
+    }
+   ],
+   "order": 137
+  },
+  {
+   "id": "b-2026-12-20-e3776489",
+   "date": "2026-12-20",
+   "cat": "Monde",
+   "rub": "Monde",
+   "grp": "Monde",
+   "feed": "figaro-international",
+   "kind": "breve",
+   "title": "À Jérusalem, Jean-Noël Barrot et Yaïr Lapid tentent d’enterrer la hache de guerre",
+   "body": "Le ministre français des Affaires étrangères espère renouer avec Israël malgré les divergences qui continuent d’opposer les deux pays.",
+   "source": "Le Figaro",
+   "url": "https://www.lefigaro.fr/international/a-jerusalem-jean-noel-barrot-et-yair-lapid-tentent-d-enterrer-la-hache-de-guerre-20261220",
+   "pub": "2026-12-20T19:16:49+01:00",
+   "sources": [
+    {
+     "name": "Le Figaro",
+     "url": "https://www.lefigaro.fr/international/a-jerusalem-jean-noel-barrot-et-yair-lapid-tentent-d-enterrer-la-hache-de-guerre-20261220"
+    }
+   ],
+   "order": 141
+  },
+  {
+   "id": "b-2026-12-20-c1dcee22",
+   "date": "2026-12-20",
+   "cat": "Asie",
+   "rub": "Monde",
+   "grp": "Asie",
+   "feed": "lemonde-asie",
+   "kind": "breve",
+   "title": "Thaïlande : plus de 120 personnes originaires du Bangladesh et de Birmanie découvertes sur une île ; une enquête pour traite d’êtres humains ouverte",
+   "body": "Le groupe de migrants a été pris en charge par les autorités et fait l’objet d’examens médicaux et d’entretiens visant à déterminer si ses membres ont été victimes de traite d’êtres humains, a fait savoir la police des frontières.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/international/article/2026/12/20/thailande-plus-de-120-personnes-originaires-du-bangladesh-et-de-birmanie-decouvertes-sur-une-ile-une-enquete-pour-traite-d-etres-humains-ouverte_6823733_3210.html",
+   "pub": "2026-12-20T11:43:46+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/international/article/2026/12/20/thailande-plus-de-120-personnes-originaires-du-bangladesh-et-de-birmanie-decouvertes-sur-une-ile-une-enquete-pour-traite-d-etres-humains-ouverte_6823733_3210.html"
+    }
+   ],
+   "order": 145
+  },
+  {
+   "id": "b-2026-12-20-5ab6c083",
+   "date": "2026-12-20",
+   "cat": "Amériques",
+   "rub": "Monde",
+   "grp": "Amériques",
+   "feed": "lemonde-ameriques",
+   "kind": "breve",
+   "title": "A Washington, les cheerleaders seniors de la NBA s’éclatent : « Ce qu’on veut, c’est mettre le feu à la salle »",
+   "body": "« Cartes vermeil ». Une fois par mois, un de nos journalistes raconte comment on vieillit hors de nos frontières. Même avec des problèmes de genoux ou une prothèse de hanche, les Wizdom, danseurs et danseuses seniors de l’équipe de basket des Washington Wizards, s’éclatent sur le parquet. Et le public en demande encore.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/intimites/article/2026/12/20/a-washington-les-cheerleaders-seniors-de-la-nba-s-eclatent-ce-qu-on-veut-c-est-mettre-le-feu-a-la-salle_6823713_6190330.html",
+   "pub": "2026-12-20T06:30:10+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/intimites/article/2026/12/20/a-washington-les-cheerleaders-seniors-de-la-nba-s-eclatent-ce-qu-on-veut-c-est-mettre-le-feu-a-la-salle_6823713_6190330.html"
+    }
+   ],
+   "order": 149
   }
  ]
 }
