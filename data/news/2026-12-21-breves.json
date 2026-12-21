@@ -65,6 +65,27 @@
    "order": 102
   },
   {
+   "id": "b-2026-12-21-61dce0b4",
+   "date": "2026-12-21",
+   "cat": "Sciences",
+   "rub": "Sciences",
+   "grp": "Sciences",
+   "feed": "lemonde-sciences",
+   "kind": "breve",
+   "title": "Un jour, une visite pour préparer le bac : le « jardin » virtuel et mathématique de la Maison Poincaré",
+   "body": "« L’école buissonnière ». Chaque jour, des idées pour faire les devoirs en plein air. Alors qu’une partie des lycées franciliens ont connu blocage sur blocage, pas facile de garder les ados motivés. De musées en visites virtuelles, voici de quoi réviser autrement, à Paris. Aujourd’hui, on revoit les maths.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/intimites/article/2026/12/21/un-jour-une-visite-special-bac-le-jardin-virtuel-et-mathematique-de-la-maison-poincare_6824048_6190330.html",
+   "pub": "2026-12-21T09:00:06+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/intimites/article/2026/12/21/un-jour-une-visite-special-bac-le-jardin-virtuel-et-mathematique-de-la-maison-poincare_6824048_6190330.html"
+    }
+   ],
+   "order": 103
+  },
+  {
    "id": "b-2026-12-21-082c23ff",
    "date": "2026-12-21",
    "cat": "France",
