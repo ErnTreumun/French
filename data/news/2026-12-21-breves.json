@@ -1,0 +1,467 @@
+{
+ "date": "2026-12-21",
+ "items": [
+  {
+   "id": "b-2026-12-21-74fb20ec",
+   "date": "2026-12-21",
+   "cat": "France",
+   "rub": "France",
+   "grp": "France",
+   "feed": "lemonde-politique",
+   "kind": "breve",
+   "title": "« Mettre à poil » les syndicats et « virer le Planning familial » : lorsque l’ex-référent éducation du RN parlait sans filtre de ce qu’il ferait s’il était ministre",
+   "body": "Dans une rencontre privée avec des spécialistes de l’éducation, le 11 juin 2024, que dévoile « Le Monde », le député RN Roger Chudeau déroule le programme qu’il entend mener une fois nommé Rue de Grenelle, comme il l’espère alors. Au menu, « une cascade de mesures très très très droite » et l’éjection de l’école de plusieurs associations considérées comme partisanes.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/societe/article/2026/12/21/mettre-a-poil-les-syndicats-et-virer-le-planning-familial-lorsque-l-ex-referent-education-du-rn-parlait-sans-filtre-de-ce-qu-il-ferait-s-il-etait-ministre_6823977_3224.html",
+   "pub": "2026-12-21T06:00:10+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/societe/article/2026/12/21/mettre-a-poil-les-syndicats-et-virer-le-planning-familial-lorsque-l-ex-referent-education-du-rn-parlait-sans-filtre-de-ce-qu-il-ferait-s-il-etait-ministre_6823977_3224.html"
+    }
+   ],
+   "order": 100
+  },
+  {
+   "id": "b-2026-12-21-ac4be0a2",
+   "date": "2026-12-21",
+   "cat": "Monde",
+   "rub": "Monde",
+   "grp": "Monde",
+   "feed": "lemonde-international",
+   "kind": "breve",
+   "title": "Paris et Berlin visent une entrée en Bourse de KNDS en 2027 au moment où la « bulle de la défense » se dégonfle",
+   "body": "L’arrivée officielle de l’Allemagne, le 18 décembre, à hauteur de 50 % du capital du fabricant de canons et de chars, soit au même niveau que la France, relance le projet d’introduction en Bourse. Mais les conditions sur les marchés sont loin d’être favorables.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/21/paris-et-berlin-visent-une-entree-en-bourse-de-knds-en-2027-au-moment-ou-la-bulle-de-la-defense-se-degonfle_6824042_3234.html",
+   "pub": "2026-12-21T06:41:26+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/economie/article/2026/12/21/paris-et-berlin-visent-une-entree-en-bourse-de-knds-en-2027-au-moment-ou-la-bulle-de-la-defense-se-degonfle_6824042_3234.html"
+    }
+   ],
+   "order": 101
+  },
+  {
+   "id": "b-2026-12-21-20e01b2c",
+   "date": "2026-12-21",
+   "cat": "Paris",
+   "rub": "Paris",
+   "grp": "Paris",
+   "feed": "actu-paris",
+   "kind": "breve",
+   "title": "« C’est une véritable victoire ! » : à Paris, l’Institut Curie avance contre un cancer redoutable",
+   "body": "Piloté par un médecin de l’Institut Curie, un essai clinique international ouvre de nouveaux espoirs dans le traitement d’un cancer rare et agressif, sans chimiothérapie.",
+   "source": "actu.fr",
+   "url": "https://actu.fr/ile-de-france/paris_75056/c-est-une-veritable-victoire-a-paris-l-institut-curie-avance-contre-un-cancer-redoutable_65203769.html",
+   "pub": "2026-12-21T07:38:01+01:00",
+   "sources": [
+    {
+     "name": "actu.fr",
+     "url": "https://actu.fr/ile-de-france/paris_75056/c-est-une-veritable-victoire-a-paris-l-institut-curie-avance-contre-un-cancer-redoutable_65203769.html"
+    }
+   ],
+   "order": 102
+  },
+  {
+   "id": "b-2026-12-21-082c23ff",
+   "date": "2026-12-21",
+   "cat": "France",
+   "rub": "France",
+   "grp": "France",
+   "feed": "lemonde-politique",
+   "kind": "breve",
+   "title": "A Marseille, la longue mise au ban de l’« insoumis » Sébastien Delogu, « député du peuple »",
+   "body": "L’élu des Bouches-du-Rhône a fait appel de sa condamnation à deux ans de prison avec sursis et un an d’inéligibilité. Mais il n’est plus la tête de gondole de LFI dans la cité phocéenne.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/politique/article/2026/12/21/a-marseille-la-longue-mise-au-ban-de-l-insoumis-sebastien-delogu-depute-du-peuple_6823976_823448.html",
+   "pub": "2026-12-21T06:00:02+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/politique/article/2026/12/21/a-marseille-la-longue-mise-au-ban-de-l-insoumis-sebastien-delogu-depute-du-peuple_6823976_823448.html"
+    }
+   ],
+   "order": 104
+  },
+  {
+   "id": "b-2026-12-21-8004d409",
+   "date": "2026-12-21",
+   "cat": "Afrique",
+   "rub": "Monde",
+   "grp": "Afrique",
+   "feed": "lemonde-afrique",
+   "kind": "breve",
+   "title": "« Les deux mémoires de Léopold Sédar Senghor, en France et au Sénégal, ne se superposent pas, et s’ignorent superbement »",
+   "body": "Vingt-cinq ans après la mort du poète-président célébré en France et honni au Sénégal qu’il a dirigé de manière autoritaire pendant vingt ans, la chercheuse Elara Bertho invite, dans une tribune au « Monde », sans rien céder sur le bilan politique, à revenir à ses textes pour ce qu’ils ont d’éclairant sur le présent.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/idees/article/2026/12/20/les-deux-memoires-de-leopold-sedar-senghor-en-france-et-au-senegal-ne-se-superposent-pas-et-s-ignorent-superbement_6823735_3232.html",
+   "pub": "2026-12-20T12:00:05+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/idees/article/2026/12/20/les-deux-memoires-de-leopold-sedar-senghor-en-france-et-au-senegal-ne-se-superposent-pas-et-s-ignorent-superbement_6823735_3232.html"
+    }
+   ],
+   "order": 105
+  },
+  {
+   "id": "b-2026-12-21-f1ecb753",
+   "date": "2026-12-21",
+   "cat": "Agenda",
+   "rub": "Paris",
+   "grp": "Agenda",
+   "feed": "sortiraparis",
+   "kind": "breve",
+   "title": "Le concert de Noël de Roberto Alagna ce soir sur France 4",
+   "body": "Roberto Alagna chante Noël sur France 4 ce lundi 21 décembre 2026 à 21h, avec l’Orchestre Philharmonique de Monte-Carlo sous la direction d’Yvan Cassar. Karine Deshayes et Aleksandra Kursak font partie des invités.",
+   "source": "Sortir à Paris",
+   "url": "https://www.sortiraparis.com/loisirs/cinema/articles/361567-le-concert-de-noel-de-roberto-alagna-ce-soir-sur-france-4",
+   "pub": "2026-12-21T08:00:02+01:00",
+   "sources": [
+    {
+     "name": "Sortir à Paris",
+     "url": "https://www.sortiraparis.com/loisirs/cinema/articles/361567-le-concert-de-noel-de-roberto-alagna-ce-soir-sur-france-4"
+    }
+   ],
+   "order": 106
+  },
+  {
+   "id": "b-2026-12-21-735c96d8",
+   "date": "2026-12-21",
+   "cat": "France",
+   "rub": "France",
+   "grp": "France",
+   "feed": "lemonde-politique",
+   "kind": "breve",
+   "title": "Emmanuel Macron et le Liban, des ambitions aux désillusions : « Quelque chose s’est brisé »",
+   "body": "Attendu, lundi, auprès du contingent français de la Force intérimaire des Nations unies au Liban, qui prépare son retrait, le président de la République s’est beaucoup investi dans le pays. Mais depuis sa visite triomphale d’août 2020, deux jours après l’explosion du port de Beyrouth, le poids de la France au pays du Cèdre a beaucoup décliné.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/international/article/2026/12/21/emmanuel-macron-et-le-liban-des-ambitions-aux-desillusions-quelque-chose-s-est-brise_6823943_3210.html",
+   "pub": "2026-12-21T05:30:52+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/international/article/2026/12/21/emmanuel-macron-et-le-liban-des-ambitions-aux-desillusions-quelque-chose-s-est-brise_6823943_3210.html"
+    }
+   ],
+   "order": 108
+  },
+  {
+   "id": "b-2026-12-21-f958c3c2",
+   "date": "2026-12-21",
+   "cat": "Amériques",
+   "rub": "Monde",
+   "grp": "Amériques",
+   "feed": "lemonde-ameriques",
+   "kind": "breve",
+   "title": "Au Mexique, les zapatistes marchent aux côtés des familles de disparus",
+   "body": "Une manifestation a réuni à Mexico, samedi, des délégués de l’Armée zapatiste de libération nationale et des collectifs engagés dans la recherche des 130 000 personnes disparues dans le pays depuis le début de la guerre lancée contre les cartels de la drogue, en 2006.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/international/article/2026/12/20/au-mexique-les-zapatistes-marchent-aux-cotes-des-familles-de-disparus_6823753_3210.html",
+   "pub": "2026-12-20T15:36:56+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/international/article/2026/12/20/au-mexique-les-zapatistes-marchent-aux-cotes-des-familles-de-disparus_6823753_3210.html"
+    }
+   ],
+   "order": 109
+  },
+  {
+   "id": "b-2026-12-21-5d7337a0",
+   "date": "2026-12-21",
+   "cat": "Paris",
+   "rub": "Paris",
+   "grp": "Paris",
+   "feed": "20minutes-paris",
+   "kind": "breve",
+   "title": "Paris et Île-de-France : Quelles perturbations prévoir pour la RATP et la SNCF cette semaine ?",
+   "body": "Du 21 au 27 décembre, plusieurs changements sont à prévoir sur les lignes de transport parisiennes et franciliennes. Faisons le point",
+   "source": "20 Minutes",
+   "url": "https://www.20minutes.fr/paris/4271193-20261220-paris-ile-france-perturbations-prevoir-ratp-sncf-semaine?at_medium=display&at_campaign=149",
+   "pub": "2026-12-20T20:54:47+00:00",
+   "sources": [
+    {
+     "name": "20 Minutes",
+     "url": "https://www.20minutes.fr/paris/4271193-20261220-paris-ile-france-perturbations-prevoir-ratp-sncf-semaine?at_medium=display&at_campaign=149"
+    }
+   ],
+   "order": 110
+  },
+  {
+   "id": "b-2026-12-21-a81412de",
+   "date": "2026-12-21",
+   "cat": "France",
+   "rub": "France",
+   "grp": "France",
+   "feed": "lemonde-politique",
+   "kind": "breve",
+   "title": "Sous Emmanuel Macron, une concentration du pouvoir et un mépris des institutions",
+   "body": "Alors que, pendant sa campagne en 2017, le chef de l’Etat avait promis un renouveau démocratique, il n’a cessé, depuis son accession à l’Elysée, de contourner le Parlement et d’utiliser tous les outils constitutionnels pour concentrer le pouvoir au sommet de l’Etat, dans une verticalité assumée.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/politique/article/2026/12/21/sous-emmanuel-macron-une-concentration-du-pouvoir-et-un-mepris-des-institutions_6823942_823448.html",
+   "pub": "2026-12-21T05:30:03+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/politique/article/2026/12/21/sous-emmanuel-macron-une-concentration-du-pouvoir-et-un-mepris-des-institutions_6823942_823448.html"
+    }
+   ],
+   "order": 112
+  },
+  {
+   "id": "b-2026-12-21-1f535a3c",
+   "date": "2026-12-21",
+   "cat": "Monde",
+   "rub": "Monde",
+   "grp": "Monde",
+   "feed": "figaro-international",
+   "kind": "breve",
+   "title": "Au cœur du Texas, la fronde des ranchers contre les autoroutes de l’électricité",
+   "body": "LA BASCULE DU TEXAS (2/4) - L’explosion de la demande d’électricité au Texas, alimentée par les industries gazières et pétrolières ainsi que le surgissement des data centers, a suscité un vent de révolte parmi les grands propriétaires terriens, souvent conservateurs.",
+   "source": "Le Figaro",
+   "url": "https://www.lefigaro.fr/international/au-coeur-du-texas-la-fronde-des-ranchers-contre-les-autoroutes-de-l-electricite-20261221",
+   "pub": "2026-12-21T06:00:00+01:00",
+   "sources": [
+    {
+     "name": "Le Figaro",
+     "url": "https://www.lefigaro.fr/international/au-coeur-du-texas-la-fronde-des-ranchers-contre-les-autoroutes-de-l-electricite-20261221"
+    }
+   ],
+   "order": 113
+  },
+  {
+   "id": "b-2026-12-21-3b16bcf3",
+   "date": "2026-12-21",
+   "cat": "Agenda",
+   "rub": "Paris",
+   "grp": "Agenda",
+   "feed": "sortiraparis",
+   "kind": "breve",
+   "title": "Le Noël sans fin de la famille Berger ce soir sur TF1, en deux parties",
+   "body": "François-Xavier Demaison joue un père coincé dans la même journée du 24 décembre dans Le Noël sans fin de la famille Berger, diffusé ce lundi 21 décembre 2026 sur TF1 à 21h10 puis à 22h00.",
+   "source": "Sortir à Paris",
+   "url": "https://www.sortiraparis.com/loisirs/cinema/articles/361555-le-noel-sans-fin-de-la-famille-berger-ce-soir-sur-tf1-en-deux-parties",
+   "pub": "2026-12-21T08:00:02+01:00",
+   "sources": [
+    {
+     "name": "Sortir à Paris",
+     "url": "https://www.sortiraparis.com/loisirs/cinema/articles/361555-le-noel-sans-fin-de-la-famille-berger-ce-soir-sur-tf1-en-deux-parties"
+    }
+   ],
+   "order": 114
+  },
+  {
+   "id": "b-2026-12-21-3b56dde4",
+   "date": "2026-12-21",
+   "cat": "France",
+   "rub": "France",
+   "grp": "France",
+   "feed": "lemonde-politique",
+   "kind": "breve",
+   "title": "Emmanuel Macron attendu lundi au Liban pour le traditionnel Noël des troupes, auprès du contingent français de la Finul",
+   "body": "Alors que la mission de la Force intérimaire des Nations unies au Liban, s’apprête à réduire sa présence au Liban, Paris défend un maintien temporaire des casques bleus dans une région sous haute tension.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/politique/article/2026/12/20/emmanuel-macron-attendu-lundi-au-liban-pour-le-traditionnel-noel-des-troupes-aupres-du-contingent-francais-de-la-finul_6823786_823448.html",
+   "pub": "2026-12-20T22:05:18+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/politique/article/2026/12/20/emmanuel-macron-attendu-lundi-au-liban-pour-le-traditionnel-noel-des-troupes-aupres-du-contingent-francais-de-la-finul_6823786_823448.html"
+    }
+   ],
+   "order": 116
+  },
+  {
+   "id": "b-2026-12-21-8e092d96",
+   "date": "2026-12-21",
+   "cat": "Monde",
+   "rub": "Monde",
+   "grp": "Monde",
+   "feed": "lemonde-international",
+   "kind": "breve",
+   "title": "Mykhaïlo Fedorov, ex-ministre de la défense ukrainien : « Nous vivons la dernière guerre faite par des humains »",
+   "body": "L’ancien ministre a créé une entreprise de défense financée par la société américaine Palantir, et demande à l’Europe de le rejoindre « dans cette aventure ». Il explique que « se déroulent de concert, au cœur du Vieux Continent, le conflit le plus technologique de l’histoire de l’humanité et la révolution de l’IA ».",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/international/article/2026/12/21/mykhailo-fedorov-ex-ministre-de-la-defense-ukrainien-nous-vivons-la-derniere-guerre-faite-par-des-humains_6823980_3210.html",
+   "pub": "2026-12-21T06:00:22+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/international/article/2026/12/21/mykhailo-fedorov-ex-ministre-de-la-defense-ukrainien-nous-vivons-la-derniere-guerre-faite-par-des-humains_6823980_3210.html"
+    }
+   ],
+   "order": 117
+  },
+  {
+   "id": "b-2026-12-21-9ed4b630",
+   "date": "2026-12-21",
+   "cat": "Paris",
+   "rub": "Paris",
+   "grp": "Paris",
+   "feed": "leparisien-paris",
+   "kind": "breve",
+   "title": "Cet atelier vitrail dans le Val-d’Oise attire 80 % de Parisiens : pourquoi les ateliers créatifs cartonnent en Île-de-France",
+   "body": "",
+   "source": "Le Parisien",
+   "url": "https://www.leparisien.fr/val-d-oise-95/cet-atelier-vitrail-dans-le-val-doise-attire-80-de-parisiens-pourquoi-les-ateliers-creatifs-cartonnent-en-ile-de-france-21-12-2026-SZQHBV3BDJD75PYJATY4TZJ3QQ.php",
+   "pub": "2026-12-21T12:00:00+01:00",
+   "sources": [
+    {
+     "name": "Le Parisien",
+     "url": "https://www.leparisien.fr/val-d-oise-95/cet-atelier-vitrail-dans-le-val-doise-attire-80-de-parisiens-pourquoi-les-ateliers-creatifs-cartonnent-en-ile-de-france-21-12-2026-SZQHBV3BDJD75PYJATY4TZJ3QQ.php"
+    }
+   ],
+   "order": 118
+  },
+  {
+   "id": "b-2026-12-21-a312e9c3",
+   "date": "2026-12-21",
+   "cat": "France",
+   "rub": "France",
+   "grp": "France",
+   "feed": "lemonde-politique",
+   "kind": "breve",
+   "title": "Election présidentielle 2027 : « Le système de parrainages ne saurait être réduit à une menace pour la démocratie tous les cinq ans »",
+   "body": "La dénonciation quasi systématique de la collecte des signatures par de nombreux candidats de tous bords politiques est une ressource qui permet de se poser en victime brimée par les appareils, analyse la sociologue Clémentine Belle Grenier, dans une tribune au « Monde ».",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/idees/article/2026/12/20/election-presidentielle-2027-le-systeme-de-parrainages-ne-saurait-etre-reduit-a-une-menace-pour-la-democratie-tous-les-cinq-ans_6823772_3232.html",
+   "pub": "2026-12-20T18:00:22+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/idees/article/2026/12/20/election-presidentielle-2027-le-systeme-de-parrainages-ne-saurait-etre-reduit-a-une-menace-pour-la-democratie-tous-les-cinq-ans_6823772_3232.html"
+    }
+   ],
+   "order": 120
+  },
+  {
+   "id": "b-2026-12-21-61151cc1",
+   "date": "2026-12-21",
+   "cat": "Monde",
+   "rub": "Monde",
+   "grp": "Monde",
+   "feed": "figaro-international",
+   "kind": "breve",
+   "title": "«Never Vance» : les ambitions présidentielles de JD Vance mises à l’épreuve après des huées lors d’un discours en Arizona",
+   "body": "Pressenti pour être candidat à la présidentielle de 2028, JD Vance est confronté à la colère d’une partie de la jeunesse conservatrice après la défaite des républicains aux élections de mi-mandat.",
+   "source": "Le Figaro",
+   "url": "https://www.lefigaro.fr/international/never-vance-les-ambitions-presidentielles-de-jd-vance-mises-a-l-epreuve-apres-des-huees-lors-d-un-discours-en-arizona-20261220",
+   "pub": "2026-12-21T00:12:07+01:00",
+   "sources": [
+    {
+     "name": "Le Figaro",
+     "url": "https://www.lefigaro.fr/international/never-vance-les-ambitions-presidentielles-de-jd-vance-mises-a-l-epreuve-apres-des-huees-lors-d-un-discours-en-arizona-20261220"
+    }
+   ],
+   "order": 121
+  },
+  {
+   "id": "b-2026-12-21-bc066eb1",
+   "date": "2026-12-21",
+   "cat": "Agenda",
+   "rub": "Paris",
+   "grp": "Agenda",
+   "feed": "sortiraparis",
+   "kind": "breve",
+   "title": "Rio Bravo ce soir sur Arte : John Wayne et Dean Martin face à un siège",
+   "body": "Arte programme Rio Bravo le lundi 21 décembre 2026 à 20h55 : John Wayne y joue un shérif assiégé après l’arrestation du frère d’un éleveur texan.",
+   "source": "Sortir à Paris",
+   "url": "https://www.sortiraparis.com/loisirs/cinema/articles/361188-rio-bravo-ce-soir-sur-arte-john-wayne-et-dean-martin-face-a-un-siege",
+   "pub": "2026-12-21T08:00:02+01:00",
+   "sources": [
+    {
+     "name": "Sortir à Paris",
+     "url": "https://www.sortiraparis.com/loisirs/cinema/articles/361188-rio-bravo-ce-soir-sur-arte-john-wayne-et-dean-martin-face-a-un-siege"
+    }
+   ],
+   "order": 122
+  },
+  {
+   "id": "b-2026-12-21-99499a0c",
+   "date": "2026-12-21",
+   "cat": "France",
+   "rub": "France",
+   "grp": "France",
+   "feed": "lemonde-politique",
+   "kind": "breve",
+   "title": "Plongée dans les facs occupées, où une jeunesse se politise et s’invente un autre monde : « Je ne savais pas qu’on pouvait s’éduquer comme ça »",
+   "body": "« A l’intérieur des facs occupées » (1/2). Pendant plusieurs semaines, « Le Monde » a pu se rendre sur plusieurs « occupations », lancées sur des campus universitaires, comme Jussieu, Nanterre, Paris 8 ou Paris Cité, où des étudiants ont vécu nuit et jour en autonomie.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/societe/article/2026/12/20/plongee-dans-les-facs-occupees-ou-une-jeunesse-se-politise-et-s-invente-un-autre-monde-je-ne-savais-pas-qu-on-pouvait-s-eduquer-comme-ca_6823770_3224.html",
+   "pub": "2026-12-20T18:00:00+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/societe/article/2026/12/20/plongee-dans-les-facs-occupees-ou-une-jeunesse-se-politise-et-s-invente-un-autre-monde-je-ne-savais-pas-qu-on-pouvait-s-eduquer-comme-ca_6823770_3224.html"
+    }
+   ],
+   "order": 124
+  },
+  {
+   "id": "b-2026-12-21-ada1cb77",
+   "date": "2026-12-21",
+   "cat": "Monde",
+   "rub": "Monde",
+   "grp": "Monde",
+   "feed": "lemonde-international",
+   "kind": "breve",
+   "title": "« Trump, le début de la fin » (1/7) : Donald Trump, un Américain comme les autres",
+   "body": "Huit journalistes du « Monde » décryptent l’ère Trump en podcast. Dans ce premier épisode, l’éditorialiste Alain Frachon tente de répondre à une question essentielle : qui est vraiment Donald Trump ?",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/podcasts/article/2026/12/21/trump-le-debut-de-la-fin-1-7-donald-trump-un-americain-comme-les-autres_6823911_5463015.html",
+   "pub": "2026-12-21T05:00:26+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/podcasts/article/2026/12/21/trump-le-debut-de-la-fin-1-7-donald-trump-un-americain-comme-les-autres_6823911_5463015.html"
+    }
+   ],
+   "order": 125
+  },
+  {
+   "id": "b-2026-12-21-9f30f399",
+   "date": "2026-12-21",
+   "cat": "Monde",
+   "rub": "Monde",
+   "grp": "Monde",
+   "feed": "figaro-international",
+   "kind": "breve",
+   "title": "En Israël, l’espoir d’une nouvelle ère politique ne va pas jusqu’au rêve de paix : le récit de l’envoyé spécial du Figaro",
+   "body": "Le remplacement de Benyamin Netanyahou par Gadi Eisenkot au poste de premier ministre nourrit les attentes de la société israélienne sur un retour à l’état de droit. Mais les défis sécuritaires restent les mêmes et le pays n’est pas prêt à baisser la garde.",
+   "source": "Le Figaro",
+   "url": "https://www.lefigaro.fr/international/en-israel-l-espoir-d-une-nouvelle-ere-politique-ne-va-pas-jusqu-au-reve-de-paix-le-recit-de-l-envoye-special-du-figaro-20261220",
+   "pub": "2026-12-20T21:15:40+01:00",
+   "sources": [
+    {
+     "name": "Le Figaro",
+     "url": "https://www.lefigaro.fr/international/en-israel-l-espoir-d-une-nouvelle-ere-politique-ne-va-pas-jusqu-au-reve-de-paix-le-recit-de-l-envoye-special-du-figaro-20261220"
+    }
+   ],
+   "order": 129
+  },
+  {
+   "id": "b-2026-12-21-5fddae55",
+   "date": "2026-12-21",
+   "cat": "Monde",
+   "rub": "Monde",
+   "grp": "Monde",
+   "feed": "lemonde-international",
+   "kind": "breve",
+   "title": "Le sort d’Eleni, retraitée de 91 ans expulsée de son logement, émeut la Grèce",
+   "body": "Chassée de son appartement alors qu’elle dormait, Eleni Vasilaki a trouvé refuge dans un centre municipal pour sans-abri avant d’être prise en charge par une fondation privée. Son histoire, qui a suscité l’indignation, fait écho à celle de Maria del Carmen Abascal en Espagne.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/international/article/2026/12/21/le-sort-d-eleni-retraitee-de-91-ans-expulsee-de-son-logement-emeut-la-grece_6823876_3210.html",
+   "pub": "2026-12-21T04:30:09+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/international/article/2026/12/21/le-sort-d-eleni-retraitee-de-91-ans-expulsee-de-son-logement-emeut-la-grece_6823876_3210.html"
+    }
+   ],
+   "order": 133
+  }
+ ]
+}
