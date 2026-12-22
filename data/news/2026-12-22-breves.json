@@ -1,0 +1,257 @@
+{
+ "date": "2026-12-22",
+ "items": [
+  {
+   "id": "b-2026-12-22-c3fdb61f",
+   "date": "2026-12-22",
+   "cat": "France",
+   "rub": "France",
+   "grp": "France",
+   "feed": "lemonde-politique",
+   "kind": "breve",
+   "title": "Après la hausse de la TVA, Canal+ ouvre la voie à une remise en cause des accords de financement du cinéma",
+   "body": "Dans une lettre datée du lundi 21 décembre, le groupe de Vincent Bolloré donne rendez-vous aux organisations professionnelles du septième art en janvier, et pourrait revenir sur ses engagements d’investir 980 millions d’euros sur la période 2028-2032.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/21/apres-la-hausse-de-la-tva-canal-ouvre-la-voie-a-une-remise-en-cause-des-accords-de-financement-du-cinema_6824136_3234.html",
+   "pub": "2026-12-21T22:16:04+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/economie/article/2026/12/21/apres-la-hausse-de-la-tva-canal-ouvre-la-voie-a-une-remise-en-cause-des-accords-de-financement-du-cinema_6824136_3234.html"
+    }
+   ],
+   "order": 100
+  },
+  {
+   "id": "b-2026-12-22-32956dbf",
+   "date": "2026-12-22",
+   "cat": "Monde",
+   "rub": "Monde",
+   "grp": "Monde",
+   "feed": "lemonde-international",
+   "kind": "breve",
+   "title": "Le Congrès américain approuve des restrictions sur l’exportation de puces informatiques ; Pékin promet une réponse « vigoureuse »",
+   "body": "Les mesures prises par les parlementaires américains risquent de raviver les tensions entre les deux premières économies mondiales, tandis qu’elles sont aussi critiquées par les alliés européens. Le projet de loi doit encore être promulgué par Donald Trump.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/international/article/2026/12/22/le-congres-americain-approuve-des-restrictions-sur-l-exportation-de-puces-informatiques-pekin-promet-une-reponse-vigoureuse_6824140_3210.html",
+   "pub": "2026-12-22T00:09:40+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/international/article/2026/12/22/le-congres-americain-approuve-des-restrictions-sur-l-exportation-de-puces-informatiques-pekin-promet-une-reponse-vigoureuse_6824140_3210.html"
+    }
+   ],
+   "order": 101
+  },
+  {
+   "id": "b-2026-12-22-e114f51d",
+   "date": "2026-12-22",
+   "cat": "Paris",
+   "rub": "Paris",
+   "grp": "Paris",
+   "feed": "actu-paris",
+   "kind": "breve",
+   "title": "Tout commence par une photo de hérisson sur Facebook : une retraitée escroquée réclame 610 000 euros à sa banque",
+   "body": "Victime de plusieurs escrocs, une retraitée reprochait à BNP Paribas son manque de vigilance. Le tribunal judiciaire de Paris a rejeté toutes ses demandes.",
+   "source": "actu.fr",
+   "url": "https://actu.fr/ile-de-france/paris_75056/tout-commence-par-une-photo-de-herisson-sur-facebook-une-retraitee-escroquee-reclame-610-000-euros-a-sa-banque_65206837.html",
+   "pub": "2026-12-21T21:06:01+01:00",
+   "sources": [
+    {
+     "name": "actu.fr",
+     "url": "https://actu.fr/ile-de-france/paris_75056/tout-commence-par-une-photo-de-herisson-sur-facebook-une-retraitee-escroquee-reclame-610-000-euros-a-sa-banque_65206837.html"
+    }
+   ],
+   "order": 102
+  },
+  {
+   "id": "b-2026-12-22-eda1f8b4",
+   "date": "2026-12-22",
+   "cat": "France",
+   "rub": "France",
+   "grp": "France",
+   "feed": "franceinfo-politique",
+   "kind": "breve",
+   "title": "Projet d'attentat déjoué : ce que l'on sait des deux jeunes suspects arrêtés",
+   "body": "Deux adolescents de 17 et 18 ans ont été arrêtés dans le cadre d'une enquête pour un attentat déjoué. Selon le parquet national antiterroriste, ils auraient ciblé plusieurs lieux, dont le siège de La France insoumise, des mosquées et des synagogues. Ils pourraient appartenir à la mouvance du nihilisme violent.",
+   "source": "franceinfo",
+   "url": "https://www.franceinfo.fr/politique/projet-d-attentat-dejoue-ce-que-l-on-sait-des-deux-jeunes-suspects-arretes_8339108.html#xtor=RSS-3-%5Bpolitique%5D",
+   "pub": "2026-12-21T23:28:19+01:00",
+   "sources": [
+    {
+     "name": "franceinfo",
+     "url": "https://www.franceinfo.fr/politique/projet-d-attentat-dejoue-ce-que-l-on-sait-des-deux-jeunes-suspects-arretes_8339108.html#xtor=RSS-3-%5Bpolitique%5D"
+    }
+   ],
+   "order": 104
+  },
+  {
+   "id": "b-2026-12-22-2af5c4cf",
+   "date": "2026-12-22",
+   "cat": "Afrique",
+   "rub": "Monde",
+   "grp": "Afrique",
+   "feed": "lemonde-afrique",
+   "kind": "breve",
+   "title": "Israël nomme son premier ambassadeur au Maroc, après une mesure similaire de Rabat",
+   "body": "Meir Cohen, ancien ministre et natif du Maroc, prendra ses fonctions à Rabat mi-2027, a annoncé le chef de la diplomatie israélienne, Yaïr Lapid.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/afrique/article/2026/12/21/israel-nomme-son-premier-ambassadeur-au-maroc-apres-une-mesure-similaire-de-rabat_6824086_3212.html",
+   "pub": "2026-12-21T15:01:17+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/afrique/article/2026/12/21/israel-nomme-son-premier-ambassadeur-au-maroc-apres-une-mesure-similaire-de-rabat_6824086_3212.html"
+    }
+   ],
+   "order": 105
+  },
+  {
+   "id": "b-2026-12-22-6f834435",
+   "date": "2026-12-22",
+   "cat": "Agenda",
+   "rub": "Paris",
+   "grp": "Agenda",
+   "feed": "qfap",
+   "kind": "breve",
+   "title": "Jeremy Hinnekens Trio",
+   "body": "Le mardi 22 décembre 2026 · de 20h30 à 23h00 · Le Melville, Paris 8e · payant. Jazz Traditionnel & Éclatant",
+   "source": "Que faire à Paris",
+   "url": "https://www.paris.fr/evenements/jeremy-hinnekens-trio-129541",
+   "pub": "",
+   "sources": [
+    {
+     "name": "Que faire à Paris",
+     "url": "https://www.paris.fr/evenements/jeremy-hinnekens-trio-129541"
+    }
+   ],
+   "order": 106
+  },
+  {
+   "id": "b-2026-12-22-55f5729e",
+   "date": "2026-12-22",
+   "cat": "France",
+   "rub": "France",
+   "grp": "France",
+   "feed": "f24-france",
+   "kind": "breve",
+   "title": "Un marché de Noël a-t-il été attaqué en France lors des manifestations du 19 décembre ?",
+   "body": "À la suite des mobilisations du samedi 19 décembre, une vidéo montrant des installations de Noël incendiées ont circulé sur les réseaux sociaux. Si des utilisateurs affirment que ces images sont tournées en France, elles ont en réalité été captées dans un autre pays d’Europe.",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/france/20261221-march%C3%A9-de-no%C3%ABl-a-t-il-%C3%A9t%C3%A9-attaqu%C3%A9-france-manifestations-19-d%C3%A9cembre-intox",
+   "pub": "2026-12-21T19:34:22+00:00",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/fr/france/20261221-march%C3%A9-de-no%C3%ABl-a-t-il-%C3%A9t%C3%A9-attaqu%C3%A9-france-manifestations-19-d%C3%A9cembre-intox"
+    }
+   ],
+   "order": 108
+  },
+  {
+   "id": "b-2026-12-22-c6642ccd",
+   "date": "2026-12-22",
+   "cat": "Asie",
+   "rub": "Monde",
+   "grp": "Asie",
+   "feed": "lemonde-asie",
+   "kind": "breve",
+   "title": "En Azerbaïdjan, mort en prison d’un journaliste incarcéré depuis deux ans dans le cadre d’une campagne de répression",
+   "body": "La mort de Natig Javadli relance les appels d’ONG à enquêter sur les conditions de détention des journalistes en Azerbaïdjan, où la répression contre la presse indépendante s’intensifie.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/international/article/2026/12/21/en-azerbaidjan-mort-en-prison-d-un-journaliste-incarcere-depuis-deux-ans-dans-le-cadre-d-une-campagne-de-repression_6824081_3210.html",
+   "pub": "2026-12-21T14:18:22+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/international/article/2026/12/21/en-azerbaidjan-mort-en-prison-d-un-journaliste-incarcere-depuis-deux-ans-dans-le-cadre-d-une-campagne-de-repression_6824081_3210.html"
+    }
+   ],
+   "order": 109
+  },
+  {
+   "id": "b-2026-12-22-6ef0bde8",
+   "date": "2026-12-22",
+   "cat": "Paris",
+   "rub": "Paris",
+   "grp": "Paris",
+   "feed": "france3-paris",
+   "kind": "breve",
+   "title": "Chutes en série aux championnats de France d’athlétisme à Vincennes : la Fédération reconnaît des \"dysfonctionnements importants\" et présente ses excuses",
+   "body": "Après les nombreuses chutes survenues au départ du 5 km des championnats de France, organisés samedi à Vincennes (Val-de-Marne), la Fédération française d’athlétisme (FFA) reconnaît des défaillances dans l’organisation de l’épreuve. Elle assume sa responsabilité et présente ses excuses aux athlètes blessés.",
+   "source": "France 3 Paris",
+   "url": "https://france3-regions.franceinfo.fr/paris-ile-de-france/val-de-marne/chutes-en-serie-aux-championnats-de-france-d-athletisme-a-vincennes-la-federation-reconnait-des-dysfonctionnements-importants-et-presente-ses-excuses-3469916.html",
+   "pub": "2026-12-21T19:17:46+01:00",
+   "sources": [
+    {
+     "name": "France 3 Paris",
+     "url": "https://france3-regions.franceinfo.fr/paris-ile-de-france/val-de-marne/chutes-en-serie-aux-championnats-de-france-d-athletisme-a-vincennes-la-federation-reconnait-des-dysfonctionnements-importants-et-presente-ses-excuses-3469916.html"
+    }
+   ],
+   "order": 110
+  },
+  {
+   "id": "b-2026-12-22-d4123019",
+   "date": "2026-12-22",
+   "cat": "France",
+   "rub": "France",
+   "grp": "France",
+   "feed": "figaro-politique",
+   "kind": "breve",
+   "title": "Guillaume Tabard : «Pour Macron, la Corse en guise de conclusion ?»",
+   "body": "CONTRE-POINT - Mais avant de songer aux cinq années à venir, Emmanuel Macron se soucie des cinq mois qu’il lui reste à accomplir à l’Élysée.",
+   "source": "Le Figaro",
+   "url": "https://www.lefigaro.fr/politique/guillaume-tabard-pour-macron-la-corse-en-guise-de-conclusion-20261221",
+   "pub": "2026-12-21T19:00:00+01:00",
+   "sources": [
+    {
+     "name": "Le Figaro",
+     "url": "https://www.lefigaro.fr/politique/guillaume-tabard-pour-macron-la-corse-en-guise-de-conclusion-20261221"
+    }
+   ],
+   "order": 112
+  },
+  {
+   "id": "b-2026-12-22-6929a961",
+   "date": "2026-12-22",
+   "cat": "Amériques",
+   "rub": "Monde",
+   "grp": "Amériques",
+   "feed": "lemonde-ameriques",
+   "kind": "breve",
+   "title": "En Equateur, 19 personnes sont mortes à San Vicente, victimes d’inondations liées au phénomène El Niño",
+   "body": "Ce bilan porte à 85 le nombre de morts en Equateur depuis que les autorités ont déclaré l’alerte dans le pays, à la fin d’août, en raison de l’épisode d’El Niño le plus intense jamais observé.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/planete/article/2026/12/21/en-equateur-19-personnes-sont-mortes-a-san-vicente-victimes-d-inondations-liees-au-phenomene-el-nino_6824046_3244.html",
+   "pub": "2026-12-21T08:36:39+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/planete/article/2026/12/21/en-equateur-19-personnes-sont-mortes-a-san-vicente-victimes-d-inondations-liees-au-phenomene-el-nino_6824046_3244.html"
+    }
+   ],
+   "order": 113
+  },
+  {
+   "id": "b-2026-12-22-9d62d51f",
+   "date": "2026-12-22",
+   "cat": "Europe",
+   "rub": "Monde",
+   "grp": "Europe",
+   "feed": "f24-europe",
+   "kind": "breve",
+   "title": "Explosion en Serbie : une enquête internationale pour redonner confiance dans la justice et en l'UE",
+   "body": "Après une catastrophe industrielle d'une ampleur inégalée à Baric, la Serbie accueille une équipe d'enquêteurs européens lundi, alors que les renseignements américains ont accusé la Russie d'avoir saboté une usine d'explosifs. L'événement a ravivé le souvenir du drame de la gare de Novi Sad en 2022, dans un pays qui vient d'écarter du pouvoir l'ex-président prorusse Aleksandar Vucic et s'apprête à élire un nouveau chef d'État fin décembre.",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/europe/20261221-explosion-serbie-enqu%C3%AAte-internationale-pour-redonner-confiance-justice-et-union-europeenne-ue-russie",
+   "pub": "2026-12-21T20:02:51+00:00",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/fr/europe/20261221-explosion-serbie-enqu%C3%AAte-internationale-pour-redonner-confiance-justice-et-union-europeenne-ue-russie"
+    }
+   ],
+   "order": 117
+  }
+ ]
+}
