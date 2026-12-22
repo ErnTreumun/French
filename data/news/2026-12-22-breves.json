@@ -149,6 +149,27 @@
    "order": 106
   },
   {
+   "id": "b-2026-12-22-d92847dd",
+   "date": "2026-12-22",
+   "cat": "Sciences",
+   "rub": "Sciences",
+   "grp": "Sciences",
+   "feed": "lemonde-sciences",
+   "kind": "breve",
+   "title": "A Grenoble, l’université développe un outil d’intelligence artificielle pour aider les juges",
+   "body": "Lancé en 2025, le projet a pour objectif de bâtir un système performant et sécurisé pour assister les magistrats dans la rédaction de leurs décisions.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/sciences/article/2026/12/22/a-grenoble-l-universite-developpe-un-outil-d-intelligence-artificielle-pour-aider-les-juges_6824486_1650684.html",
+   "pub": "2026-12-22T11:00:03+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/sciences/article/2026/12/22/a-grenoble-l-universite-developpe-un-outil-d-intelligence-artificielle-pour-aider-les-juges_6824486_1650684.html"
+    }
+   ],
+   "order": 107
+  },
+  {
    "id": "b-2026-12-22-55f5729e",
    "date": "2026-12-22",
    "cat": "France",
@@ -443,6 +464,48 @@
    "order": 125
   },
   {
+   "id": "b-2026-12-22-011ede26",
+   "date": "2026-12-22",
+   "cat": "Paris",
+   "rub": "Paris",
+   "grp": "Paris",
+   "feed": "leparisien-paris",
+   "kind": "breve",
+   "title": "Le président du Comité Champs-Élysées se félicite du retour du marché de Noël : « Il y avait un besoin »",
+   "body": "",
+   "source": "Le Parisien",
+   "url": "https://www.leparisien.fr/paris-75/le-president-du-comite-champs-elysees-se-felicite-du-retour-du-marche-de-noel-il-y-avait-un-besoin-22-12-2026-GFGIHF32JRGIDFPPZL3YZDKIKM.php",
+   "pub": "2026-12-22T12:00:00+01:00",
+   "sources": [
+    {
+     "name": "Le Parisien",
+     "url": "https://www.leparisien.fr/paris-75/le-president-du-comite-champs-elysees-se-felicite-du-retour-du-marche-de-noel-il-y-avait-un-besoin-22-12-2026-GFGIHF32JRGIDFPPZL3YZDKIKM.php"
+    }
+   ],
+   "order": 126
+  },
+  {
+   "id": "b-2026-12-22-c6c54d5f",
+   "date": "2026-12-22",
+   "cat": "France",
+   "rub": "France",
+   "grp": "France",
+   "feed": "figaro-politique",
+   "kind": "breve",
+   "title": "« Ceux qui s’attendent à un premier ministre d’affaires courantes vont être déçus » : à Matignon, la dernière ligne droite de Sébastien Lecornu",
+   "body": "DÉCRYPTAGE - Bien parti pour rester en poste jusqu’à la fin du mandat, le chef du gouvernement devrait devenir le plus pérenne du second quinquennat d’Emmanuel Macron. Avant de s’envoler pour la Guyane, il a défini son programme de rentrée.",
+   "source": "Le Figaro",
+   "url": "https://www.lefigaro.fr/politique/ceux-qui-s-attendent-a-un-premier-ministre-d-affaires-courantes-vont-etre-decus-a-matignon-la-derniere-ligne-droite-de-lecornu-20261221",
+   "pub": "2026-12-21T17:07:35+01:00",
+   "sources": [
+    {
+     "name": "Le Figaro",
+     "url": "https://www.lefigaro.fr/politique/ceux-qui-s-attendent-a-un-premier-ministre-d-affaires-courantes-vont-etre-decus-a-matignon-la-derniere-ligne-droite-de-lecornu-20261221"
+    }
+   ],
+   "order": 128
+  },
+  {
    "id": "b-2026-12-22-563980c3",
    "date": "2026-12-22",
    "cat": "Amériques",
@@ -464,6 +527,48 @@
    "order": 129
   },
   {
+   "id": "b-2026-12-22-6cf6d1e1",
+   "date": "2026-12-22",
+   "cat": "Agenda",
+   "rub": "Paris",
+   "grp": "Agenda",
+   "feed": "sortiraparis",
+   "kind": "breve",
+   "title": "L'Opéra Garnier à Paris, l'un des plus beaux monuments de la capitale",
+   "body": "L'Opéra Garnier fait partie des monuments incontournables de Paris. Imaginé par l'architecte Charles Garnier, ce palais au style éclectique attire les amateurs de ballet et les passionnés d'Histoire.",
+   "source": "Sortir à Paris",
+   "url": "https://www.sortiraparis.com/arts-culture/histoire-patrimoine/articles/222127-l-opera-garnier-a-paris-l-un-des-plus-beaux-monuments-de-la-capitale",
+   "pub": "2026-12-22T12:04:07+01:00",
+   "sources": [
+    {
+     "name": "Sortir à Paris",
+     "url": "https://www.sortiraparis.com/arts-culture/histoire-patrimoine/articles/222127-l-opera-garnier-a-paris-l-un-des-plus-beaux-monuments-de-la-capitale"
+    }
+   ],
+   "order": 130
+  },
+  {
+   "id": "b-2026-12-22-0c92d0ed",
+   "date": "2026-12-22",
+   "cat": "France",
+   "rub": "France",
+   "grp": "France",
+   "feed": "lemonde-politique",
+   "kind": "breve",
+   "title": "« L’extrême droite n’aura besoin ni d’une grande loi ni d’une majorité absolue pour mettre l’institution universitaire au pas »",
+   "body": "Exsangues et dépendantes de financements révocables, les universités françaises sont très exposées aux ingérences politiques, observent, dans une tribune au « Monde », le député écologiste de Paris Pouria Amirshahi et l’universitaire Yoann Bazin, cofondateurs de l’association La Digue.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/idees/article/2026/12/22/l-extreme-droite-n-aura-besoin-ni-d-une-grande-loi-ni-d-une-majorite-absolue-pour-mettre-l-institution-universitaire-au-pas_6824487_3232.html",
+   "pub": "2026-12-22T11:00:01+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/idees/article/2026/12/22/l-extreme-droite-n-aura-besoin-ni-d-une-grande-loi-ni-d-une-majorite-absolue-pour-mettre-l-institution-universitaire-au-pas_6824487_3232.html"
+    }
+   ],
+   "order": 132
+  },
+  {
    "id": "b-2026-12-22-b914b31a",
    "date": "2026-12-22",
    "cat": "Monde",
@@ -483,6 +588,132 @@
     }
    ],
    "order": 133
+  },
+  {
+   "id": "b-2026-12-22-65585a28",
+   "date": "2026-12-22",
+   "cat": "Paris",
+   "rub": "Paris",
+   "grp": "Paris",
+   "feed": "actu-paris",
+   "kind": "breve",
+   "title": "Une manifestation pour célébrer le dernier anniversaire d'Emmanuel Macron à la tête de la France dégénère à Châtelet",
+   "body": "Plusieurs manifestants se sont rassemblés spontanément dans les rues de Paris pour célébrer le 49e et dernier anniversaire d'Emmanuel Macron à la tête de la présidence.",
+   "source": "actu.fr",
+   "url": "https://actu.fr/ile-de-france/paris_75056/une-manifestation-pour-celebrer-le-dernier-anniversaire-d-emmanuel-macron-a-la-tete-de-la-france-degenere-a-chatelet_65210607.html",
+   "pub": "2026-12-22T12:16:01+01:00",
+   "sources": [
+    {
+     "name": "actu.fr",
+     "url": "https://actu.fr/ile-de-france/paris_75056/une-manifestation-pour-celebrer-le-dernier-anniversaire-d-emmanuel-macron-a-la-tete-de-la-france-degenere-a-chatelet_65210607.html"
+    }
+   ],
+   "order": 134
+  },
+  {
+   "id": "b-2026-12-22-7d42f960",
+   "date": "2026-12-22",
+   "cat": "France",
+   "rub": "France",
+   "grp": "France",
+   "feed": "franceinfo-politique",
+   "kind": "breve",
+   "title": "Bruno Le Maire renonce à se présenter à la présidentielle et salue certaines positions de David Lisnard",
+   "body": "L'ancien ministre de l'Economie n'a pas pour autant apporté son soutien au candidat de Nouvelle Energie et lui adresse quelques critiques, estimant notamment qu'il ne peut y avoir \"aucune ambiguïté par rapport à l'extrême droite\".",
+   "source": "franceinfo",
+   "url": "https://www.franceinfo.fr/elections/bruno-le-maire-renonce-a-la-presidentielle-et-defend-les-positions-de-david-lisnard_8339750.html#xtor=RSS-3-%5Bpolitique%5D",
+   "pub": "2026-12-22T10:17:24+01:00",
+   "sources": [
+    {
+     "name": "franceinfo",
+     "url": "https://www.franceinfo.fr/elections/bruno-le-maire-renonce-a-la-presidentielle-et-defend-les-positions-de-david-lisnard_8339750.html#xtor=RSS-3-%5Bpolitique%5D"
+    }
+   ],
+   "order": 136
+  },
+  {
+   "id": "b-2026-12-22-c3ae5895",
+   "date": "2026-12-22",
+   "cat": "Europe",
+   "rub": "Monde",
+   "grp": "Europe",
+   "feed": "f24-europe",
+   "kind": "breve",
+   "title": "\"On plaisante sur le fait de mourir en dansant\" : à Kiev, la techno aide Daryna à vivre avec la guerre",
+   "body": "Daryna, 25 ans, est journaliste spécialisée en cybersécurité. Mélomane, elle a découvert la techno après l'invasion russe à grande échelle de l'Ukraine. Cette musique lui permet de mieux vivre ses émotions et de faire partie d'une communauté, notamment celle du K41, club mythique de Kiev. France 24 l'a rencontrée au festival Laboratorium à Kiev. Portraits de raveurs ukrainiens 2/3.",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/europe/20261222-ukraine-guerre-russie-techno-kiev-mourir-dansant-daryna-rave",
+   "pub": "2026-12-22T06:19:23+00:00",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/fr/europe/20261222-ukraine-guerre-russie-techno-kiev-mourir-dansant-daryna-rave"
+    }
+   ],
+   "order": 137
+  },
+  {
+   "id": "b-2026-12-22-30d709bd",
+   "date": "2026-12-22",
+   "cat": "Monde",
+   "rub": "Monde",
+   "grp": "Monde",
+   "feed": "figaro-international",
+   "kind": "breve",
+   "title": "« Une fois qu’ils avaient tout pris, ils ont fouetté les gens et leur ont tiré dessus » : Souk Libya, ancien bastion des FSR et miroir d’un Soudan fragmenté",
+   "body": "REPORTAGE - À l’ouest de Khartoum, le plus grand marché de gros du pays a retrouvé une partie de son activité depuis la reprise de la capitale aux rebelles des Forces de soutien rapide par l’armée. Mais la guerre a fermé les routes commerciales qui faisaient sa prospérité.",
+   "source": "Le Figaro",
+   "url": "https://www.lefigaro.fr/international/une-fois-qu-ils-avaient-tout-pris-ils-ont-fouette-les-gens-et-leur-ont-tire-dessus-souk-libya-ancien-bastion-des-fsr-et-miroir-d-un-soudan-fragmente-20261222",
+   "pub": "2026-12-22T12:00:00+01:00",
+   "sources": [
+    {
+     "name": "Le Figaro",
+     "url": "https://www.lefigaro.fr/international/une-fois-qu-ils-avaient-tout-pris-ils-ont-fouette-les-gens-et-leur-ont-tire-dessus-souk-libya-ancien-bastion-des-fsr-et-miroir-d-un-soudan-fragmente-20261222"
+    }
+   ],
+   "order": 141
+  },
+  {
+   "id": "b-2026-12-22-7bb0c9ab",
+   "date": "2026-12-22",
+   "cat": "Afrique",
+   "rub": "Monde",
+   "grp": "Afrique",
+   "feed": "lemonde-afrique",
+   "kind": "breve",
+   "title": "La juge kényane Njoki Ndungu élue à la Cour pénale internationale, dix ans après l’abandon des poursuites contre le président William Ruto",
+   "body": "La juge de la Cour suprême du Kenya doit prendre ses fonctions en 2027 au sein d’une institution fragilisée par les tensions internationales. Deuxième magistrate kényane à être élue à la CPI, elle a bénéficié du soutien diplomatique de Nairobi.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/afrique/article/2026/12/21/la-juge-kenyane-njoki-ndungu-elue-a-la-cour-penale-internationale-dix-ans-apres-l-abandon-des-poursuites-contre-le-president-william-ruto_6824122_3212.html",
+   "pub": "2026-12-21T19:00:03+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/afrique/article/2026/12/21/la-juge-kenyane-njoki-ndungu-elue-a-la-cour-penale-internationale-dix-ans-apres-l-abandon-des-poursuites-contre-le-president-william-ruto_6824122_3212.html"
+    }
+   ],
+   "order": 145
+  },
+  {
+   "id": "b-2026-12-22-5258dab2",
+   "date": "2026-12-22",
+   "cat": "Asie",
+   "rub": "Monde",
+   "grp": "Asie",
+   "feed": "lemonde-asie",
+   "kind": "breve",
+   "title": "En Indonésie, une saison d’incendies hors norme, amplifiés par El Niño, aux lourdes conséquences sanitaires",
+   "body": "Après les feux massifs qui ont touché particulièrement l’île de Bornéo, de juillet à novembre, des villes sont maintenant frappées par des inondations facilitées par la combustion de la végétation.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/planete/article/2026/12/22/en-indonesie-une-saison-d-incendies-hors-norme-amplifies-par-el-nino-aux-lourdes-consequences-sanitaires_6824306_3244.html",
+   "pub": "2026-12-22T05:00:09+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/planete/article/2026/12/22/en-indonesie-une-saison-d-incendies-hors-norme-amplifies-par-el-nino-aux-lourdes-consequences-sanitaires_6824306_3244.html"
+    }
+   ],
+   "order": 149
   }
  ]
 }
