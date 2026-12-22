@@ -65,6 +65,27 @@
    "order": 102
   },
   {
+   "id": "b-2026-12-22-6ce000ff",
+   "date": "2026-12-22",
+   "cat": "Sciences",
+   "rub": "Sciences",
+   "grp": "Sciences",
+   "feed": "lemonde-sciences",
+   "kind": "breve",
+   "title": "SpaceX récupère le premier étage de Starship, et attend le retour du vaisseau",
+   "body": "L’entreprise américaine avait échoué, en novembre, à rattraper le propulseur de sa fusée, mais était parvenue à récupérer le deuxième étage. Elle réalisera une prouesse technique et décisive si elle remplit les deux objectifs lors de la même mission.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/sciences/article/2026/12/22/spacex-franchit-une-etape-historique-en-recuperant-le-premier-etage-de-sa-fusee-dont-elle-attend-a-present-le-retour_6824470_1650684.html",
+   "pub": "2026-12-22T07:06:28+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/sciences/article/2026/12/22/spacex-franchit-une-etape-historique-en-recuperant-le-premier-etage-de-sa-fusee-dont-elle-attend-a-present-le-retour_6824470_1650684.html"
+    }
+   ],
+   "order": 103
+  },
+  {
    "id": "b-2026-12-22-eda1f8b4",
    "date": "2026-12-22",
    "cat": "France",
@@ -233,6 +254,48 @@
    "order": 113
   },
   {
+   "id": "b-2026-12-22-242eb60a",
+   "date": "2026-12-22",
+   "cat": "Agenda",
+   "rub": "Paris",
+   "grp": "Agenda",
+   "feed": "sortiraparis",
+   "kind": "breve",
+   "title": "Les cerfs-volants de Sanjo : cette tradition vivante mise à l'honneur à la Maison de la culture du Japon",
+   "body": "Ce printemps, la Maion de la culture du Japon à Paris vous raconte l'histoire des cerfs-volants de Sanjo à travers une exposition inédite et gratuite ! Rendez-vous du 23 mars au 17 avril 2027 pour découvrir cette ancienne tradition locale qui remonte à 1692.",
+   "source": "Sortir à Paris",
+   "url": "https://www.sortiraparis.com/arts-culture/exposition/articles/361962-les-cerfs-volants-de-sanjo-cette-tradition-vivante-mise-a-l-honneur-a-la-maison-de-la-culture-du-japon",
+   "pub": "2026-12-22T07:58:23+01:00",
+   "sources": [
+    {
+     "name": "Sortir à Paris",
+     "url": "https://www.sortiraparis.com/arts-culture/exposition/articles/361962-les-cerfs-volants-de-sanjo-cette-tradition-vivante-mise-a-l-honneur-a-la-maison-de-la-culture-du-japon"
+    }
+   ],
+   "order": 114
+  },
+  {
+   "id": "b-2026-12-22-2ca8e74c",
+   "date": "2026-12-22",
+   "cat": "France",
+   "rub": "France",
+   "grp": "France",
+   "feed": "lemonde-politique",
+   "kind": "breve",
+   "title": "Emmanuel Macron et la politique de l’offre, de la « grande transformation » au sentiment de gâchis",
+   "body": "Le chef de l’Etat, arrivé au pouvoir en 2017 sur la promesse d’une politique pro-entreprises, n’est pas parvenu à obtenir les résultats économiques espérés.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/politique/article/2026/12/22/emmanuel-macron-et-la-politique-de-l-offre-de-la-grande-transformation-au-sentiment-de-gachis_6824409_823448.html",
+   "pub": "2026-12-22T06:00:27+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/politique/article/2026/12/22/emmanuel-macron-et-la-politique-de-l-offre-de-la-grande-transformation-au-sentiment-de-gachis_6824409_823448.html"
+    }
+   ],
+   "order": 116
+  },
+  {
    "id": "b-2026-12-22-9d62d51f",
    "date": "2026-12-22",
    "cat": "Europe",
@@ -252,6 +315,174 @@
     }
    ],
    "order": 117
+  },
+  {
+   "id": "b-2026-12-22-c45bed3d",
+   "date": "2026-12-22",
+   "cat": "Paris",
+   "rub": "Paris",
+   "grp": "Paris",
+   "feed": "20minutes-paris",
+   "kind": "breve",
+   "title": "Violences sexuelles dans l’Eglise : Des victimes demandent au pape de ne pas nommer cardinal l’archevêque de Paris",
+   "body": "Des victimes de violences sexuelles demandent au pape Léon XIV de renoncer à nommer cardinal l’archevêque de Paris Mgr Laurent Ulrich. Ils lui reprochent de sa gestion de l’affaire Jacques Delfosse, prêtre condamné pour viols sur mineures",
+   "source": "20 Minutes",
+   "url": "https://www.20minutes.fr/societe/4271537-20261221-violences-sexuelles-eglise-victimes-demandent-pape-nommer-cardinal-archeveque-paris?at_medium=display&at_campaign=149",
+   "pub": "2026-12-21T21:50:56+00:00",
+   "sources": [
+    {
+     "name": "20 Minutes",
+     "url": "https://www.20minutes.fr/societe/4271537-20261221-violences-sexuelles-eglise-victimes-demandent-pape-nommer-cardinal-archeveque-paris?at_medium=display&at_campaign=149"
+    }
+   ],
+   "order": 118
+  },
+  {
+   "id": "b-2026-12-22-b592f2a7",
+   "date": "2026-12-22",
+   "cat": "France",
+   "rub": "France",
+   "grp": "France",
+   "feed": "franceinfo-politique",
+   "kind": "breve",
+   "title": "Projet d'attentat terroriste visant notamment LFI : \"Il faut prendre ça au sérieux\", estime Éric Michoux, député UDR",
+   "body": "Invités du \"Duel politique\" sur franceinfo ce lundi 21 décembre, le député UDR, Éric Michoux, et Grégory Allione, député européen et porte-parole d'Édouard Philippe, sont revenus sur la tentative déjouée d'attaque terroriste qui visait notamment le siège de La France Insoumise. \"C'est inacceptable\", a assuré l'élu proche d'Éric Ciotti.",
+   "source": "franceinfo",
+   "url": "https://www.franceinfo.fr/politique/projet-d-attentat-terroriste-visant-notamment-lfi-il-faut-prendre-ca-au-serieux-estime-eric-michoux-depute-udr_8339090.html#xtor=RSS-3-%5Bpolitique%5D",
+   "pub": "2026-12-21T21:11:14+01:00",
+   "sources": [
+    {
+     "name": "franceinfo",
+     "url": "https://www.franceinfo.fr/politique/projet-d-attentat-terroriste-visant-notamment-lfi-il-faut-prendre-ca-au-serieux-estime-eric-michoux-depute-udr_8339090.html#xtor=RSS-3-%5Bpolitique%5D"
+    }
+   ],
+   "order": 120
+  },
+  {
+   "id": "b-2026-12-22-7e0f5680",
+   "date": "2026-12-22",
+   "cat": "Afrique",
+   "rub": "Monde",
+   "grp": "Afrique",
+   "feed": "f24-afrique",
+   "kind": "breve",
+   "title": "Le fils du maréchal Haftar prend la tête de l'armée libyenne",
+   "body": "Il est le nouveau chef militaire de l'est de la Libye. Saddam Haftar, le fils du puissant maréchal Khalifa Haftar. Il a été désigné ce lundi pour succéder à son père à la tête de l’Armée nationale libyenne. Benjamin de la fratrie, il est âgé d’environ 35 ans, et s’impose désormais comme l’un des hommes clés de l’avenir politique du pays.",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261221-le-fils-du-mar%C3%A9chal-haftar-prend-la-t%C3%AAte-de-l-arm%C3%A9e-libyenne",
+   "pub": "2026-12-21T22:04:16+00:00",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261221-le-fils-du-mar%C3%A9chal-haftar-prend-la-t%C3%AAte-de-l-arm%C3%A9e-libyenne"
+    }
+   ],
+   "order": 121
+  },
+  {
+   "id": "b-2026-12-22-6c77c1e8",
+   "date": "2026-12-22",
+   "cat": "Agenda",
+   "rub": "Paris",
+   "grp": "Agenda",
+   "feed": "qfap",
+   "kind": "breve",
+   "title": "Atelier e-sport seniors avec Silver Geek et la Fabrique de Solidarité",
+   "body": "Le mardi 22 décembre 2026 · de 16h00 à 17h00 · La Fabrique de la Solidarité, Paris 2e · gratuit. La Fabrique de la Solidarité vous invite à découvrir l'e-sport lors d'un atelier convivial animé par l'association Silver Geek. Un moment de partage intergénérationnel autour du jeu vidéo !",
+   "source": "Que faire à Paris",
+   "url": "https://www.paris.fr/evenements/atelier-e-sport-seniors-avec-silver-geek-et-la-fabrique-de-solidarite-125873",
+   "pub": "",
+   "sources": [
+    {
+     "name": "Que faire à Paris",
+     "url": "https://www.paris.fr/evenements/atelier-e-sport-seniors-avec-silver-geek-et-la-fabrique-de-solidarite-125873"
+    }
+   ],
+   "order": 122
+  },
+  {
+   "id": "b-2026-12-22-6af193e0",
+   "date": "2026-12-22",
+   "cat": "France",
+   "rub": "France",
+   "grp": "France",
+   "feed": "f24-france",
+   "kind": "breve",
+   "title": "Projet d'attentat : LFI déplore un manque de communication, le parquet antiterroriste temporise",
+   "body": "Le parti de Jean-Luc Mélenchon a déploré lundi ne pas avoir été prévenu d'un projet d'attentat contre son siège et accusé le ministre de l'Intérieur Laurent Nuñez de \"minimiser\" les menaces qui la concernent, et ont aussi visé des personnalités du Rassemblement national.",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/france/20261221-projet-d-attentat-le-ministre-de-l-int%C3%A9rieur-nu%C3%B1ez-accus%C3%A9-par-lfi-de-minimiser-les-menaces",
+   "pub": "2026-12-21T17:47:50+00:00",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/fr/france/20261221-projet-d-attentat-le-ministre-de-l-int%C3%A9rieur-nu%C3%B1ez-accus%C3%A9-par-lfi-de-minimiser-les-menaces"
+    }
+   ],
+   "order": 124
+  },
+  {
+   "id": "b-2026-12-22-7489774d",
+   "date": "2026-12-22",
+   "cat": "Asie",
+   "rub": "Monde",
+   "grp": "Asie",
+   "feed": "f24-asie",
+   "kind": "breve",
+   "title": "Kim Jong-un promet de renforcer les forces nucléaires de la Corée du Nord",
+   "body": "Lors de la réunion plénière annuelle du parti au pouvoir, clôturée lundi à Pyongyang, le dirigeant nord-coréen Kim Jong-un a réaffirmé que le statut nucléaire du pays était irréversible et non négociable, évoquant des \"mesures décisives supplémentaires pour renforcer la posture nucléaire nationale\", sans plus de détails.",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/asie-pacifique/20261222-kim-jong-un-promet-de-renforcer-les-forces-nucl%C3%A9aires-de-la-cor%C3%A9e-du-nord",
+   "pub": "2026-12-22T00:39:46+00:00",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/fr/asie-pacifique/20261222-kim-jong-un-promet-de-renforcer-les-forces-nucl%C3%A9aires-de-la-cor%C3%A9e-du-nord"
+    }
+   ],
+   "order": 125
+  },
+  {
+   "id": "b-2026-12-22-563980c3",
+   "date": "2026-12-22",
+   "cat": "Amériques",
+   "rub": "Monde",
+   "grp": "Amériques",
+   "feed": "f24-ameriques",
+   "kind": "breve",
+   "title": "Procès Maradona : la justice rend son verdict sur les responsabilités dans la mort du \"Pibe de oro\"",
+   "body": "La justice argentine doit trancher mardi sur les circonstances de la mort de Diego Maradona, légende du football mondial, au terme de six ans d'enquête, d'un premier procès annulé et de six mois d'audiences tendues. Le parquet a requis des peines de quatre à 12 ans de prison, estimant que les six accusés avaient laissé le patient \"livré à lui-même\" lors de son hospitalisation à domicile.",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/am%C3%A9riques/20261222-proc%C3%A8s-maradona-la-justice-rend-son-verdict-sur-les-responsabilit%C3%A9s-dans-la-mort-du-pibe-de-oro",
+   "pub": "2026-12-22T05:13:48+00:00",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/fr/am%C3%A9riques/20261222-proc%C3%A8s-maradona-la-justice-rend-son-verdict-sur-les-responsabilit%C3%A9s-dans-la-mort-du-pibe-de-oro"
+    }
+   ],
+   "order": 129
+  },
+  {
+   "id": "b-2026-12-22-b914b31a",
+   "date": "2026-12-22",
+   "cat": "Monde",
+   "rub": "Monde",
+   "grp": "Monde",
+   "feed": "franceinfo-monde",
+   "kind": "breve",
+   "title": "Au Pérou, une coulée de boue a fait au moins 25 morts, selon un nouveau bilan après cinq jours de recherches",
+   "body": "Les secours ont retrouvé les deux derniers corps des personnes portées disparues, mettant ainsi fin aux recherches menées parmi les décombres et les maisons détruites.",
+   "source": "franceinfo",
+   "url": "https://www.franceinfo.fr/environnement/crise-climatique/el-nino/au-perou-une-coulee-de-boue-a-fait-au-moins-25-morts-selon-un-nouveau-bilan-apres-cinq-jours-de-recherches_8339534.html#xtor=RSS-3-%5Bmonde%5D",
+   "pub": "2026-12-22T07:29:28+01:00",
+   "sources": [
+    {
+     "name": "franceinfo",
+     "url": "https://www.franceinfo.fr/environnement/crise-climatique/el-nino/au-perou-une-coulee-de-boue-a-fait-au-moins-25-morts-selon-un-nouveau-bilan-apres-cinq-jours-de-recherches_8339534.html#xtor=RSS-3-%5Bmonde%5D"
+    }
+   ],
+   "order": 133
   }
  ]
 }
