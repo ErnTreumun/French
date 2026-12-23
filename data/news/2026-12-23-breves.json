@@ -233,6 +233,27 @@
    "order": 110
   },
   {
+   "id": "b-2026-12-23-f933b94f",
+   "date": "2026-12-23",
+   "cat": "Sciences",
+   "rub": "Sciences",
+   "grp": "Sciences",
+   "feed": "lemonde-sciences",
+   "kind": "breve",
+   "title": "Une superlune sera visible cette nuit en France : nos explications sur les différents « types » de lune qui existent",
+   "body": "A l’occasion de la superlune qui devrait briller dans nos ciels dans la nuit du 23 au 24 décembre, « Le Monde » fait le point sur ce que dit l’astronomie des différentes teintes ou tailles que peuvent prendre les pleines lunes.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/sciences/article/2026/12/23/superlune-lune-bleue-lune-de-sang-quelles-sont-les-differences-entre-tous-ces-types-de-pleine-lune_6655920_1650685.html",
+   "pub": "2026-12-23T17:00:24+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/sciences/article/2026/12/23/superlune-lune-bleue-lune-de-sang-quelles-sont-les-differences-entre-tous-ces-types-de-pleine-lune_6655920_1650685.html"
+    }
+   ],
+   "order": 111
+  },
+  {
    "id": "b-2026-12-23-eb05fb6b",
    "date": "2026-12-23",
    "cat": "France",
