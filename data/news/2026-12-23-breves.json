@@ -1,0 +1,467 @@
+{
+ "date": "2026-12-23",
+ "items": [
+  {
+   "id": "b-2026-12-23-e918eb2d",
+   "date": "2026-12-23",
+   "cat": "France",
+   "rub": "France",
+   "grp": "France",
+   "feed": "lemonde-politique",
+   "kind": "breve",
+   "title": "Reçu à l’Élysée, Hamza « la douane » repart sans stage au palais, la présidence invoquant un manque d’exemplarité",
+   "body": "Le dossier de l’adolescent de 14 ans, qui avait affirmé que le président lui avait proposé une possible immersion dans les cuisines du palais, sera « transmis à des structures spécialisées pour son profil et son âge », a précisé l’Elysée.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/politique/article/2026/12/23/recu-a-l-elysee-hamza-la-douane-repart-sans-stage-au-palais-la-presidence-invoquant-un-manque-d-exemplarite_6824636_823448.html",
+   "pub": "2026-12-23T01:02:02+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/politique/article/2026/12/23/recu-a-l-elysee-hamza-la-douane-repart-sans-stage-au-palais-la-presidence-invoquant-un-manque-d-exemplarite_6824636_823448.html"
+    }
+   ],
+   "order": 100
+  },
+  {
+   "id": "b-2026-12-23-450521f4",
+   "date": "2026-12-23",
+   "cat": "Monde",
+   "rub": "Monde",
+   "grp": "Monde",
+   "feed": "lemonde-international",
+   "kind": "breve",
+   "title": "Entre Gadi Eisenkot, le chef du gouvernement israélien, et Donald Trump, un premier terrain d’entente",
+   "body": "Le premier ministre de l’Etat hébreu a été reçu par le président américain, mardi, en Floride, alors que la relation entre les deux pays n’a jamais paru aussi fragilisée. Au menu de leur rencontre, l’Iran, la bande de Gaza et la Syrie, notamment.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/international/article/2026/12/23/entre-gadi-eisenkot-le-nouveau-premier-ministre-israelien-et-donald-trump-un-premier-terrain-d-entente_6824834_3210.html",
+   "pub": "2026-12-23T05:30:27+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/international/article/2026/12/23/entre-gadi-eisenkot-le-nouveau-premier-ministre-israelien-et-donald-trump-un-premier-terrain-d-entente_6824834_3210.html"
+    }
+   ],
+   "order": 101
+  },
+  {
+   "id": "b-2026-12-23-95a3e3d8",
+   "date": "2026-12-23",
+   "cat": "Paris",
+   "rub": "Paris",
+   "grp": "Paris",
+   "feed": "actu-paris",
+   "kind": "breve",
+   "title": "Au Plessis-Robinson, l'hôpital Marie-Lannelongue déménage pour rester à la pointe de la technologie",
+   "body": "Les tables d'opération sont encoure sous blister mais c'est officiel : l'hôpital Marie-Lannelongue a déménagé. L'objectif : pouvoir poursuivre sa course pour l'innovation.",
+   "source": "actu.fr",
+   "url": "https://actu.fr/ile-de-france/le-plessis-robinson_92060/au-plessis-robinson-l-hopital-marie-lannelongue-demenage-pour-rester-a-la-pointe-de-la-technologie_65201649.html",
+   "pub": "2026-12-23T07:56:02+01:00",
+   "sources": [
+    {
+     "name": "actu.fr",
+     "url": "https://actu.fr/ile-de-france/le-plessis-robinson_92060/au-plessis-robinson-l-hopital-marie-lannelongue-demenage-pour-rester-a-la-pointe-de-la-technologie_65201649.html"
+    }
+   ],
+   "order": 102
+  },
+  {
+   "id": "b-2026-12-23-c82545d6",
+   "date": "2026-12-23",
+   "cat": "France",
+   "rub": "France",
+   "grp": "France",
+   "feed": "franceinfo-politique",
+   "kind": "breve",
+   "title": "Emmanuel Macron au Liban : \"Il ne faut pas abandonner la Finul\", lance le président français avant son départ",
+   "body": "Emmanuel Macron a rencontré les Casques bleus français de la Force intérimaire des Nations unies au Liban (Finul), qui doivent entamer un retrait progressif à partir du 31 décembre.",
+   "source": "franceinfo",
+   "url": "https://www.franceinfo.fr/monde/proche-orient/liban/direct-au-deuxieme-jour-de-sa-visite-au-liban-emmanuel-macron-attendu-a-beyrouth-pour-soutenir-le-president-joseph-aoun_8339540.html#xtor=RSS-3-%5Bpolitique%5D",
+   "pub": "2026-12-23T08:02:48+01:00",
+   "sources": [
+    {
+     "name": "franceinfo",
+     "url": "https://www.franceinfo.fr/monde/proche-orient/liban/direct-au-deuxieme-jour-de-sa-visite-au-liban-emmanuel-macron-attendu-a-beyrouth-pour-soutenir-le-president-joseph-aoun_8339540.html#xtor=RSS-3-%5Bpolitique%5D"
+    }
+   ],
+   "order": 104
+  },
+  {
+   "id": "b-2026-12-23-e67efed7",
+   "date": "2026-12-23",
+   "cat": "Afrique",
+   "rub": "Monde",
+   "grp": "Afrique",
+   "feed": "lemonde-afrique",
+   "kind": "breve",
+   "title": "Le « Liberty Corridor », symbole des ambitions minières contrariées de Washington en Afrique",
+   "body": "Malgré l’autorisation de Monrovia, le groupe américain Ivanhoe Atlantic n’est pas encore parvenu à raccorder la ligne ferroviaire libérienne à sa mine de fer de Kon Kweni, en Guinée. Une sévère déconvenue pour le groupe minier et un revers pour la diplomatie américaine.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/afrique/article/2026/12/22/le-liberty-corridor-symbole-des-ambitions-minieres-contrariees-de-washington-en-afrique_6824547_3212.html",
+   "pub": "2026-12-22T18:30:02+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/afrique/article/2026/12/22/le-liberty-corridor-symbole-des-ambitions-minieres-contrariees-de-washington-en-afrique_6824547_3212.html"
+    }
+   ],
+   "order": 105
+  },
+  {
+   "id": "b-2026-12-23-f16e4911",
+   "date": "2026-12-23",
+   "cat": "Agenda",
+   "rub": "Paris",
+   "grp": "Agenda",
+   "feed": "qfap",
+   "kind": "breve",
+   "title": "Victor Demange Trio",
+   "body": "Le mercredi 23 décembre 2026 · de 20h30 à 23h00 · Le Melville, Paris 8e · payant. Swing & Boogie Jazz.",
+   "source": "Que faire à Paris",
+   "url": "https://www.paris.fr/evenements/victor-demange-trio-126568",
+   "pub": "",
+   "sources": [
+    {
+     "name": "Que faire à Paris",
+     "url": "https://www.paris.fr/evenements/victor-demange-trio-126568"
+    }
+   ],
+   "order": 106
+  },
+  {
+   "id": "b-2026-12-23-881e8cdf",
+   "date": "2026-12-23",
+   "cat": "France",
+   "rub": "France",
+   "grp": "France",
+   "feed": "f24-france",
+   "kind": "breve",
+   "title": "La France traverse \"une crise\" de la cocaïne avec une nouvelle année record de saisies",
+   "body": "\"Ce n'est pas une augmentation, c'est une crise\", a résumé mardi le chef de l'Office anti-stupéfiants (Ofast) Dimitri Zoulas : les saisies de stupéfiants en France en 2025 \"ont surpassé les records\" de 2024 avec notamment 84 tonnes de cocaïne importées par moins de dix réseaux de narcotrafiquants.",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/france/20261222-la-france-traverse-une-crise-de-la-coca%C3%AFne-avec-une-nouvelle-ann%C3%A9e-record-de-saisies",
+   "pub": "2026-12-22T19:21:50+00:00",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/fr/france/20261222-la-france-traverse-une-crise-de-la-coca%C3%AFne-avec-une-nouvelle-ann%C3%A9e-record-de-saisies"
+    }
+   ],
+   "order": 108
+  },
+  {
+   "id": "b-2026-12-23-5a3109aa",
+   "date": "2026-12-23",
+   "cat": "Asie",
+   "rub": "Monde",
+   "grp": "Asie",
+   "feed": "lemonde-asie",
+   "kind": "breve",
+   "title": "Les Etats-Unis durcissent le contrôle des exportations des puces électroniques pour freiner la Chine dans la course à l’IA",
+   "body": "Le Congrès américain a adopté, lundi, un texte visant à renforcer les restrictions d’exportations des puces d’entreprises américaines mais aussi des équipements nécessaires à leur fabrication. Pékin menace de lancer des représailles.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/22/les-etats-unis-durcissent-le-controle-des-exportations-des-puces-electroniques-pour-freiner-la-chine-dans-la-course-a-l-intelligence-artificielle_6824549_3234.html",
+   "pub": "2026-12-22T18:38:50+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/economie/article/2026/12/22/les-etats-unis-durcissent-le-controle-des-exportations-des-puces-electroniques-pour-freiner-la-chine-dans-la-course-a-l-intelligence-artificielle_6824549_3234.html"
+    }
+   ],
+   "order": 109
+  },
+  {
+   "id": "b-2026-12-23-86362b6c",
+   "date": "2026-12-23",
+   "cat": "Paris",
+   "rub": "Paris",
+   "grp": "Paris",
+   "feed": "france3-paris",
+   "kind": "breve",
+   "title": "\"On a dû refuser des dizaines de patients\" : l'alerte d'un médecin infectiologue face à l'épidémie de grippe à l'approche des fêtes",
+   "body": "À l'approche des festivités de la fin d'année, cette question : les virus de l'hiver vont-ils jouer les trouble-fête ? Santé publique France alerte sur une possible triple épidémie : grippe, Covid-19, bronchiolite. Quelle est la situation et comment se protéger ? Nous avons interrogé un infectiologue.",
+   "source": "France 3 Paris",
+   "url": "https://france3-regions.franceinfo.fr/paris-ile-de-france/on-a-du-refuser-des-dizaines-de-patients-l-alerte-d-un-medecin-infectiologue-face-a-l-epidemie-de-grippe-a-l-approche-des-fetes-3470087.html",
+   "pub": "2026-12-22T21:39:33+01:00",
+   "sources": [
+    {
+     "name": "France 3 Paris",
+     "url": "https://france3-regions.franceinfo.fr/paris-ile-de-france/on-a-du-refuser-des-dizaines-de-patients-l-alerte-d-un-medecin-infectiologue-face-a-l-epidemie-de-grippe-a-l-approche-des-fetes-3470087.html"
+    }
+   ],
+   "order": 110
+  },
+  {
+   "id": "b-2026-12-23-eb05fb6b",
+   "date": "2026-12-23",
+   "cat": "France",
+   "rub": "France",
+   "grp": "France",
+   "feed": "figaro-politique",
+   "kind": "breve",
+   "title": "« Ni extrêmes ni ultra » : anti-Lisnard assumé, François Bayrou à la recherche de « candidats nouveaux »",
+   "body": "DÉCRYPTAGE - Près de dix ans après son alliance victorieuse avec Emmanuel Macron, le président du MoDem se voit toujours en « faiseur de roi » de la présidentielle malgré sa perte d’influence.",
+   "source": "Le Figaro",
+   "url": "https://www.lefigaro.fr/elections/presidentielles/ni-extremes-ni-ultra-anti-lisnard-assume-francois-bayrou-a-la-recherche-de-candidats-nouveaux-20261222",
+   "pub": "2026-12-22T14:00:00+01:00",
+   "sources": [
+    {
+     "name": "Le Figaro",
+     "url": "https://www.lefigaro.fr/elections/presidentielles/ni-extremes-ni-ultra-anti-lisnard-assume-francois-bayrou-a-la-recherche-de-candidats-nouveaux-20261222"
+    }
+   ],
+   "order": 112
+  },
+  {
+   "id": "b-2026-12-23-1c3bd72a",
+   "date": "2026-12-23",
+   "cat": "Amériques",
+   "rub": "Monde",
+   "grp": "Amériques",
+   "feed": "lemonde-ameriques",
+   "kind": "breve",
+   "title": "Washington dit mener des exercices militaires près de Cuba et annonce de nouvelles sanctions, sur fond de tensions accrues entre les deux Etats",
+   "body": "Depuis la capture du président vénézuélien, Nicolas Maduro, en janvier, Donald Trump accroît la pression sur l’île, située à 150 kilomètres des côtes floridiennes. Des médias américains pensent qu’il pourrait y envoyer des troupes avant la fin de l’année.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/international/article/2026/12/22/washington-annonce-mener-des-exercices-militaires-pres-de-cuba-sur-fond-de-tensions-accrues-entre-les-deux-etats_6824554_3210.html",
+   "pub": "2026-12-22T19:06:17+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/international/article/2026/12/22/washington-annonce-mener-des-exercices-militaires-pres-de-cuba-sur-fond-de-tensions-accrues-entre-les-deux-etats_6824554_3210.html"
+    }
+   ],
+   "order": 113
+  },
+  {
+   "id": "b-2026-12-23-3de5c657",
+   "date": "2026-12-23",
+   "cat": "Agenda",
+   "rub": "Paris",
+   "grp": "Agenda",
+   "feed": "sortiraparis",
+   "kind": "breve",
+   "title": "Grand Paris Express : l'ouverture de la ligne 18 désormais attendue au premier trimestre 2027",
+   "body": "L’ouverture du premier tronçon de la ligne 18 sur le plateau de Saclay, initialement prévue en décembre 2026, est bel et bien retardée. Alors que les essais se poursuivent, Île-de-France Mobilités espère désormais une mise en service au premier trimestre 2027.",
+   "source": "Sortir à Paris",
+   "url": "https://www.sortiraparis.com/actualites/a-paris/articles/338697-grand-paris-express-l-ouverture-de-la-ligne-18-desormais-attendue-au-premier-trimestre-2027",
+   "pub": "2026-12-23T08:02:03+01:00",
+   "sources": [
+    {
+     "name": "Sortir à Paris",
+     "url": "https://www.sortiraparis.com/actualites/a-paris/articles/338697-grand-paris-express-l-ouverture-de-la-ligne-18-desormais-attendue-au-premier-trimestre-2027"
+    }
+   ],
+   "order": 114
+  },
+  {
+   "id": "b-2026-12-23-e2cbb0b4",
+   "date": "2026-12-23",
+   "cat": "France",
+   "rub": "France",
+   "grp": "France",
+   "feed": "lemonde-politique",
+   "kind": "breve",
+   "title": "Donald Trump nomme un nouveau directeur de la communication de la Maison Blanche",
+   "body": "Jarrod Agen, spécialiste des questions énergétiques, devra imposer sa marque à la communication présidentielle alors que la Maison Blanche renouvelle aussi son porte-parolat début janvier.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/international/article/2026/12/22/donald-trump-nomme-un-nouveau-directeur-de-la-communication-de-la-maison-blanche_6824571_3210.html",
+   "pub": "2026-12-22T22:51:59+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/international/article/2026/12/22/donald-trump-nomme-un-nouveau-directeur-de-la-communication-de-la-maison-blanche_6824571_3210.html"
+    }
+   ],
+   "order": 116
+  },
+  {
+   "id": "b-2026-12-23-dd02673d",
+   "date": "2026-12-23",
+   "cat": "Europe",
+   "rub": "Monde",
+   "grp": "Europe",
+   "feed": "f24-europe",
+   "kind": "breve",
+   "title": "\"La musique guérit, les explosions tuent\" : Stan, soldat et barman dans les raves à Kiev",
+   "body": "Stan, 35 ans, est membre d'une unité spéciale de la Garde nationale ukrainienne. Diplômé en psychologie, il était barman quand la Russie a envahi massivement son pays en 2022. Lors de ses permissions, il repasse derrière le comptoir des raves organisées à Kiev. France 24 l'a rencontré au festival organisé par Laboratorium. Portraits de raveurs ukrainiens 3/3.",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/europe/20261223-ukraine-guerre-russie-stan-soldat-barman-raves-kiev",
+   "pub": "2026-12-23T06:24:45+00:00",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/fr/europe/20261223-ukraine-guerre-russie-stan-soldat-barman-raves-kiev"
+    }
+   ],
+   "order": 117
+  },
+  {
+   "id": "b-2026-12-23-3b5e3273",
+   "date": "2026-12-23",
+   "cat": "Paris",
+   "rub": "Paris",
+   "grp": "Paris",
+   "feed": "20minutes-paris",
+   "kind": "breve",
+   "title": "« Pas les conditions d’exemplarité requises »… Les portes de l’Elysée se ferment pour Hamza « la douane »",
+   "body": "L’Elysée a refusé ce mardi la demande de stage de Hamza « la douane ». L’adolescent, devenu célèbre sur TikTok, ne remplit pas « les conditions d’exemplarité requises », selon la présidence",
+   "source": "20 Minutes",
+   "url": "https://www.20minutes.fr/societe/4271755-20261222-conditions-exemplarite-requises-portes-elysee-ferment-hamza-douane?at_medium=display&at_campaign=149",
+   "pub": "2026-12-22T22:44:24+00:00",
+   "sources": [
+    {
+     "name": "20 Minutes",
+     "url": "https://www.20minutes.fr/societe/4271755-20261222-conditions-exemplarite-requises-portes-elysee-ferment-hamza-douane?at_medium=display&at_campaign=149"
+    }
+   ],
+   "order": 118
+  },
+  {
+   "id": "b-2026-12-23-cfef48f4",
+   "date": "2026-12-23",
+   "cat": "France",
+   "rub": "France",
+   "grp": "France",
+   "feed": "franceinfo-politique",
+   "kind": "breve",
+   "title": "\"La dynamique est de notre côté\" : la campagne de Raphaël Glucksmann peut-elle décoller après les ralliements d'Amine Kessaci et Bernard Cazeneuve ?",
+   "body": "Malgré le soutien des Ecologistes à Jean-Luc Mélenchon, le candidat de Place publique a enregistré plusieurs soutiens de poids en décembre. Dès la rentrée, l'essayiste veut réduire l'écart face aux favoris des sondages, ce qu'il n'avait pas réussi à faire après la primaire.",
+   "source": "franceinfo",
+   "url": "https://www.franceinfo.fr/elections/la-dynamique-est-de-notre-cote-la-campagne-de-raphael-glucksmann-peut-elle-decoller-apres-les-ralliements-d-amine-kessaci-et-bernard-cazeneuve_8340086.html#xtor=RSS-3-%5Bpolitique%5D",
+   "pub": "2026-12-23T05:57:28+01:00",
+   "sources": [
+    {
+     "name": "franceinfo",
+     "url": "https://www.franceinfo.fr/elections/la-dynamique-est-de-notre-cote-la-campagne-de-raphael-glucksmann-peut-elle-decoller-apres-les-ralliements-d-amine-kessaci-et-bernard-cazeneuve_8340086.html#xtor=RSS-3-%5Bpolitique%5D"
+    }
+   ],
+   "order": 120
+  },
+  {
+   "id": "b-2026-12-23-f511e8d4",
+   "date": "2026-12-23",
+   "cat": "Afrique",
+   "rub": "Monde",
+   "grp": "Afrique",
+   "feed": "f24-afrique",
+   "kind": "breve",
+   "title": "Sénégal : un accord avec le FMI salué par le président Faye et critiqué par l'opposant Sonko",
+   "body": "Le président sénégalais Bassirou Diomaye Faye a salué mardi l'approbation par le FMI d'un programme d'aide de 2 milliards de dollars destiné à juguler la crise de la dette du pays, une semaine après avoir imposé le budget 2027 par décret. Une décision vivement critiquée par son ex-allié et chef de la majorité parlementaire, Ousmane Sonko, qui dénonce la mise à l'écart de l'Assemblée nationale et met en garde contre des mesures d'austérité \"défavorables\" aux Sénégalais.",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/afrique/20261222-au-s%C3%A9n%C3%A9gal-l-accord-avec-le-fmi-salu%C3%A9-par-le-pr%C3%A9sident-faye-et-critiqu%C3%A9-par-l-opposant-sonko",
+   "pub": "2026-12-22T21:23:46+00:00",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/fr/afrique/20261222-au-s%C3%A9n%C3%A9gal-l-accord-avec-le-fmi-salu%C3%A9-par-le-pr%C3%A9sident-faye-et-critiqu%C3%A9-par-l-opposant-sonko"
+    }
+   ],
+   "order": 121
+  },
+  {
+   "id": "b-2026-12-23-8e18a57f",
+   "date": "2026-12-23",
+   "cat": "Agenda",
+   "rub": "Paris",
+   "grp": "Agenda",
+   "feed": "qfap",
+   "kind": "breve",
+   "title": "Concert de la veille don'Noé 24 décembre 2026",
+   "body": "Le jeudi 24 décembre 2026 · de 15h30 à 18h00 · Eglise Saint-André de l'Europe, Paris 8e · gratuit. Un programme pétillant pour fêter cette approche de Noël.",
+   "source": "Que faire à Paris",
+   "url": "https://www.paris.fr/evenements/concert-de-la-veille-don-noe-24-decembre-2026-129445",
+   "pub": "",
+   "sources": [
+    {
+     "name": "Que faire à Paris",
+     "url": "https://www.paris.fr/evenements/concert-de-la-veille-don-noe-24-decembre-2026-129445"
+    }
+   ],
+   "order": 122
+  },
+  {
+   "id": "b-2026-12-23-7795984f",
+   "date": "2026-12-23",
+   "cat": "France",
+   "rub": "France",
+   "grp": "France",
+   "feed": "f24-france",
+   "kind": "breve",
+   "title": "Projet d'attentat déjoué en France : Qu'est-ce que la mouvance du \"nihilisme violent\" ?",
+   "body": "Ils sont soupçonnés d'avoir visé le siège parisien de LFI, parmi d'autres cibles envisagées : deux hommes de 17 et 18 ans, relevant selon le ministre de l'Intérieur du \"nihilisme violent\", ont été écroués, suspectés d'avoir préparé un \"projet d'action\" terroriste. Qu'est-ce que le nihilisme violent ? Pour en parler, Laurence Bindner, cofondatrice de JOS project, une plateforme d'analyse de la stratégie de communication des groupes extrémistes violents, était l'invité de FRANCE 24.",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/vid%C3%A9o/20261222-projet-d-attentat-d%C3%A9jou%C3%A9-en-france-qu-est-ce-que-la-mouvance-du-nihilisme-violent",
+   "pub": "2026-12-22T17:13:58+00:00",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20261222-projet-d-attentat-d%C3%A9jou%C3%A9-en-france-qu-est-ce-que-la-mouvance-du-nihilisme-violent"
+    }
+   ],
+   "order": 124
+  },
+  {
+   "id": "b-2026-12-23-6a31651d",
+   "date": "2026-12-23",
+   "cat": "Asie",
+   "rub": "Monde",
+   "grp": "Asie",
+   "feed": "f24-asie",
+   "kind": "breve",
+   "title": "Restrictions sur l'exportation des puces américaines : Pékin menace de prendre des \"contre-mesures\"",
+   "body": "La Chine a accusé mardi les États-Unis de porter atteinte aux règles internationales et a menacé de prendre des \"contre-mesures\" après l'adoption par le Congrès américain d'une loi visant à renforcer les contrôles à l'exportation des puces électroniques essentielles à l'intelligence artificielle (IA). Les précisions de notre correspondant Baptiste Fallevoz.",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/vid%C3%A9o/20261222-restrictions-sur-l-exportation-des-puces-am%C3%A9ricaines-p%C3%A9kin-menace-de-prendre-des-contre-mesures",
+   "pub": "2026-12-22T16:44:30+00:00",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20261222-restrictions-sur-l-exportation-des-puces-am%C3%A9ricaines-p%C3%A9kin-menace-de-prendre-des-contre-mesures"
+    }
+   ],
+   "order": 125
+  },
+  {
+   "id": "b-2026-12-23-0d08d4a1",
+   "date": "2026-12-23",
+   "cat": "Amériques",
+   "rub": "Monde",
+   "grp": "Amériques",
+   "feed": "f24-ameriques",
+   "kind": "breve",
+   "title": "Les États-Unis annoncent mener des exercices militaires près de Cuba",
+   "body": "Les forces américaines ont annoncé mardi avoir lancé des manœuvres militaires dans les Caraïbes, y compris près de la base de Guantanamo. Ce nouveau coup de pression intervient alors que les spéculations sur une possible intervention militaire contre Cuba se multiplient.",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/am%C3%A9riques/20261223-etats-unis-exercices-militaires-cuba-donald-trump-miguel-diaz-canel-intervention",
+   "pub": "2026-12-23T01:45:32+00:00",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/fr/am%C3%A9riques/20261223-etats-unis-exercices-militaires-cuba-donald-trump-miguel-diaz-canel-intervention"
+    }
+   ],
+   "order": 129
+  },
+  {
+   "id": "b-2026-12-23-33817800",
+   "date": "2026-12-23",
+   "cat": "Monde",
+   "rub": "Monde",
+   "grp": "Monde",
+   "feed": "franceinfo-monde",
+   "kind": "breve",
+   "title": "Clint Eastwood, légende du cinéma, est mort à 96 ans",
+   "body": "L’acteur et réalisateur Clint Eastwood, une des légendes de Hollywood, connu pour ses rôles de cow-boy, de flic brutal ou de vieillard faussement misanthrope, est mort, mardi 22 décembre, à l’âge de 96 ans, a annoncé une agente de la famille.",
+   "source": "franceinfo",
+   "url": "https://www.franceinfo.fr/culture/cinema/clint-eastwood/clint-eastwood-legende-du-cinema-est-mort-a-96-ans_8341100.html#xtor=RSS-3-%5Bmonde%5D",
+   "pub": "2026-12-23T07:54:25+01:00",
+   "sources": [
+    {
+     "name": "franceinfo",
+     "url": "https://www.franceinfo.fr/culture/cinema/clint-eastwood/clint-eastwood-legende-du-cinema-est-mort-a-96-ans_8341100.html#xtor=RSS-3-%5Bmonde%5D"
+    }
+   ],
+   "order": 133
+  }
+ ]
+}
