@@ -65,6 +65,27 @@
    "order": 102
   },
   {
+   "id": "b-2026-12-23-c56edec5",
+   "date": "2026-12-23",
+   "cat": "Sciences",
+   "rub": "Sciences",
+   "grp": "Sciences",
+   "feed": "lemonde-sciences",
+   "kind": "breve",
+   "title": "Un jour, une visite pour préparer le bac : le laboratoire de Marie Curie pour comprendre les secrets de la radioactivité",
+   "body": "« L’école buissonnière ». Chaque jour, des idées pour faire les devoirs en plein air. Alors qu’une partie des lycées franciliens ont connu blocage sur blocage, pas facile de garder les ados motivés. De musées en visites virtuelles, voici de quoi réviser autrement, à Paris. Aujourd’hui, on revoit la physique.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/intimites/article/2026/12/23/un-jour-une-visite-pour-preparer-le-bac-le-laboratoire-de-marie-curie-pour-comprendre-les-secrets-de-la-radioactivite_6824849_6190330.html",
+   "pub": "2026-12-23T09:00:03+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/intimites/article/2026/12/23/un-jour-une-visite-pour-preparer-le-bac-le-laboratoire-de-marie-curie-pour-comprendre-les-secrets-de-la-radioactivite_6824849_6190330.html"
+    }
+   ],
+   "order": 103
+  },
+  {
    "id": "b-2026-12-23-c82545d6",
    "date": "2026-12-23",
    "cat": "France",
