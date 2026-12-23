@@ -149,6 +149,27 @@
    "order": 106
   },
   {
+   "id": "b-2026-12-23-08088c67",
+   "date": "2026-12-23",
+   "cat": "Sciences",
+   "rub": "Sciences",
+   "grp": "Sciences",
+   "feed": "lemonde-sciences",
+   "kind": "breve",
+   "title": "« Le Comité consultatif national d’éthique ne semble guère préoccupé par le sort des premières victimes de la xénotransplantation : les animaux »",
+   "body": "Sept spécialistes français regrettent, dans une tribune au « Monde », l’absence de réflexion sur les principes de l’éthique animale dans l’avis émis par le CCNE le 7 décembre en clôture des Etats généraux de la bioéthique.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/idees/article/2026/12/23/le-comite-consultatif-national-d-ethique-ne-semble-guere-preoccupe-par-le-sort-des-premieres-victimes-de-la-xenotransplantation-les-animaux_6824864_3232.html",
+   "pub": "2026-12-23T11:30:03+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/idees/article/2026/12/23/le-comite-consultatif-national-d-ethique-ne-semble-guere-preoccupe-par-le-sort-des-premieres-victimes-de-la-xenotransplantation-les-animaux_6824864_3232.html"
+    }
+   ],
+   "order": 107
+  },
+  {
    "id": "b-2026-12-23-881e8cdf",
    "date": "2026-12-23",
    "cat": "France",
@@ -443,6 +464,48 @@
    "order": 125
   },
   {
+   "id": "b-2026-12-23-072841c8",
+   "date": "2026-12-23",
+   "cat": "Paris",
+   "rub": "Paris",
+   "grp": "Paris",
+   "feed": "leparisien-paris",
+   "kind": "breve",
+   "title": "« Le BHV mérite la vérité » : l’ex-patron des grands magasins Frédéric Merlin plaide sa cause et porte plainte pour diffamation",
+   "body": "",
+   "source": "Le Parisien",
+   "url": "https://www.leparisien.fr/paris-75/le-bhv-merite-la-verite-frederic-merlin-plaide-sa-cause-et-porte-plainte-pour-diffamation-23-12-2026-JFXNZNPLPJESVGGTFT2XZBPYGY.php",
+   "pub": "2026-12-23T12:00:00+01:00",
+   "sources": [
+    {
+     "name": "Le Parisien",
+     "url": "https://www.leparisien.fr/paris-75/le-bhv-merite-la-verite-frederic-merlin-plaide-sa-cause-et-porte-plainte-pour-diffamation-23-12-2026-JFXNZNPLPJESVGGTFT2XZBPYGY.php"
+    }
+   ],
+   "order": 126
+  },
+  {
+   "id": "b-2026-12-23-c5c4a574",
+   "date": "2026-12-23",
+   "cat": "France",
+   "rub": "France",
+   "grp": "France",
+   "feed": "figaro-politique",
+   "kind": "breve",
+   "title": "Christophe Guilluy : « Macronie et mélenchonie, deux bourgeoisies voisines de palier »",
+   "body": "GRAND ENTRETIEN DU FIGARO TV - Le théoricien de « La France périphérique » revient sur l’année écoulée qui aura, selon lui, démontré l’autonomisation des classes moyennes et populaires du récit imposé jusqu’alors par des « élites métropolitaines en pleine sécession ».",
+   "source": "Le Figaro",
+   "url": "https://www.lefigaro.fr/actualite-france/christophe-guilluy-macronie-et-melenchonie-deux-bourgeoisies-voisines-de-palier-20261223",
+   "pub": "2026-12-23T08:00:00+01:00",
+   "sources": [
+    {
+     "name": "Le Figaro",
+     "url": "https://www.lefigaro.fr/actualite-france/christophe-guilluy-macronie-et-melenchonie-deux-bourgeoisies-voisines-de-palier-20261223"
+    }
+   ],
+   "order": 128
+  },
+  {
    "id": "b-2026-12-23-0d08d4a1",
    "date": "2026-12-23",
    "cat": "Amériques",
@@ -464,6 +527,48 @@
    "order": 129
   },
   {
+   "id": "b-2026-12-23-b77befe5",
+   "date": "2026-12-23",
+   "cat": "Agenda",
+   "rub": "Paris",
+   "grp": "Agenda",
+   "feed": "sortiraparis",
+   "kind": "breve",
+   "title": "Clint Eastwood, la dernière légende ce soir sur Arte, derrière le regard du cow-boy",
+   "body": "Arte diffuse Clint Eastwood, la dernière légende le mercredi 23 décembre 2026 à 23 h 10. Le documentaire de Clélia Cohen est disponible en replay jusqu’au 28 mai 2027.",
+   "source": "Sortir à Paris",
+   "url": "https://www.sortiraparis.com/loisirs/cinema/articles/362198-clint-eastwood-la-derniere-legende-ce-soir-sur-arte-derriere-le-regard-du-cow-boy",
+   "pub": "2026-12-23T11:18:11+01:00",
+   "sources": [
+    {
+     "name": "Sortir à Paris",
+     "url": "https://www.sortiraparis.com/loisirs/cinema/articles/362198-clint-eastwood-la-derniere-legende-ce-soir-sur-arte-derriere-le-regard-du-cow-boy"
+    }
+   ],
+   "order": 130
+  },
+  {
+   "id": "b-2026-12-23-b387b7b1",
+   "date": "2026-12-23",
+   "cat": "France",
+   "rub": "France",
+   "grp": "France",
+   "feed": "lemonde-politique",
+   "kind": "breve",
+   "title": "Edouard Philippe, rattrapé par un conflit social au Havre, tente de reprendre la main",
+   "body": "Le candidat Horizons à l’élection présidentielle avait confié à ses équipes la gestion de la grève des fonctionnaires territoriaux, qui réclament une augmentation des salaires depuis plus d’un mois et ont cessé la collecte des ordures pendant dix jours. Il a finalement rencontré les syndicats vendredi et mis une proposition sur la table.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/politique/article/2026/12/23/edouard-philippe-rattrappe-par-un-conflit-social-au-havre-tente-de-reprendre-la-main_6824851_823448.html",
+   "pub": "2026-12-23T09:25:15+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/politique/article/2026/12/23/edouard-philippe-rattrappe-par-un-conflit-social-au-havre-tente-de-reprendre-la-main_6824851_823448.html"
+    }
+   ],
+   "order": 132
+  },
+  {
    "id": "b-2026-12-23-33817800",
    "date": "2026-12-23",
    "cat": "Monde",
@@ -483,6 +588,132 @@
     }
    ],
    "order": 133
+  },
+  {
+   "id": "b-2026-12-23-479f4852",
+   "date": "2026-12-23",
+   "cat": "Paris",
+   "rub": "Paris",
+   "grp": "Paris",
+   "feed": "actu-paris",
+   "kind": "breve",
+   "title": "Immobilier : l'annonce de cet appartement aux Lilas a provoqué un buzz en 2026",
+   "body": "Seloger dévoile que l'annonce d'un appartement deux-pièces dans un quartier recherché des Lilas a généré 21 584 clics en 2026.",
+   "source": "actu.fr",
+   "url": "https://actu.fr/ile-de-france/les-lilas_93045/immobilier-l-annonce-de-cet-appartement-aux-lilas-a-provoque-un-buzz-en-2026_65215198.html",
+   "pub": "2026-12-23T12:14:01+01:00",
+   "sources": [
+    {
+     "name": "actu.fr",
+     "url": "https://actu.fr/ile-de-france/les-lilas_93045/immobilier-l-annonce-de-cet-appartement-aux-lilas-a-provoque-un-buzz-en-2026_65215198.html"
+    }
+   ],
+   "order": 134
+  },
+  {
+   "id": "b-2026-12-23-b6e7ac4a",
+   "date": "2026-12-23",
+   "cat": "France",
+   "rub": "France",
+   "grp": "France",
+   "feed": "franceinfo-politique",
+   "kind": "breve",
+   "title": "ÉDITO. David Lisnard : le casting de ses soutiens",
+   "body": "Entre piliers du macronisme, Sarah Knafo ou encore Patrick Sébastien... Le maire de Cannes et candidat à la présidentielle David Lisnard attire des profils pour le moins hétéroclites.",
+   "source": "franceinfo",
+   "url": "https://www.franceinfo.fr/politique/david-lisnard/edito-david-lisnard-le-casting-de-ses-soutiens_8341337.html#xtor=RSS-3-%5Bpolitique%5D",
+   "pub": "2026-12-23T11:46:12+01:00",
+   "sources": [
+    {
+     "name": "franceinfo",
+     "url": "https://www.franceinfo.fr/politique/david-lisnard/edito-david-lisnard-le-casting-de-ses-soutiens_8341337.html#xtor=RSS-3-%5Bpolitique%5D"
+    }
+   ],
+   "order": 136
+  },
+  {
+   "id": "b-2026-12-23-bd274945",
+   "date": "2026-12-23",
+   "cat": "Europe",
+   "rub": "Monde",
+   "grp": "Europe",
+   "feed": "f24-europe",
+   "kind": "breve",
+   "title": "Espagne : le Parlement nouvellement élu se réunit pour la première fois depuis les élections",
+   "body": "Le nouveau Parlement espagnol, où la droite dispose d'une majorité relative à l'issue des législatives du mois dernier, se réunit mercredi 23 décembre dans un climat d'incertitude, les négociations avec l'extrême droite en vue de la formation du futur gouvernement s'éternisant. Les précisions de notre correspondante Selma Hadj Bouziane.",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/vid%C3%A9o/20261223-espagne-le-parlement-nouvellement-%C3%A9lu-se-r%C3%A9unit-pour-la-premi%C3%A8re-fois-depuis-les-%C3%A9lections",
+   "pub": "2026-12-23T11:00:10+00:00",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20261223-espagne-le-parlement-nouvellement-%C3%A9lu-se-r%C3%A9unit-pour-la-premi%C3%A8re-fois-depuis-les-%C3%A9lections"
+    }
+   ],
+   "order": 137
+  },
+  {
+   "id": "b-2026-12-23-4304207f",
+   "date": "2026-12-23",
+   "cat": "Monde",
+   "rub": "Monde",
+   "grp": "Monde",
+   "feed": "figaro-international",
+   "kind": "breve",
+   "title": "Mort de Clint Eastwood : la presse mondiale salue le règne de plus «d’un demi-siècle d’une légende hollywoodienne»",
+   "body": "REVUE DE PRESSE - L’acteur et réalisateur américain est mort mardi 22 décembre en Californie à l’âge de 96 ans. Multirécompensé, il laisse derrière lui une œuvre considérable, des westerns de Sergio Leone à Million Dollar Baby.",
+   "source": "Le Figaro",
+   "url": "https://www.lefigaro.fr/culture/mort-de-clint-eastwood-la-presse-mondiale-salue-le-regne-de-plus-d-un-demi-siecle-d-une-legende-hollywoodienne-20261223",
+   "pub": "2026-12-23T10:57:51+01:00",
+   "sources": [
+    {
+     "name": "Le Figaro",
+     "url": "https://www.lefigaro.fr/culture/mort-de-clint-eastwood-la-presse-mondiale-salue-le-regne-de-plus-d-un-demi-siecle-d-une-legende-hollywoodienne-20261223"
+    }
+   ],
+   "order": 141
+  },
+  {
+   "id": "b-2026-12-23-6d220f02",
+   "date": "2026-12-23",
+   "cat": "Afrique",
+   "rub": "Monde",
+   "grp": "Afrique",
+   "feed": "lemonde-afrique",
+   "kind": "breve",
+   "title": "La Guinée, forte de ses gisements immenses d’or, de fer et de bauxite, s’impose comme un acteur incontournable du grand jeu minier",
+   "body": "La concentration de gisements de métaux dans le pays attire les faveurs des partenaires étrangers. « Le Monde » a obtenu un accès inédit à la première raffinerie d’or du pays, située dans la capitale.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/afrique/article/2026/12/22/forte-de-ses-gisements-immenses-la-guinee-s-impose-comme-un-acteur-incontournable-du-grand-jeu-minier_6824527_3212.html",
+   "pub": "2026-12-22T16:30:04+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/afrique/article/2026/12/22/forte-de-ses-gisements-immenses-la-guinee-s-impose-comme-un-acteur-incontournable-du-grand-jeu-minier_6824527_3212.html"
+    }
+   ],
+   "order": 145
+  },
+  {
+   "id": "b-2026-12-23-93198081",
+   "date": "2026-12-23",
+   "cat": "Asie",
+   "rub": "Monde",
+   "grp": "Asie",
+   "feed": "lemonde-asie",
+   "kind": "breve",
+   "title": "Ce que l’on sait des trois cas de coronavirus MERS découverts en Chine",
+   "body": "Ce virus originaire du Moyen-Orient, apparu en 2012, est plus létal mais moins contagieux que le virus responsable du syndrome respiratoire aigu sévère (SRAS).",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/sante/article/2026/12/22/ce-que-l-on-sait-des-trois-cas-de-coronavirus-mers-decouverts-en-chine_6824548_1651302.html",
+   "pub": "2026-12-22T18:37:00+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/sante/article/2026/12/22/ce-que-l-on-sait-des-trois-cas-de-coronavirus-mers-decouverts-en-chine_6824548_1651302.html"
+    }
+   ],
+   "order": 149
   }
  ]
 }
