@@ -443,6 +443,48 @@
    "order": 125
   },
   {
+   "id": "b-2026-12-24-53ffa1af",
+   "date": "2026-12-24",
+   "cat": "Paris",
+   "rub": "Paris",
+   "grp": "Paris",
+   "feed": "leparisien-paris",
+   "kind": "breve",
+   "title": "À Chilly-Mazarin, cette chocolaterie transforme depuis 50 ans le chocolat en créations « généreuses et accessibles »",
+   "body": "",
+   "source": "Le Parisien",
+   "url": "https://www.leparisien.fr/essonne-91/a-chilly-mazarin-cette-chocolaterie-transforme-depuis-50-ans-le-chocolat-en-creations-genereuses-et-accessibles-24-12-2026-EYO4ZYAFJ5CR5NPP67PPITCKEE.php",
+   "pub": "2026-12-24T12:00:00+01:00",
+   "sources": [
+    {
+     "name": "Le Parisien",
+     "url": "https://www.leparisien.fr/essonne-91/a-chilly-mazarin-cette-chocolaterie-transforme-depuis-50-ans-le-chocolat-en-creations-genereuses-et-accessibles-24-12-2026-EYO4ZYAFJ5CR5NPP67PPITCKEE.php"
+    }
+   ],
+   "order": 126
+  },
+  {
+   "id": "b-2026-12-24-837b4cec",
+   "date": "2026-12-24",
+   "cat": "France",
+   "rub": "France",
+   "grp": "France",
+   "feed": "lemonde-politique",
+   "kind": "breve",
+   "title": "Sécurité sociale : « Les grands perdants de la tronçonneuse Lisnard seraient les assurés et les grands gagnants, les compagnies d’assurances »",
+   "body": "Quatre médecins, dont André Grimaldi et Mady Denantes, expliquent, dans une tribune au « Monde », pourquoi la proposition de David Lisnard, candidat (Nouvelle Energie) à la présidentielle, de mettre la « Sécu » en concurrence avec les assurances privées conduirait à la fin de son principe fondateur.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/idees/article/2026/12/24/securite-sociale-les-grands-perdants-de-la-tronconneuse-lisnard-seraient-les-assures-et-les-grands-gagnants-les-compagnies-d-assurances_6825074_3232.html",
+   "pub": "2026-12-24T12:00:10+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/idees/article/2026/12/24/securite-sociale-les-grands-perdants-de-la-tronconneuse-lisnard-seraient-les-assures-et-les-grands-gagnants-les-compagnies-d-assurances_6825074_3232.html"
+    }
+   ],
+   "order": 128
+  },
+  {
    "id": "b-2026-12-24-d0d53bc7",
    "date": "2026-12-24",
    "cat": "Amériques",
@@ -464,6 +506,48 @@
    "order": 129
   },
   {
+   "id": "b-2026-12-24-702f5f01",
+   "date": "2026-12-24",
+   "cat": "Agenda",
+   "rub": "Paris",
+   "grp": "Agenda",
+   "feed": "sortiraparis",
+   "kind": "breve",
+   "title": "Chris Hemsworth évoque son épuisement et son envie de ralentir",
+   "body": "À l’affiche d’Avengers : Doomsday, Chris Hemsworth dit vouloir reprendre des forces et passer du temps avec ses proches, dans des propos relayés par AlloCiné le 23 décembre 2026.",
+   "source": "Sortir à Paris",
+   "url": "https://www.sortiraparis.com/loisirs/cinema/articles/362290-chris-hemsworth-evoque-son-epuisement-et-son-envie-de-ralentir",
+   "pub": "2026-12-24T11:45:47+01:00",
+   "sources": [
+    {
+     "name": "Sortir à Paris",
+     "url": "https://www.sortiraparis.com/loisirs/cinema/articles/362290-chris-hemsworth-evoque-son-epuisement-et-son-envie-de-ralentir"
+    }
+   ],
+   "order": 130
+  },
+  {
+   "id": "b-2026-12-24-ecdf2dc7",
+   "date": "2026-12-24",
+   "cat": "France",
+   "rub": "France",
+   "grp": "France",
+   "feed": "franceinfo-politique",
+   "kind": "breve",
+   "title": "Le dernier Noël d'Emmanuel Macron au fort de Brégançon",
+   "body": "Après dix ans à la tête de l'Etat, Emmanuel Macron passe son dernier réveillon dans la résidence des présidents, où il prépare aussi ses vœux.",
+   "source": "franceinfo",
+   "url": "https://www.franceinfo.fr/politique/emmanuel-macron/le-dernier-noel-d-emmanuel-macron-au-fort-de-bregancon_8342606.html#xtor=RSS-3-%5Bpolitique%5D",
+   "pub": "2026-12-24T10:22:02+01:00",
+   "sources": [
+    {
+     "name": "franceinfo",
+     "url": "https://www.franceinfo.fr/politique/emmanuel-macron/le-dernier-noel-d-emmanuel-macron-au-fort-de-bregancon_8342606.html#xtor=RSS-3-%5Bpolitique%5D"
+    }
+   ],
+   "order": 132
+  },
+  {
    "id": "b-2026-12-24-ae0f996c",
    "date": "2026-12-24",
    "cat": "Monde",
@@ -483,6 +567,132 @@
     }
    ],
    "order": 133
+  },
+  {
+   "id": "b-2026-12-24-669f18ad",
+   "date": "2026-12-24",
+   "cat": "Paris",
+   "rub": "Paris",
+   "grp": "Paris",
+   "feed": "actu-paris",
+   "kind": "breve",
+   "title": "\"Papa chanteur, papa violeur\" : des Femen perturbent le concert de Jean-Luc Lahaye à Paris",
+   "body": "Trois membres de l'association féministe ont pénétré sur la scène d'une discothèque parisienne pour protester contre la venue du chanteur français Jean-Luc Lahaye le 23 décembre.",
+   "source": "actu.fr",
+   "url": "https://actu.fr/ile-de-france/paris_75056/papa-chanteur-papa-violeur-des-femen-perturbent-le-concert-de-jean-luc-lahaye-a-paris_65219307.html",
+   "pub": "2026-12-24T11:46:02+01:00",
+   "sources": [
+    {
+     "name": "actu.fr",
+     "url": "https://actu.fr/ile-de-france/paris_75056/papa-chanteur-papa-violeur-des-femen-perturbent-le-concert-de-jean-luc-lahaye-a-paris_65219307.html"
+    }
+   ],
+   "order": 134
+  },
+  {
+   "id": "b-2026-12-24-e0fd1b43",
+   "date": "2026-12-24",
+   "cat": "France",
+   "rub": "France",
+   "grp": "France",
+   "feed": "f24-france",
+   "kind": "breve",
+   "title": "2027: l'avancée du scrutin pour éviter le 1er mai indigne LFI",
+   "body": "Le scrutin est avancé : l'élection présidentielle 2027 aura finalement lieu les 11 et 25 avril prochains, une semaine avant les dates initialement prévues, a annoncé mercredi l'Elysée. Un changement qui permet d'éviter un second tour au lendemain des défilés très politiques du 1er-Mai mais qui suscite les critiques de Jean-Luc Mélenchon.",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/vid%C3%A9o/20261224-2027-l-avanc%C3%A9e-du-scrutin-pour-%C3%A9viter-le-1er-mai-indigne-lfi",
+   "pub": "2026-12-24T09:24:58+00:00",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20261224-2027-l-avanc%C3%A9e-du-scrutin-pour-%C3%A9viter-le-1er-mai-indigne-lfi"
+    }
+   ],
+   "order": 136
+  },
+  {
+   "id": "b-2026-12-24-fd0fff95",
+   "date": "2026-12-24",
+   "cat": "Europe",
+   "rub": "Monde",
+   "grp": "Europe",
+   "feed": "f24-europe",
+   "kind": "breve",
+   "title": "Début de la trêve de 48 heures pour Noël entre la Russie et l'Ukraine",
+   "body": "Une trêve de 48 heures est entrée en vigueur pour Noël mercredi soir entre la Russie et l'Ukraine, les deux pays s'engageant à cesser le feu, tout en promettant de riposter rapidement à toute violation par l'un ou par l'autre de cet acord.",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/vid%C3%A9o/20261224-d%C3%A9but-de-la-tr%C3%AAve-de-48-heures-pour-no%C3%ABl-entre-la-russie-et-l-ukraine",
+   "pub": "2026-12-24T09:58:16+00:00",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20261224-d%C3%A9but-de-la-tr%C3%AAve-de-48-heures-pour-no%C3%ABl-entre-la-russie-et-l-ukraine"
+    }
+   ],
+   "order": 137
+  },
+  {
+   "id": "b-2026-12-24-4c2fe077",
+   "date": "2026-12-24",
+   "cat": "Monde",
+   "rub": "Monde",
+   "grp": "Monde",
+   "feed": "figaro-international",
+   "kind": "breve",
+   "title": "«Tout Cubain doit savoir tirer et tirer bien» : à La Havane, les civils se préparent à un assaut américain",
+   "body": "REPORTAGE - Les Forces armées révolutionnaires mènent des entraînements dans les quartiers les plus stratégiques et mobilisent les étudiants pour des exercices de tir.",
+   "source": "Le Figaro",
+   "url": "https://www.lefigaro.fr/international/tout-cubain-doit-savoir-tirer-et-tirer-bien-a-la-havane-les-civils-se-preparent-a-un-assaut-americain-20261224",
+   "pub": "2026-12-24T10:54:00+01:00",
+   "sources": [
+    {
+     "name": "Le Figaro",
+     "url": "https://www.lefigaro.fr/international/tout-cubain-doit-savoir-tirer-et-tirer-bien-a-la-havane-les-civils-se-preparent-a-un-assaut-americain-20261224"
+    }
+   ],
+   "order": 141
+  },
+  {
+   "id": "b-2026-12-24-1ceebf35",
+   "date": "2026-12-24",
+   "cat": "Afrique",
+   "rub": "Monde",
+   "grp": "Afrique",
+   "feed": "lemonde-afrique",
+   "kind": "breve",
+   "title": "Juge qui se récuse, avocats poursuivis pour corruption : l’affaire Kemi Seba s’enlise en Afrique du Sud",
+   "body": "L’activiste suprémaciste noir de 45 ans, arrêté en avril à Pretoria, reste en détention après une nouvelle série de rebondissements judiciaires. Le Béninois, déchu de sa nationalité française en 2024, fait l’objet d’une demande d’extradition de la part de Cotonou.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/afrique/article/2026/12/23/juge-qui-se-recuse-avocats-poursuivis-pour-corruption-l-affaire-kemi-seba-s-enlise-en-afrique-du-sud_6824906_3212.html",
+   "pub": "2026-12-23T18:00:14+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/afrique/article/2026/12/23/juge-qui-se-recuse-avocats-poursuivis-pour-corruption-l-affaire-kemi-seba-s-enlise-en-afrique-du-sud_6824906_3212.html"
+    }
+   ],
+   "order": 145
+  },
+  {
+   "id": "b-2026-12-24-142c9ab0",
+   "date": "2026-12-24",
+   "cat": "Asie",
+   "rub": "Monde",
+   "grp": "Asie",
+   "feed": "lemonde-asie",
+   "kind": "breve",
+   "title": "« Les Etats-Unis et la Chine ne sont pas aussi puissants qu’ils en ont l’air, et les puissances moyennes, comme le Canada, ne sont pas aussi désarmées qu’elles le paraissent »",
+   "body": "Sir Robin Niblett, membre émérite du think tank londonien Chatham House, explique, dans un entretien au « Monde », que plusieurs pays ont la capacité d’influencer l’ordre international dans un environnement incertain.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/international/article/2026/12/23/les-etats-unis-et-la-chine-ne-sont-pas-aussi-puissants-qu-ils-en-ont-l-air-et-les-puissances-moyennes-comme-le-canada-ne-sont-pas-aussi-desarmees-qu-elles-le-paraissent_6824893_3210.html",
+   "pub": "2026-12-23T17:00:08+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/international/article/2026/12/23/les-etats-unis-et-la-chine-ne-sont-pas-aussi-puissants-qu-ils-en-ont-l-air-et-les-puissances-moyennes-comme-le-canada-ne-sont-pas-aussi-desarmees-qu-elles-le-paraissent_6824893_3210.html"
+    }
+   ],
+   "order": 149
   }
  ]
 }
