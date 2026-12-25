@@ -464,6 +464,48 @@
    "order": 125
   },
   {
+   "id": "b-2026-12-25-6d238330",
+   "date": "2026-12-25",
+   "cat": "Paris",
+   "rub": "Paris",
+   "grp": "Paris",
+   "feed": "leparisien-paris",
+   "kind": "breve",
+   "title": "L’État condamné à verser 8 000 euros à un particulier, qui attendait cette somme depuis six ans",
+   "body": "",
+   "source": "Le Parisien",
+   "url": "https://www.leparisien.fr/paris-75/letat-condamne-a-verser-8-000-euros-a-un-particulier-qui-attendait-cette-somme-depuis-six-ans-25-12-2026-BNVH2TO6ZNAALNYKN4FAIWNWWE.php",
+   "pub": "2026-12-25T12:00:00+01:00",
+   "sources": [
+    {
+     "name": "Le Parisien",
+     "url": "https://www.leparisien.fr/paris-75/letat-condamne-a-verser-8-000-euros-a-un-particulier-qui-attendait-cette-somme-depuis-six-ans-25-12-2026-BNVH2TO6ZNAALNYKN4FAIWNWWE.php"
+    }
+   ],
+   "order": 126
+  },
+  {
+   "id": "b-2026-12-25-7743dc6b",
+   "date": "2026-12-25",
+   "cat": "France",
+   "rub": "France",
+   "grp": "France",
+   "feed": "franceinfo-politique",
+   "kind": "breve",
+   "title": "Colère des maires : plusieurs élus refusent la prime versée par l’État",
+   "body": "À Sainte-Savine (Aude) le maire Arnaud Magloire (SE) a décidé de refuser la prime de 500 euros allouée aux maires pour protester contre les coupes budgétaires imposées aux communes. Cette démarche est soutenue par de nombreux élus à travers la France.",
+   "source": "franceinfo",
+   "url": "https://www.franceinfo.fr/politique/colere-des-maires-plusieurs-elus-refusent-la-prime-versee-par-l-etat_8344061.html#xtor=RSS-3-%5Bpolitique%5D",
+   "pub": "2026-12-25T09:43:52+01:00",
+   "sources": [
+    {
+     "name": "franceinfo",
+     "url": "https://www.franceinfo.fr/politique/colere-des-maires-plusieurs-elus-refusent-la-prime-versee-par-l-etat_8344061.html#xtor=RSS-3-%5Bpolitique%5D"
+    }
+   ],
+   "order": 128
+  },
+  {
    "id": "b-2026-12-25-7df24dd8",
    "date": "2026-12-25",
    "cat": "Monde",
@@ -485,6 +527,48 @@
    "order": 129
   },
   {
+   "id": "b-2026-12-25-3cf8f153",
+   "date": "2026-12-25",
+   "cat": "Agenda",
+   "rub": "Paris",
+   "grp": "Agenda",
+   "feed": "sortiraparis",
+   "kind": "breve",
+   "title": "Quels magasins et centres commerciaux sont ouverts aujourd'hui, 25 décembre 2026, à Paris et en Île-de-France ?",
+   "body": "Où peut-on faire les magasins ce vendredi 25 décembre 2026 à Paris et en Île-de-France ? En ce jour de Noël, les rideaux métalliques restent majoritairement baissés. Quelques adresses font toutefois exception. Retrouvez la liste et les horaires.",
+   "source": "Sortir à Paris",
+   "url": "https://www.sortiraparis.com/actualites/noel-et-fetes/articles/267794-quels-magasins-et-centres-commerciaux-sont-ouverts-aujourd-hui-25-decembre-2026-a-paris-et-en-ile-de-france",
+   "pub": "2026-12-25T08:10:02+01:00",
+   "sources": [
+    {
+     "name": "Sortir à Paris",
+     "url": "https://www.sortiraparis.com/actualites/noel-et-fetes/articles/267794-quels-magasins-et-centres-commerciaux-sont-ouverts-aujourd-hui-25-decembre-2026-a-paris-et-en-ile-de-france"
+    }
+   ],
+   "order": 130
+  },
+  {
+   "id": "b-2026-12-25-ea882069",
+   "date": "2026-12-25",
+   "cat": "France",
+   "rub": "France",
+   "grp": "France",
+   "feed": "f24-france",
+   "kind": "breve",
+   "title": "Qu'est que le rasonque, ce nouveau traitement contre le cancer du pancréas ?",
+   "body": "Les progrès de la recherche contre le cancer ouvrent-ils une nouvelle ère thérapeutique ? Peut-on raisonnablement envisager, à moyen terme, de guérir davantage de cancers, y compris les plus redoutables comme celui du pancréas ? En France, un nouveau traitement révolutionnaire contre le cancer du pancréas fera son entrée sur le marché \"dès janvier\", a annoncé Emmanuel Macron. Plus de précisions avec Fabrice Barlesi, directeur général de l'Institut Gustave Roussy.",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/vid%C3%A9o/20261225-qu-est-que-le-rasonque-ce-nouveau-traitement-contre-le-cancer-du-pancr%C3%A9as",
+   "pub": "2026-12-25T10:33:58+00:00",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20261225-qu-est-que-le-rasonque-ce-nouveau-traitement-contre-le-cancer-du-pancr%C3%A9as"
+    }
+   ],
+   "order": 132
+  },
+  {
    "id": "b-2026-12-25-b31bc0a5",
    "date": "2026-12-25",
    "cat": "Afrique",
@@ -504,6 +588,132 @@
     }
    ],
    "order": 133
+  },
+  {
+   "id": "b-2026-12-25-1e8df6fd",
+   "date": "2026-12-25",
+   "cat": "Paris",
+   "rub": "Paris",
+   "grp": "Paris",
+   "feed": "actu-paris",
+   "kind": "breve",
+   "title": "De 790 à 1 400 euros pour un 30 m² : à Paris, laisser un appartement vide va coûter très cher dès 2027",
+   "body": "À compter du 1er janvier 2027, la fiscalité des logements vacants va considérablement s'alourdir à Paris. Les propriétaires concernés ont intérêt à se pencher sur leur situation.",
+   "source": "actu.fr",
+   "url": "https://actu.fr/ile-de-france/paris_75056/de-790-a-1-400-euros-pour-un-30-m-a-paris-laisser-un-appartement-vide-va-couter-tres-cher-des-2027_65222541.html",
+   "pub": "2026-12-25T11:38:56+01:00",
+   "sources": [
+    {
+     "name": "actu.fr",
+     "url": "https://actu.fr/ile-de-france/paris_75056/de-790-a-1-400-euros-pour-un-30-m-a-paris-laisser-un-appartement-vide-va-couter-tres-cher-des-2027_65222541.html"
+    }
+   ],
+   "order": 134
+  },
+  {
+   "id": "b-2026-12-25-c43b67c3",
+   "date": "2026-12-25",
+   "cat": "France",
+   "rub": "France",
+   "grp": "France",
+   "feed": "franceinfo-politique",
+   "kind": "breve",
+   "title": "La France insoumise estime que la modification des dates de la présidentielle engendrera un surcoût de \"1,4 à 2 millions d'euros\" pour la campagne de Jean-Luc Mélenchon",
+   "body": "Le candidat insoumis avait dénoncé une situation \"insupportable\" mercredi après la décision de l'Elysée d'avancer les dates du scrutin aux 11 et 25 avril 2027.",
+   "source": "franceinfo",
+   "url": "https://www.franceinfo.fr/elections/presidentielle/la-france-insoumise-estime-que-la-modification-des-dates-de-la-presidentielle-engendra-un-surcout-de-1-4-a-2-millions-d-euros-pour-la-campagne-de-jean-luc-melenchon_8343149.html#xtor=RSS-3-%5Bpolitique%5D",
+   "pub": "2026-12-24T18:21:45+01:00",
+   "sources": [
+    {
+     "name": "franceinfo",
+     "url": "https://www.franceinfo.fr/elections/presidentielle/la-france-insoumise-estime-que-la-modification-des-dates-de-la-presidentielle-engendra-un-surcout-de-1-4-a-2-millions-d-euros-pour-la-campagne-de-jean-luc-melenchon_8343149.html#xtor=RSS-3-%5Bpolitique%5D"
+    }
+   ],
+   "order": 136
+  },
+  {
+   "id": "b-2026-12-25-a0993d60",
+   "date": "2026-12-25",
+   "cat": "Europe",
+   "rub": "Monde",
+   "grp": "Europe",
+   "feed": "f24-europe",
+   "kind": "breve",
+   "title": "Les Ukrainiens profitent des 48 heures de trêve pour célébrer Noël avec leurs proches",
+   "body": "En Ukraine, la fragile trêve de Noël tient. Malgré des violations rapportées par les deux camps, le cessez-le-feu décrété entre Moscou et Kiev est globalement respecté… Un répit bienvenu pour les ukrainiens.",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/vid%C3%A9o/20261225-les-ukrainiens-profitent-des-48-heures-de-tr%C3%AAve-pour-c%C3%A9l%C3%A9brer-no%C3%ABl-avec-leurs-proches",
+   "pub": "2026-12-25T10:05:59+00:00",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20261225-les-ukrainiens-profitent-des-48-heures-de-tr%C3%AAve-pour-c%C3%A9l%C3%A9brer-no%C3%ABl-avec-leurs-proches"
+    }
+   ],
+   "order": 137
+  },
+  {
+   "id": "b-2026-12-25-30563e8f",
+   "date": "2026-12-25",
+   "cat": "Afrique",
+   "rub": "Monde",
+   "grp": "Afrique",
+   "feed": "lemonde-afrique",
+   "kind": "breve",
+   "title": "Guinée-Bissau : grâce pour neuf condamnés, dont sept militaires impliqués dans le putsch manqué de 2022",
+   "body": "Les neuf personnes concernées avaient été poursuivies dans le cadre de l’affaire liée au coup d’Etat avorté de février 2022, qui avait donné lieu à plusieurs arrestations et procédures judiciaires.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/afrique/article/2026/12/24/guinee-bissau-grace-pour-neuf-condamnes-dont-sept-militaires-impliques-dans-le-putsch-manque-de-2022_6825091_3212.html",
+   "pub": "2026-12-24T14:32:56+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/afrique/article/2026/12/24/guinee-bissau-grace-pour-neuf-condamnes-dont-sept-militaires-impliques-dans-le-putsch-manque-de-2022_6825091_3212.html"
+    }
+   ],
+   "order": 141
+  },
+  {
+   "id": "b-2026-12-25-612550ba",
+   "date": "2026-12-25",
+   "cat": "Monde",
+   "rub": "Monde",
+   "grp": "Monde",
+   "feed": "figaro-international",
+   "kind": "breve",
+   "title": "Béthanie, mont Nébo, Madaba : la Jordanie, berceau méconnu du christianisme dans un pays à majorité musulmane",
+   "body": "REPORTAGE - Les chrétiens, à peine 2 % de la population, y vivent depuis toujours en bonne entente avec la majorité musulmane. Si le récent attentat islamiste contre l’église de Hammoud a ébranlé le pays, la famille royale met tout en œuvre pour préserver ce fragile équilibre unique dans la région.",
+   "source": "Le Figaro",
+   "url": "https://www.lefigaro.fr/international/bethanie-mont-nebo-madaba-la-jordanie-berceau-meconnu-du-christianisme-dans-un-pays-a-majorite-musulmane-20261225",
+   "pub": "2026-12-25T11:00:00+01:00",
+   "sources": [
+    {
+     "name": "Le Figaro",
+     "url": "https://www.lefigaro.fr/international/bethanie-mont-nebo-madaba-la-jordanie-berceau-meconnu-du-christianisme-dans-un-pays-a-majorite-musulmane-20261225"
+    }
+   ],
+   "order": 145
+  },
+  {
+   "id": "b-2026-12-25-c3931386",
+   "date": "2026-12-25",
+   "cat": "Asie",
+   "rub": "Monde",
+   "grp": "Asie",
+   "feed": "lemonde-asie",
+   "kind": "breve",
+   "title": "Sous le capot des voitures électriques, des logiciels américains, des moteurs et des batteries chinoises",
+   "body": "« La France sous dépendances » (8/8). En retard dans le développement des véhicules électriques, Renault et Stellantis multiplient les partenariats industriels et technologiques avec Google, Qualcomm ou CATL.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/24/sous-le-capot-des-voitures-electriques-des-logiciels-americains-des-moteurs-et-des-batteries-chinoises_6825087_3234.html",
+   "pub": "2026-12-24T14:00:26+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/economie/article/2026/12/24/sous-le-capot-des-voitures-electriques-des-logiciels-americains-des-moteurs-et-des-batteries-chinoises_6825087_3234.html"
+    }
+   ],
+   "order": 149
   }
  ]
 }
