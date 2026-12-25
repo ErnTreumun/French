@@ -1,0 +1,467 @@
+{
+ "date": "2026-12-25",
+ "items": [
+  {
+   "id": "b-2026-12-25-d0298e69",
+   "date": "2026-12-25",
+   "cat": "France",
+   "rub": "France",
+   "grp": "France",
+   "feed": "lemonde-politique",
+   "kind": "breve",
+   "title": "Violences sexuelles dans le périscolaire à Paris : un animateur poursuivi pour viol sur mineur remis en liberté sous bracelet électronique",
+   "body": "L’avocat de plusieurs familles parties civiles dans les deux écoles où a travaillé l’animateur a qualifié jeudi la décision de la cour d’appel de « gifle au pied du sapin ».",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/societe/article/2026/12/24/violences-sexuelles-dans-le-periscolaire-a-paris-un-animateur-poursuivi-pour-viol-sur-mineur-remis-en-liberte-sous-bracelet-electronique_6825117_3224.html",
+   "pub": "2026-12-24T18:26:52+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/societe/article/2026/12/24/violences-sexuelles-dans-le-periscolaire-a-paris-un-animateur-poursuivi-pour-viol-sur-mineur-remis-en-liberte-sous-bracelet-electronique_6825117_3224.html"
+    }
+   ],
+   "order": 100
+  },
+  {
+   "id": "b-2026-12-25-6d2267ad",
+   "date": "2026-12-25",
+   "cat": "Monde",
+   "rub": "Monde",
+   "grp": "Monde",
+   "feed": "lemonde-international",
+   "kind": "breve",
+   "title": "En Ouganda, des œufs en poudre pour lutter contre la malnutrition",
+   "body": "Les retards de croissance touchent 2 millions d’enfants dans le pays d’Afrique de l’Est. Pour endiguer cette crise majeure, le Fonds des Nations unies pour l’enfance et le gouvernement ougandais ont lancé, dans la région de Toro, un programme de distribution d’œufs lyophilisés.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/international/article/2026/12/25/en-ouganda-des-ufs-en-poudre-pour-lutter-contre-la-malnutrition_6825239_3210.html",
+   "pub": "2026-12-25T08:30:05+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/international/article/2026/12/25/en-ouganda-des-ufs-en-poudre-pour-lutter-contre-la-malnutrition_6825239_3210.html"
+    }
+   ],
+   "order": 101
+  },
+  {
+   "id": "b-2026-12-25-90c967be",
+   "date": "2026-12-25",
+   "cat": "Paris",
+   "rub": "Paris",
+   "grp": "Paris",
+   "feed": "actu-paris",
+   "kind": "breve",
+   "title": "C'est la fin d'une institution à Paris : le BHV fermera définitivement ses portes dimanche 27 décembre",
+   "body": "Le BHV Marais à Paris et le BHV Parly 2 dans les Yvelines fermeront définitivement dimanche 27 décembre à 19 heures, a annoncé la direction. Aucune offre de reprise n'a abouti.",
+   "source": "actu.fr",
+   "url": "https://actu.fr/ile-de-france/paris_75056/c-est-la-fin-d-une-institution-a-paris-le-bhv-fermera-definitivement-ses-portes-dimanche-27-decembre_65222424.html",
+   "pub": "2026-12-25T08:18:40+01:00",
+   "sources": [
+    {
+     "name": "actu.fr",
+     "url": "https://actu.fr/ile-de-france/paris_75056/c-est-la-fin-d-une-institution-a-paris-le-bhv-fermera-definitivement-ses-portes-dimanche-27-decembre_65222424.html"
+    }
+   ],
+   "order": 102
+  },
+  {
+   "id": "b-2026-12-25-ce414396",
+   "date": "2026-12-25",
+   "cat": "France",
+   "rub": "France",
+   "grp": "France",
+   "feed": "franceinfo-politique",
+   "kind": "breve",
+   "title": "\"Je n'arrive pas à réaliser\" : Valérie Paecht, atteinte d'un cancer du pancréas, va recevoir un accès accéléré au Rasonque",
+   "body": "Son cri de colère a ému la France entière : atteinte d'un cancer du pancréas, Valérie Paecht a lancé un appel lundi, dans le \"20 Heures\", pour avoir accès à un traitement révolutionnaire et vivre quelques mois supplémentaires. Elle a été entendue. Emmanuel Macron annonce ce jeudi 24 décembre qu'un accord a été trouvé avec le laboratoire qui commercialise le traitement.",
+   "source": "franceinfo",
+   "url": "https://www.franceinfo.fr/sante/cancer/je-n-arrive-pas-a-realiser-valerie-paecht-atteinte-d-un-cancer-du-pancreas-va-recevoir-un-acces-accelere-au-rasonque_8343386.html#xtor=RSS-3-%5Bpolitique%5D",
+   "pub": "2026-12-24T20:41:16+01:00",
+   "sources": [
+    {
+     "name": "franceinfo",
+     "url": "https://www.franceinfo.fr/sante/cancer/je-n-arrive-pas-a-realiser-valerie-paecht-atteinte-d-un-cancer-du-pancreas-va-recevoir-un-acces-accelere-au-rasonque_8343386.html#xtor=RSS-3-%5Bpolitique%5D"
+    }
+   ],
+   "order": 104
+  },
+  {
+   "id": "b-2026-12-25-d3374772",
+   "date": "2026-12-25",
+   "cat": "Asie",
+   "rub": "Monde",
+   "grp": "Asie",
+   "feed": "lemonde-asie",
+   "kind": "breve",
+   "title": "Au Pakistan, un attentat-suicide fait au moins 27 morts dans le Nord-Est",
+   "body": "La province du Khyber Pakhtunkhwa a été placée en état d’urgence le mois dernier, le gouvernement local n’arrivant pas à endiguer une insurrection dont la violence s’accroît.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/international/article/2026/12/24/au-pakistan-un-attentat-suicide-fait-au-moins-27-morts-dans-le-nord-est_6825082_3210.html",
+   "pub": "2026-12-24T13:51:41+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/international/article/2026/12/24/au-pakistan-un-attentat-suicide-fait-au-moins-27-morts-dans-le-nord-est_6825082_3210.html"
+    }
+   ],
+   "order": 105
+  },
+  {
+   "id": "b-2026-12-25-c174ee44",
+   "date": "2026-12-25",
+   "cat": "Agenda",
+   "rub": "Paris",
+   "grp": "Agenda",
+   "feed": "qfap",
+   "kind": "breve",
+   "title": "Chloé Lecerf - Christmas, Take Two en concert au 38Riv Jazz",
+   "body": "Le vendredi 25 décembre 2026 · de 22h00 à 23h00 · Le vendredi 25 décembre 2026 · de 19h30 à 20h30 · 38Riv Jazz Club, Paris 4e · payant. Jazz vocal - Chloé Lecerf, chanteuse franco-taïwanaise, vous invite à prolonger la magie de Noël avec son quartet au cœur du 38Riv Jazz Club.",
+   "source": "Que faire à Paris",
+   "url": "https://www.paris.fr/evenements/chloe-lecerf-christmas-take-two-en-concert-au-38riv-jazz-126076",
+   "pub": "",
+   "sources": [
+    {
+     "name": "Que faire à Paris",
+     "url": "https://www.paris.fr/evenements/chloe-lecerf-christmas-take-two-en-concert-au-38riv-jazz-126076"
+    }
+   ],
+   "order": 106
+  },
+  {
+   "id": "b-2026-12-25-e861b86b",
+   "date": "2026-12-25",
+   "cat": "France",
+   "rub": "France",
+   "grp": "France",
+   "feed": "f24-france",
+   "kind": "breve",
+   "title": "Cancer du pancréas : la France obtient un \"accès accéléré\" au médicament Rasonque",
+   "body": "Le gouvernement français, qui a accentué jeudi sa pression sur le laboratoire américain à l'origine du Rasonque a obtenu gain de cause. \"L’engagement du laboratoire vient d’être obtenu pour un accès accéléré en France\" à ce traitement innovant contre le cancer du pancréas, s'est félicité Emmanuel Macron. \"Tout est réuni pour que cet espoir devienne une réalité dès janvier.\"",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/france/20261224-cancer-du-pancr%C3%A9as-le-labo-revolution-medicines-s-engage-%C3%A0-un-acc%C3%A8s-acc%C3%A9l%C3%A9r%C3%A9-%C3%A0-son-m%C3%A9dicament-rasonque",
+   "pub": "2026-12-24T17:19:51+00:00",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/fr/france/20261224-cancer-du-pancr%C3%A9as-le-labo-revolution-medicines-s-engage-%C3%A0-un-acc%C3%A8s-acc%C3%A9l%C3%A9r%C3%A9-%C3%A0-son-m%C3%A9dicament-rasonque"
+    }
+   ],
+   "order": 108
+  },
+  {
+   "id": "b-2026-12-25-e18e6bb6",
+   "date": "2026-12-25",
+   "cat": "Amériques",
+   "rub": "Monde",
+   "grp": "Amériques",
+   "feed": "lemonde-ameriques",
+   "kind": "breve",
+   "title": "En Belgique, la décision de reporter l’achat de F-35 exaspère l’ambassadeur américain",
+   "body": "Coutumier des polémiques, Bill White, l’ambassadeur des Etats-Unis en Belgique, a laissé éclater sa colère après qu’une commande d’avions de chasse américains a été retardée pour cause de démission du gouvernement belge.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/international/article/2026/12/24/en-belgique-la-decision-de-reporter-l-achat-de-f-35-exaspere-l-ambassadeur-americain_6825053_3210.html",
+   "pub": "2026-12-24T09:00:04+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/international/article/2026/12/24/en-belgique-la-decision-de-reporter-l-achat-de-f-35-exaspere-l-ambassadeur-americain_6825053_3210.html"
+    }
+   ],
+   "order": 109
+  },
+  {
+   "id": "b-2026-12-25-4f5c2f8c",
+   "date": "2026-12-25",
+   "cat": "Paris",
+   "rub": "Paris",
+   "grp": "Paris",
+   "feed": "france3-paris",
+   "kind": "breve",
+   "title": "TEMOIGNAGE. \"Je me suis senti extrêmement seul et impuissant\" : Ivan, victime d'une \"violente agression homophobe\" à Paris",
+   "body": "Ivan, âgé de 32 ans, a été agressé à plusieurs reprises par un inconnu dans la nuit du samedi 19 décembre aux abords de la place de la République à Paris. Il a perdu deux dents et présente de nombreux hématomes sur le corps. Il raconte que l'individu lui a proféré \"des insultes homophobes\".",
+   "source": "France 3 Paris",
+   "url": "https://france3-regions.franceinfo.fr/paris-ile-de-france/temoignage-je-me-suis-senti-extremement-seul-et-impuissant-ivan-victime-d-une-violente-agression-homophobe-a-paris-3471296.html",
+   "pub": "2026-12-24T22:04:00+01:00",
+   "sources": [
+    {
+     "name": "France 3 Paris",
+     "url": "https://france3-regions.franceinfo.fr/paris-ile-de-france/temoignage-je-me-suis-senti-extremement-seul-et-impuissant-ivan-victime-d-une-violente-agression-homophobe-a-paris-3471296.html"
+    }
+   ],
+   "order": 110
+  },
+  {
+   "id": "b-2026-12-25-e1afa81c",
+   "date": "2026-12-25",
+   "cat": "France",
+   "rub": "France",
+   "grp": "France",
+   "feed": "lemonde-politique",
+   "kind": "breve",
+   "title": "Cancer du pancréas : Emmanuel Macron annonce un accord pour « un accès accéléré » au médicament Rasonque en France",
+   "body": "Le traitement à base de daraxonrasib était autorisé depuis la mi-novembre dans l’Union européenne, mais pas encore en France. Le 22 décembre, une patiente française a saisi la Cour de justice de la République à ce sujet, pour non-assistance à personne en péril.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/sante/article/2026/12/24/cancer-du-pancreas-emmanuel-macron-annonce-un-accord-pour-un-acces-accelere-au-medicament-rasonque-en-france_6825113_1651302.html",
+   "pub": "2026-12-24T17:40:19+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/sante/article/2026/12/24/cancer-du-pancreas-emmanuel-macron-annonce-un-accord-pour-un-acces-accelere-au-medicament-rasonque-en-france_6825113_1651302.html"
+    }
+   ],
+   "order": 112
+  },
+  {
+   "id": "b-2026-12-25-8691af84",
+   "date": "2026-12-25",
+   "cat": "Afrique",
+   "rub": "Monde",
+   "grp": "Afrique",
+   "feed": "f24-afrique",
+   "kind": "breve",
+   "title": "Sénégal: l'Ofnac ouvre une enquête anti-corruption après des propos d'Ousmane Sonko",
+   "body": "Au Sénégal, les déclarations d'Ousmane Sonko sont dans le viseur de l'Office nationale de lutte contre la corruption. Ce mardi lors d'une conférence de presse, le Président de l'Assemblée nationale a révélé avoir subi une tentative de corruption lorsqu'il était Premier ministre dans le but de faire passer certaines lois à l'Assemblée nationale. Ousmane Sonko annonce ce jeudi avoir saisi l'Ofnac en lui donnant les informations sur l'identité de son présumé corrupteur.",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261224-s%C3%A9n%C3%A9gal-l-ofnac-ouvre-une-enqu%C3%AAte-anti-corruption-apr%C3%A8s-des-propos-d-ousmane-sonko",
+   "pub": "2026-12-24T21:25:59+00:00",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261224-s%C3%A9n%C3%A9gal-l-ofnac-ouvre-une-enqu%C3%AAte-anti-corruption-apr%C3%A8s-des-propos-d-ousmane-sonko"
+    }
+   ],
+   "order": 113
+  },
+  {
+   "id": "b-2026-12-25-21a2d58a",
+   "date": "2026-12-25",
+   "cat": "Agenda",
+   "rub": "Paris",
+   "grp": "Agenda",
+   "feed": "sortiraparis",
+   "kind": "breve",
+   "title": "Packers contre Bears : le match de Noël sur Netflix ce 25 décembre",
+   "body": "Netflix retransmet Packers contre Bears en direct en France ce 25 décembre 2026, dans le cadre de NFL Gameday. Le match est inclus dans toutes les formules d’abonnement.",
+   "source": "Sortir à Paris",
+   "url": "https://www.sortiraparis.com/loisirs/sport/articles/358872-packers-contre-bears-le-match-de-noel-sur-netflix-ce-25-decembre",
+   "pub": "2026-12-25T00:00:02+01:00",
+   "sources": [
+    {
+     "name": "Sortir à Paris",
+     "url": "https://www.sortiraparis.com/loisirs/sport/articles/358872-packers-contre-bears-le-match-de-noel-sur-netflix-ce-25-decembre"
+    }
+   ],
+   "order": 114
+  },
+  {
+   "id": "b-2026-12-25-17ddc92f",
+   "date": "2026-12-25",
+   "cat": "France",
+   "rub": "France",
+   "grp": "France",
+   "feed": "franceinfo-politique",
+   "kind": "breve",
+   "title": "Emmanuel Macron annonce avoir demandé au président iranien de faire cesser \"impérativement\" les \"actions hostiles\" contre la France",
+   "body": "Le chef de l'Etat s'est entretenu avec le président iranien, Massoud Pezeshkian, évoquant notamment la situation dans le détroit d'Ormuz.",
+   "source": "franceinfo",
+   "url": "https://www.franceinfo.fr/monde/iran/emmanuel-macron-annonce-avoir-demande-au-president-iranien-de-faire-cesser-imperativement-les-actions-hostiles-contre-la-france_8342969.html#xtor=RSS-3-%5Bpolitique%5D",
+   "pub": "2026-12-24T19:29:28+01:00",
+   "sources": [
+    {
+     "name": "franceinfo",
+     "url": "https://www.franceinfo.fr/monde/iran/emmanuel-macron-annonce-avoir-demande-au-president-iranien-de-faire-cesser-imperativement-les-actions-hostiles-contre-la-france_8342969.html#xtor=RSS-3-%5Bpolitique%5D"
+    }
+   ],
+   "order": 116
+  },
+  {
+   "id": "b-2026-12-25-dffa6bd9",
+   "date": "2026-12-25",
+   "cat": "Europe",
+   "rub": "Monde",
+   "grp": "Europe",
+   "feed": "f24-europe",
+   "kind": "breve",
+   "title": "Guerre en Ukraine en direct : au moins quatre blessés à Zaporijjia en 24 heures malgré la trêve",
+   "body": "Alors qu'une trêve est en cours entre l'Ukraine et la Russie pour les fêtes de fin d'année, des frappes sont à déplorer. Quatre ⁠personnes ont ​été blessées lors d'attaques menées ​dans le sud-est de l'Ukraine au cours des dernières 24 heures, ​selon un responsable de la région.",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/europe/20261225-guerre-en-ukraine-en-direct-au-moins-quatre-bless%C3%A9s-%C3%A0-zaporijjia-en-24-heures-treve-russie-poutine-frappes-drones",
+   "pub": "2026-12-25T06:17:11+00:00",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/fr/europe/20261225-guerre-en-ukraine-en-direct-au-moins-quatre-bless%C3%A9s-%C3%A0-zaporijjia-en-24-heures-treve-russie-poutine-frappes-drones"
+    }
+   ],
+   "order": 117
+  },
+  {
+   "id": "b-2026-12-25-dba06b89",
+   "date": "2026-12-25",
+   "cat": "Paris",
+   "rub": "Paris",
+   "grp": "Paris",
+   "feed": "20minutes-paris",
+   "kind": "breve",
+   "title": "Paris : La direction annonce la fermeture définitive du BHV le 27 décembre au soir",
+   "body": "Le BHV Marais à Paris et le BHV Parly 2 (Yvelines) fermeront définitivement dimanche à 19 heures. Faute de repreneur, l’enseigne se dirige vers une liquidation judiciaire",
+   "source": "20 Minutes",
+   "url": "https://www.20minutes.fr/economie/4272058-20261224-paris-direction-annonce-fermeture-definitive-bhv-27-decembre-soir?at_medium=display&at_campaign=149",
+   "pub": "2026-12-24T20:32:46+00:00",
+   "sources": [
+    {
+     "name": "20 Minutes",
+     "url": "https://www.20minutes.fr/economie/4272058-20261224-paris-direction-annonce-fermeture-definitive-bhv-27-decembre-soir?at_medium=display&at_campaign=149"
+    }
+   ],
+   "order": 118
+  },
+  {
+   "id": "b-2026-12-25-d6975050",
+   "date": "2026-12-25",
+   "cat": "France",
+   "rub": "France",
+   "grp": "France",
+   "feed": "f24-france",
+   "kind": "breve",
+   "title": "Non, les candidats à la présidentielle ne touchent pas un million d'euros dès 500 parrainages",
+   "body": "Selon l'animateur français Cyril Hanouna, réunir 500 parrainages suffirait à toucher un million d'euros de l'État, de quoi \"faire vivre\" un parti sans dépenser un centime. La séquence, vue plus de 600 000 fois sur les réseaux sociaux, indigne les internautes. Mais que prévoit vraiment la loi ?",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/france/20261224-non-candidats-pr%C3%A9sidentielle-ne-touchent-pas-un-million-d-euros-d%C3%A8s-500-parrainages-elections-comptes-campagne-intox",
+   "pub": "2026-12-24T15:44:23+00:00",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/fr/france/20261224-non-candidats-pr%C3%A9sidentielle-ne-touchent-pas-un-million-d-euros-d%C3%A8s-500-parrainages-elections-comptes-campagne-intox"
+    }
+   ],
+   "order": 120
+  },
+  {
+   "id": "b-2026-12-25-542d5470",
+   "date": "2026-12-25",
+   "cat": "Asie",
+   "rub": "Monde",
+   "grp": "Asie",
+   "feed": "f24-asie",
+   "kind": "breve",
+   "title": "Attentat-suicide dans le nord-ouest du Pakistan : au moins 27 morts",
+   "body": "Un attentat-suicide jeudi pendant des funérailles dans la province de Khyber Pakhtunkhwa, dans le nord-ouest du Pakistan, a fait au moins 27 morts et 37 blessés, a annoncé à l'AFP un porte-parole du gouvernement provincial.",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/asie-pacifique/20261224-attentat-suicide-dans-le-nord-ouest-du-pakistan-au-moins-27-morts",
+   "pub": "2026-12-24T11:37:53+00:00",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/fr/asie-pacifique/20261224-attentat-suicide-dans-le-nord-ouest-du-pakistan-au-moins-27-morts"
+    }
+   ],
+   "order": 121
+  },
+  {
+   "id": "b-2026-12-25-8c9e1e11",
+   "date": "2026-12-25",
+   "cat": "Agenda",
+   "rub": "Paris",
+   "grp": "Agenda",
+   "feed": "qfap",
+   "kind": "breve",
+   "title": "François Constantin - “Funk”",
+   "body": "Le samedi 26 décembre 2026 · de 19h00 à 20h30 · Le Baiser Salé, Paris 1er · gratuit. Pour ce dernier samedi de l'année 2026, place au François Constantin Quintet « Funk » !",
+   "source": "Que faire à Paris",
+   "url": "https://www.paris.fr/evenements/francois-constantin-funk-128195",
+   "pub": "",
+   "sources": [
+    {
+     "name": "Que faire à Paris",
+     "url": "https://www.paris.fr/evenements/francois-constantin-funk-128195"
+    }
+   ],
+   "order": 122
+  },
+  {
+   "id": "b-2026-12-25-687cb931",
+   "date": "2026-12-25",
+   "cat": "France",
+   "rub": "France",
+   "grp": "France",
+   "feed": "lemonde-politique",
+   "kind": "breve",
+   "title": "La dette française désormais détenue à 60 % par des investisseurs étrangers",
+   "body": "Depuis cinq ans, la part de la dette publique aux mains de détenteurs dits « non résidents » ne cesse de grimper. Elle a retrouvé au troisième trimestre son niveau de 2016, et se rapproche de son sommet de 2010, selon les données diffusées mercredi par l’Agence France Trésor.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/politique/article/2026/12/24/la-dette-francaise-desormais-detenue-a-60-par-des-investisseurs-etrangers_6825101_823448.html",
+   "pub": "2026-12-24T16:14:50+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/politique/article/2026/12/24/la-dette-francaise-desormais-detenue-a-60-par-des-investisseurs-etrangers_6825101_823448.html"
+    }
+   ],
+   "order": 124
+  },
+  {
+   "id": "b-2026-12-25-9725f303",
+   "date": "2026-12-25",
+   "cat": "Amériques",
+   "rub": "Monde",
+   "grp": "Amériques",
+   "feed": "f24-ameriques",
+   "kind": "breve",
+   "title": "Trump décidera dans les \"prochaines semaines\" d'une éventuelle intervention militaire contre Cuba",
+   "body": "Donald Trump a affirmé jeudi qu'il déciderait \"au cours des prochaines semaines\" d'une éventuelle intervention militaire des États-Unis contre Cuba, au moment où Washington intensifie sa pression sur l'île communiste.",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/am%C3%A9riques/20261224-trump-d%C3%A9cidera-dans-les-prochaines-semaines-d-une-%C3%A9ventuelle-intervention-militaire-contre-cuba",
+   "pub": "2026-12-24T19:53:53+00:00",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/fr/am%C3%A9riques/20261224-trump-d%C3%A9cidera-dans-les-prochaines-semaines-d-une-%C3%A9ventuelle-intervention-militaire-contre-cuba"
+    }
+   ],
+   "order": 125
+  },
+  {
+   "id": "b-2026-12-25-7df24dd8",
+   "date": "2026-12-25",
+   "cat": "Monde",
+   "rub": "Monde",
+   "grp": "Monde",
+   "feed": "franceinfo-monde",
+   "kind": "breve",
+   "title": "Trinité-et-Tobago rompt ses relations diplomatiques avec Cuba",
+   "body": "Le ministère des Affaires étrangères de Cuba a réagi immédiatement en dénonçant \"une action\" répondant \"à une soumission totale à la politique américaine\".",
+   "source": "franceinfo",
+   "url": "https://www.franceinfo.fr/monde/cuba/trinite-et-tobago-rompt-ses-relations-diplomatiques-avec-cuba_8344025.html#xtor=RSS-3-%5Bmonde%5D",
+   "pub": "2026-12-25T08:05:48+01:00",
+   "sources": [
+    {
+     "name": "franceinfo",
+     "url": "https://www.franceinfo.fr/monde/cuba/trinite-et-tobago-rompt-ses-relations-diplomatiques-avec-cuba_8344025.html#xtor=RSS-3-%5Bmonde%5D"
+    }
+   ],
+   "order": 129
+  },
+  {
+   "id": "b-2026-12-25-b31bc0a5",
+   "date": "2026-12-25",
+   "cat": "Afrique",
+   "rub": "Monde",
+   "grp": "Afrique",
+   "feed": "f24-afrique",
+   "kind": "breve",
+   "title": "Le Nigéria ferme sa frontière avec le Niger face à l'afflux des réfugiés Mahamid",
+   "body": "🇳🇬 Le Nigeria ferme partiellement sa frontière avec le Niger. Abuja ne veut plus accueillir de réfugiés arabes Mahamid, cette communauté expulsée du Niger qui l'accuse de soutenir des groupes djihadistes armés.",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/vid%C3%A9o/20261224-le-nig%C3%A9ria-ferme-sa-fronti%C3%A8re-avec-le-niger-face-%C3%A0-l-afflux-des-r%C3%A9fugi%C3%A9s-mahamid",
+   "pub": "2026-12-24T18:08:38+00:00",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20261224-le-nig%C3%A9ria-ferme-sa-fronti%C3%A8re-avec-le-niger-face-%C3%A0-l-afflux-des-r%C3%A9fugi%C3%A9s-mahamid"
+    }
+   ],
+   "order": 133
+  }
+ ]
+}
