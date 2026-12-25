@@ -65,6 +65,27 @@
    "order": 102
   },
   {
+   "id": "b-2026-12-25-2bd96b39",
+   "date": "2026-12-25",
+   "cat": "Sciences",
+   "rub": "Sciences",
+   "grp": "Sciences",
+   "feed": "lemonde-sciences",
+   "kind": "breve",
+   "title": "Jésus serait né en moins 7 avant lui-même, ou pourquoi nous devrions fêter l’année 2034",
+   "body": "Depuis les calculs de Johannes Kepler au XVIIe siècle, on sait que la date théorique de la naissance de Jésus est probablement fausse, avec un décalage de sept années.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/25/jesus-serait-ne-en-moins-7-avant-lui-meme-ou-pourquoi-nous-devrions-feter-l-annee-2034_5055156_4355771.html",
+   "pub": "2026-12-25T10:00:11+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/25/jesus-serait-ne-en-moins-7-avant-lui-meme-ou-pourquoi-nous-devrions-feter-l-annee-2034_5055156_4355771.html"
+    }
+   ],
+   "order": 103
+  },
+  {
    "id": "b-2026-12-25-ce414396",
    "date": "2026-12-25",
    "cat": "France",
@@ -126,6 +147,27 @@
     }
    ],
    "order": 106
+  },
+  {
+   "id": "b-2026-12-25-37160d7a",
+   "date": "2026-12-25",
+   "cat": "Sciences",
+   "rub": "Sciences",
+   "grp": "Sciences",
+   "feed": "lemonde-sciences",
+   "kind": "breve",
+   "title": "Un jour, une visite pour préparer le bac : admirer des météorites et des quartz géants à la galerie de minéralogie",
+   "body": "« L’école buissonnière ». Chaque jour, des idées pour faire les devoirs en plein air. Alors qu’une partie des lycées franciliens ont connu blocage sur blocage, pas facile de garder les ados motivés. De musées en visites virtuelles, voici de quoi réviser autrement, à Paris. Aujourd’hui, on revoit la spécialité SVT.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/intimites/article/2026/12/25/un-jour-une-visite-pour-preparer-le-bac-admirer-des-meteorites-et-des-quartz-geants-a-la-galerie-de-mineralogie_6825240_6190330.html",
+   "pub": "2026-12-25T09:00:09+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/intimites/article/2026/12/25/un-jour-une-visite-pour-preparer-le-bac-admirer-des-meteorites-et-des-quartz-geants-a-la-galerie-de-mineralogie_6825240_6190330.html"
+    }
+   ],
+   "order": 107
   },
   {
    "id": "b-2026-12-25-e861b86b",
