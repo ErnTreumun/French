@@ -422,6 +422,48 @@
    "order": 125
   },
   {
+   "id": "b-2026-12-26-9ff6306c",
+   "date": "2026-12-26",
+   "cat": "Paris",
+   "rub": "Paris",
+   "grp": "Paris",
+   "feed": "20minutes-paris",
+   "kind": "breve",
+   "title": "Paris : Un grand cabinet d’avocats, qui compte Sarkozy parmi ses clients, victime d’une cyberattaque",
+   "body": "Les hackers disent avoir volé jeudi des documents confidentiels et menacent de les publier mardi 29 décembre",
+   "source": "20 Minutes",
+   "url": "https://www.20minutes.fr/societe/4272158-20261226-paris-grand-cabinet-avocats-compte-sarkozy-parmi-clients-victime-cyberattaque?at_medium=display&at_campaign=149",
+   "pub": "2026-12-26T18:23:38+00:00",
+   "sources": [
+    {
+     "name": "20 Minutes",
+     "url": "https://www.20minutes.fr/societe/4272158-20261226-paris-grand-cabinet-avocats-compte-sarkozy-parmi-clients-victime-cyberattaque?at_medium=display&at_campaign=149"
+    }
+   ],
+   "order": 126
+  },
+  {
+   "id": "b-2026-12-26-fa1b82a7",
+   "date": "2026-12-26",
+   "cat": "France",
+   "rub": "France",
+   "grp": "France",
+   "feed": "figaro-politique",
+   "kind": "breve",
+   "title": "LFI run VS Lisnard run : qui gagne le match des joggings politiques du dimanche matin ?",
+   "body": "REPORTAGE - Les partisans de Jean-Luc Mélenchon et de David Lisnard font campagne en baskets. Nous avons suivi les deux camps et avons tenté de les départager.",
+   "source": "Le Figaro",
+   "url": "https://www.lefigaro.fr/politique/lfi-run-vs-lisnard-run-qui-gagne-le-match-des-joggings-politiques-du-dimanche-matin-20261226",
+   "pub": "2026-12-26T11:36:43+01:00",
+   "sources": [
+    {
+     "name": "Le Figaro",
+     "url": "https://www.lefigaro.fr/politique/lfi-run-vs-lisnard-run-qui-gagne-le-match-des-joggings-politiques-du-dimanche-matin-20261226"
+    }
+   ],
+   "order": 128
+  },
+  {
    "id": "b-2026-12-26-7c76f37c",
    "date": "2026-12-26",
    "cat": "Amériques",
@@ -443,6 +485,48 @@
    "order": 129
   },
   {
+   "id": "b-2026-12-26-1f7728f8",
+   "date": "2026-12-26",
+   "cat": "Agenda",
+   "rub": "Paris",
+   "grp": "Agenda",
+   "feed": "sortiraparis",
+   "kind": "breve",
+   "title": "RER B : le point sur la coupure entre Antony et Le Guichet avant le Nouvel An",
+   "body": "Le RER B reste coupé entre Antony et Le Guichet ce samedi 26 décembre 2026, une semaine après l'incendie d'un local technique à Massy-Palaiseau, en Essonne. La RATP écarte finalement une réouverture du tronçon en début de semaine prochaine.",
+   "source": "Sortir à Paris",
+   "url": "https://www.sortiraparis.com/actualites/a-paris/articles/361976-rer-b-le-point-sur-la-coupure-entre-antony-et-le-guichet-avant-le-nouvel-an",
+   "pub": "2026-12-26T19:33:34+01:00",
+   "sources": [
+    {
+     "name": "Sortir à Paris",
+     "url": "https://www.sortiraparis.com/actualites/a-paris/articles/361976-rer-b-le-point-sur-la-coupure-entre-antony-et-le-guichet-avant-le-nouvel-an"
+    }
+   ],
+   "order": 130
+  },
+  {
+   "id": "b-2026-12-26-d7a464f3",
+   "date": "2026-12-26",
+   "cat": "France",
+   "rub": "France",
+   "grp": "France",
+   "feed": "franceinfo-politique",
+   "kind": "breve",
+   "title": "C'est Benjamin... en boîte de nuit à Kirrwiller",
+   "body": "C'est Benjamin, de franceinfo ! Notre reporter @benjamin_illy part à la rencontre des Français jusqu'au deuxième tour de la présidentielle. Aujourd'hui, il passe la soirée en boîte de nuit à Kirrwiller avec des électeurs.",
+   "source": "franceinfo",
+   "url": "https://www.franceinfo.fr/politique/c-est-benjamin-en-boite-de-nuit-a-kirrwiller_8343065.html#xtor=RSS-3-%5Bpolitique%5D",
+   "pub": "2026-12-26T10:00:02+01:00",
+   "sources": [
+    {
+     "name": "franceinfo",
+     "url": "https://www.franceinfo.fr/politique/c-est-benjamin-en-boite-de-nuit-a-kirrwiller_8343065.html#xtor=RSS-3-%5Bpolitique%5D"
+    }
+   ],
+   "order": 132
+  },
+  {
    "id": "b-2026-12-26-46dd5f6f",
    "date": "2026-12-26",
    "cat": "Monde",
@@ -462,6 +546,132 @@
     }
    ],
    "order": 133
+  },
+  {
+   "id": "b-2026-12-26-e9cbcd28",
+   "date": "2026-12-26",
+   "cat": "Paris",
+   "rub": "Paris",
+   "grp": "Paris",
+   "feed": "actu-paris",
+   "kind": "breve",
+   "title": "Il avait allumé sa cigarette à la flamme du Soldat inconnu à Paris : la justice lui ordonne de quitter la France",
+   "body": "Arrivé en France à neuf ans et père de quatre enfants français, l'homme qui avait profané la tombe du Soldat inconnu à Paris voit son OQTF rétablie en appel.",
+   "source": "actu.fr",
+   "url": "https://actu.fr/ile-de-france/paris_75056/il-avait-allume-sa-cigarette-a-la-flamme-du-soldat-inconnu-a-paris-la-justice-lui-ordonne-de-quitter-la-france_65223476.html",
+   "pub": "2026-12-26T18:42:01+01:00",
+   "sources": [
+    {
+     "name": "actu.fr",
+     "url": "https://actu.fr/ile-de-france/paris_75056/il-avait-allume-sa-cigarette-a-la-flamme-du-soldat-inconnu-a-paris-la-justice-lui-ordonne-de-quitter-la-france_65223476.html"
+    }
+   ],
+   "order": 134
+  },
+  {
+   "id": "b-2026-12-26-6ceca3ac",
+   "date": "2026-12-26",
+   "cat": "France",
+   "rub": "France",
+   "grp": "France",
+   "feed": "f24-france",
+   "kind": "breve",
+   "title": "Santé mentale noire : briser les tabous",
+   "body": "Pourquoi certaines blessures familiales se transmettent-elles de génération en génération ? Comment le racisme et l'héritage colonial affectent-ils la santé mentale des personnes afrodescendantes ? Dans cet épisode de Pas 2 Quartier \"Au micro\", Ségolène Malterre reçoit Madou Soumare, infirmier en psychiatrie et auteur de \"Santé mentale noire, discussions autour d'un verre de bissap\".",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/%C3%A9missions/pas-2-quartier-au-micro/20261226-sant%C3%A9-mentale-noire-briser-les-tabous",
+   "pub": "2026-12-26T08:00:01+00:00",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/fr/%C3%A9missions/pas-2-quartier-au-micro/20261226-sant%C3%A9-mentale-noire-briser-les-tabous"
+    }
+   ],
+   "order": 136
+  },
+  {
+   "id": "b-2026-12-26-eb24e50d",
+   "date": "2026-12-26",
+   "cat": "Europe",
+   "rub": "Monde",
+   "grp": "Europe",
+   "feed": "f24-europe",
+   "kind": "breve",
+   "title": "Danemark : le hygge, l'art de vivre au cœur du bonheur scandinave",
+   "body": "Découvrez le hygge, ou l'art de vivre fondé sur le bien‑être des danois.",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/vid%C3%A9o/20261226-danemark-le-hygge-un-art-de-vivre-et-un-sentiment-de-confort",
+   "pub": "2026-12-26T16:22:35+00:00",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20261226-danemark-le-hygge-un-art-de-vivre-et-un-sentiment-de-confort"
+    }
+   ],
+   "order": 137
+  },
+  {
+   "id": "b-2026-12-26-8f381c44",
+   "date": "2026-12-26",
+   "cat": "Monde",
+   "rub": "Monde",
+   "grp": "Monde",
+   "feed": "figaro-international",
+   "kind": "breve",
+   "title": "« Nous avons compris que tout cela était faux » : les confessions de Ding Xueliang, ex-garde rouge durant la Révolution culturelle chinoise",
+   "body": "RÉCIT - À une heure où la figure du Grand Timonier fascine en Chine, cet ancien professeur d’université dresse un portrait sans concession de son passé maoïste. Interdites par Pékin, ses Mémoires ont été publiés à Taïwan.",
+   "source": "Le Figaro",
+   "url": "https://www.lefigaro.fr/international/nous-avons-compris-que-tout-cela-etait-faux-les-confessions-de-ding-xueliang-ex-garde-rouge-durant-la-revolution-culturelle-chinoise-20261226",
+   "pub": "2026-12-26T15:00:00+01:00",
+   "sources": [
+    {
+     "name": "Le Figaro",
+     "url": "https://www.lefigaro.fr/international/nous-avons-compris-que-tout-cela-etait-faux-les-confessions-de-ding-xueliang-ex-garde-rouge-durant-la-revolution-culturelle-chinoise-20261226"
+    }
+   ],
+   "order": 141
+  },
+  {
+   "id": "b-2026-12-26-c0491bf1",
+   "date": "2026-12-26",
+   "cat": "Afrique",
+   "rub": "Monde",
+   "grp": "Afrique",
+   "feed": "lemonde-afrique",
+   "kind": "breve",
+   "title": "Tchad : 56 militaires tués lors d’une attaque de Boko Haram, Emmanuel Macron dénonce un nouvel acte de « terrorisme »",
+   "body": "Près de 150 soldats ont également été blessés, a annoncé samedi l’armée, qui a aussi affirmé que plus de 200 combattants du groupe djihadiste avaient été tués, dont quatre hauts responsables.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/afrique/article/2026/12/26/tchad-plusieurs-militaires-tues-lors-d-une-attaque-de-boko-haram-emmanuel-macron-denonce-un-nouvel-acte-de-terrorisme_6825361_3212.html",
+   "pub": "2026-12-26T01:01:26+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/afrique/article/2026/12/26/tchad-plusieurs-militaires-tues-lors-d-une-attaque-de-boko-haram-emmanuel-macron-denonce-un-nouvel-acte-de-terrorisme_6825361_3212.html"
+    }
+   ],
+   "order": 145
+  },
+  {
+   "id": "b-2026-12-26-80fbc896",
+   "date": "2026-12-26",
+   "cat": "Asie",
+   "rub": "Monde",
+   "grp": "Asie",
+   "feed": "lemonde-asie",
+   "kind": "breve",
+   "title": "Au Pakistan, Al-Jazira n’a plus le droit de travailler après sa couverture d’une attaque",
+   "body": "Le ministère de l’information pakistanais a sommé la chaîne de publier des excuses et de « corriger » les versions de sa couverture de cette attaque dans les soixante-douze heures, selon une lettre datée du 9 décembre.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/actualite-medias/article/2026/12/25/al-jazira-n-a-plus-le-droit-de-travailler-au-pakistan-apres-sa-couverture-d-une-attaque_6825293_3236.html",
+   "pub": "2026-12-25T18:19:26+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/actualite-medias/article/2026/12/25/al-jazira-n-a-plus-le-droit-de-travailler-au-pakistan-apres-sa-couverture-d-une-attaque_6825293_3236.html"
+    }
+   ],
+   "order": 149
   }
  ]
 }
