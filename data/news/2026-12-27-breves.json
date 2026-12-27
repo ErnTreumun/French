@@ -1,0 +1,488 @@
+{
+ "date": "2026-12-27",
+ "items": [
+  {
+   "id": "b-2026-12-27-a0c0e428",
+   "date": "2026-12-27",
+   "cat": "France",
+   "rub": "France",
+   "grp": "France",
+   "feed": "lemonde-politique",
+   "kind": "breve",
+   "title": "Présidentielle 2027 : Teddy Riner en Guadeloupe pour relancer sa campagne",
+   "body": "Le candidat à l’Elysée a tenu son premier meeting de campagne dans son archipel natal, samedi soir, où il espère récolter de nombreux parrainages.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/27/presidentielle-2027-teddy-riner-en-guadeloupe-pour-relancer-sa-campagne_6825757_6205049.html",
+   "pub": "2026-12-27T06:55:29+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/27/presidentielle-2027-teddy-riner-en-guadeloupe-pour-relancer-sa-campagne_6825757_6205049.html"
+    }
+   ],
+   "order": 100
+  },
+  {
+   "id": "b-2026-12-27-7c2743d7",
+   "date": "2026-12-27",
+   "cat": "Monde",
+   "rub": "Monde",
+   "grp": "Monde",
+   "feed": "lemonde-international",
+   "kind": "breve",
+   "title": "« La brutalité israélienne a sapé le soutien jusque là indéfectible des Pays-Bas »",
+   "body": "La guerre d’anéantissement de Gaza, sur fond de campagne israélo-américaine contre la justice internationale, a fait basculer la position de La Haye au Moyen-Orient, analyse l’historien Jean-Pierre Filiu, dans sa chronique au « Monde ».",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/un-si-proche-orient/article/2026/12/27/la-brutalite-israelienne-a-sape-le-soutien-jusque-la-indefectible-des-pays-bas_6825791_6116995.html",
+   "pub": "2026-12-27T07:00:15+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/un-si-proche-orient/article/2026/12/27/la-brutalite-israelienne-a-sape-le-soutien-jusque-la-indefectible-des-pays-bas_6825791_6116995.html"
+    }
+   ],
+   "order": 101
+  },
+  {
+   "id": "b-2026-12-27-c47f0bcc",
+   "date": "2026-12-27",
+   "cat": "Paris",
+   "rub": "Paris",
+   "grp": "Paris",
+   "feed": "actu-paris",
+   "kind": "breve",
+   "title": "En 2026, la mort du petit Noé, 20 mois, à Courbevoie a suscité une vive émotion",
+   "body": "Cet article vous a marqués en 2026. À quelques jours de la nouvelle année, Actu Paris revient sur les histoires qui ont particulièrement retenu votre attention.",
+   "source": "actu.fr",
+   "url": "https://actu.fr/ile-de-france/courbevoie_92026/en-2026-la-mort-du-petit-noe-20-mois-a-courbevoie-a-suscite-une-vive-emotion_65223688.html",
+   "pub": "2026-12-27T07:59:13+01:00",
+   "sources": [
+    {
+     "name": "actu.fr",
+     "url": "https://actu.fr/ile-de-france/courbevoie_92026/en-2026-la-mort-du-petit-noe-20-mois-a-courbevoie-a-suscite-une-vive-emotion_65223688.html"
+    }
+   ],
+   "order": 102
+  },
+  {
+   "id": "b-2026-12-27-de48cf67",
+   "date": "2026-12-27",
+   "cat": "Sciences",
+   "rub": "Sciences",
+   "grp": "Sciences",
+   "feed": "lemonde-sciences",
+   "kind": "breve",
+   "title": "Vincent Bounes, directeur du SAMU 31 : « Ce qu’on nous demande est impossible, et nous le faisons quand même, tous les jours »",
+   "body": "Dans une tribune au « Monde », le médecin urgentiste au centre hospitalier universitaire de Toulouse estime que le 15 est devenu l’endroit où l’on dépose toutes les responsabilités que plus personne ne veut prendre. Il appelle à réorganiser la prise en charge des urgences.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/idees/article/2026/12/27/vincent-bounes-directeur-du-samu-31-ce-qu-on-nous-demande-est-impossible-et-nous-le-faisons-quand-meme-tous-les-jours_6825662_3232.html",
+   "pub": "2026-12-27T06:00:20+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/idees/article/2026/12/27/vincent-bounes-directeur-du-samu-31-ce-qu-on-nous-demande-est-impossible-et-nous-le-faisons-quand-meme-tous-les-jours_6825662_3232.html"
+    }
+   ],
+   "order": 103
+  },
+  {
+   "id": "b-2026-12-27-6cf3d3ad",
+   "date": "2026-12-27",
+   "cat": "France",
+   "rub": "France",
+   "grp": "France",
+   "feed": "lemonde-politique",
+   "kind": "breve",
+   "title": "« On ne remplacera jamais les mains d’une sténotypiste » : à l’Assemblée de Corse, la dernière transcriptrice des débats bientôt remplacée par une IA",
+   "body": "Depuis la fin des années 1980, une équipe de sténotypistes prend en note l’intégralité des débats de l’institution installée à Ajaccio. La dernière encore en poste, qui a archivé tous les débats politiques de l’île, devrait être remplacée dans trois ans par un logiciel d’intelligence artificielle.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/politique/article/2026/12/27/on-ne-remplacera-jamais-les-mains-d-une-stenotypiste-a-l-assemblee-de-corse-la-derniere-transcriptrice-des-debats-bientot-remplacee-par-une-ia_6825625_823448.html",
+   "pub": "2026-12-27T05:45:08+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/politique/article/2026/12/27/on-ne-remplacera-jamais-les-mains-d-une-stenotypiste-a-l-assemblee-de-corse-la-derniere-transcriptrice-des-debats-bientot-remplacee-par-une-ia_6825625_823448.html"
+    }
+   ],
+   "order": 104
+  },
+  {
+   "id": "b-2026-12-27-1b50002e",
+   "date": "2026-12-27",
+   "cat": "Afrique",
+   "rub": "Monde",
+   "grp": "Afrique",
+   "feed": "lemonde-afrique",
+   "kind": "breve",
+   "title": "Ebola en République démocratique du Congo : l’épidémie a fait plus de 7 000 morts, malgré des « signes positifs » dans quatre provinces",
+   "body": "« Nous avons les connaissances, les outils, et la détermination nécessaires pour mettre fin à cette épidémie », mais « nous avons besoin de la paix », a martelé le directeur général de l’OMS, Tedros Adhanom Ghebreyesus lors d’un déplacement dans l’un des foyers du virus en RDC, où des conflits freinent les soins.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/afrique/article/2026/12/26/ebola-en-republique-democratique-du-congo-l-epidemie-a-fait-plus-de-7-000-morts-malgre-des-signes-positifs-dans-quatre-provinces_6825496_3212.html",
+   "pub": "2026-12-26T12:38:29+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/afrique/article/2026/12/26/ebola-en-republique-democratique-du-congo-l-epidemie-a-fait-plus-de-7-000-morts-malgre-des-signes-positifs-dans-quatre-provinces_6825496_3212.html"
+    }
+   ],
+   "order": 105
+  },
+  {
+   "id": "b-2026-12-27-013537d1",
+   "date": "2026-12-27",
+   "cat": "Agenda",
+   "rub": "Paris",
+   "grp": "Agenda",
+   "feed": "qfap",
+   "kind": "breve",
+   "title": "Kollision Course • The Wealthy Hobos • Marie Lavezzi",
+   "body": "Le samedi 02 janvier 2027 · de 19h00 à 23h00 · SUPERSONIC, Paris 12e · gratuit. Cette soirée plaira aux fans de… The Strokes, Rolling Stones & Stone Temple Pilots",
+   "source": "Que faire à Paris",
+   "url": "https://www.paris.fr/evenements/kollision-course-the-wealthy-hobos-marie-lavezzi-129594",
+   "pub": "",
+   "sources": [
+    {
+     "name": "Que faire à Paris",
+     "url": "https://www.paris.fr/evenements/kollision-course-the-wealthy-hobos-marie-lavezzi-129594"
+    }
+   ],
+   "order": 106
+  },
+  {
+   "id": "b-2026-12-27-dd9bbbc3",
+   "date": "2026-12-27",
+   "cat": "France",
+   "rub": "France",
+   "grp": "France",
+   "feed": "lemonde-politique",
+   "kind": "breve",
+   "title": "Catherine Nay : « J’avais juste envie d’être journaliste pour partir seule et être libre »",
+   "body": "« Je ne serais pas arrivée là si… » Chaque semaine, « Le Monde » interroge une personnalité sur un moment décisif de son existence. L’éditorialiste et biographe revient sur l’origine de sa passion pour la politique.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/actualite-medias/article/2026/12/27/catherine-nay-j-avais-juste-envie-d-etre-journaliste-pour-partir-seule-et-etre-libre_6825592_3236.html",
+   "pub": "2026-12-27T05:30:12+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/actualite-medias/article/2026/12/27/catherine-nay-j-avais-juste-envie-d-etre-journaliste-pour-partir-seule-et-etre-libre_6825592_3236.html"
+    }
+   ],
+   "order": 108
+  },
+  {
+   "id": "b-2026-12-27-e52c99f4",
+   "date": "2026-12-27",
+   "cat": "Asie",
+   "rub": "Monde",
+   "grp": "Asie",
+   "feed": "lemonde-asie",
+   "kind": "breve",
+   "title": "Au Bangladesh, des milliers de partisans de l’ex-première ministre renversée manifestent avant son possible retour d’exil",
+   "body": "D’abord annoncé pour samedi à la frontière terrestre avec l’Inde, le retour de Sheikh Hasina est désormais prévu lundi, selon la Ligue Awami, le parti de l’ancienne première ministre renversée.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/international/article/2026/12/26/au-bangladesh-des-milliers-de-partisans-de-l-ex-premiere-ministre-renversee-manifestent-avant-son-possible-retour-d-exil_6825490_3210.html",
+   "pub": "2026-12-26T11:36:22+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/international/article/2026/12/26/au-bangladesh-des-milliers-de-partisans-de-l-ex-premiere-ministre-renversee-manifestent-avant-son-possible-retour-d-exil_6825490_3210.html"
+    }
+   ],
+   "order": 109
+  },
+  {
+   "id": "b-2026-12-27-d061c955",
+   "date": "2026-12-27",
+   "cat": "Paris",
+   "rub": "Paris",
+   "grp": "Paris",
+   "feed": "20minutes-paris",
+   "kind": "breve",
+   "title": "Paris : La location de voitures de luxe pourrait être bientôt encadrée, après des alertes sur la sécurité",
+   "body": "Des touristes louent des bolides pour quelques minutes dans les quartiers touristiques, au risque de gêner cyclistes et piétons. Paris demande à l’État d’étudier un encadrement, rapporte France 3 Paris-Île-de-France",
+   "source": "20 Minutes",
+   "url": "https://www.20minutes.fr/societe/4272146-20261226-paris-location-voitures-luxe-pourrait-etre-bientot-encadree-apres-alertes-securite?at_medium=display&at_campaign=149",
+   "pub": "2026-12-26T12:24:01+00:00",
+   "sources": [
+    {
+     "name": "20 Minutes",
+     "url": "https://www.20minutes.fr/societe/4272146-20261226-paris-location-voitures-luxe-pourrait-etre-bientot-encadree-apres-alertes-securite?at_medium=display&at_campaign=149"
+    }
+   ],
+   "order": 110
+  },
+  {
+   "id": "b-2026-12-27-82800d76",
+   "date": "2026-12-27",
+   "cat": "France",
+   "rub": "France",
+   "grp": "France",
+   "feed": "lemonde-politique",
+   "kind": "breve",
+   "title": "A Paris, 28 personnes interpellées après des dégradations lors de « manifestations sauvages », annonce la Préfecture de police",
+   "body": "Depuis plusieurs jours, « des appels à des manifestations sauvages circulent sur les réseaux sociaux, visant à semer le désordre et à troubler l’ordre public », a affirmé la PP.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/societe/article/2026/12/26/a-paris-28-personnes-interpellees-apres-des-degradations-lors-de-manifestations-sauvages-annonce-la-prefecture-de-police_6825520_3224.html",
+   "pub": "2026-12-26T19:09:50+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/societe/article/2026/12/26/a-paris-28-personnes-interpellees-apres-des-degradations-lors-de-manifestations-sauvages-annonce-la-prefecture-de-police_6825520_3224.html"
+    }
+   ],
+   "order": 112
+  },
+  {
+   "id": "b-2026-12-27-fad01e6c",
+   "date": "2026-12-27",
+   "cat": "Amériques",
+   "rub": "Monde",
+   "grp": "Amériques",
+   "feed": "lemonde-ameriques",
+   "kind": "breve",
+   "title": "Au Guatemala, l’organisation indigène des 48 Cantons, prête à reprendre la lutte pour la démocratie",
+   "body": "La structure, l’une des plus combatives du pays, avait notamment réussi en 2023 à empêcher le parquet d’annuler l’élection du président, Bernardo Arevalo. Elle se dit prête à se mobiliser de nouveau lors de la présidentielle de 2027, malgré la répression qu’elle subit régulièrement.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/international/article/2026/12/26/au-guatemala-l-organisation-indigene-des-48-cantons-prete-a-reprendre-la-lutte-pour-la-democratie_6825494_3210.html",
+   "pub": "2026-12-26T12:00:09+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/international/article/2026/12/26/au-guatemala-l-organisation-indigene-des-48-cantons-prete-a-reprendre-la-lutte-pour-la-democratie_6825494_3210.html"
+    }
+   ],
+   "order": 113
+  },
+  {
+   "id": "b-2026-12-27-8bdb3191",
+   "date": "2026-12-27",
+   "cat": "Agenda",
+   "rub": "Paris",
+   "grp": "Agenda",
+   "feed": "sortiraparis",
+   "kind": "breve",
+   "title": "Ce soir sur Arte, La chute de l’Empire romain avec Sophia Loren et Stephen Boyd",
+   "body": "Arte diffuse La chute de l’Empire romain ce dimanche 27 décembre à 21h. Le péplum d’Anthony Mann avec Sophia Loren et Stephen Boyd est aussi disponible sur arte.tv jusqu’au 28 février 2027.",
+   "source": "Sortir à Paris",
+   "url": "https://www.sortiraparis.com/loisirs/cinema/articles/362103-ce-soir-sur-arte-la-chute-de-l-empire-romain-avec-sophia-loren-et-stephen-boyd",
+   "pub": "2026-12-27T08:00:02+01:00",
+   "sources": [
+    {
+     "name": "Sortir à Paris",
+     "url": "https://www.sortiraparis.com/loisirs/cinema/articles/362103-ce-soir-sur-arte-la-chute-de-l-empire-romain-avec-sophia-loren-et-stephen-boyd"
+    }
+   ],
+   "order": 114
+  },
+  {
+   "id": "b-2026-12-27-0bc70748",
+   "date": "2026-12-27",
+   "cat": "France",
+   "rub": "France",
+   "grp": "France",
+   "feed": "lemonde-politique",
+   "kind": "breve",
+   "title": "Le plaidoyer de Dominique Sopo pour replacer la lutte contre le racisme au cœur des préoccupations politiques",
+   "body": "Dans « Le racisme tue toujours », le président de SOS Racisme insiste sur les ravages de la banalisation du racisme et met en garde contre l’« altérophobie » de l’extrême droite.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/idees/article/2026/12/26/le-plaidoyer-de-dominique-sopo-pour-replacer-la-lutte-contre-le-racisme-au-c-ur-des-preoccupations-politiques_6825519_3232.html",
+   "pub": "2026-12-26T19:00:01+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/idees/article/2026/12/26/le-plaidoyer-de-dominique-sopo-pour-replacer-la-lutte-contre-le-racisme-au-c-ur-des-preoccupations-politiques_6825519_3232.html"
+    }
+   ],
+   "order": 116
+  },
+  {
+   "id": "b-2026-12-27-b9ae4803",
+   "date": "2026-12-27",
+   "cat": "Monde",
+   "rub": "Monde",
+   "grp": "Monde",
+   "feed": "lemonde-international",
+   "kind": "breve",
+   "title": "Le militant anti-Kremlin Pavel Krisevitch poursuit ses performances politiques dans les rues de Paris",
+   "body": "A Moscou, l’artiste et activiste s’opposait au régime de Vladimir Poutine par de saisissants happenings qui l’ont conduit en prison. Il est aujourd’hui réfugié à Paris, où il poursuit ses actions artistiques militantes.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/m-le-mag/article/2026/12/27/le-militant-anti-kremlin-pavel-krisevitch-poursuit-ses-performances-politiques-dans-les-rues-de-paris_6825693_4500055.html",
+   "pub": "2026-12-27T06:30:12+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/m-le-mag/article/2026/12/27/le-militant-anti-kremlin-pavel-krisevitch-poursuit-ses-performances-politiques-dans-les-rues-de-paris_6825693_4500055.html"
+    }
+   ],
+   "order": 117
+  },
+  {
+   "id": "b-2026-12-27-b6a89878",
+   "date": "2026-12-27",
+   "cat": "Paris",
+   "rub": "Paris",
+   "grp": "Paris",
+   "feed": "leparisien-paris",
+   "kind": "breve",
+   "title": "« Inacceptable » : boue, flaques d’eau, tessons de verre… à Paris, ces propriétaires alertent sur l’état du parc canin de la Villette",
+   "body": "",
+   "source": "Le Parisien",
+   "url": "https://www.leparisien.fr/paris-75/inacceptable-boue-flaques-deau-tessons-de-verre-a-paris-ces-proprietaires-alertent-sur-letat-du-parc-canin-de-la-villette-27-12-2026-NXFSMJHHYVHS7IHNIQTVTBUMLM.php",
+   "pub": "2026-12-27T12:00:00+01:00",
+   "sources": [
+    {
+     "name": "Le Parisien",
+     "url": "https://www.leparisien.fr/paris-75/inacceptable-boue-flaques-deau-tessons-de-verre-a-paris-ces-proprietaires-alertent-sur-letat-du-parc-canin-de-la-villette-27-12-2026-NXFSMJHHYVHS7IHNIQTVTBUMLM.php"
+    }
+   ],
+   "order": 118
+  },
+  {
+   "id": "b-2026-12-27-60f5ecbe",
+   "date": "2026-12-27",
+   "cat": "France",
+   "rub": "France",
+   "grp": "France",
+   "feed": "lemonde-politique",
+   "kind": "breve",
+   "title": "Après l’attentat de Trappes, le poison du racisme à Lisieux",
+   "body": "L’agression de trois enfants noirs qui a eu lieu le 15 décembre dans une commune du Calvados est inquiétante. Ce racisme d’atmosphère devrait être dénoncé sans relâche. Il est pourtant entretenu par l’extrême droite au nom d’une lutte contre l’immigration agitée à tort et à travers.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/idees/article/2026/12/26/apres-l-attentat-de-trappes-le-poison-du-racisme-a-lisieux_6825487_3232.html",
+   "pub": "2026-12-26T11:00:08+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/idees/article/2026/12/26/apres-l-attentat-de-trappes-le-poison-du-racisme-a-lisieux_6825487_3232.html"
+    }
+   ],
+   "order": 120
+  },
+  {
+   "id": "b-2026-12-27-010332d4",
+   "date": "2026-12-27",
+   "cat": "Afrique",
+   "rub": "Monde",
+   "grp": "Afrique",
+   "feed": "lemonde-afrique",
+   "kind": "breve",
+   "title": "« Les gens hurlaient en appelant leurs enfants emportés par l’eau » : en RDC, la désolation à Kinshasa, balayée par des pluies meurtrières",
+   "body": "Des pluies torrentielles se sont abattues sur la capitale dans la soirée de mercredi 23 décembre. Elles ont provoqué inondations et éboulements, et ont fait au moins 115 morts. Le gouvernement appelle à la vigilance. De nouveaux épisodes de précipitations extrêmes pourraient se produire.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/international/article/2026/12/26/les-gens-hurlaient-en-appelant-leurs-enfants-emportes-par-l-eau-en-rdc-la-desolation-dans-la-capitale-balayee-par-des-pluies-meurtrieres_6825491_3210.html",
+   "pub": "2026-12-26T11:56:45+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/international/article/2026/12/26/les-gens-hurlaient-en-appelant-leurs-enfants-emportes-par-l-eau-en-rdc-la-desolation-dans-la-capitale-balayee-par-des-pluies-meurtrieres_6825491_3210.html"
+    }
+   ],
+   "order": 121
+  },
+  {
+   "id": "b-2026-12-27-af042eb2",
+   "date": "2026-12-27",
+   "cat": "Agenda",
+   "rub": "Paris",
+   "grp": "Agenda",
+   "feed": "qfap",
+   "kind": "breve",
+   "title": "Concert de Noël JAZZ - Piano",
+   "body": "Le dimanche 27 décembre 2026 · de 16h00 à 17h00 · église St Philippe du Roule, Paris 8e · payant. - Charlie Brown Christmas - Composée par le célèbre Vince Guaraldi en 1965, cette œuvre emblématique incontournable allie : nostalgie de l'enfance et jazz sophistiqué. Ses concerts festifs à New York à la Greenwich House Music rencontrèrent un grand succès chaque années à Noël. + Grands classiques de Noël revisités dans un esprit jazz.",
+   "source": "Que faire à Paris",
+   "url": "https://www.paris.fr/evenements/concert-de-noel-jazz-piano-128434",
+   "pub": "",
+   "sources": [
+    {
+     "name": "Que faire à Paris",
+     "url": "https://www.paris.fr/evenements/concert-de-noel-jazz-piano-128434"
+    }
+   ],
+   "order": 122
+  },
+  {
+   "id": "b-2026-12-27-5c3ca538",
+   "date": "2026-12-27",
+   "cat": "France",
+   "rub": "France",
+   "grp": "France",
+   "feed": "lemonde-politique",
+   "kind": "breve",
+   "title": "« Qu’y a-t-il de plus sain que les controverses politiques de réveillon à l’heure des bulles algorithmiques ? »",
+   "body": "Les discussions agitées et les débats enflammés lors des repas Noël et de la Saint-Sylvestre ne sont absolument pas une nouveauté, raconte Philippe Bernard, chroniqueur au « Monde ».",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/idees/article/2026/12/26/qu-y-a-t-il-de-plus-sain-que-les-controverses-politiques-de-reveillon-a-l-heure-des-bulles-algorithmiques_6825481_3232.html",
+   "pub": "2026-12-26T10:00:10+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/idees/article/2026/12/26/qu-y-a-t-il-de-plus-sain-que-les-controverses-politiques-de-reveillon-a-l-heure-des-bulles-algorithmiques_6825481_3232.html"
+    }
+   ],
+   "order": 124
+  },
+  {
+   "id": "b-2026-12-27-4dda8ba3",
+   "date": "2026-12-27",
+   "cat": "Asie",
+   "rub": "Monde",
+   "grp": "Asie",
+   "feed": "lemonde-asie",
+   "kind": "breve",
+   "title": "En Inde, une explosion meurtrière dans une mine illégale dans l’Etat du Meghalaya fait au moins huit morts",
+   "body": "Selon le journal « The Hindu », les huit personnes tuées sont toutes originaires de l’Etat voisin d’Assam. En février, 33 mineurs avaient déjà été tués dans une autre explosion au Meghalaya.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/international/article/2026/12/26/en-inde-une-explosion-meurtriere-dans-une-mine-illegale-dans-l-etat-du-meghalaya-fait-au-moins-huit-morts_6825477_3210.html",
+   "pub": "2026-12-26T08:34:40+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/international/article/2026/12/26/en-inde-une-explosion-meurtriere-dans-une-mine-illegale-dans-l-etat-du-meghalaya-fait-au-moins-huit-morts_6825477_3210.html"
+    }
+   ],
+   "order": 125
+  },
+  {
+   "id": "b-2026-12-27-1b8b3b25",
+   "date": "2026-12-27",
+   "cat": "Amériques",
+   "rub": "Monde",
+   "grp": "Amériques",
+   "feed": "lemonde-ameriques",
+   "kind": "breve",
+   "title": "Au Brésil, au moins 14 morts dans l’incendie d’une maison de retraite",
+   "body": "Les flammes, éteintes depuis, ont gagné le premier étage du bâtiment, vendredi. La municipalité de Porto Belo n’a pas précisé si les victimes étaient toutes des pensionnaires de l’établissement.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/international/article/2026/12/26/au-bresil-au-moins-14-morts-dans-l-incendie-d-une-maison-de-retraite_6825478_3210.html",
+   "pub": "2026-12-26T08:45:02+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/international/article/2026/12/26/au-bresil-au-moins-14-morts-dans-l-incendie-d-une-maison-de-retraite_6825478_3210.html"
+    }
+   ],
+   "order": 129
+  },
+  {
+   "id": "b-2026-12-27-c2abe693",
+   "date": "2026-12-27",
+   "cat": "Monde",
+   "rub": "Monde",
+   "grp": "Monde",
+   "feed": "lemonde-international",
+   "kind": "breve",
+   "title": "La rapide montée en puissance de l’industrie du ski chinoise inquiète les acteurs européens du secteur",
+   "body": "Canons à neige, télésièges et skis… En dix ans, la Chine est devenue une industrie exportatrice capable de fournir des équipements à des prix défiant toute concurrence.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/27/la-rapide-montee-en-puissance-de-l-industrie-du-ski-chinoise-inquiete-les-acteurs-europeens-du-secteur_6825691_3234.html",
+   "pub": "2026-12-27T06:27:48+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/economie/article/2026/12/27/la-rapide-montee-en-puissance-de-l-industrie-du-ski-chinoise-inquiete-les-acteurs-europeens-du-secteur_6825691_3234.html"
+    }
+   ],
+   "order": 133
+  }
+ ]
+}
