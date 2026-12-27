@@ -149,6 +149,27 @@
    "order": 106
   },
   {
+   "id": "b-2026-12-27-205417a7",
+   "date": "2026-12-27",
+   "cat": "Sciences",
+   "rub": "Sciences",
+   "grp": "Sciences",
+   "feed": "lemonde-sciences",
+   "kind": "breve",
+   "title": "En Russie, Azat Miftakhov, un doctorant condamné par le régime de Poutine, résout des problèmes mathématiques depuis sa prison",
+   "body": "Après près de huit ans d’emprisonnement pour « hooliganisme », une nouvelle enquête pénale pourrait empêcher la libération de ce mathématicien et militant anarchiste détenu dans le grand Nord russe. A Paris, la communauté mathématique se mobilise et lui soumet des problèmes.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/international/article/2026/12/26/en-russie-azat-miftakhov-un-doctorant-condamne-par-le-regime-de-poutine-resout-des-problemes-mathematiques-depuis-sa-prison_6825505_3210.html",
+   "pub": "2026-12-26T15:30:09+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/international/article/2026/12/26/en-russie-azat-miftakhov-un-doctorant-condamne-par-le-regime-de-poutine-resout-des-problemes-mathematiques-depuis-sa-prison_6825505_3210.html"
+    }
+   ],
+   "order": 107
+  },
+  {
    "id": "b-2026-12-27-dd9bbbc3",
    "date": "2026-12-27",
    "cat": "France",
@@ -443,6 +464,48 @@
    "order": 125
   },
   {
+   "id": "b-2026-12-27-83487c50",
+   "date": "2026-12-27",
+   "cat": "Paris",
+   "rub": "Paris",
+   "grp": "Paris",
+   "feed": "france3-paris",
+   "kind": "breve",
+   "title": "RER B : la reprise du trafic entre Antony et Le Guichet reportée, les usagers devront encore patienter",
+   "body": "La circulation reste interrompue sur une partie du RER B, au sud de Paris. Alors qu'une reprise était envisagée au plus tôt le 28 décembre, la RATP a annoncé ce samedi 26 décembre qu'elle ne pourrait finalement pas intervenir en début de semaine prochaine. La date de remise en service reste inconnue.",
+   "source": "France 3 Paris",
+   "url": "https://france3-regions.franceinfo.fr/paris-ile-de-france/rer-b-la-reprise-du-trafic-entre-antony-et-le-guichet-reportee-les-usagers-devront-encore-patienter-3471980.html",
+   "pub": "2026-12-27T10:32:12+01:00",
+   "sources": [
+    {
+     "name": "France 3 Paris",
+     "url": "https://france3-regions.franceinfo.fr/paris-ile-de-france/rer-b-la-reprise-du-trafic-entre-antony-et-le-guichet-reportee-les-usagers-devront-encore-patienter-3471980.html"
+    }
+   ],
+   "order": 126
+  },
+  {
+   "id": "b-2026-12-27-9eaf7703",
+   "date": "2026-12-27",
+   "cat": "France",
+   "rub": "France",
+   "grp": "France",
+   "feed": "f24-france",
+   "kind": "breve",
+   "title": "En Guadeloupe, Teddy Riner tente de relancer sa campagne lors d'un premier meeting",
+   "body": "Teddy Riner a tenu samedi son premier meeting de campagne devant plus de 400 personnes, aux Abymes, en Guadeloupe, son île natale. Le candidat à la présidentielle, à la peine dans les sondages, a dénoncé les critiques à son égard et défendu ses propos sur un monde \"méchant\", sans avancer beaucoup d'éléments de son programme.",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/france/20261227-en-guadeloupe-teddy-riner-tente-de-relancer-sa-campagne-lors-d-un-premier-meeting",
+   "pub": "2026-12-27T10:30:57+00:00",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/fr/france/20261227-en-guadeloupe-teddy-riner-tente-de-relancer-sa-campagne-lors-d-un-premier-meeting"
+    }
+   ],
+   "order": 128
+  },
+  {
    "id": "b-2026-12-27-1b8b3b25",
    "date": "2026-12-27",
    "cat": "Amériques",
@@ -464,6 +527,48 @@
    "order": 129
   },
   {
+   "id": "b-2026-12-27-daf02192",
+   "date": "2026-12-27",
+   "cat": "Agenda",
+   "rub": "Paris",
+   "grp": "Agenda",
+   "feed": "sortiraparis",
+   "kind": "breve",
+   "title": "Neige à Paris et en Île-de-France pour le Nouvel An 2027 ?",
+   "body": "La neige pourrait-elle s'inviter à Paris et en Île-de-France pour le Nouvel An 2027 ? Après un Noël très doux, l'air froid revient à partir du mercredi 30 décembre et les prévisionnistes évoquent des flocons jusqu'en plaine autour du réveillon.",
+   "source": "Sortir à Paris",
+   "url": "https://www.sortiraparis.com/actualites/a-paris/articles/362445-neige-a-paris-et-en-ile-de-france-pour-le-nouvel-an-2027",
+   "pub": "2026-12-27T11:47:36+01:00",
+   "sources": [
+    {
+     "name": "Sortir à Paris",
+     "url": "https://www.sortiraparis.com/actualites/a-paris/articles/362445-neige-a-paris-et-en-ile-de-france-pour-le-nouvel-an-2027"
+    }
+   ],
+   "order": 130
+  },
+  {
+   "id": "b-2026-12-27-722dd1ab",
+   "date": "2026-12-27",
+   "cat": "France",
+   "rub": "France",
+   "grp": "France",
+   "feed": "f24-france",
+   "kind": "breve",
+   "title": "Dix bonnes nouvelles qui nous ont apporté de la joie en 2026",
+   "body": "Au milieu de l'actualité souvent maussade, quelques nouvelles nous ont donné le sourire en 2026. Avancées médicales, espèces qui se portent mieux, le ciel qui offre de beaux spectacles… France 24 vous livre sa sélection, pour finir l'année sur une note positive !",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/france/20261227-dix-bonnes-nouvelles-nous-ont-apport%C3%A9-joie-en-2026-retro",
+   "pub": "2026-12-27T08:37:50+00:00",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/fr/france/20261227-dix-bonnes-nouvelles-nous-ont-apport%C3%A9-joie-en-2026-retro"
+    }
+   ],
+   "order": 132
+  },
+  {
    "id": "b-2026-12-27-c2abe693",
    "date": "2026-12-27",
    "cat": "Monde",
@@ -483,6 +588,132 @@
     }
    ],
    "order": 133
+  },
+  {
+   "id": "b-2026-12-27-29739897",
+   "date": "2026-12-27",
+   "cat": "Paris",
+   "rub": "Paris",
+   "grp": "Paris",
+   "feed": "actu-paris",
+   "kind": "breve",
+   "title": "\"Nous n'avons rien trouvé\" : en Seine-Saint-Denis, les parents d'élèves de la FCPE bientôt à la rue",
+   "body": "Installée depuis neuf ans à Bondy, la FCPE de la Seine-Saint-Denis doit quitter son local au 31 décembre 2026. Elle cherche une nouvelle adresse depuis six mois.",
+   "source": "actu.fr",
+   "url": "https://actu.fr/ile-de-france/bondy_93010/nous-n-avons-rien-trouve-en-seine-saint-denis-les-parents-d-eleves-de-la-fcpe-bientot-a-la-rue_65218039.html",
+   "pub": "2026-12-27T11:55:45+01:00",
+   "sources": [
+    {
+     "name": "actu.fr",
+     "url": "https://actu.fr/ile-de-france/bondy_93010/nous-n-avons-rien-trouve-en-seine-saint-denis-les-parents-d-eleves-de-la-fcpe-bientot-a-la-rue_65218039.html"
+    }
+   ],
+   "order": 134
+  },
+  {
+   "id": "b-2026-12-27-413c673d",
+   "date": "2026-12-27",
+   "cat": "France",
+   "rub": "France",
+   "grp": "France",
+   "feed": "lemonde-politique",
+   "kind": "breve",
+   "title": "Le BHV, emblématique grand magasin parisien, vit ses dernières heures, après 170 ans d’histoire",
+   "body": "L’établissement parisien, héritier du Bazar de l’Hôtel de Ville, fondé en 1856 au 52 rue de Rivoli, à Paris, et le BHV Parly 2, situé dans les Yvelines, fermeront définitivement leurs portes dimanche à 19 heures.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/27/le-bhv-emblematique-grand-magasin-parisien-vit-ses-dernieres-heures-apres-170-ans-d-histoire_6825863_3234.html",
+   "pub": "2026-12-27T10:56:13+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/economie/article/2026/12/27/le-bhv-emblematique-grand-magasin-parisien-vit-ses-dernieres-heures-apres-170-ans-d-histoire_6825863_3234.html"
+    }
+   ],
+   "order": 136
+  },
+  {
+   "id": "b-2026-12-27-4ef7352a",
+   "date": "2026-12-27",
+   "cat": "Europe",
+   "rub": "Monde",
+   "grp": "Europe",
+   "feed": "f24-europe",
+   "kind": "breve",
+   "title": "Guerre en Ukraine : le pont de Crimée, ou enjeu stratégique de la guerre",
+   "body": "Pourquoi le pont de Crimée est devenu un des enjeux stratégiques de la guerre en Ukraine ?",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/vid%C3%A9o/20261227-guerre-en-ukraine-le-pont-de-crim%C3%A9e-ou-enjeu-strat%C3%A9gique-de-la-guerre",
+   "pub": "2026-12-27T10:35:34+00:00",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20261227-guerre-en-ukraine-le-pont-de-crim%C3%A9e-ou-enjeu-strat%C3%A9gique-de-la-guerre"
+    }
+   ],
+   "order": 137
+  },
+  {
+   "id": "b-2026-12-27-33458af2",
+   "date": "2026-12-27",
+   "cat": "Europe",
+   "rub": "Monde",
+   "grp": "Europe",
+   "feed": "f24-europe",
+   "kind": "breve",
+   "title": "Election présidentielle en Serbie après l'explosion près de Belgrade",
+   "body": "Les Serbes sont ⁠appelés aux urnes ​dimanche pour une élection présidentielle qui intervient après l'explosion meurtrière survenue ce mois-ci dans une ​usine d'explosifs près de Belgrade. Laurent Rouy, notre correspondant à Belgrade, analyse la situation.",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/vid%C3%A9o/20261227-election-pr%C3%A9sidentielle-en-serbie-apr%C3%A8s-l-explosion-pr%C3%A8s-de-belgrade",
+   "pub": "2026-12-27T10:28:03+00:00",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20261227-election-pr%C3%A9sidentielle-en-serbie-apr%C3%A8s-l-explosion-pr%C3%A8s-de-belgrade"
+    }
+   ],
+   "order": 141
+  },
+  {
+   "id": "b-2026-12-27-8caeed1d",
+   "date": "2026-12-27",
+   "cat": "Afrique",
+   "rub": "Monde",
+   "grp": "Afrique",
+   "feed": "f24-afrique",
+   "kind": "breve",
+   "title": "Cameroun : une bousculade fait au moins neuf morts avant un concert du rappeur Tiakola à Yaoundé",
+   "body": "Neuf personnes, majoritairement des jeunes filles selon les autorités sanitaires, sont mortes à la suite d'une bousculade à l'entrée d'un concert du rappeur Tiakola à Yaoundé, au Cameroun, alors que des milliers de spectateurs tentaient d'accéder au site.",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/afrique/20261227-cameroun-une-bousculade-fait-au-moins-9-morts-avant-un-concert-du-rappeur-tiakola-%C3%A0-yaound%C3%A9",
+   "pub": "2026-12-27T09:32:06+00:00",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/fr/afrique/20261227-cameroun-une-bousculade-fait-au-moins-9-morts-avant-un-concert-du-rappeur-tiakola-%C3%A0-yaound%C3%A9"
+    }
+   ],
+   "order": 145
+  },
+  {
+   "id": "b-2026-12-27-c8a29c19",
+   "date": "2026-12-27",
+   "cat": "Asie",
+   "rub": "Monde",
+   "grp": "Asie",
+   "feed": "f24-asie",
+   "kind": "breve",
+   "title": "Violences au Bangladesh avant l'hypothétique retour de Hasina",
+   "body": "Des milliers de partisans de Sheikh Hasina, certains armés de machettes, ont violemment manifesté samedi au Bangladesh à deux jours de l'hypothétique retour au pays, après deux ans d'exil en Inde, de l'ex-Première ministre renversée.",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/vid%C3%A9o/20261226-violences-au-bangladesh-avant-l-hypoth%C3%A9tique-retour-de-hasina",
+   "pub": "2026-12-26T10:53:35+00:00",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20261226-violences-au-bangladesh-avant-l-hypoth%C3%A9tique-retour-de-hasina"
+    }
+   ],
+   "order": 149
   }
  ]
 }
