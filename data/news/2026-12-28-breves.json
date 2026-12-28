@@ -422,6 +422,48 @@
    "order": 125
   },
   {
+   "id": "b-2026-12-28-00e24bf4",
+   "date": "2026-12-28",
+   "cat": "Paris",
+   "rub": "Paris",
+   "grp": "Paris",
+   "feed": "leparisien-paris",
+   "kind": "breve",
+   "title": "« Lutter contre la spéculation immobilière » : la taxe sur les logements vacants à Paris va doubler au 1er janvier",
+   "body": "",
+   "source": "Le Parisien",
+   "url": "https://www.leparisien.fr/paris-75/lutter-contre-la-speculation-immobiliere-la-taxe-sur-les-logements-vacants-a-paris-va-doubler-au-1er-janvier-28-12-2026-MGYBUHKIQJDBNL7REVGKVVLSSY.php",
+   "pub": "2026-12-28T12:00:00+01:00",
+   "sources": [
+    {
+     "name": "Le Parisien",
+     "url": "https://www.leparisien.fr/paris-75/lutter-contre-la-speculation-immobiliere-la-taxe-sur-les-logements-vacants-a-paris-va-doubler-au-1er-janvier-28-12-2026-MGYBUHKIQJDBNL7REVGKVVLSSY.php"
+    }
+   ],
+   "order": 126
+  },
+  {
+   "id": "b-2026-12-28-51d6ffc5",
+   "date": "2026-12-28",
+   "cat": "France",
+   "rub": "France",
+   "grp": "France",
+   "feed": "lemonde-politique",
+   "kind": "breve",
+   "title": "« Les binationaux sont tissés dans l’histoire nationale, de Charles Aznavour à Gisèle Halimi, de Leïla Slimani à Zinedine Zidane »",
+   "body": "Avec la campagne présidentielle ressurgit le thème de la déchéance de nationalité pour les binationaux qui ne se montreraient pas « loyaux » à la République, ce qui reviendrait à instituer deux catégories de Français : ceux dont la nationalité est irrévocable et ceux pour qui elle demeure précaire, explique, dans une tribune au « Monde », la Franco-Marocaine Yasmina Asrarguis, codirectrice de l’Observatoire de l’Afrique du Nord et du Moyen-Orient à la Fondation Jean Jaurès.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/idees/article/2026/12/28/les-binationaux-sont-tisses-dans-l-histoire-nationale-de-charles-aznavour-a-gisele-halimi-de-leila-slimani-a-zinedine-zidane_6826055_3232.html",
+   "pub": "2026-12-28T13:30:02+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/idees/article/2026/12/28/les-binationaux-sont-tisses-dans-l-histoire-nationale-de-charles-aznavour-a-gisele-halimi-de-leila-slimani-a-zinedine-zidane_6826055_3232.html"
+    }
+   ],
+   "order": 128
+  },
+  {
    "id": "b-2026-12-28-fec7771e",
    "date": "2026-12-28",
    "cat": "Amériques",
@@ -443,6 +485,48 @@
    "order": 129
   },
   {
+   "id": "b-2026-12-28-b8d3a19d",
+   "date": "2026-12-28",
+   "cat": "Agenda",
+   "rub": "Paris",
+   "grp": "Agenda",
+   "feed": "sortiraparis",
+   "kind": "breve",
+   "title": "À Paris, un spectaculaire grand magasin Art nouveau se dressait autrefois rue de Rennes",
+   "body": "Autrefois, la rue de Rennes abritait l'un des édifices Art nouveau les plus étonnants de Paris. Inauguré en 1906, le Grand Bazar a disparu du paysage parisien dans les années 1970. Que lui est-il arrivé ?",
+   "source": "Sortir à Paris",
+   "url": "https://www.sortiraparis.com/arts-culture/histoire-patrimoine/articles/362477-a-paris-un-spectaculaire-grand-magasin-art-nouveau-se-dressait-autrefois-rue-de-rennes",
+   "pub": "2026-12-28T13:27:53+01:00",
+   "sources": [
+    {
+     "name": "Sortir à Paris",
+     "url": "https://www.sortiraparis.com/arts-culture/histoire-patrimoine/articles/362477-a-paris-un-spectaculaire-grand-magasin-art-nouveau-se-dressait-autrefois-rue-de-rennes"
+    }
+   ],
+   "order": 130
+  },
+  {
+   "id": "b-2026-12-28-573b0823",
+   "date": "2026-12-28",
+   "cat": "France",
+   "rub": "France",
+   "grp": "France",
+   "feed": "franceinfo-politique",
+   "kind": "breve",
+   "title": "Dire que \"la France pourrait continuer à maintenir ses aides financières à destination de l'Ukraine, c'est tout simplement mentir\" affirme Gaëtan Dussausaye, porte-parole de la campagne du RN",
+   "body": "Si Marine Le Pen est élue présidente, la France soutiendra Kiev \"par d'autres voies qui existent : les voies diplomatiques, les voies de formation militaire, les voies de logistique\", assure le député RN des Vosges, lundi sur France Inter.",
+   "source": "franceinfo",
+   "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/dire-que-la-france-pourrait-continuer-a-maintenir-ses-aides-financieres-a-destination-de-l-ukraine-c-est-tout-simplement-mentir-affirme-gaetan-dussausaye-porte-parole-de-la-campagne-du-rn_8346875.html#xtor=RSS-3-%5Bpolitique%5D",
+   "pub": "2026-12-28T10:31:45+01:00",
+   "sources": [
+    {
+     "name": "franceinfo",
+     "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/dire-que-la-france-pourrait-continuer-a-maintenir-ses-aides-financieres-a-destination-de-l-ukraine-c-est-tout-simplement-mentir-affirme-gaetan-dussausaye-porte-parole-de-la-campagne-du-rn_8346875.html#xtor=RSS-3-%5Bpolitique%5D"
+    }
+   ],
+   "order": 132
+  },
+  {
    "id": "b-2026-12-28-feca34a2",
    "date": "2026-12-28",
    "cat": "Monde",
@@ -462,6 +546,132 @@
     }
    ],
    "order": 133
+  },
+  {
+   "id": "b-2026-12-28-e5a4cd04",
+   "date": "2026-12-28",
+   "cat": "Paris",
+   "rub": "Paris",
+   "grp": "Paris",
+   "feed": "actu-paris",
+   "kind": "breve",
+   "title": "À 73 ans, Elizabeth retourne à l'auto-école pour reprendre confiance au volant de sa voiture à Paris",
+   "body": "Après 15 années sans conduire, impossible pour Elizabeth, âgée de 73 ans, de reconduire seule sans reprendre des leçons.",
+   "source": "actu.fr",
+   "url": "https://actu.fr/ile-de-france/paris_75056/a-73-ans-elizabeth-retourne-a-l-auto-ecole-pour-reprendre-confiance-au-volant-de-sa-voiture-a-paris_65205749.html",
+   "pub": "2026-12-28T10:08:19+01:00",
+   "sources": [
+    {
+     "name": "actu.fr",
+     "url": "https://actu.fr/ile-de-france/paris_75056/a-73-ans-elizabeth-retourne-a-l-auto-ecole-pour-reprendre-confiance-au-volant-de-sa-voiture-a-paris_65205749.html"
+    }
+   ],
+   "order": 134
+  },
+  {
+   "id": "b-2026-12-28-fa6ba4ae",
+   "date": "2026-12-28",
+   "cat": "France",
+   "rub": "France",
+   "grp": "France",
+   "feed": "f24-france",
+   "kind": "breve",
+   "title": "En Nouvelle-Calédonie, des centaines de convives réunis pour un réveillon solidaire",
+   "body": "En Nouvelle-Calédonie, près de 300 convives ont participé au réveillon solidaire de Noël. Depuis huit ans, le \"bougna du cœur\" rassemble des familles de toute l'agglomération de la Vallée-du-Tir. Au menu : des dizaines de bougnas, l'emblématique plat kanak cuit à l'étouffée dans des feuilles de bananier.",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/%C3%A9missions/outre-mer/20261228-nouvelle-cal%C3%A9donie-centaines-convives-r%C3%A9unis-r%C3%A9veillon-solidaire",
+   "pub": "2026-12-28T11:14:11+00:00",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/fr/%C3%A9missions/outre-mer/20261228-nouvelle-cal%C3%A9donie-centaines-convives-r%C3%A9unis-r%C3%A9veillon-solidaire"
+    }
+   ],
+   "order": 136
+  },
+  {
+   "id": "b-2026-12-28-e4a53d04",
+   "date": "2026-12-28",
+   "cat": "Europe",
+   "rub": "Monde",
+   "grp": "Europe",
+   "feed": "f24-europe",
+   "kind": "breve",
+   "title": "En Serbie, le candidat des étudiants Radomir Saicic élu président",
+   "body": "En Serbie, Radomir Saicic, candidat soutenu par la Liste étudiante, a remporté dimanche l'élection présidentielle anticipée dès le premier tour avec 86,6 % des voix. Un scrutin marqué par une très faible participation, autour de 33 %, après deux années de mobilisation contre la corruption et dans le contexte des explosions meurtrières survenues dans une usine d'armement.",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/vid%C3%A9o/20261228-en-serbie-le-candidat-des-%C3%A9tudiants-radomir-saicic-%C3%A9lu-pr%C3%A9sident",
+   "pub": "2026-12-28T10:30:17+00:00",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20261228-en-serbie-le-candidat-des-%C3%A9tudiants-radomir-saicic-%C3%A9lu-pr%C3%A9sident"
+    }
+   ],
+   "order": 137
+  },
+  {
+   "id": "b-2026-12-28-c9451248",
+   "date": "2026-12-28",
+   "cat": "Monde",
+   "rub": "Monde",
+   "grp": "Monde",
+   "feed": "figaro-international",
+   "kind": "breve",
+   "title": "300 appareils iraniens et russes, la base navale de Guantánamo pour cible : que sait-on du «programme de drones» cubain frappé par les États-Unis ?",
+   "body": "Donald Trump a annoncé lundi que les États-Unis avaient lancé une frappe «de précision» contre une installation militaire à Cuba, où Washington fait pression pour que le gouvernement quitte le pouvoir.",
+   "source": "Le Figaro",
+   "url": "https://www.lefigaro.fr/international/300-appareils-iraniens-et-russes-la-base-navale-de-guantanamo-pour-cible-que-sait-on-du-programme-de-drones-cubain-frappe-par-les-etats-unis-20261228",
+   "pub": "2026-12-28T13:41:10+01:00",
+   "sources": [
+    {
+     "name": "Le Figaro",
+     "url": "https://www.lefigaro.fr/international/300-appareils-iraniens-et-russes-la-base-navale-de-guantanamo-pour-cible-que-sait-on-du-programme-de-drones-cubain-frappe-par-les-etats-unis-20261228"
+    }
+   ],
+   "order": 141
+  },
+  {
+   "id": "b-2026-12-28-d5f63e44",
+   "date": "2026-12-28",
+   "cat": "Afrique",
+   "rub": "Monde",
+   "grp": "Afrique",
+   "feed": "lemonde-afrique",
+   "kind": "breve",
+   "title": "Le Cameroun sidéré après la bousculade meurtrière lors d’un concert du rappeur français Tiakola",
+   "body": "Au moins 21 personnes sont mortes samedi 26 décembre au cours d’un mouvement de foule qui s’est produit à l’entrée du stade de Yaoundé où devait se produire l’artiste. Après un autre concert à l’organisation défaillante en Côte d’Ivoire, l’artiste français a décidé d’annuler sa tournée en Afrique.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/international/article/2026/12/27/le-cameroun-sidere-apres-la-bousculade-meurtriere-lors-d-un-concert-du-rappeur-francais-tiakola_6825902_3210.html",
+   "pub": "2026-12-27T19:20:42+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/international/article/2026/12/27/le-cameroun-sidere-apres-la-bousculade-meurtriere-lors-d-un-concert-du-rappeur-francais-tiakola_6825902_3210.html"
+    }
+   ],
+   "order": 145
+  },
+  {
+   "id": "b-2026-12-28-f3166c87",
+   "date": "2026-12-28",
+   "cat": "Asie",
+   "rub": "Monde",
+   "grp": "Asie",
+   "feed": "lemonde-asie",
+   "kind": "breve",
+   "title": "Donald Trump juge « extrêmement néfaste et dangereuse » la loi restreignant les exportations de puces informatiques",
+   "body": "Le président américain redoute notamment que ce texte, qu’il ne signera pas mais qu’il laissera « suivre son cours », sans mettre son veto, ne porte « gravement atteinte » aux relations entre Washington et Pékin.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/international/article/2026/12/28/donald-trump-juge-extremement-nefaste-et-dangereuse-la-loi-restreignant-les-exportations-de-puces-informatiques_6825955_3210.html",
+   "pub": "2026-12-28T02:08:10+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/international/article/2026/12/28/donald-trump-juge-extremement-nefaste-et-dangereuse-la-loi-restreignant-les-exportations-de-puces-informatiques_6825955_3210.html"
+    }
+   ],
+   "order": 149
   }
  ]
 }
