@@ -1,0 +1,467 @@
+{
+ "date": "2026-12-28",
+ "items": [
+  {
+   "id": "b-2026-12-28-a240f904",
+   "date": "2026-12-28",
+   "cat": "France",
+   "rub": "France",
+   "grp": "France",
+   "feed": "lemonde-politique",
+   "kind": "breve",
+   "title": "Bangladesh : Sheikh Hasina, ancienne première ministre exilée en Inde, déclare vouloir rentrer dans son pays pour « rétablir la démocratie »",
+   "body": "L’ancienne dirigeante de 79 ans, condamnée à mort par contumace pour crimes contre l’humanité dans son pays, affirme depuis plusieurs mois vouloir rentrer au Bangladesh. Elle est apparue publiquement à un poste-frontière pour la première fois depuis son exil, en 2024.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/international/article/2026/12/28/bangladesh-sheikh-hasina-ancienne-premiere-ministre-exilee-en-inde-declare-vouloir-rentrer-dans-son-pays-pour-retablir-la-democratie_6826039_3210.html",
+   "pub": "2026-12-28T08:39:37+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/international/article/2026/12/28/bangladesh-sheikh-hasina-ancienne-premiere-ministre-exilee-en-inde-declare-vouloir-rentrer-dans-son-pays-pour-retablir-la-democratie_6826039_3210.html"
+    }
+   ],
+   "order": 100
+  },
+  {
+   "id": "b-2026-12-28-0726baf3",
+   "date": "2026-12-28",
+   "cat": "Monde",
+   "rub": "Monde",
+   "grp": "Monde",
+   "feed": "lemonde-international",
+   "kind": "breve",
+   "title": "Megaspeed, la société soupçonnée d’avoir détourné des puces Nvidia vers la Chine, inculpée d’infractions financières à Singapour",
+   "body": "L’affaire éclabousse Jensen Huang, le patron de Nvidia, en raison de sa liaison avec Alice Huang, ancienne dirigeante de Megaspeed jusqu’en novembre 2023, que les services de renseignement américains soupçonnent d’être une espionne chinoise.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/international/article/2026/12/28/megaspeed-la-societe-soupconnee-d-avoir-detourne-des-puces-nvidia-vers-la-chine-inculpee-d-infractions-financieres-a-singapour_6826036_3210.html",
+   "pub": "2026-12-28T08:07:13+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/international/article/2026/12/28/megaspeed-la-societe-soupconnee-d-avoir-detourne-des-puces-nvidia-vers-la-chine-inculpee-d-infractions-financieres-a-singapour_6826036_3210.html"
+    }
+   ],
+   "order": 101
+  },
+  {
+   "id": "b-2026-12-28-9346a715",
+   "date": "2026-12-28",
+   "cat": "Paris",
+   "rub": "Paris",
+   "grp": "Paris",
+   "feed": "actu-paris",
+   "kind": "breve",
+   "title": "Opérée à Bicêtre sans être interrogée sur son désir de grossesse, elle réclame près de 95 000 euros à l'AP-HP",
+   "body": "Une patiente et son compagnon réclament près de 100 000 euros à l'AP-HP après une intervention chirurgicale susceptible d'avoir compromis ses chances de grossesse.",
+   "source": "actu.fr",
+   "url": "https://actu.fr/ile-de-france/le-kremlin-bicetre_94043/operee-a-bicetre-sans-etre-interrogee-sur-son-desir-de-grossesse-elle-reclame-pres-de-95-000-euros-a-l-ap-hp_65224240.html",
+   "pub": "2026-12-28T08:00:03+01:00",
+   "sources": [
+    {
+     "name": "actu.fr",
+     "url": "https://actu.fr/ile-de-france/le-kremlin-bicetre_94043/operee-a-bicetre-sans-etre-interrogee-sur-son-desir-de-grossesse-elle-reclame-pres-de-95-000-euros-a-l-ap-hp_65224240.html"
+    }
+   ],
+   "order": 102
+  },
+  {
+   "id": "b-2026-12-28-1dc2ee90",
+   "date": "2026-12-28",
+   "cat": "France",
+   "rub": "France",
+   "grp": "France",
+   "feed": "franceinfo-politique",
+   "kind": "breve",
+   "title": "Raphaël Glucksmann met en garde contre les candidats qui veulent \"soumettre\" la France à Poutine après les violations de l'espace aérien finlandais",
+   "body": "\"Ceux qui font aujourd'hui mine de ne pas voir les attaques russes contre nos nations ne sont pas aptes à diriger un pays comme le nôtre\", ajoute le candidat de Place publique.",
+   "source": "franceinfo",
+   "url": "https://www.franceinfo.fr/elections/raphael-glucksmann-met-en-garde-contre-les-candidats-qui-veulent-soumettre-la-france-a-poutine-apres-les-violations-presumees-de-l-espace-aerien-finlandais_8346086.html#xtor=RSS-3-%5Bpolitique%5D",
+   "pub": "2026-12-27T17:59:02+01:00",
+   "sources": [
+    {
+     "name": "franceinfo",
+     "url": "https://www.franceinfo.fr/elections/raphael-glucksmann-met-en-garde-contre-les-candidats-qui-veulent-soumettre-la-france-a-poutine-apres-les-violations-presumees-de-l-espace-aerien-finlandais_8346086.html#xtor=RSS-3-%5Bpolitique%5D"
+    }
+   ],
+   "order": 104
+  },
+  {
+   "id": "b-2026-12-28-f1a27b4c",
+   "date": "2026-12-28",
+   "cat": "Afrique",
+   "rub": "Monde",
+   "grp": "Afrique",
+   "feed": "lemonde-afrique",
+   "kind": "breve",
+   "title": "Au Gabon, trois ans après le coup d’Etat, les espoirs déçus d’un changement de système",
+   "body": "Le président gabonais, Brice Oligui Nguema, a mis fin à cinquante-six ans de règne de la famille Bongo par un putsch, en 2023. Depuis, il réprime la modeste opposition qui lui résiste encore et muselle la presse.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/afrique/article/2026/12/27/au-gabon-trois-ans-apres-le-coup-d-etat-les-espoirs-decus-d-un-changement-de-systeme_6825872_3212.html",
+   "pub": "2026-12-27T12:00:20+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/afrique/article/2026/12/27/au-gabon-trois-ans-apres-le-coup-d-etat-les-espoirs-decus-d-un-changement-de-systeme_6825872_3212.html"
+    }
+   ],
+   "order": 105
+  },
+  {
+   "id": "b-2026-12-28-a587986d",
+   "date": "2026-12-28",
+   "cat": "Agenda",
+   "rub": "Paris",
+   "grp": "Agenda",
+   "feed": "qfap",
+   "kind": "breve",
+   "title": "Échecs & Jam ! Entrée à prix libre",
+   "body": "Le dimanche 03 janvier 2027 · de 17h00 à 21h00 · JASS CLUB PARIS, Paris 13e · gratuit. Tous les dimanches, rendez-vous autour des échecs et d’une jam session jazz !",
+   "source": "Que faire à Paris",
+   "url": "https://www.paris.fr/evenements/echecs-jam-entree-a-prix-libre-129104",
+   "pub": "",
+   "sources": [
+    {
+     "name": "Que faire à Paris",
+     "url": "https://www.paris.fr/evenements/echecs-jam-entree-a-prix-libre-129104"
+    }
+   ],
+   "order": 106
+  },
+  {
+   "id": "b-2026-12-28-53c7ab0d",
+   "date": "2026-12-28",
+   "cat": "France",
+   "rub": "France",
+   "grp": "France",
+   "feed": "f24-france",
+   "kind": "breve",
+   "title": "France : une marche Marseille-Trappes de 800km en hommage à Pengo Bossio Wangi",
+   "body": "La marche Marseille-Trappes contre le racisme et en hommage à Pengo Bossio Wangi contre le racisme touche à sa fin.",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/vid%C3%A9o/20261227-france-une-marche-marseille-trappes-de-800km-en-hommage-%C3%A0-pengo-bossio-wangi",
+   "pub": "2026-12-27T15:29:20+00:00",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20261227-france-une-marche-marseille-trappes-de-800km-en-hommage-%C3%A0-pengo-bossio-wangi"
+    }
+   ],
+   "order": 108
+  },
+  {
+   "id": "b-2026-12-28-b3d869fb",
+   "date": "2026-12-28",
+   "cat": "Asie",
+   "rub": "Monde",
+   "grp": "Asie",
+   "feed": "lemonde-asie",
+   "kind": "breve",
+   "title": "Derrière la croissance de Korean Air, la puissance méconnue du transport aérien sud-coréen",
+   "body": "Depuis le 17 décembre, la compagnie nationale sud-coréenne a absorbé sa compatriote Asiana et est entrée dans le top 20 des compagnies, hors low cost, en nombre de sièges. Elle peut compter sur son hub de Séoul-Incheon, l’un des plus fréquentés au monde.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/27/derriere-la-croissance-de-korean-air-la-puissance-meconnue-du-transport-aerien-sud-coreen_6825880_3234.html",
+   "pub": "2026-12-27T14:00:08+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/economie/article/2026/12/27/derriere-la-croissance-de-korean-air-la-puissance-meconnue-du-transport-aerien-sud-coreen_6825880_3234.html"
+    }
+   ],
+   "order": 109
+  },
+  {
+   "id": "b-2026-12-28-0beb866c",
+   "date": "2026-12-28",
+   "cat": "Paris",
+   "rub": "Paris",
+   "grp": "Paris",
+   "feed": "france3-paris",
+   "kind": "breve",
+   "title": "\"Au stade, on aura moins chaud\" : Le Racing 92 fait ses adieux à la Plénitude Arena faute de spectateurs suffisants, neuf ans après son arrivée à Nanterre",
+   "body": "Le Racing 92 dispute ce dimanche 27 décembre son dernier match à Paris La Défense Arena, à Nanterre (Hauts-de-Seine), face à son voisin du Stade français. Après neuf années passées dans cette enceinte spectaculaire, le club francilien retrouvera prochainement le stade Yves-du-Manoir de Colombes. Une page se tourne pour le rugby francilien.",
+   "source": "France 3 Paris",
+   "url": "https://france3-regions.franceinfo.fr/paris-ile-de-france/hauts-de-seine/au-stade-on-aura-moins-chaud-le-racing-92-fait-ses-adieux-a-la-plenitude-arena-faute-de-spectateurs-suffisants-neuf-ans-apres-son-arrivee-a-nanterre-3472181.html",
+   "pub": "2026-12-27T17:59:43+01:00",
+   "sources": [
+    {
+     "name": "France 3 Paris",
+     "url": "https://france3-regions.franceinfo.fr/paris-ile-de-france/hauts-de-seine/au-stade-on-aura-moins-chaud-le-racing-92-fait-ses-adieux-a-la-plenitude-arena-faute-de-spectateurs-suffisants-neuf-ans-apres-son-arrivee-a-nanterre-3472181.html"
+    }
+   ],
+   "order": 110
+  },
+  {
+   "id": "b-2026-12-28-bca5b53d",
+   "date": "2026-12-28",
+   "cat": "France",
+   "rub": "France",
+   "grp": "France",
+   "feed": "figaro-politique",
+   "kind": "breve",
+   "title": "À Lyon, la difficile cohabitation entre la ville et la métropole révèle les failles d’un modèle unique en France",
+   "body": "ENQUÊTE - Depuis 2020, les conflits entre les maires et la métropole se multiplient, au point que les élus remettent en cause la pertinence institutionnelle du Grand Lyon. Certains envisagent même de le quitter.",
+   "source": "Le Figaro",
+   "url": "https://www.lefigaro.fr/lyon/a-lyon-la-difficile-cohabitation-entre-la-ville-et-la-metropole-revele-les-failles-d-un-modele-unique-en-france-20261228",
+   "pub": "2026-12-28T07:30:00+01:00",
+   "sources": [
+    {
+     "name": "Le Figaro",
+     "url": "https://www.lefigaro.fr/lyon/a-lyon-la-difficile-cohabitation-entre-la-ville-et-la-metropole-revele-les-failles-d-un-modele-unique-en-france-20261228"
+    }
+   ],
+   "order": 112
+  },
+  {
+   "id": "b-2026-12-28-b5b5208b",
+   "date": "2026-12-28",
+   "cat": "Amériques",
+   "rub": "Monde",
+   "grp": "Amériques",
+   "feed": "lemonde-ameriques",
+   "kind": "breve",
+   "title": "El Niño : le Paraguay évacue des habitants cernés par les eaux ; au moins 17 morts dans un éboulement en Equateur",
+   "body": "Asuncion a décrété mercredi l’état de « catastrophe climatique », autorisant ainsi le déploiement des forces armées et leur participation aux opérations de secours. Les intempéries ont fait au moins 28 morts dans le pays depuis le 8 décembre.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/climat/article/2026/12/27/el-nino-le-paraguay-evacue-des-habitants-cernes-par-les-eaux-17-morts-dans-un-eboulement-en-equateur-et-13-victimes-de-la-chaleur-en-bolivie_6825328_1652613.html",
+   "pub": "2026-12-27T04:39:22+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/climat/article/2026/12/27/el-nino-le-paraguay-evacue-des-habitants-cernes-par-les-eaux-17-morts-dans-un-eboulement-en-equateur-et-13-victimes-de-la-chaleur-en-bolivie_6825328_1652613.html"
+    }
+   ],
+   "order": 113
+  },
+  {
+   "id": "b-2026-12-28-a9058593",
+   "date": "2026-12-28",
+   "cat": "Agenda",
+   "rub": "Paris",
+   "grp": "Agenda",
+   "feed": "sortiraparis",
+   "kind": "breve",
+   "title": "Météo à Paris et en Ile-de-France, de la neige cette semaine du 28 décembre au 3 janvier ?",
+   "body": "La météo à Paris et en Île-de-France bascule cette semaine du 28 décembre 2026 au 3 janvier 2027 : après un début de semaine très doux, l'air froid revient pour le Nouvel An et relance la question de la neige.",
+   "source": "Sortir à Paris",
+   "url": "https://www.sortiraparis.com/actualites/a-paris/articles/332748-meteo-a-paris-et-en-ile-de-france-de-la-neige-cette-semaine-du-28-decembre-au-3-janvier",
+   "pub": "2026-12-28T08:52:58+01:00",
+   "sources": [
+    {
+     "name": "Sortir à Paris",
+     "url": "https://www.sortiraparis.com/actualites/a-paris/articles/332748-meteo-a-paris-et-en-ile-de-france-de-la-neige-cette-semaine-du-28-decembre-au-3-janvier"
+    }
+   ],
+   "order": 114
+  },
+  {
+   "id": "b-2026-12-28-1ddf9393",
+   "date": "2026-12-28",
+   "cat": "France",
+   "rub": "France",
+   "grp": "France",
+   "feed": "lemonde-politique",
+   "kind": "breve",
+   "title": "Guillaume Letourneur, politiste : « Dans sa composition sociale, le RN ne reflète pas complètement la diversité de la France rurale »",
+   "body": "Pour son livre « A la conquête de la “France des oubliés” », le chercheur a enquêté sur le fonctionnement interne du Rassemblement national dans le département de l’Yonne. Dans un entretien au « Monde », il révèle que les postes à responsabilité y sont rarement confiés à des militants issus des catégories populaires et des petites classes moyennes.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/idees/article/2026/12/28/guillaume-letourneur-politiste-dans-sa-composition-sociale-le-rn-ne-reflete-pas-completement-la-diversite-de-la-france-rurale_6826032_3232.html",
+   "pub": "2026-12-28T06:30:08+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/idees/article/2026/12/28/guillaume-letourneur-politiste-dans-sa-composition-sociale-le-rn-ne-reflete-pas-completement-la-diversite-de-la-france-rurale_6826032_3232.html"
+    }
+   ],
+   "order": 116
+  },
+  {
+   "id": "b-2026-12-28-e06785b0",
+   "date": "2026-12-28",
+   "cat": "Europe",
+   "rub": "Monde",
+   "grp": "Europe",
+   "feed": "f24-europe",
+   "kind": "breve",
+   "title": "Guerre en Ukraine : la Russie frappe Kiev en plein jour, au moins un mort",
+   "body": "Une frappe aérienne russe a tué une personne dans la capitale ukrainienne dimanche, en plein jour, ont annoncé les autorités municipales. L'Ukraine a, elle, visé une usine fabriquant des composants pour l'armée russe avec ses missiles balistiques.",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/europe/20261227-guerre-ukraine-russie-frappe-kiev-en-plein-jour-mort-arm%C3%A9e-missiles-balistiques-escalade",
+   "pub": "2026-12-27T21:16:33+00:00",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/fr/europe/20261227-guerre-ukraine-russie-frappe-kiev-en-plein-jour-mort-arm%C3%A9e-missiles-balistiques-escalade"
+    }
+   ],
+   "order": 117
+  },
+  {
+   "id": "b-2026-12-28-f931d9c9",
+   "date": "2026-12-28",
+   "cat": "Paris",
+   "rub": "Paris",
+   "grp": "Paris",
+   "feed": "20minutes-paris",
+   "kind": "breve",
+   "title": "Paris : Clap de fin ce dimanche pour le mythique grand magasin BHV",
+   "body": "Faute de repreneurs, le BHV ferme ses portes après 170 ans d’existence. Entre difficultés financières et tensions avec son propriétaire, le grand magasin parisien n’a pas trouvé d’issue",
+   "source": "20 Minutes",
+   "url": "https://www.20minutes.fr/economie/4272192-20261227-paris-clap-fin-dimanche-mythique-grand-magasin-bhv?at_medium=display&at_campaign=149",
+   "pub": "2026-12-27T09:22:52+00:00",
+   "sources": [
+    {
+     "name": "20 Minutes",
+     "url": "https://www.20minutes.fr/economie/4272192-20261227-paris-clap-fin-dimanche-mythique-grand-magasin-bhv?at_medium=display&at_campaign=149"
+    }
+   ],
+   "order": 118
+  },
+  {
+   "id": "b-2026-12-28-e4acadc8",
+   "date": "2026-12-28",
+   "cat": "France",
+   "rub": "France",
+   "grp": "France",
+   "feed": "franceinfo-politique",
+   "kind": "breve",
+   "title": "\"Je veux une France qui n'oublie aucun de ses territoires\" : en Guadeloupe, Teddy Riner défend sa candidature lors de son premier meeting",
+   "body": "Le champion olympique de judo s'est exprimé samedi devant plus de 400 personnes à Bouliqui, aux Abymes.",
+   "source": "franceinfo",
+   "url": "https://www.franceinfo.fr/sports/judo/teddy-riner/je-veux-une-france-qui-n-oublie-aucun-de-ses-territoires-en-guadeloupe-teddy-riner-defend-sa-candidature-lors-de-son-premier-meeting_8345795.html#xtor=RSS-3-%5Bpolitique%5D",
+   "pub": "2026-12-27T08:11:09+01:00",
+   "sources": [
+    {
+     "name": "franceinfo",
+     "url": "https://www.franceinfo.fr/sports/judo/teddy-riner/je-veux-une-france-qui-n-oublie-aucun-de-ses-territoires-en-guadeloupe-teddy-riner-defend-sa-candidature-lors-de-son-premier-meeting_8345795.html#xtor=RSS-3-%5Bpolitique%5D"
+    }
+   ],
+   "order": 120
+  },
+  {
+   "id": "b-2026-12-28-855cf540",
+   "date": "2026-12-28",
+   "cat": "Afrique",
+   "rub": "Monde",
+   "grp": "Afrique",
+   "feed": "f24-afrique",
+   "kind": "breve",
+   "title": "Après la bousculade mortelle au Cameroun, les organisateurs du concert de Tiakola appréhendés",
+   "body": "Les organisateurs du concert de Tiakola à Yaoundé, la capitale camerounaise, ont été appréhendés, dimanche, au lendemain d'une bousculade mortelle. Le drame, qui a fait 21 morts et 31 blessés, a conduit le rappeur français à annuler la suite de sa tournée africaine.",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/afrique/20261228-apr%C3%A8s-la-bousculade-mortelle-au-cameroun-les-organisateurs-du-concert-de-tiakola-appr%C3%A9hend%C3%A9s",
+   "pub": "2026-12-28T06:32:15+00:00",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/fr/afrique/20261228-apr%C3%A8s-la-bousculade-mortelle-au-cameroun-les-organisateurs-du-concert-de-tiakola-appr%C3%A9hend%C3%A9s"
+    }
+   ],
+   "order": 121
+  },
+  {
+   "id": "b-2026-12-28-a08900e6",
+   "date": "2026-12-28",
+   "cat": "Agenda",
+   "rub": "Paris",
+   "grp": "Agenda",
+   "feed": "qfap",
+   "kind": "breve",
+   "title": "Tournois d'échecs au musée Zadkine - Parties blitz/visite flash en famille",
+   "body": "Le samedi 20 février 2027 · de 14h00 à 15h30 · Le mardi 16 février 2027 · de 14h30 à 16h00 · Le dimanche 03 janvier 2027 · de 14h00 à 15h30 · Musée Zadkine, Paris 6e · payant. Grands débutants, initiés, tous niveaux… Participez à un tournoi d’échecs unique (cadence blitz, 6 rondes en 3+2min) au cœur des collections.",
+   "source": "Que faire à Paris",
+   "url": "https://www.paris.fr/evenements/tournois-d-echecs-au-musee-zadkine-parties-blitz-visite-flash-en-famille-127550",
+   "pub": "",
+   "sources": [
+    {
+     "name": "Que faire à Paris",
+     "url": "https://www.paris.fr/evenements/tournois-d-echecs-au-musee-zadkine-parties-blitz-visite-flash-en-famille-127550"
+    }
+   ],
+   "order": 122
+  },
+  {
+   "id": "b-2026-12-28-873ae6ab",
+   "date": "2026-12-28",
+   "cat": "France",
+   "rub": "France",
+   "grp": "France",
+   "feed": "f24-france",
+   "kind": "breve",
+   "title": "\"C'est une page qui se tourne\" : le BHV, emblématique grand magasin parisien, ferme pour de bon",
+   "body": "Le BHV, grand magasin parisien situé en face de la mairie et apprécié entre autres pour son rayon bricolage, a fermé ses portes dimanche à 19 h après 170 ans d'existence. Une décision définitive qui vient clore plusieurs années d'errance financière et de gestion décriée.",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/france/20261227-c-est-une-page-qui-se-tourne-le-bhv-embl%C3%A9matique-grand-magasin-parisien-ferme-pour-de-bon",
+   "pub": "2026-12-27T11:17:54+00:00",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/fr/france/20261227-c-est-une-page-qui-se-tourne-le-bhv-embl%C3%A9matique-grand-magasin-parisien-ferme-pour-de-bon"
+    }
+   ],
+   "order": 124
+  },
+  {
+   "id": "b-2026-12-28-091fb1c7",
+   "date": "2026-12-28",
+   "cat": "Asie",
+   "rub": "Monde",
+   "grp": "Asie",
+   "feed": "f24-asie",
+   "kind": "breve",
+   "title": "L'ex-dirigeante exilée Sheikh Hasina dit s'être vu refuser l'entrée au Bangladesh",
+   "body": "L’ancienne Première ministre bangladaise Sheikh Hasina a affirmé, lundi, s'être vu refuser l'entrée dans son pays. Elle avait annoncé son intention d'y retourner après plus de deux ans d'exil, défiant une condamnation à mort et la menace d'une arrestation immédiate à son arrivée.",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/asie-pacifique/20261228-bangladesh-apres-plus-de-deux-ans-exil-ex-premiere-ministre-sheikh-hasina-arrive-frontiere",
+   "pub": "2026-12-28T06:01:40+00:00",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/fr/asie-pacifique/20261228-bangladesh-apres-plus-de-deux-ans-exil-ex-premiere-ministre-sheikh-hasina-arrive-frontiere"
+    }
+   ],
+   "order": 125
+  },
+  {
+   "id": "b-2026-12-28-fec7771e",
+   "date": "2026-12-28",
+   "cat": "Amériques",
+   "rub": "Monde",
+   "grp": "Amériques",
+   "feed": "f24-ameriques",
+   "kind": "breve",
+   "title": "Aux États-Unis, des élus mettent en garde contre une offensive militaire à Cuba",
+   "body": "De nombreux élus américains s'opposent à une intervention militaire à Cuba, alors que le renforcement des troupes en Floride et les déclarations de Donald Trump, dimanche, sur une \"chance de libérer\" l'île font craindre une attaque imminente. La Havane a vivement réagi en réaffirmant son droit à se défendre.",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/am%C3%A9riques/20261228-aux-%C3%A9tats-unis-des-%C3%A9lus-mettent-en-garde-contre-une-offensive-militaire-%C3%A0-cuba",
+   "pub": "2026-12-28T01:55:55+00:00",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/fr/am%C3%A9riques/20261228-aux-%C3%A9tats-unis-des-%C3%A9lus-mettent-en-garde-contre-une-offensive-militaire-%C3%A0-cuba"
+    }
+   ],
+   "order": 129
+  },
+  {
+   "id": "b-2026-12-28-feca34a2",
+   "date": "2026-12-28",
+   "cat": "Monde",
+   "rub": "Monde",
+   "grp": "Monde",
+   "feed": "franceinfo-monde",
+   "kind": "breve",
+   "title": "REPORTAGE. Au Royaume-Uni, la création d'une première génération sans tabac en 2027 suscite des critiques",
+   "body": "A partir du 1er janvier 2027, toutes les personnes nées à partir de 2009 ne pourront jamais légalement acheter de cigarettes, même à 30 ou 50 ans. Concrètement, l'âge légal pour acheter du tabac va augmenter d'un an chaque année. À Londres, certains remettent en question la légitimité et l'efficacité de cette mesure.",
+   "source": "franceinfo",
+   "url": "https://www.franceinfo.fr/sante/drogue-addictions/lutte-contre-le-tabagisme/reportage-au-royaume-uni-la-creation-d-une-premiere-generation-sans-tabac-en-2027-suscite-des-critiques_8346623.html#xtor=RSS-3-%5Bmonde%5D",
+   "pub": "2026-12-28T08:46:58+01:00",
+   "sources": [
+    {
+     "name": "franceinfo",
+     "url": "https://www.franceinfo.fr/sante/drogue-addictions/lutte-contre-le-tabagisme/reportage-au-royaume-uni-la-creation-d-une-premiere-generation-sans-tabac-en-2027-suscite-des-critiques_8346623.html#xtor=RSS-3-%5Bmonde%5D"
+    }
+   ],
+   "order": 133
+  }
+ ]
+}
