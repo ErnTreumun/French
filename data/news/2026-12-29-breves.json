@@ -275,6 +275,48 @@
    "order": 113
   },
   {
+   "id": "b-2026-12-29-ae6c1fbd",
+   "date": "2026-12-29",
+   "cat": "Agenda",
+   "rub": "Paris",
+   "grp": "Agenda",
+   "feed": "sortiraparis",
+   "kind": "breve",
+   "title": "Transports : un matériel roulant 100% neuf annoncé sur la ligne V du Transilien",
+   "body": "Bonne nouvelle pour les usagers de la ligne V du Transilien. Île-de-France Mobilités annonce le renouvellement intégral du parc de trains de cette ligne reliant Massy-Palaiseau à Versailles-Chantiers. Cinq rames Regio2N doivent y être déployées d’ici la fin de l’année 2027. Alors, qu’est-ce qui va changer pour les voyageurs ?",
+   "source": "Sortir à Paris",
+   "url": "https://www.sortiraparis.com/actualites/a-paris/articles/362164-transports-un-materiel-roulant-100-neuf-annonce-sur-la-ligne-v-du-transilien",
+   "pub": "2026-12-29T09:06:05+01:00",
+   "sources": [
+    {
+     "name": "Sortir à Paris",
+     "url": "https://www.sortiraparis.com/actualites/a-paris/articles/362164-transports-un-materiel-roulant-100-neuf-annonce-sur-la-ligne-v-du-transilien"
+    }
+   ],
+   "order": 114
+  },
+  {
+   "id": "b-2026-12-29-ef5ec918",
+   "date": "2026-12-29",
+   "cat": "France",
+   "rub": "France",
+   "grp": "France",
+   "feed": "lemonde-politique",
+   "kind": "breve",
+   "title": "Après l’attentat de Trappes, l’antiracisme divise plus qu’il ne rassemble à gauche",
+   "body": "Longtemps facteur de rassemblement, la lutte contre le racisme oppose aujourd’hui deux conceptions irréconciliables : l’une « morale », issue des années 1980-1990 et défendue par le Parti socialiste ; l’autre « systémique », portée par La France insoumise et une nouvelle génération de militants.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/politique/article/2026/12/29/apres-l-attentat-de-trappes-l-antiracisme-divise-plus-qu-il-ne-rassemble-a-gauche_6826197_823448.html",
+   "pub": "2026-12-29T06:00:40+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/politique/article/2026/12/29/apres-l-attentat-de-trappes-l-antiracisme-divise-plus-qu-il-ne-rassemble-a-gauche_6826197_823448.html"
+    }
+   ],
+   "order": 116
+  },
+  {
    "id": "b-2026-12-29-460dcaf8",
    "date": "2026-12-29",
    "cat": "Europe",
@@ -294,6 +336,174 @@
     }
    ],
    "order": 117
+  },
+  {
+   "id": "b-2026-12-29-6c34c4c4",
+   "date": "2026-12-29",
+   "cat": "Paris",
+   "rub": "Paris",
+   "grp": "Paris",
+   "feed": "20minutes-paris",
+   "kind": "breve",
+   "title": "Cyberattaque : Bercy annonce un vol de données au service de consultation du plan cadastral",
+   "body": "Bercy a annoncé lundi un vol de données personnelles sur le site du cadastre. Des informations sur les propriétaires immobiliers ont été dérobées",
+   "source": "20 Minutes",
+   "url": "https://www.20minutes.fr/high-tech/4272483-20261228-cyberattaque-bercy-annonce-vol-donnees-service-consultation-plan-cadastral?at_medium=display&at_campaign=149",
+   "pub": "2026-12-28T20:00:26+00:00",
+   "sources": [
+    {
+     "name": "20 Minutes",
+     "url": "https://www.20minutes.fr/high-tech/4272483-20261228-cyberattaque-bercy-annonce-vol-donnees-service-consultation-plan-cadastral?at_medium=display&at_campaign=149"
+    }
+   ],
+   "order": 118
+  },
+  {
+   "id": "b-2026-12-29-aa6e5f33",
+   "date": "2026-12-29",
+   "cat": "France",
+   "rub": "France",
+   "grp": "France",
+   "feed": "franceinfo-politique",
+   "kind": "breve",
+   "title": "REPORTAGE. \"Un des axes majeurs dans les prochains mois\" : après les frappes à Cuba, ces militants de gauche craignent la \"soumission\" de la France face aux Etats-Unis avant la présidentielle",
+   "body": "Plus de 5 000 personnes étaient présentes sur la place de la République, à Paris, d'après le Parti communiste français, à l'initiative d'une mobilisation, lundi, aux côtés de la France insoumise. Dans la foule, des Cubains, mais aussi beaucoup de Français qui se sentaient directement concernés.",
+   "source": "franceinfo",
+   "url": "https://www.franceinfo.fr/politique/parti-communiste-francais/la-question-de-la-soumission-face-aux-etats-unis-est-un-des-axes-majeurs-dans-les-prochains-mois-apres-les-frappes-a-cuba-ces-militants-de-gauche-s-interrogent-avant-la-presidentielle-en-france_8348168.html#xtor=RSS-3-%5Bpolitique%5D",
+   "pub": "2026-12-29T08:46:06+01:00",
+   "sources": [
+    {
+     "name": "franceinfo",
+     "url": "https://www.franceinfo.fr/politique/parti-communiste-francais/la-question-de-la-soumission-face-aux-etats-unis-est-un-des-axes-majeurs-dans-les-prochains-mois-apres-les-frappes-a-cuba-ces-militants-de-gauche-s-interrogent-avant-la-presidentielle-en-france_8348168.html#xtor=RSS-3-%5Bpolitique%5D"
+    }
+   ],
+   "order": 120
+  },
+  {
+   "id": "b-2026-12-29-5f13259b",
+   "date": "2026-12-29",
+   "cat": "Afrique",
+   "rub": "Monde",
+   "grp": "Afrique",
+   "feed": "f24-afrique",
+   "kind": "breve",
+   "title": "Guerre au Soudan : derrière le soutien éthiopien aux FSR, l'engrenage régional",
+   "body": "Qualifiée d'\"État agresseur\" par Khartoum, l'Éthiopie est accusée de servir de base arrière aux paramilitaires des Forces de soutien rapide (FSR) pour frapper l'armée soudanaise. Le Conseil de sécurité de l'ONU, qui s'est réuni lundi à la demande du Soudan, redoute un embrasement de toute la région. Pour tenter d'apporter des éléments de compréhension sur la situation régionale, France 24 a interrogé le spécialiste de la Corne de l'Afrique Roland Marchal.",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/afrique/20261229-guerre-soudan-derri%C3%A8re-soutien-%C3%A9thiopien-fsr-engrenage-r%C3%A9gional",
+   "pub": "2026-12-29T06:09:20+00:00",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/fr/afrique/20261229-guerre-soudan-derri%C3%A8re-soutien-%C3%A9thiopien-fsr-engrenage-r%C3%A9gional"
+    }
+   ],
+   "order": 121
+  },
+  {
+   "id": "b-2026-12-29-ad4bbbae",
+   "date": "2026-12-29",
+   "cat": "Agenda",
+   "rub": "Paris",
+   "grp": "Agenda",
+   "feed": "qfap",
+   "kind": "breve",
+   "title": "Mati Di Giusto Power Trio, Jazz, groove au 38Riv Jazz Club",
+   "body": "Le mardi 29 décembre 2026 · de 21h30 à 22h30 · Le mardi 29 décembre 2026 · de 19h30 à 20h30 · 38Riv Jazz Club, Paris 4e · payant. Jazz groove - Le Mati Di Giusto Power Trio allie la virtuosité du rock, l'improvisation du jazz et l'énergie du groove pour une expérience musicale explosive et captivante.",
+   "source": "Que faire à Paris",
+   "url": "https://www.paris.fr/evenements/mati-di-giusto-power-trio-jazz-groove-au-38riv-jazz-club-126329",
+   "pub": "",
+   "sources": [
+    {
+     "name": "Que faire à Paris",
+     "url": "https://www.paris.fr/evenements/mati-di-giusto-power-trio-jazz-groove-au-38riv-jazz-club-126329"
+    }
+   ],
+   "order": 122
+  },
+  {
+   "id": "b-2026-12-29-f99f9d4e",
+   "date": "2026-12-29",
+   "cat": "France",
+   "rub": "France",
+   "grp": "France",
+   "feed": "f24-france",
+   "kind": "breve",
+   "title": "\"Marcher, c'est faire nation\" : la marche de 800 km contre le racisme est arrivée à Trappes",
+   "body": "Les participants à la \"marche pour le vivre-ensemble\" sont arrivés, dimanche, à Trappes, après plus de 800 kilomètres parcourus depuis Marseille. Organisée après le meurtre raciste de Pengo Bossio Wangi, fin octobre, cette initiative s'inspirait de la \"Marche pour l'égalité et contre le racisme\" de 1983, qui avait rassemblé jusqu'à 100 000 personnes à Paris.",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/france/20261228-marcher-c-est-faire-nation-la-marche-de-800-km-contre-le-racisme-est-arriv%C3%A9e-%C3%A0-trappes",
+   "pub": "2026-12-28T07:59:36+00:00",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/fr/france/20261228-marcher-c-est-faire-nation-la-marche-de-800-km-contre-le-racisme-est-arriv%C3%A9e-%C3%A0-trappes"
+    }
+   ],
+   "order": 124
+  },
+  {
+   "id": "b-2026-12-29-c0810295",
+   "date": "2026-12-29",
+   "cat": "Asie",
+   "rub": "Monde",
+   "grp": "Asie",
+   "feed": "f24-asie",
+   "kind": "breve",
+   "title": "Le Bangladesh accuse l'Inde d'avoir facilité l'apparition d'Hasina à la frontière",
+   "body": "Le Bangladesh a exprimé, mardi, sa \"vive inquiétude\" concernant les circonstances de l'apparition de l'ex-Première ministre Sheikh Hasina, la veille, au poste-frontière de Petrapole, en Inde. Dacca accuse New Delhi d'avoir orchestré une opération \"soigneusement mise en scène\", sur fond de tensions croissantes entre les deux pays.",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/asie-pacifique/20261229-le-bangladesh-accuse-l-inde-d-avoir-facilit%C3%A9-l-apparition-d-hasina-%C3%A0-la-fronti%C3%A8re",
+   "pub": "2026-12-29T06:43:42+00:00",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/fr/asie-pacifique/20261229-le-bangladesh-accuse-l-inde-d-avoir-facilit%C3%A9-l-apparition-d-hasina-%C3%A0-la-fronti%C3%A8re"
+    }
+   ],
+   "order": 125
+  },
+  {
+   "id": "b-2026-12-29-ccd91c84",
+   "date": "2026-12-29",
+   "cat": "Amériques",
+   "rub": "Monde",
+   "grp": "Amériques",
+   "feed": "f24-ameriques",
+   "kind": "breve",
+   "title": "Le Mexique exige le \"respect\" de la \"souveraineté\" de Cuba après l'attaque américaine",
+   "body": "La présidente mexicaine Claudia Sheinbaum a exigé lundi le respect \"sans condition\" de la souveraineté de Cuba et demandé aux États-Unis de renoncer à \"toute action militaire\" qui menacerait la population, après leurs frappes dans la nuit contre La Havane. Les précisions de Laurence Cuvillier, correspondante de France 24 à Mexico.",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/vid%C3%A9o/20261229-le-mexique-exige-le-respect-de-la-souverainet%C3%A9-de-cuba-apr%C3%A8s-l-attaque-am%C3%A9ricaine",
+   "pub": "2026-12-29T08:01:58+00:00",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20261229-le-mexique-exige-le-respect-de-la-souverainet%C3%A9-de-cuba-apr%C3%A8s-l-attaque-am%C3%A9ricaine"
+    }
+   ],
+   "order": 129
+  },
+  {
+   "id": "b-2026-12-29-f4dc4acb",
+   "date": "2026-12-29",
+   "cat": "Monde",
+   "rub": "Monde",
+   "grp": "Monde",
+   "feed": "franceinfo-monde",
+   "kind": "breve",
+   "title": "Estonie : des cours de drone dans les lycées",
+   "body": "En Estonie, à cause de la guerre entre la Russie et l'Ukraine, les lycéens suivent des cours pour apprendre à faire voler des drones. Une façon, aussi, de mettre en avant l'apprentissage des nouvelles technologies.",
+   "source": "franceinfo",
+   "url": "https://www.franceinfo.fr/monde/europe/estonie-des-cours-de-drone-dans-les-lycees_8347454.html#xtor=RSS-3-%5Bmonde%5D",
+   "pub": "2026-12-29T09:00:01+01:00",
+   "sources": [
+    {
+     "name": "franceinfo",
+     "url": "https://www.franceinfo.fr/monde/europe/estonie-des-cours-de-drone-dans-les-lycees_8347454.html#xtor=RSS-3-%5Bmonde%5D"
+    }
+   ],
+   "order": 133
   }
  ]
 }
