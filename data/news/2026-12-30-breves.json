@@ -1,0 +1,278 @@
+{
+ "date": "2026-12-30",
+ "items": [
+  {
+   "id": "b-2026-12-30-84bb2566",
+   "date": "2026-12-30",
+   "cat": "France",
+   "rub": "France",
+   "grp": "France",
+   "feed": "lemonde-politique",
+   "kind": "breve",
+   "title": "A Clermont-Ferrand, la politique socioculturelle menée par la droite inquiète l’opposition et le milieu associatif",
+   "body": "Alors que Le Lieu-Dit s’apprête à fermer ses portes le 31 décembre, de nombreuses structures associatives dénoncent des suppressions de subventions jugées arbitraires et des contrôles préalables opérés par le nouveau maire Les Républicains, Julien Bony.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/politique/article/2026/12/29/a-clermont-ferrand-la-politique-socioculturelle-menee-par-la-droite-inquiete-l-opposition-et-le-milieu-associatif_6826269_823448.html",
+   "pub": "2026-12-29T16:00:13+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/politique/article/2026/12/29/a-clermont-ferrand-la-politique-socioculturelle-menee-par-la-droite-inquiete-l-opposition-et-le-milieu-associatif_6826269_823448.html"
+    }
+   ],
+   "order": 100
+  },
+  {
+   "id": "b-2026-12-30-74d0191e",
+   "date": "2026-12-30",
+   "cat": "Monde",
+   "rub": "Monde",
+   "grp": "Monde",
+   "feed": "lemonde-international",
+   "kind": "breve",
+   "title": "Bombardement américain à Cuba : « Les scènes de célébration ne représentent que le sentiment d’une minorité de la population cubano-américaine »",
+   "body": "Dans un entretien au « Monde », le sociologue Guillermo Grenier décrypte les inquiétudes de la communauté cubaine de Floride, qui souhaite un changement dans l’île, où la situation humanitaire est alarmante. Mais les Cubano-Américains craignent aussi pour la vie de leurs proches, en cas de nouvelle offensive lancée par Donald Trump.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/international/article/2026/12/29/bombardement-americain-a-cuba-les-scenes-de-celebration-ne-representent-que-le-sentiment-d-une-minorite-de-la-population-cubano-americaine_6826292_3210.html",
+   "pub": "2026-12-29T20:00:05+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/international/article/2026/12/29/bombardement-americain-a-cuba-les-scenes-de-celebration-ne-representent-que-le-sentiment-d-une-minorite-de-la-population-cubano-americaine_6826292_3210.html"
+    }
+   ],
+   "order": 101
+  },
+  {
+   "id": "b-2026-12-30-ef187581",
+   "date": "2026-12-30",
+   "cat": "Paris",
+   "rub": "Paris",
+   "grp": "Paris",
+   "feed": "actu-paris",
+   "kind": "breve",
+   "title": "Nouvel An 2027 à Paris : métro, RER, stations fermées… voici comment circuler toute la nuit du réveillon",
+   "body": "Dans la nuit du 31 décembre 2026 au 1er janvier 2027, plusieurs lignes de métro, de RER et de Transilien circuleront toute la nuit à Paris et en Île-de-France.",
+   "source": "actu.fr",
+   "url": "https://actu.fr/ile-de-france/paris_75056/nouvel-an-2027-a-paris-metro-rer-stations-fermees-voici-comment-circuler-toute-la-nuit-du-reveillon_65229828.html",
+   "pub": "2026-12-29T19:16:01+01:00",
+   "sources": [
+    {
+     "name": "actu.fr",
+     "url": "https://actu.fr/ile-de-france/paris_75056/nouvel-an-2027-a-paris-metro-rer-stations-fermees-voici-comment-circuler-toute-la-nuit-du-reveillon_65229828.html"
+    }
+   ],
+   "order": 102
+  },
+  {
+   "id": "b-2026-12-30-435a1070",
+   "date": "2026-12-30",
+   "cat": "Sciences",
+   "rub": "Sciences",
+   "grp": "Sciences",
+   "feed": "lemonde-sciences",
+   "kind": "breve",
+   "title": "Des momies retirées de musées britanniques faute de « consentement » des défunts",
+   "body": "Plusieurs établissements culturels du Royaume-Uni ont récemment revu leurs règles éthiques pour mieux « préserver la dignité inhérente aux restes humains ».",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/international/article/2026/12/29/des-momies-retirees-de-musees-britanniques-faute-de-consentement-des-defunts_6826200_3210.html",
+   "pub": "2026-12-29T06:00:38+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/international/article/2026/12/29/des-momies-retirees-de-musees-britanniques-faute-de-consentement-des-defunts_6826200_3210.html"
+    }
+   ],
+   "order": 103
+  },
+  {
+   "id": "b-2026-12-30-53316a7f",
+   "date": "2026-12-30",
+   "cat": "France",
+   "rub": "France",
+   "grp": "France",
+   "feed": "franceinfo-politique",
+   "kind": "breve",
+   "title": "C'est Benjamin... au Royal Palace à Kirwiller",
+   "body": "C'est Benjamin, de franceinfo ! Notre reporter Benjamin Illy part à la rencontre des Français jusqu'au deuxième tour de la présidentielle. Aujourd'hui, pour les fêtes, il est au cabaret Royal Palace de Kirwiller (Bas-Rhin).",
+   "source": "franceinfo",
+   "url": "https://www.franceinfo.fr/elections/c-est-benjamin-au-royal-palace-a-kirwiller_8343272.html#xtor=RSS-3-%5Bpolitique%5D",
+   "pub": "2026-12-29T20:00:02+01:00",
+   "sources": [
+    {
+     "name": "franceinfo",
+     "url": "https://www.franceinfo.fr/elections/c-est-benjamin-au-royal-palace-a-kirwiller_8343272.html#xtor=RSS-3-%5Bpolitique%5D"
+    }
+   ],
+   "order": 104
+  },
+  {
+   "id": "b-2026-12-30-f9966442",
+   "date": "2026-12-30",
+   "cat": "Afrique",
+   "rub": "Monde",
+   "grp": "Afrique",
+   "feed": "lemonde-afrique",
+   "kind": "breve",
+   "title": "En Côte d’Ivoire, derrière le cacao labellisé, une grande confusion",
+   "body": "Pour compenser la baisse du prix d’achat du cacao, des labels de certification versent des primes aux coopératives qui s’engagent à respecter un cahier des charges social et environnemental. Mais le bénéfice pour les producteurs reste à prouver, tout comme le respect des exigences des labels.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/afrique/article/2026/12/29/en-cote-d-ivoire-derriere-le-cacao-labellise-une-grande-confusion_6826238_3212.html",
+   "pub": "2026-12-29T11:41:42+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/afrique/article/2026/12/29/en-cote-d-ivoire-derriere-le-cacao-labellise-une-grande-confusion_6826238_3212.html"
+    }
+   ],
+   "order": 105
+  },
+  {
+   "id": "b-2026-12-30-ce20cf3a",
+   "date": "2026-12-30",
+   "cat": "Agenda",
+   "rub": "Paris",
+   "grp": "Agenda",
+   "feed": "qfap",
+   "kind": "breve",
+   "title": "Sport seniors en plein air : tennis par le Comité départemental de tennis et le TC de Lutèce",
+   "body": "Du vendredi 01 janvier 2027 au samedi 18 décembre 2027 : · mardi · de 15h00 à 16h00 · lundi · de 16h00 à 17h00 · vendredi · de 11h00 à 12h00 · Centre des Lilas, Paris 20e · gratuit. Trois séances hebdomadaires de tennis, proposées par le Comité départemental de tennis et le TC de Lutèce, pour pratiquer un sport accessible et adapté aux seniors.",
+   "source": "Que faire à Paris",
+   "url": "https://www.paris.fr/evenements/sport-seniors-en-plein-air-tennis-au-centre-des-lilas-81686",
+   "pub": "",
+   "sources": [
+    {
+     "name": "Que faire à Paris",
+     "url": "https://www.paris.fr/evenements/sport-seniors-en-plein-air-tennis-au-centre-des-lilas-81686"
+    }
+   ],
+   "order": 106
+  },
+  {
+   "id": "b-2026-12-30-657c6c48",
+   "date": "2026-12-30",
+   "cat": "France",
+   "rub": "France",
+   "grp": "France",
+   "feed": "f24-france",
+   "kind": "breve",
+   "title": "Joseph Menconi, figure du grand banditisme corse, assassiné à Cannes",
+   "body": "Joseph Menconi, figure du grand banditisme corse, a été abattu mardi au volant de sa voiture à Cannes dans un règlement de comptes qui a également fait un blessé, a-t-on appris auprès du procureur de Grasse, Eric Camous.",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/france/20261229-joseph-menconi-figure-du-grand-banditisme-corse-assassin%C3%A9-%C3%A0-cannes",
+   "pub": "2026-12-29T19:38:15+00:00",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/fr/france/20261229-joseph-menconi-figure-du-grand-banditisme-corse-assassin%C3%A9-%C3%A0-cannes"
+    }
+   ],
+   "order": 108
+  },
+  {
+   "id": "b-2026-12-30-f9c7d050",
+   "date": "2026-12-30",
+   "cat": "Asie",
+   "rub": "Monde",
+   "grp": "Asie",
+   "feed": "lemonde-asie",
+   "kind": "breve",
+   "title": "La Mongolie intronise un garçon de 11 ans comme chef spirituel de la branche locale du bouddhisme, principale religion du pays, au risque d’irriter la Chine",
+   "body": "Le dalaï-lama avait reconnu le garçonnet comme la réincarnation du 9ᵉ Jetsun Dhampa Khutughtu, leader spirituel du bouddhisme mongol, au cours d’une visite en 2016. Cette reconnaissance avait été rendue publique en 2023, provoquant l’ire de Pékin.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/international/article/2026/12/29/la-mongolie-intronise-un-garcon-de-11-ans-comme-chef-spirituel-de-la-branche-locale-du-bouddhisme-principale-religion-du-pays-au-risque-d-irriter-la-chine_6826242_3210.html",
+   "pub": "2026-12-29T12:18:55+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/international/article/2026/12/29/la-mongolie-intronise-un-garcon-de-11-ans-comme-chef-spirituel-de-la-branche-locale-du-bouddhisme-principale-religion-du-pays-au-risque-d-irriter-la-chine_6826242_3210.html"
+    }
+   ],
+   "order": 109
+  },
+  {
+   "id": "b-2026-12-30-c77c8d0d",
+   "date": "2026-12-30",
+   "cat": "Paris",
+   "rub": "Paris",
+   "grp": "Paris",
+   "feed": "france3-paris",
+   "kind": "breve",
+   "title": "\"Le feu a pris les pianos mais pas le savoir-faire, ni la passion\" : quand un atelier aux instruments d'exception tente de renaître de ses cendres",
+   "body": "Des pianos du XIXe siècle aux années 1920, l'atelier Baudry est un paradis pour tout passionné de l'instrument. Le 13 décembre dernier, les flammes d'un incendie ont emporté les locaux situés à Us-en-Vexin dans le Val-d'Oise et près de 70 instruments. Claude Baudry tente depuis peu de remettre sur pied cette institution.",
+   "source": "France 3 Paris",
+   "url": "https://france3-regions.franceinfo.fr/paris-ile-de-france/val-d-oise/le-feu-a-pris-les-pianos-mais-pas-le-savoir-faire-ni-la-passion-quand-un-atelier-aux-instruments-d-exception-tente-de-renaitre-de-ses-cendres-3473015.html",
+   "pub": "2026-12-29T18:33:33+01:00",
+   "sources": [
+    {
+     "name": "France 3 Paris",
+     "url": "https://france3-regions.franceinfo.fr/paris-ile-de-france/val-d-oise/le-feu-a-pris-les-pianos-mais-pas-le-savoir-faire-ni-la-passion-quand-un-atelier-aux-instruments-d-exception-tente-de-renaitre-de-ses-cendres-3473015.html"
+    }
+   ],
+   "order": 110
+  },
+  {
+   "id": "b-2026-12-30-1807be6b",
+   "date": "2026-12-30",
+   "cat": "France",
+   "rub": "France",
+   "grp": "France",
+   "feed": "lemonde-politique",
+   "kind": "breve",
+   "title": "Présidentielle 2027 : « La violence politique est un poison pour la démocratie »",
+   "body": "A quelques mois du scrutin présidentiel de 2027, dont les dates ont été modifiées le 23 décembre, Françoise Fressoz, éditorialiste au « Monde », analyse, dans sa chronique, l’atmosphère explosive qui a traversé le mandat d’Emmanuel Macron.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/idees/article/2026/12/29/presidentielle-2027-la-violence-politique-est-un-poison-pour-la-democratie_6826198_3232.html",
+   "pub": "2026-12-29T06:00:38+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/idees/article/2026/12/29/presidentielle-2027-la-violence-politique-est-un-poison-pour-la-democratie_6826198_3232.html"
+    }
+   ],
+   "order": 112
+  },
+  {
+   "id": "b-2026-12-30-9e01d4b5",
+   "date": "2026-12-30",
+   "cat": "Amériques",
+   "rub": "Monde",
+   "grp": "Amériques",
+   "feed": "lemonde-ameriques",
+   "kind": "breve",
+   "title": "Cuba : un coup de force américain inacceptable",
+   "body": "La menace imminente que représenterait, selon Donald Trump, l’arsenal cubain pour les Etats-Unis, justifiant les attaques lancées lundi 28 décembre sur le port de La Havane, laisse sceptique. Si chancelant soit-il, le droit international ne peut être ainsi bafoué et les dirigeant européens se contenter d’appeler Washington à la « retenue ».",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/idees/article/2026/12/29/cuba-un-coup-de-force-americain-inacceptable_6826234_3232.html",
+   "pub": "2026-12-29T11:30:09+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/idees/article/2026/12/29/cuba-un-coup-de-force-americain-inacceptable_6826234_3232.html"
+    }
+   ],
+   "order": 113
+  },
+  {
+   "id": "b-2026-12-30-4eb71709",
+   "date": "2026-12-30",
+   "cat": "Europe",
+   "rub": "Monde",
+   "grp": "Europe",
+   "feed": "f24-europe",
+   "kind": "breve",
+   "title": "Pourquoi Vladimir Poutine a reconnu qu'un de ses missiles a franchi la frontière de l'Otan",
+   "body": "Le président russe Vladimir Poutine a, pour la première fois, reconnu et regretté qu'un missile russe avait violé l'espace aérien d'un pays de l'Otan en Finlande. Il a précisé lundi au président finlandais qu'il s'agissait d'une \"erreur technique\" qui ne devrait pas se reproduire, tout en assurant un peu plus tard à des journalistes russes que ce type de missile peut être équipé d'une ogive nucléaire.",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/europe/20261229-pourquoi-vladimir-poutine-reconnu-missiles-franchi-fronti%C3%A8re-otan",
+   "pub": "2026-12-29T15:49:02+00:00",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/fr/europe/20261229-pourquoi-vladimir-poutine-reconnu-missiles-franchi-fronti%C3%A8re-otan"
+    }
+   ],
+   "order": 117
+  }
+ ]
+}
