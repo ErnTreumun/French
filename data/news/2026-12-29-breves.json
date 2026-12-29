@@ -233,6 +233,27 @@
    "order": 110
   },
   {
+   "id": "b-2026-12-29-0bb5fb61",
+   "date": "2026-12-29",
+   "cat": "Sciences",
+   "rub": "Sciences",
+   "grp": "Sciences",
+   "feed": "lemonde-sciences",
+   "kind": "breve",
+   "title": "Drépanocytose : « A quoi bon dépister chaque enfant si l’on ne garantit pas ensuite à chacun, où qu’il vive, une prise en charge complète ? »",
+   "body": "En France, les patients ne bénéficient pas tous du même accès à un centre de référence ou à l’innovation, déplorent, dans une tribune au « Monde », des responsables d’associations, des professionnels de santé et des parlementaires. Ils appellent le gouvernement à inscrire à l’ordre du jour de l’Assemblée nationale une proposition de loi visant à garantir un accès équitable aux soins sur l’ensemble du territoire.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/sciences/article/2026/12/29/drepanocytose-a-quoi-bon-depister-chaque-enfant-si-l-on-ne-garantit-pas-ensuite-a-chacun-ou-qu-il-vive-une-prise-en-charge-complete_6826235_1650684.html",
+   "pub": "2026-12-29T11:30:15+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/sciences/article/2026/12/29/drepanocytose-a-quoi-bon-depister-chaque-enfant-si-l-on-ne-garantit-pas-ensuite-a-chacun-ou-qu-il-vive-une-prise-en-charge-complete_6826235_1650684.html"
+    }
+   ],
+   "order": 111
+  },
+  {
    "id": "b-2026-12-29-c9bed8aa",
    "date": "2026-12-29",
    "cat": "France",
@@ -464,6 +485,48 @@
    "order": 125
   },
   {
+   "id": "b-2026-12-29-a5b3dd89",
+   "date": "2026-12-29",
+   "cat": "Paris",
+   "rub": "Paris",
+   "grp": "Paris",
+   "feed": "leparisien-paris",
+   "kind": "breve",
+   "title": "« Je suis séquestrée chez moi » : depuis six jours, une mère et sa fille de 12 ans sont prisonnières de leur propre appartement",
+   "body": "",
+   "source": "Le Parisien",
+   "url": "https://www.leparisien.fr/paris-75/je-suis-sequestree-chez-moi-depuis-six-jours-une-mere-et-sa-fille-de-12-ans-sont-prisonnieres-de-leur-propre-appartement-29-12-2026-4PUYDWK3Y5A6JJ7KGEUUSJ6N4Q.php",
+   "pub": "2026-12-29T12:00:00+01:00",
+   "sources": [
+    {
+     "name": "Le Parisien",
+     "url": "https://www.leparisien.fr/paris-75/je-suis-sequestree-chez-moi-depuis-six-jours-une-mere-et-sa-fille-de-12-ans-sont-prisonnieres-de-leur-propre-appartement-29-12-2026-4PUYDWK3Y5A6JJ7KGEUUSJ6N4Q.php"
+    }
+   ],
+   "order": 126
+  },
+  {
+   "id": "b-2026-12-29-4b8ec1a0",
+   "date": "2026-12-29",
+   "cat": "France",
+   "rub": "France",
+   "grp": "France",
+   "feed": "figaro-politique",
+   "kind": "breve",
+   "title": "Les coulisses de la chute de Pierre Aidenbaum, baron socialiste parisien accusé de viol",
+   "body": "ENQUÊTE - En septembre 2020, Pierre Aidenbaum quittait brutalement ses fonctions d’adjoint d’Anne Hidalgo. Accusé de viol et d’agressions sexuelles par deux anciennes collaboratrices, l’ex-maire du 3e arrondissement a été renvoyé devant la justice. Il conteste les faits.",
+   "source": "Le Figaro",
+   "url": "https://www.lefigaro.fr/faits-divers/les-coulisses-de-la-chute-de-pierre-aidenbaum-baron-socialiste-parisien-accuse-de-viol-20261229",
+   "pub": "2026-12-29T11:59:55+01:00",
+   "sources": [
+    {
+     "name": "Le Figaro",
+     "url": "https://www.lefigaro.fr/faits-divers/les-coulisses-de-la-chute-de-pierre-aidenbaum-baron-socialiste-parisien-accuse-de-viol-20261229"
+    }
+   ],
+   "order": 128
+  },
+  {
    "id": "b-2026-12-29-ccd91c84",
    "date": "2026-12-29",
    "cat": "Amériques",
@@ -485,6 +548,48 @@
    "order": 129
   },
   {
+   "id": "b-2026-12-29-c5959fda",
+   "date": "2026-12-29",
+   "cat": "Agenda",
+   "rub": "Paris",
+   "grp": "Agenda",
+   "feed": "sortiraparis",
+   "kind": "breve",
+   "title": "Clint Eastwood : Sur la route de Madison et Gran Torino à revoir au cinéma à Issy-les-Moulineaux",
+   "body": "Deux générations, deux histoires et un même réalisateur. Les 3 et 5 janvier 2027, l'UGC d'Issy-les-Moulineaux programme Sur la route de Madison et Gran Torino dans le cadre d'une rétrospective consacrée à Clint Eastwood.",
+   "source": "Sortir à Paris",
+   "url": "https://www.sortiraparis.com/loisirs/cinema/articles/362536-clint-eastwood-sur-la-route-de-madison-et-gran-torino-a-revoir-au-cinema-a-issy-les-moulineaux",
+   "pub": "2026-12-29T13:19:18+01:00",
+   "sources": [
+    {
+     "name": "Sortir à Paris",
+     "url": "https://www.sortiraparis.com/loisirs/cinema/articles/362536-clint-eastwood-sur-la-route-de-madison-et-gran-torino-a-revoir-au-cinema-a-issy-les-moulineaux"
+    }
+   ],
+   "order": 130
+  },
+  {
+   "id": "b-2026-12-29-f64638e2",
+   "date": "2026-12-29",
+   "cat": "France",
+   "rub": "France",
+   "grp": "France",
+   "feed": "lemonde-politique",
+   "kind": "breve",
+   "title": "Vigipirate : Sébastien Lecornu annonce le maintien des niveaux d’alerte actuels : « Cette posture marque l’effort sur la sécurisation des grandes fêtes religieuses et des échéances électorales nationales du printemps »",
+   "body": "Le niveau d’alerte du plan Vigipirate, qui concerne la sécurité du quotidien et la protection du public, reste à son niveau intermédiaire « vigilance renforcée » pour la période hiver-printemps 2027.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/societe/article/2026/12/29/vigipirate-sebastien-lecornu-annonce-le-maintien-des-niveaux-d-alerte-actuels-cette-posture-marque-l-effort-sur-la-securisation-des-grandes-fetes-religieuses-et-des-echeances-electorales-nationales-du-printemps_6826240_3224.html",
+   "pub": "2026-12-29T12:07:34+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/societe/article/2026/12/29/vigipirate-sebastien-lecornu-annonce-le-maintien-des-niveaux-d-alerte-actuels-cette-posture-marque-l-effort-sur-la-securisation-des-grandes-fetes-religieuses-et-des-echeances-electorales-nationales-du-printemps_6826240_3224.html"
+    }
+   ],
+   "order": 132
+  },
+  {
    "id": "b-2026-12-29-f4dc4acb",
    "date": "2026-12-29",
    "cat": "Monde",
@@ -504,6 +609,132 @@
     }
    ],
    "order": 133
+  },
+  {
+   "id": "b-2026-12-29-0b605682",
+   "date": "2026-12-29",
+   "cat": "Paris",
+   "rub": "Paris",
+   "grp": "Paris",
+   "feed": "actu-paris",
+   "kind": "breve",
+   "title": "Il profite d'une erreur des juges pour s'évaporer, le baron de la drogue d'Aubervilliers Mouez Kattoursi dans la nature",
+   "body": "Le narcotrafiquant avait été libéré après une erreur de procédure lors d'une demande de remise en liberté devant la cour d'appel de Paris.",
+   "source": "actu.fr",
+   "url": "https://actu.fr/ile-de-france/aubervilliers_93001/il-profite-d-une-erreur-des-juges-pour-s-evaporer-le-baron-de-la-drogue-d-aubervilliers-mouez-kattoursi-dans-la-nature_65228866.html",
+   "pub": "2026-12-29T11:52:23+01:00",
+   "sources": [
+    {
+     "name": "actu.fr",
+     "url": "https://actu.fr/ile-de-france/aubervilliers_93001/il-profite-d-une-erreur-des-juges-pour-s-evaporer-le-baron-de-la-drogue-d-aubervilliers-mouez-kattoursi-dans-la-nature_65228866.html"
+    }
+   ],
+   "order": 134
+  },
+  {
+   "id": "b-2026-12-29-4aa7c8da",
+   "date": "2026-12-29",
+   "cat": "France",
+   "rub": "France",
+   "grp": "France",
+   "feed": "franceinfo-politique",
+   "kind": "breve",
+   "title": "L'équipe de campagne de Raphaël Glucksmann annonce avoir \"enregistré 1 000 intentions de parrainage\" en vue de la présidentielle",
+   "body": "La date limite de dépôt des parrainages a été avancée d'une semaine, après le décalage des dates de l'élection présidentielle. Elle est désormais fixée au 5 mars 2027.",
+   "source": "franceinfo",
+   "url": "https://www.franceinfo.fr/elections/presidentielle/candidats/l-equipe-de-campagne-de-raphael-glucksmann-annonce-avoir-enregistre-1-000-intentions-de-parrainage-en-vue-de-la-presidentielle_8348381.html#xtor=RSS-3-%5Bpolitique%5D",
+   "pub": "2026-12-29T10:47:32+01:00",
+   "sources": [
+    {
+     "name": "franceinfo",
+     "url": "https://www.franceinfo.fr/elections/presidentielle/candidats/l-equipe-de-campagne-de-raphael-glucksmann-annonce-avoir-enregistre-1-000-intentions-de-parrainage-en-vue-de-la-presidentielle_8348381.html#xtor=RSS-3-%5Bpolitique%5D"
+    }
+   ],
+   "order": 136
+  },
+  {
+   "id": "b-2026-12-29-ca467611",
+   "date": "2026-12-29",
+   "cat": "Europe",
+   "rub": "Monde",
+   "grp": "Europe",
+   "feed": "f24-europe",
+   "kind": "breve",
+   "title": "Au Vatican, le pape Léon XIV accueille Max, un chow-chow à la crinière de lion",
+   "body": "Le pape Léon XIV a accueilli au Vatican un nouveau compagnon à quatre pattes : un chiot chow-chow blanc et duveteux, prénommé Max. Le bureau de presse du Saint-Siège a confirmé, mardi, que le chien était \"un cadeau\" et qu'il a été confié aux soins de l'ensemble de la Maison pontificale.",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/europe/20261229-au-vatican-le-pape-l%C3%A9on-xiv-accueille-max-un-chow-chow-%C3%A0-la-crini%C3%A8re-de-lion",
+   "pub": "2026-12-29T09:45:37+00:00",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/fr/europe/20261229-au-vatican-le-pape-l%C3%A9on-xiv-accueille-max-un-chow-chow-%C3%A0-la-crini%C3%A8re-de-lion"
+    }
+   ],
+   "order": 137
+  },
+  {
+   "id": "b-2026-12-29-e4b1e60f",
+   "date": "2026-12-29",
+   "cat": "Monde",
+   "rub": "Monde",
+   "grp": "Monde",
+   "feed": "figaro-international",
+   "kind": "breve",
+   "title": "Alina Fernández, fille de Fidel Castro, voit dans les frappes américaines «l’espoir» d’une chute du régime cubain",
+   "body": "Exilée aux États-Unis, la fille du leader révolutionnaire cubain s’est confiée à la télévision américaine après les frappes américaines dans le port de La Havane le 28 décembre 2026.",
+   "source": "Le Figaro",
+   "url": "https://www.lefigaro.fr/international/alina-fernandez-fille-de-fidel-castro-voit-dans-les-frappes-americaines-l-espoir-d-une-chute-du-regime-cubain-20261229",
+   "pub": "2026-12-29T12:56:45+01:00",
+   "sources": [
+    {
+     "name": "Le Figaro",
+     "url": "https://www.lefigaro.fr/international/alina-fernandez-fille-de-fidel-castro-voit-dans-les-frappes-americaines-l-espoir-d-une-chute-du-regime-cubain-20261229"
+    }
+   ],
+   "order": 141
+  },
+  {
+   "id": "b-2026-12-29-3797c544",
+   "date": "2026-12-29",
+   "cat": "Afrique",
+   "rub": "Monde",
+   "grp": "Afrique",
+   "feed": "lemonde-afrique",
+   "kind": "breve",
+   "title": "Après l’offensive lancée au Soudan par des paramilitaires en Ethiopie, le risque de l’escalade régionale",
+   "body": "Les combats se poursuivent depuis l’assaut du 25 décembre, lorsque des soldats des FSR venus d’Ethiopie ont ciblé une ville située à la frontière soudanaise. Le premier ministre éthiopien, Abiy Ahmed, nie pour l’heure l’implication de son pays.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/afrique/article/2026/12/28/apres-l-offensive-lancee-au-soudan-par-des-paramilitaires-depuis-l-ethiopie-le-risque-de-l-escalade-regionale_6826082_3212.html",
+   "pub": "2026-12-28T18:49:38+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/afrique/article/2026/12/28/apres-l-offensive-lancee-au-soudan-par-des-paramilitaires-depuis-l-ethiopie-le-risque-de-l-escalade-regionale_6826082_3212.html"
+    }
+   ],
+   "order": 145
+  },
+  {
+   "id": "b-2026-12-29-effd243e",
+   "date": "2026-12-29",
+   "cat": "Asie",
+   "rub": "Monde",
+   "grp": "Asie",
+   "feed": "lemonde-asie",
+   "kind": "breve",
+   "title": "Au Bangladesh, la tentative de retour avortée de Sheikh Hasina, ancienne première ministre",
+   "body": "L’ex-dirigeante bangladaise a déclaré, lundi 28 décembre, que les autorités de Dacca lui avaient refusé l’entrée dans son pays, où elle entendait retourner malgré sa condamnation à mort et la menace d’une arrestation immédiate à son arrivée.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/international/article/2026/12/28/au-bangladesh-la-tentative-de-retour-avortee-de-sheikh-hasina-ancienne-premiere-ministre_6826059_3210.html",
+   "pub": "2026-12-28T14:45:01+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/international/article/2026/12/28/au-bangladesh-la-tentative-de-retour-avortee-de-sheikh-hasina-ancienne-premiere-ministre_6826059_3210.html"
+    }
+   ],
+   "order": 149
   }
  ]
 }
