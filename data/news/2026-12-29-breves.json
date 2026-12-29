@@ -317,6 +317,27 @@
    "order": 114
   },
   {
+   "id": "b-2026-12-29-df4d2327",
+   "date": "2026-12-29",
+   "cat": "Sciences",
+   "rub": "Sciences",
+   "grp": "Sciences",
+   "feed": "lemonde-sciences",
+   "kind": "breve",
+   "title": "En 2026, les maths ont été submergées par le tsunami de l’IA",
+   "body": "Les outils d’intelligence artificielle sont parvenus à résoudre des problèmes dont les solutions avaient jusqu’alors échappé aux mathématiciens. Un triple choc pour la communauté scientifique.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/sciences/article/2026/12/29/en-2026-les-maths-ont-ete-submergees-par-le-tsunami-de-l-ia_6826282_1650684.html",
+   "pub": "2026-12-29T17:30:13+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/sciences/article/2026/12/29/en-2026-les-maths-ont-ete-submergees-par-le-tsunami-de-l-ia_6826282_1650684.html"
+    }
+   ],
+   "order": 115
+  },
+  {
    "id": "b-2026-12-29-ef5ec918",
    "date": "2026-12-29",
    "cat": "France",
