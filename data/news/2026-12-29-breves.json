@@ -1,0 +1,299 @@
+{
+ "date": "2026-12-29",
+ "items": [
+  {
+   "id": "b-2026-12-29-0e6b971f",
+   "date": "2026-12-29",
+   "cat": "France",
+   "rub": "France",
+   "grp": "France",
+   "feed": "lemonde-politique",
+   "kind": "breve",
+   "title": "Renforcement des pouvoirs des préfets : la réforme validée par le Conseil d’Etat",
+   "body": "La plus haute juridiction administrative a rejeté, lundi 28 décembre, les recours déposés par l’UNSA-Fonction publique contre des décrets de juillet 2025 venus étendre les compétences des préfets.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/politique/article/2026/12/28/renforcement-des-pouvoirs-des-prefets-la-reforme-validee-par-le-conseil-d-etat_6826091_823448.html",
+   "pub": "2026-12-28T21:03:57+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/politique/article/2026/12/28/renforcement-des-pouvoirs-des-prefets-la-reforme-validee-par-le-conseil-d-etat_6826091_823448.html"
+    }
+   ],
+   "order": 100
+  },
+  {
+   "id": "b-2026-12-29-c30bed34",
+   "date": "2026-12-29",
+   "cat": "Monde",
+   "rub": "Monde",
+   "grp": "Monde",
+   "feed": "lemonde-international",
+   "kind": "breve",
+   "title": "Avec les frappes américaines sur Cuba, Donald Trump complique encore un peu plus le trafic aérien mondial",
+   "body": "Les principales autorités aéronautiques mondiales ont interdit aux avions de ligne de survoler l’espace aérien cubain lundi matin, en raison des risques de tirs de missiles et de DCA (défense contre avion). Ce qui perturbe les routes aériennes dans les Caraïbes et aggrave la crise de l’aviation civile cubaine.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/28/avec-les-frappes-americaines-sur-cuba-donald-trump-complique-encore-un-peu-plus-le-trafic-aerien-mondial_6826093_3234.html",
+   "pub": "2026-12-28T21:28:17+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/economie/article/2026/12/28/avec-les-frappes-americaines-sur-cuba-donald-trump-complique-encore-un-peu-plus-le-trafic-aerien-mondial_6826093_3234.html"
+    }
+   ],
+   "order": 101
+  },
+  {
+   "id": "b-2026-12-29-fb568d49",
+   "date": "2026-12-29",
+   "cat": "Paris",
+   "rub": "Paris",
+   "grp": "Paris",
+   "feed": "actu-paris",
+   "kind": "breve",
+   "title": "Ils renoncent à acheter un appartement à 1,63 million d'euros à Paris : la facture est très salée",
+   "body": "Un couple a renoncé à acquérir un appartement dans le 8e arrondissement de Paris après avoir découvert des problèmes présumés liés à des travaux.",
+   "source": "actu.fr",
+   "url": "https://actu.fr/ile-de-france/paris_75056/ils-renoncent-a-acheter-un-appartement-a-1-63-million-d-euros-a-paris-la-facture-est-tres-salee_65225401.html",
+   "pub": "2026-12-28T20:46:01+01:00",
+   "sources": [
+    {
+     "name": "actu.fr",
+     "url": "https://actu.fr/ile-de-france/paris_75056/ils-renoncent-a-acheter-un-appartement-a-1-63-million-d-euros-a-paris-la-facture-est-tres-salee_65225401.html"
+    }
+   ],
+   "order": 102
+  },
+  {
+   "id": "b-2026-12-29-12374733",
+   "date": "2026-12-29",
+   "cat": "Sciences",
+   "rub": "Sciences",
+   "grp": "Sciences",
+   "feed": "lemonde-sciences",
+   "kind": "breve",
+   "title": "L’actualité scientifique 2026 vue par « Le Monde » : retrouvez les 24 faits marquants et cinq personnalités de l’année",
+   "body": "L’espoir d’un vaccin contre le cancer, le survol de la Lune par Artemis-2, des fossiles préhumains au Maroc… (Re)découvrez les temps forts de l’actualité scientifique et médicale, ainsi que les personnalités qui ont laissé leur empreinte sur l’année écoulée.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/sciences/article/2026/12/28/l-actualite-scientifique-2026-vue-par-le-monde-retrouvez-les-24-faits-marquants-et-cinq-personnalites-de-l-annee_6826075_1650684.html",
+   "pub": "2026-12-28T18:00:07+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/sciences/article/2026/12/28/l-actualite-scientifique-2026-vue-par-le-monde-retrouvez-les-24-faits-marquants-et-cinq-personnalites-de-l-annee_6826075_1650684.html"
+    }
+   ],
+   "order": 103
+  },
+  {
+   "id": "b-2026-12-29-6bb3832b",
+   "date": "2026-12-29",
+   "cat": "France",
+   "rub": "France",
+   "grp": "France",
+   "feed": "franceinfo-politique",
+   "kind": "breve",
+   "title": "La course à la présidentielle des petits candidats",
+   "body": "L’élection présidentielle approche à grands pas, et avec elle la course aux parrainages des petits candidats. Teddy Riner, Bruno Retailleau, Natacha Polony… Pour chacun d’entre eux, il faut être crédible, installer sa candidature dans le paysage avant qu’il ne soit trop tard.",
+   "source": "franceinfo",
+   "url": "https://www.franceinfo.fr/elections/la-course-a-la-presidentielle-des-petits-candidats_8347433.html#xtor=RSS-3-%5Bpolitique%5D",
+   "pub": "2026-12-28T17:41:51+01:00",
+   "sources": [
+    {
+     "name": "franceinfo",
+     "url": "https://www.franceinfo.fr/elections/la-course-a-la-presidentielle-des-petits-candidats_8347433.html#xtor=RSS-3-%5Bpolitique%5D"
+    }
+   ],
+   "order": 104
+  },
+  {
+   "id": "b-2026-12-29-81364ea7",
+   "date": "2026-12-29",
+   "cat": "Afrique",
+   "rub": "Monde",
+   "grp": "Afrique",
+   "feed": "lemonde-afrique",
+   "kind": "breve",
+   "title": "En Côte d’Ivoire, premier pays producteur au monde, l’avenir du cacao menacé par le réchauffement climatique",
+   "body": "Confrontés à un climat de plus en plus imprévisible et des virus qui déciment une partie des plantations, les planteurs de cacao tentent de s’adapter. Mais sans soutien concret de l’Etat, ils craignent une diminution drastique des récoltes.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/afrique/article/2026/12/28/en-cote-d-ivoire-premier-pays-producteur-au-monde-l-avenir-du-cacao-menace-par-le-rechauffement-climatique_6826053_3212.html",
+   "pub": "2026-12-28T12:30:08+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/afrique/article/2026/12/28/en-cote-d-ivoire-premier-pays-producteur-au-monde-l-avenir-du-cacao-menace-par-le-rechauffement-climatique_6826053_3212.html"
+    }
+   ],
+   "order": 105
+  },
+  {
+   "id": "b-2026-12-29-7109288a",
+   "date": "2026-12-29",
+   "cat": "Agenda",
+   "rub": "Paris",
+   "grp": "Agenda",
+   "feed": "qfap",
+   "kind": "breve",
+   "title": "Atelier : Punk is not dead (8 – 13 ans)",
+   "body": "Du samedi 02 janvier 2027 au samedi 10 juillet 2027 : · MAIF Social Club, Paris 3e · gratuit. Initiez-vous à l’écriture et à l’arrangement d’un morceau.",
+   "source": "Que faire à Paris",
+   "url": "https://www.paris.fr/evenements/atelier-punk-is-not-dead-8-13-ans-123995",
+   "pub": "",
+   "sources": [
+    {
+     "name": "Que faire à Paris",
+     "url": "https://www.paris.fr/evenements/atelier-punk-is-not-dead-8-13-ans-123995"
+    }
+   ],
+   "order": 106
+  },
+  {
+   "id": "b-2026-12-29-5f0a124f",
+   "date": "2026-12-29",
+   "cat": "Sciences",
+   "rub": "Sciences",
+   "grp": "Sciences",
+   "feed": "lemonde-sciences",
+   "kind": "breve",
+   "title": "Chaque hiver, pendant plus de trente ans, une femme entrait dans un état proche de l’hibernation. Que révèle son cerveau ?",
+   "body": "La température corporelle de cette Néerlandaise chutait jusqu’à 31 °C à cette période de l’année, tandis que ses gestes et ses pensées ralentissaient considérablement. L’examen post-mortem de son cerveau apporte un éclairage inattendu sur cette énigme neurobiologique.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/realites-biomedicales/article/2026/12/28/chaque-hiver-pendant-plus-de-trente-ans-une-femme-entrait-dans-un-etat-proche-de-l-hibernation-que-revele-son-cerveau_6826064_6579630.html",
+   "pub": "2026-12-28T15:58:09+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/realites-biomedicales/article/2026/12/28/chaque-hiver-pendant-plus-de-trente-ans-une-femme-entrait-dans-un-etat-proche-de-l-hibernation-que-revele-son-cerveau_6826064_6579630.html"
+    }
+   ],
+   "order": 107
+  },
+  {
+   "id": "b-2026-12-29-0823b42a",
+   "date": "2026-12-29",
+   "cat": "France",
+   "rub": "France",
+   "grp": "France",
+   "feed": "f24-france",
+   "kind": "breve",
+   "title": "Plusieurs rassemblements en France pour dénoncer l'attaque américaine à Cuba",
+   "body": "Des manifestants se sont rassemblés lundi soir dans plusieurs villes en France, à l'appel notamment du Parti communiste français et de La France insoumise, en soutien à la population cubaine et pour protester contre l'attaque américaine sur l'île communiste, condamnée par l'ensemble de la classe politique.",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/france/20261228-plusieurs-rassemblements-en-france-pour-d%C3%A9noncer-l-attaque-am%C3%A9ricaine-%C3%A0-cuba",
+   "pub": "2026-12-28T18:29:51+00:00",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/fr/france/20261228-plusieurs-rassemblements-en-france-pour-d%C3%A9noncer-l-attaque-am%C3%A9ricaine-%C3%A0-cuba"
+    }
+   ],
+   "order": 108
+  },
+  {
+   "id": "b-2026-12-29-7224f45e",
+   "date": "2026-12-29",
+   "cat": "Asie",
+   "rub": "Monde",
+   "grp": "Asie",
+   "feed": "lemonde-asie",
+   "kind": "breve",
+   "title": "Ce que dit l’irritabilité du régime chinois à propos du film « Dune » et de Kylian Mbappé",
+   "body": "La menace d’un boycott en Chine du troisième volet de la saga « Dune », après la mise au ban du footballeur français en octobre, dans les deux cas à la suite de propos déplaisant à Pékin, révèle une forme de désinhibition et d’excès de confiance de la part du président Xi Jinping, qui multiplie les lignes rouges à l’égard du reste du monde.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/idees/article/2026/12/28/ce-que-dit-l-irritabilite-du-regime-chinois-a-propos-du-film-dune-et-de-kylian-mbappe_6826049_3232.html",
+   "pub": "2026-12-28T11:30:14+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/idees/article/2026/12/28/ce-que-dit-l-irritabilite-du-regime-chinois-a-propos-du-film-dune-et-de-kylian-mbappe_6826049_3232.html"
+    }
+   ],
+   "order": 109
+  },
+  {
+   "id": "b-2026-12-29-65d0ae3b",
+   "date": "2026-12-29",
+   "cat": "Paris",
+   "rub": "Paris",
+   "grp": "Paris",
+   "feed": "france3-paris",
+   "kind": "breve",
+   "title": "\"La terre rapportée contient des morceaux de plastique, des tessons de verre\", le parc canin de la Villette critiqué par les propriétaires de chiens du 19e",
+   "body": "Bien qu'ouvert il y a deux ans et demi seulement, le parc canin du parc de la Villette est montré du doigt par des associations de propriétaires de chiens. Ils dénoncent un mauvais entretien et des dimensions peu adaptées à leurs usages.",
+   "source": "France 3 Paris",
+   "url": "https://france3-regions.franceinfo.fr/paris-ile-de-france/paris/la-terre-rapportee-contient-des-morceaux-de-plastique-des-tessons-de-verre-le-parc-canin-de-la-villette-critique-par-les-proprietaires-de-chiens-du-19e-3472304.html",
+   "pub": "2026-12-28T17:30:43+01:00",
+   "sources": [
+    {
+     "name": "France 3 Paris",
+     "url": "https://france3-regions.franceinfo.fr/paris-ile-de-france/paris/la-terre-rapportee-contient-des-morceaux-de-plastique-des-tessons-de-verre-le-parc-canin-de-la-villette-critique-par-les-proprietaires-de-chiens-du-19e-3472304.html"
+    }
+   ],
+   "order": 110
+  },
+  {
+   "id": "b-2026-12-29-c9bed8aa",
+   "date": "2026-12-29",
+   "cat": "France",
+   "rub": "France",
+   "grp": "France",
+   "feed": "figaro-politique",
+   "kind": "breve",
+   "title": "Frank Tapiro, le «fou du roi» qui a dopé les campagnes de Mitterrand, Sarkozy, Macron… et aujourd’hui Lisnard",
+   "body": "PORTRAIT - Ami de 15 ans du candidat Nouvelle Énergie, le truculent publicitaire se targue d’avoir levé une armée de 500 «créatifs» pour porter la «marque Lisnard». Un «coup» tel qu’il les a multipliés depuis les années 1990, au gré des campagnes présidentielles.",
+   "source": "Le Figaro",
+   "url": "https://www.lefigaro.fr/politique/frank-tapiro-le-fou-du-roi-qui-a-dope-les-campagnes-de-mitterrand-sarkozy-macron-et-aujourd-hui-lisnard-20261228",
+   "pub": "2026-12-28T17:13:58+01:00",
+   "sources": [
+    {
+     "name": "Le Figaro",
+     "url": "https://www.lefigaro.fr/politique/frank-tapiro-le-fou-du-roi-qui-a-dope-les-campagnes-de-mitterrand-sarkozy-macron-et-aujourd-hui-lisnard-20261228"
+    }
+   ],
+   "order": 112
+  },
+  {
+   "id": "b-2026-12-29-caf7d4d6",
+   "date": "2026-12-29",
+   "cat": "Amériques",
+   "rub": "Monde",
+   "grp": "Amériques",
+   "feed": "lemonde-ameriques",
+   "kind": "breve",
+   "title": "Rafael Rojas, historien : « A l’égard de Cuba, c’est comme si les Etats-Unis réactivaient certains schémas de la guerre froide »",
+   "body": "En juin 2026, dans un entretien au « Monde », l’historien cubain retraçait plus d’un siècle de relations tumultueuses entre Washington et La Havane, des interventions militaires du début du XXᵉ siècle à la révolution castriste, des tentatives avortées de normalisation sous Barack Obama à la ligne dure imposée par Donald Trump.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/international/article/2026/12/28/rafael-rojas-historien-a-l-egard-de-cuba-c-est-comme-si-les-etats-unis-reactivaient-certains-schemas-de-la-guerre-froide_6716369_3211.html",
+   "pub": "2026-12-28T10:42:40+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/international/article/2026/12/28/rafael-rojas-historien-a-l-egard-de-cuba-c-est-comme-si-les-etats-unis-reactivaient-certains-schemas-de-la-guerre-froide_6716369_3211.html"
+    }
+   ],
+   "order": 113
+  },
+  {
+   "id": "b-2026-12-29-460dcaf8",
+   "date": "2026-12-29",
+   "cat": "Europe",
+   "rub": "Monde",
+   "grp": "Europe",
+   "feed": "f24-europe",
+   "kind": "breve",
+   "title": "Guerre en Ukraine : au moins quatre morts dans une frappe russe dans la région de Kharkiv",
+   "body": "La Russie a frappé lundi la ville de Barvinkove, dans la région de Kharkiv en Ukraine, faisant au moins quatre morts, selon les déclarations du parquet régional ukrainien.",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/europe/20261228-guerre-ukraine-moins-quatre-morts-frappe-russe-r%C3%A9gion-kharkiv",
+   "pub": "2026-12-28T17:26:27+00:00",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/fr/europe/20261228-guerre-ukraine-moins-quatre-morts-frappe-russe-r%C3%A9gion-kharkiv"
+    }
+   ],
+   "order": 117
+  }
+ ]
+}
