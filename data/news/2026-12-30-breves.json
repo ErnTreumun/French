@@ -233,6 +233,27 @@
    "order": 110
   },
   {
+   "id": "b-2026-12-30-e1d28068",
+   "date": "2026-12-30",
+   "cat": "Sciences",
+   "rub": "Sciences",
+   "grp": "Sciences",
+   "feed": "lemonde-sciences",
+   "kind": "breve",
+   "title": "« Survivre », l’histoire humaine au prisme de la génétique",
+   "body": "Le généticien Lluis Quintana-Murci explique comment l’évolution a forgé notre génome, et à quel point la diversité est une condition de la perpétuation de notre espèce.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/sciences/article/2026/12/30/survivre-l-histoire-humaine-au-prisme-de-la-genetique_6826612_1650684.html",
+   "pub": "2026-12-30T17:00:21+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/sciences/article/2026/12/30/survivre-l-histoire-humaine-au-prisme-de-la-genetique_6826612_1650684.html"
+    }
+   ],
+   "order": 111
+  },
+  {
    "id": "b-2026-12-30-1807be6b",
    "date": "2026-12-30",
    "cat": "France",
@@ -294,6 +315,27 @@
     }
    ],
    "order": 114
+  },
+  {
+   "id": "b-2026-12-30-7c16c140",
+   "date": "2026-12-30",
+   "cat": "Sciences",
+   "rub": "Sciences",
+   "grp": "Sciences",
+   "feed": "lemonde-sciences",
+   "kind": "breve",
+   "title": "Médicament contre le cancer du pancréas : la Haute Autorité de santé favorable au remboursement du Rasonque par l’Assurance-maladie",
+   "body": "Cet aval de la HAS va permettre à la molécule, le daraxonrasib, d’être disponible dès janvier et, si le gouvernement et l’Assurance-maladie en décident ainsi, d’être remboursée à 100 %.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/sante/article/2026/12/30/medicament-contre-le-cancer-du-pancreas-la-haute-autorite-de-sante-favorable-au-remboursement-par-l-assurance-maladie_6826605_1651302.html",
+   "pub": "2026-12-30T16:07:24+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/sante/article/2026/12/30/medicament-contre-le-cancer-du-pancreas-la-haute-autorite-de-sante-favorable-au-remboursement-par-l-assurance-maladie_6826605_1651302.html"
+    }
+   ],
+   "order": 115
   },
   {
    "id": "b-2026-12-30-244771f1",
