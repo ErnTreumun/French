@@ -254,6 +254,48 @@
    "order": 113
   },
   {
+   "id": "b-2026-12-30-92d9c96f",
+   "date": "2026-12-30",
+   "cat": "Agenda",
+   "rub": "Paris",
+   "grp": "Agenda",
+   "feed": "sortiraparis",
+   "kind": "breve",
+   "title": "You Can See Everything, notre critique du captivant docu-fiction",
+   "body": "Avec You Can See Everything, Nathan Fielder et Lance Oppenheim signent un docu-fiction captivant et étonnamment drôle sur Elizabeth Holmes, porté par une Amanda Seyfried solaire. Notre avis.",
+   "source": "Sortir à Paris",
+   "url": "https://www.sortiraparis.com/loisirs/cinema/articles/355957-you-can-see-everything-notre-critique-du-captivant-docu-fiction",
+   "pub": "2026-12-30T08:02:58+01:00",
+   "sources": [
+    {
+     "name": "Sortir à Paris",
+     "url": "https://www.sortiraparis.com/loisirs/cinema/articles/355957-you-can-see-everything-notre-critique-du-captivant-docu-fiction"
+    }
+   ],
+   "order": 114
+  },
+  {
+   "id": "b-2026-12-30-244771f1",
+   "date": "2026-12-30",
+   "cat": "France",
+   "rub": "France",
+   "grp": "France",
+   "feed": "franceinfo-politique",
+   "kind": "breve",
+   "title": "Mesures floues, revirements et \"convergences\" avec Sarah Knafo… La mauvaise passe médiatique de David Lisnard",
+   "body": "En tête des sondages dans son camp, David Lisnard traverse pourtant une zone de turbulences. Entre ses explications confuses sur les retraites, son flou sur l'interdiction du voile et ses éloges envers Sarah Knafo, le maire de Cannes peine à clarifier sa politique.",
+   "source": "franceinfo",
+   "url": "https://www.franceinfo.fr/elections/mesures-floues-revirements-et-convergences-avec-sarah-knafo-la-mauvaise-passe-mediatique-de-david-lisnard_8349041.html#xtor=RSS-3-%5Bpolitique%5D",
+   "pub": "2026-12-30T08:28:31+01:00",
+   "sources": [
+    {
+     "name": "franceinfo",
+     "url": "https://www.franceinfo.fr/elections/mesures-floues-revirements-et-convergences-avec-sarah-knafo-la-mauvaise-passe-mediatique-de-david-lisnard_8349041.html#xtor=RSS-3-%5Bpolitique%5D"
+    }
+   ],
+   "order": 116
+  },
+  {
    "id": "b-2026-12-30-4eb71709",
    "date": "2026-12-30",
    "cat": "Europe",
@@ -273,6 +315,174 @@
     }
    ],
    "order": 117
+  },
+  {
+   "id": "b-2026-12-30-faedcf58",
+   "date": "2026-12-30",
+   "cat": "Paris",
+   "rub": "Paris",
+   "grp": "Paris",
+   "feed": "20minutes-paris",
+   "kind": "breve",
+   "title": "Train : Avec les incidents à répétition, les tarifs des Intercités Paris-Clermont et Paris-Toulouse n’augmenteront pas",
+   "body": "Du fait de « la qualité de service », le ministre des Transport a indiqué qu’il ne répercutera pas sur ces deux lignes Intercité la hausse de l’inflation, estimée à 1,9 %",
+   "source": "20 Minutes",
+   "url": "https://www.20minutes.fr/societe/4272584-20261229-train-incidents-repetition-tarifs-intercites-paris-clermont-paris-toulouse-augmenteront?at_medium=display&at_campaign=149",
+   "pub": "2026-12-29T13:28:42+00:00",
+   "sources": [
+    {
+     "name": "20 Minutes",
+     "url": "https://www.20minutes.fr/societe/4272584-20261229-train-incidents-repetition-tarifs-intercites-paris-clermont-paris-toulouse-augmenteront?at_medium=display&at_campaign=149"
+    }
+   ],
+   "order": 118
+  },
+  {
+   "id": "b-2026-12-30-fc701254",
+   "date": "2026-12-30",
+   "cat": "France",
+   "rub": "France",
+   "grp": "France",
+   "feed": "f24-france",
+   "kind": "breve",
+   "title": "Des pirates informatiques frappent les sites de l'Assemblée nationale et des législatives",
+   "body": "Les sites internet de l'Assemblée nationale et des élections législatives en France ont été visés par une cyberattaque dans la nuit de mardi à mercredi, selon l'Agence Radio France, et étaient toujours inaccessibles dans la matinée. C'est le site spécialisé dans les fuites de données FrenchBreaches qui a repéré l'attaque.",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/france/20261230-cyberattaque-les-sites-de-l-assembl%C3%A9e-nationale-et-des-%C3%A9lections-l%C3%A9gislatives-pirat%C3%A9s",
+   "pub": "2026-12-30T07:28:39+00:00",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/fr/france/20261230-cyberattaque-les-sites-de-l-assembl%C3%A9e-nationale-et-des-%C3%A9lections-l%C3%A9gislatives-pirat%C3%A9s"
+    }
+   ],
+   "order": 120
+  },
+  {
+   "id": "b-2026-12-30-72a21221",
+   "date": "2026-12-30",
+   "cat": "Afrique",
+   "rub": "Monde",
+   "grp": "Afrique",
+   "feed": "f24-afrique",
+   "kind": "breve",
+   "title": "Congo-Brazzaville : deux figures de l'opposition, Mokoko et Okombi Salissa, libérées",
+   "body": "L'ex-chef d'état-major Jean-Marie Michel Mokoko et l'ancien ministre André Okombi Salissa, condamnés en 2018 et 2019 à vingt ans de prison, ont été libérés, mardi, au Congo-Brazzaville, rapporte l'Agence France-Presse. Selon un de leurs avocats, ils auraient bénéficié d'une grâce présidentielle.",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/afrique/20261230-congo-brazzaville-deux-figures-opposition-jean-marie-michel-mokoko-okombi-andre-okombi-salissa-liberees-sassou-guesso-prison",
+   "pub": "2026-12-30T01:42:41+00:00",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/fr/afrique/20261230-congo-brazzaville-deux-figures-opposition-jean-marie-michel-mokoko-okombi-andre-okombi-salissa-liberees-sassou-guesso-prison"
+    }
+   ],
+   "order": 121
+  },
+  {
+   "id": "b-2026-12-30-85e66549",
+   "date": "2026-12-30",
+   "cat": "Agenda",
+   "rub": "Paris",
+   "grp": "Agenda",
+   "feed": "qfap",
+   "kind": "breve",
+   "title": "Bonifacio-Gomez Quartet, Bebop au 38Riv Jazz Club",
+   "body": "Le mercredi 30 décembre 2026 · de 21h30 à 22h30 · Le mercredi 30 décembre 2026 · de 19h30 à 20h30 · 38Riv Jazz Club, Paris 4e · payant. Bebop — Le Bonifacio-Gomez Quartet célèbre l'essence du bebop avec une énergie contagieuse, rendant hommage aux légendes du jazz à travers des improvisations audacieuses.",
+   "source": "Que faire à Paris",
+   "url": "https://www.paris.fr/evenements/bonifacio-gomez-quartet-bebop-au-38riv-jazz-club-126077",
+   "pub": "",
+   "sources": [
+    {
+     "name": "Que faire à Paris",
+     "url": "https://www.paris.fr/evenements/bonifacio-gomez-quartet-bebop-au-38riv-jazz-club-126077"
+    }
+   ],
+   "order": 122
+  },
+  {
+   "id": "b-2026-12-30-5d2a48cd",
+   "date": "2026-12-30",
+   "cat": "France",
+   "rub": "France",
+   "grp": "France",
+   "feed": "lemonde-politique",
+   "kind": "breve",
+   "title": "Cyberattaque : les sites de l’Assemblée nationale et des élections législatives inaccessibles mercredi matin",
+   "body": "Selon le site spécialisé dans les fuites de données FrenchBreaches, qui a repéré l’attaque, il s’agirait du même pirate qui a visé la Direction générale des Finances publiques lors d’un autre piratage dans la nuit du 23 au 24 décembre.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/pixels/article/2026/12/30/cyberattaque-les-sites-de-l-assemblee-nationale-et-des-elections-legislatives-inaccessibles-mercredi-matin_6826564_4408996.html",
+   "pub": "2026-12-30T08:30:04+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/pixels/article/2026/12/30/cyberattaque-les-sites-de-l-assemblee-nationale-et-des-elections-legislatives-inaccessibles-mercredi-matin_6826564_4408996.html"
+    }
+   ],
+   "order": 124
+  },
+  {
+   "id": "b-2026-12-30-69ccf9d5",
+   "date": "2026-12-30",
+   "cat": "Amériques",
+   "rub": "Monde",
+   "grp": "Amériques",
+   "feed": "f24-ameriques",
+   "kind": "breve",
+   "title": "Réunion d'urgence au Conseil de sécurité de l'ONU sur Cuba",
+   "body": "Au lendemain des frappes américaines sur Cuba, le Conseil de sécurité de l'ONU s'est réuni en urgence à New York. À la tribune, le représentant américain Mike Waltz a affirmé que les frappes avaient pour objectif de \"protéger le territoire américain face à une menace militaire offensive grandissante\". \"Nous ne laisserons pas faire de Cuba les Houthis des Caraïbes\", a-t-il déclaré. Alliées de La Havane, la Russie a accusé Washington d'imposer \"ses diktats néocoloniaux à des États souverains\".",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/vid%C3%A9o/20261230-r%C3%A9union-d-urgence-au-conseil-de-s%C3%A9curit%C3%A9-de-l-onu-sur-cuba",
+   "pub": "2026-12-30T05:05:18+00:00",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20261230-r%C3%A9union-d-urgence-au-conseil-de-s%C3%A9curit%C3%A9-de-l-onu-sur-cuba"
+    }
+   ],
+   "order": 125
+  },
+  {
+   "id": "b-2026-12-30-f65fc84e",
+   "date": "2026-12-30",
+   "cat": "Monde",
+   "rub": "Monde",
+   "grp": "Monde",
+   "feed": "franceinfo-monde",
+   "kind": "breve",
+   "title": "La loi anti-déforestation de l'UE est \"une victoire historique\", salue l'ONG Mighty Earth, qui estime que \"l'Europe envoie un signal fort\"",
+   "body": "Ce texte interdit la commercialisation en Europe de matières premières issues de terres déforestées après 2020. Elle entre en application mercredi pour les grandes entreprises et à partir du 30 juin pour les petites.",
+   "source": "franceinfo",
+   "url": "https://www.franceinfo.fr/environnement/crise-climatique/forets/la-loi-anti-deforestation-de-l-ue-est-une-victoire-historique-salue-l-ong-mighty-earth-qui-estime-que-l-europe-envoie-un-signal-fort_8349563.html#xtor=RSS-3-%5Bmonde%5D",
+   "pub": "2026-12-30T08:39:05+01:00",
+   "sources": [
+    {
+     "name": "franceinfo",
+     "url": "https://www.franceinfo.fr/environnement/crise-climatique/forets/la-loi-anti-deforestation-de-l-ue-est-une-victoire-historique-salue-l-ong-mighty-earth-qui-estime-que-l-europe-envoie-un-signal-fort_8349563.html#xtor=RSS-3-%5Bmonde%5D"
+    }
+   ],
+   "order": 129
+  },
+  {
+   "id": "b-2026-12-30-a7d0363b",
+   "date": "2026-12-30",
+   "cat": "Asie",
+   "rub": "Monde",
+   "grp": "Asie",
+   "feed": "lemonde-asie",
+   "kind": "breve",
+   "title": "Huawei, le géant chinois des télécoms, a mis en vente son usine flambant neuve en Alsace",
+   "body": "Menacé de voir ses équipements télécoms bannis de l’Union européenne, ce fleuron de la tech chinoise, qui ambitionnait de fabriquer des antennes 4G et 5G dans ce vaste complexe de 52 000 mètres carrés, a été contraint de changer son projet.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/29/huawei-le-geant-chinois-des-telecoms-a-mis-en-vente-son-usine-flambant-neuve-en-alsace_6826280_3234.html",
+   "pub": "2026-12-29T17:15:10+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/economie/article/2026/12/29/huawei-le-geant-chinois-des-telecoms-a-mis-en-vente-son-usine-flambant-neuve-en-alsace_6826280_3234.html"
+    }
+   ],
+   "order": 133
   }
  ]
 }
