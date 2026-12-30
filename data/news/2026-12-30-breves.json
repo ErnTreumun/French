@@ -149,6 +149,27 @@
    "order": 106
   },
   {
+   "id": "b-2026-12-30-154d4d78",
+   "date": "2026-12-30",
+   "cat": "Sciences",
+   "rub": "Sciences",
+   "grp": "Sciences",
+   "feed": "lemonde-sciences",
+   "kind": "breve",
+   "title": "Boire de l’eau entre deux verres d’alcool permet-il d’éviter la gueule de bois ?",
+   "body": "Des pharmacologues japonais ont voulu savoir si le fait d’alterner verres d’alcool et verres d’eau épargnait les désagréments du lendemain.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/realites-biomedicales/article/2026/12/30/boire-de-l-eau-entre-deux-verres-d-alcool-permet-il-d-eviter-la-gueule-de-bois_6826576_6579630.html",
+   "pub": "2026-12-30T11:40:40+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/realites-biomedicales/article/2026/12/30/boire-de-l-eau-entre-deux-verres-d-alcool-permet-il-d-eviter-la-gueule-de-bois_6826576_6579630.html"
+    }
+   ],
+   "order": 107
+  },
+  {
    "id": "b-2026-12-30-657c6c48",
    "date": "2026-12-30",
    "cat": "France",
@@ -443,6 +464,48 @@
    "order": 125
   },
   {
+   "id": "b-2026-12-30-513a3b26",
+   "date": "2026-12-30",
+   "cat": "Paris",
+   "rub": "Paris",
+   "grp": "Paris",
+   "feed": "leparisien-paris",
+   "kind": "breve",
+   "title": "Nouvel An à Paris : une « safe place » sur les Champs-Élysées pour accompagner les victimes de violences sexistes et sexuelles",
+   "body": "",
+   "source": "Le Parisien",
+   "url": "https://www.leparisien.fr/paris-75/nouvel-an-a-paris-une-safe-place-sur-les-champs-elysees-pour-accompagner-les-victimes-de-violences-sexistes-et-sexuelles-30-12-2026-EGHH3NB7Q5BJ5FDSMSIV3T42LI.php",
+   "pub": "2026-12-30T12:00:00+01:00",
+   "sources": [
+    {
+     "name": "Le Parisien",
+     "url": "https://www.leparisien.fr/paris-75/nouvel-an-a-paris-une-safe-place-sur-les-champs-elysees-pour-accompagner-les-victimes-de-violences-sexistes-et-sexuelles-30-12-2026-EGHH3NB7Q5BJ5FDSMSIV3T42LI.php"
+    }
+   ],
+   "order": 126
+  },
+  {
+   "id": "b-2026-12-30-3cf3355c",
+   "date": "2026-12-30",
+   "cat": "France",
+   "rub": "France",
+   "grp": "France",
+   "feed": "franceinfo-politique",
+   "kind": "breve",
+   "title": "Les derniers vœux d'Emmanuel Macron aux Français",
+   "body": "Emmanuel Macron s’apprête à présenter ses derniers vœux aux Français, l’occasion de défendre le bilan de ses deux mandats sans tomber dans la nostalgie. À 49 ans, le chef de l’État doit aussi songer à son avenir après l’Élysée.",
+   "source": "franceinfo",
+   "url": "https://www.franceinfo.fr/politique/les-derniers-v-ux-d-emmanuel-macron-aux-francais_8349884.html#xtor=RSS-3-%5Bpolitique%5D",
+   "pub": "2026-12-30T12:32:06+01:00",
+   "sources": [
+    {
+     "name": "franceinfo",
+     "url": "https://www.franceinfo.fr/politique/les-derniers-v-ux-d-emmanuel-macron-aux-francais_8349884.html#xtor=RSS-3-%5Bpolitique%5D"
+    }
+   ],
+   "order": 128
+  },
+  {
    "id": "b-2026-12-30-f65fc84e",
    "date": "2026-12-30",
    "cat": "Monde",
@@ -464,6 +527,48 @@
    "order": 129
   },
   {
+   "id": "b-2026-12-30-a3f96893",
+   "date": "2026-12-30",
+   "cat": "Agenda",
+   "rub": "Paris",
+   "grp": "Agenda",
+   "feed": "sortiraparis",
+   "kind": "breve",
+   "title": "Galettes des rois Ladurée 2027 : la Signature pomme-spéculoos, calisson et frangipane",
+   "body": "Les galettes des rois Ladurée 2027 prolongent le soleil de Noël avec trois recettes de Julien Alvarez, entre pomme-spéculoos, calisson et frangipane. À Paris, dix d'entre elles cachent une fève pas tout à fait comme les autres.",
+   "source": "Sortir à Paris",
+   "url": "https://www.sortiraparis.com/actualites/epiphanie/articles/79126-galettes-des-rois-laduree-2027-la-signature-pomme-speculoos-calisson-et-frangipane",
+   "pub": "2026-12-30T12:18:37+01:00",
+   "sources": [
+    {
+     "name": "Sortir à Paris",
+     "url": "https://www.sortiraparis.com/actualites/epiphanie/articles/79126-galettes-des-rois-laduree-2027-la-signature-pomme-speculoos-calisson-et-frangipane"
+    }
+   ],
+   "order": 130
+  },
+  {
+   "id": "b-2026-12-30-6d666231",
+   "date": "2026-12-30",
+   "cat": "France",
+   "rub": "France",
+   "grp": "France",
+   "feed": "f24-france",
+   "kind": "breve",
+   "title": "En images : comment la jeunesse française a réveillé la Gen Z européenne",
+   "body": "L'année 2026 a été marquée par une série de protestations à travers l'Europe. Ces manifestations, lancées par la jeunesse française réclamant de meilleures conditions d'éducation et de vie, se sont rapidement étendues au continent et ont regroupé des revendications plus larges, notamment sur le coût de la vie. France 24 revient sur ces grandes marches qui ont animé l'Europe ces derniers mois.",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/france/20261229-images-comment-jeunesse-fran%C3%A7aise-r%C3%A9veill%C3%A9-gen-z-europ%C3%A9enne-r%C3%A9tro-2026",
+   "pub": "2026-12-29T17:53:41+00:00",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/fr/france/20261229-images-comment-jeunesse-fran%C3%A7aise-r%C3%A9veill%C3%A9-gen-z-europ%C3%A9enne-r%C3%A9tro-2026"
+    }
+   ],
+   "order": 132
+  },
+  {
    "id": "b-2026-12-30-a7d0363b",
    "date": "2026-12-30",
    "cat": "Asie",
@@ -483,6 +588,132 @@
     }
    ],
    "order": 133
+  },
+  {
+   "id": "b-2026-12-30-4a95b9d6",
+   "date": "2026-12-30",
+   "cat": "Paris",
+   "rub": "Paris",
+   "grp": "Paris",
+   "feed": "actu-paris",
+   "kind": "breve",
+   "title": "Nouvel An 2027 : circulation et stationnement perturbés autour des Champs-Élysées, les restrictions débutent ce mercredi",
+   "body": "Les premières mesures entrent en vigueur dès ce mercredi 30 décembre 2026, dans les 8e, 16e et 17e arrondissements.",
+   "source": "actu.fr",
+   "url": "https://actu.fr/ile-de-france/paris_75056/nouvel-an-2027-circulation-et-stationnement-perturbes-autour-des-champs-elysees-les-restrictions-debutent-ce-mercredi_65232904.html",
+   "pub": "2026-12-30T12:04:29+01:00",
+   "sources": [
+    {
+     "name": "actu.fr",
+     "url": "https://actu.fr/ile-de-france/paris_75056/nouvel-an-2027-circulation-et-stationnement-perturbes-autour-des-champs-elysees-les-restrictions-debutent-ce-mercredi_65232904.html"
+    }
+   ],
+   "order": 134
+  },
+  {
+   "id": "b-2026-12-30-d5d03603",
+   "date": "2026-12-30",
+   "cat": "France",
+   "rub": "France",
+   "grp": "France",
+   "feed": "lemonde-politique",
+   "kind": "breve",
+   "title": "« Les ménages aisés continuent d’accumuler du patrimoine après leur retraite »",
+   "body": "Comment transférer de grands logements aux jeunes ménages ? L’économiste Pierre-Cyrille Hautcœur analyse, dans sa chronique au « Monde », le choix du gouvernement d’autoriser un don de liquidités à hauteur de 100 000 euros sans taxation, une décision favorable aux plus aisés.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/idees/article/2026/12/30/les-menages-aises-continuent-d-accumuler-du-patrimoine-apres-leur-retraite_6826578_3232.html",
+   "pub": "2026-12-30T12:00:04+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/idees/article/2026/12/30/les-menages-aises-continuent-d-accumuler-du-patrimoine-apres-leur-retraite_6826578_3232.html"
+    }
+   ],
+   "order": 136
+  },
+  {
+   "id": "b-2026-12-30-4c43d4f8",
+   "date": "2026-12-30",
+   "cat": "Europe",
+   "rub": "Monde",
+   "grp": "Europe",
+   "feed": "f24-europe",
+   "kind": "breve",
+   "title": "Café, soja, cacao... l'UE durcit les règles contre les produits issus de terres déboisées",
+   "body": "Le règlement européen contre la déforestation doit entrer partiellement en vigueur mercredi. Salué comme une avancée majeure par les défenseurs de l'environnement, ce texte interdit la commercialisation de produits comme le cacao, le café, le soja ou l'huile de palme issus de terres déboisées. Il suscite toutefois des inquiétudes chez les producteurs et négociants.",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/europe/20261230-caf%C3%A9-soja-cacao-l-ue-durcit-les-r%C3%A8gles-contre-les-produits-issus-de-terres-d%C3%A9bois%C3%A9es",
+   "pub": "2026-12-30T07:52:30+00:00",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/fr/europe/20261230-caf%C3%A9-soja-cacao-l-ue-durcit-les-r%C3%A8gles-contre-les-produits-issus-de-terres-d%C3%A9bois%C3%A9es"
+    }
+   ],
+   "order": 137
+  },
+  {
+   "id": "b-2026-12-30-659b4473",
+   "date": "2026-12-30",
+   "cat": "Asie",
+   "rub": "Monde",
+   "grp": "Asie",
+   "feed": "f24-asie",
+   "kind": "breve",
+   "title": "La Turquie renonce aux S-400 russes, à l'origine d'un différend avec Washington",
+   "body": "La Turquie a confirmé, mercredi, avoir renoncé à son système de défense antimissile russe S-400, dont l'achat en 2017 avait provoqué la colère de Washington. En représailles, les États-Unis avaient exclu Ankara du programme d'avions de combat F-35 et lui avaient imposé des sanctions.",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/asie-pacifique/20261230-la-turquie-renonce-aux-s-400-russes-%C3%A0-l-origine-d-un-diff%C3%A9rend-avec-washington",
+   "pub": "2026-12-30T10:33:04+00:00",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/fr/asie-pacifique/20261230-la-turquie-renonce-aux-s-400-russes-%C3%A0-l-origine-d-un-diff%C3%A9rend-avec-washington"
+    }
+   ],
+   "order": 141
+  },
+  {
+   "id": "b-2026-12-30-51562155",
+   "date": "2026-12-30",
+   "cat": "Monde",
+   "rub": "Monde",
+   "grp": "Monde",
+   "feed": "figaro-international",
+   "kind": "breve",
+   "title": "États-Unis : la Californie sous la menace d’une tempête «gigantesque», alors que la côte est se remet à peine de la sienne",
+   "body": "D’importantes chutes de neige et des pluies torrentielles sont à prévoir dans tout l’État, faisant craindre des inondations et des glissements de terrain.",
+   "source": "Le Figaro",
+   "url": "https://www.lefigaro.fr/sciences/etats-unis-la-californie-sous-la-menace-d-une-tempete-gigantesque-alors-que-la-cote-est-se-remet-a-peine-de-la-sienne-20261229",
+   "pub": "2026-12-30T12:24:13+01:00",
+   "sources": [
+    {
+     "name": "Le Figaro",
+     "url": "https://www.lefigaro.fr/sciences/etats-unis-la-californie-sous-la-menace-d-une-tempete-gigantesque-alors-que-la-cote-est-se-remet-a-peine-de-la-sienne-20261229"
+    }
+   ],
+   "order": 145
+  },
+  {
+   "id": "b-2026-12-30-c4514703",
+   "date": "2026-12-30",
+   "cat": "Afrique",
+   "rub": "Monde",
+   "grp": "Afrique",
+   "feed": "lemonde-afrique",
+   "kind": "breve",
+   "title": "En RDC, les sous-sols du palais présidentiel soupçonnés d’abriter des prisons secrètes",
+   "body": "La diffusion en ligne de vidéos de prisonniers présumés détenus au Palais de marbre de Kinshasa a poussé le chef de l’Etat à diligenter une enquête, aussitôt entravée par les agents gardant le bâtiment officiel.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/afrique/article/2026/12/29/en-rdc-les-sous-sols-du-palais-presidentiel-soupconnes-d-abriter-des-prisons-secretes_6826288_3212.html",
+   "pub": "2026-12-29T18:37:10+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/afrique/article/2026/12/29/en-rdc-les-sous-sols-du-palais-presidentiel-soupconnes-d-abriter-des-prisons-secretes_6826288_3212.html"
+    }
+   ],
+   "order": 149
   }
  ]
 }

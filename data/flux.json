@@ -2,6 +2,418 @@
  "note": "État des flux lors des derniers passages de tools/breves.py (le plus récent en premier).",
  "passages": [
   {
+   "heure": "2026-12-30T12:45+01:00",
+   "jour": "2026-12-30",
+   "ajoutees": 11,
+   "total_du_jour": 34,
+   "flux_lus": "21/21",
+   "flux": [
+    {
+     "flux": "lemonde-politique",
+     "source": "Le Monde",
+     "url": "https://www.lemonde.fr/politique/rss_full.xml",
+     "octets": 27744,
+     "ms": 223,
+     "articles": 20,
+     "dates": "ok",
+     "plus_recent": "2026-12-30T12:00:04+01:00",
+     "retenus": 6,
+     "ecartes": {
+      "déjà publié": 3,
+      "plus de 30 h": 11
+     },
+     "publies": 1
+    },
+    {
+     "flux": "franceinfo-politique",
+     "source": "franceinfo",
+     "url": "https://www.francetvinfo.fr/politique.rss",
+     "octets": 22660,
+     "ms": 254,
+     "articles": 20,
+     "dates": "ok",
+     "plus_recent": "2026-12-30T12:32:06+01:00",
+     "retenus": 4,
+     "ecartes": {
+      "déjà publié": 4,
+      "rubrique écartée (direct, vidéo…)": 4,
+      "plus de 30 h": 8
+     },
+     "publies": 1
+    },
+    {
+     "flux": "f24-france",
+     "source": "France 24",
+     "url": "https://www.france24.com/fr/france/rss",
+     "octets": 36988,
+     "ms": 128,
+     "articles": 30,
+     "dates": "ok",
+     "plus_recent": "2026-12-30T07:28:39+00:00",
+     "retenus": 3,
+     "ecartes": {
+      "déjà publié": 2,
+      "plus de 30 h": 25
+     },
+     "publies": 1
+    },
+    {
+     "flux": "figaro-politique",
+     "source": "Le Figaro",
+     "url": "https://www.lefigaro.fr/rss/figaro_politique.xml",
+     "octets": 33397,
+     "ms": 242,
+     "articles": 20,
+     "dates": "ok",
+     "plus_recent": "2026-12-29T11:59:55+01:00",
+     "retenus": 0,
+     "ecartes": {
+      "déjà publié": 1,
+      "plus de 30 h": 19
+     }
+    },
+    {
+     "flux": "lemonde-international",
+     "source": "Le Monde",
+     "url": "https://www.lemonde.fr/international/rss_full.xml",
+     "octets": 28874,
+     "ms": 46,
+     "articles": 20,
+     "dates": "ok",
+     "plus_recent": "2026-12-30T12:30:05+01:00",
+     "retenus": 17,
+     "ecartes": {
+      "rubrique écartée (direct, vidéo…)": 3
+     }
+    },
+    {
+     "flux": "lemonde-afrique",
+     "source": "Le Monde",
+     "url": "https://www.lemonde.fr/afrique/rss_full.xml",
+     "octets": 28729,
+     "ms": 54,
+     "articles": 20,
+     "dates": "ok",
+     "plus_recent": "2026-12-30T11:00:08+01:00",
+     "retenus": 4,
+     "ecartes": {
+      "déjà publié": 5,
+      "plus de 30 h": 10,
+      "rubrique écartée (direct, vidéo…)": 1
+     },
+     "publies": 1
+    },
+    {
+     "flux": "lemonde-asie",
+     "source": "Le Monde",
+     "url": "https://www.lemonde.fr/asie-pacifique/rss_full.xml",
+     "octets": 28391,
+     "ms": 39,
+     "articles": 20,
+     "dates": "ok",
+     "plus_recent": "2026-12-30T12:23:06+01:00",
+     "retenus": 5,
+     "ecartes": {
+      "déjà publié": 6,
+      "plus de 30 h": 9
+     }
+    },
+    {
+     "flux": "lemonde-ameriques",
+     "source": "Le Monde",
+     "url": "https://www.lemonde.fr/ameriques/rss_full.xml",
+     "octets": 28002,
+     "ms": 46,
+     "articles": 20,
+     "dates": "ok",
+     "plus_recent": "2026-12-30T12:30:05+01:00",
+     "retenus": 6,
+     "ecartes": {
+      "déjà publié": 11,
+      "rubrique écartée (direct, vidéo…)": 3
+     }
+    },
+    {
+     "flux": "f24-afrique",
+     "source": "France 24",
+     "url": "https://www.france24.com/fr/afrique/rss",
+     "octets": 33862,
+     "ms": 60,
+     "articles": 30,
+     "dates": "ok",
+     "plus_recent": "2026-12-30T09:10:48+00:00",
+     "retenus": 7,
+     "ecartes": {
+      "déjà publié": 2,
+      "plus de 30 h": 19,
+      "résumé absent ou trop court": 2
+     }
+    },
+    {
+     "flux": "f24-asie",
+     "source": "France 24",
+     "url": "https://www.france24.com/fr/asie-pacifique/rss",
+     "octets": 37340,
+     "ms": 53,
+     "articles": 30,
+     "dates": "ok",
+     "plus_recent": "2026-12-30T10:33:04+00:00",
+     "retenus": 1,
+     "ecartes": {
+      "déjà publié": 1,
+      "plus de 30 h": 28
+     },
+     "publies": 1
+    },
+    {
+     "flux": "f24-ameriques",
+     "source": "France 24",
+     "url": "https://www.france24.com/fr/ameriques/rss",
+     "octets": 38104,
+     "ms": 61,
+     "articles": 30,
+     "dates": "ok",
+     "plus_recent": "2026-12-30T09:53:08+00:00",
+     "retenus": 10,
+     "ecartes": {
+      "déjà publié": 2,
+      "rubrique écartée (direct, vidéo…)": 3,
+      "plus de 30 h": 15
+     }
+    },
+    {
+     "flux": "franceinfo-monde",
+     "source": "franceinfo",
+     "url": "https://www.francetvinfo.fr/monde.rss",
+     "octets": 22778,
+     "ms": 95,
+     "articles": 20,
+     "dates": "ok",
+     "plus_recent": "2026-12-30T12:11:23+01:00",
+     "retenus": 12,
+     "ecartes": {
+      "rubrique écartée (direct, vidéo…)": 7,
+      "déjà publié": 1
+     }
+    },
+    {
+     "flux": "figaro-international",
+     "source": "Le Figaro",
+     "url": "https://www.lefigaro.fr/rss/figaro_international.xml",
+     "octets": 33026,
+     "ms": 235,
+     "articles": 20,
+     "dates": "ok",
+     "plus_recent": "2026-12-30T12:24:13+01:00",
+     "retenus": 13,
+     "ecartes": {
+      "déjà publié": 2,
+      "plus de 30 h": 5
+     },
+     "publies": 1
+    },
+    {
+     "flux": "f24-europe",
+     "source": "France 24",
+     "url": "https://www.france24.com/fr/europe/rss",
+     "octets": 34570,
+     "ms": 59,
+     "articles": 30,
+     "dates": "ok",
+     "plus_recent": "2026-12-30T07:52:30+00:00",
+     "retenus": 4,
+     "ecartes": {
+      "déjà publié": 2,
+      "plus de 30 h": 23,
+      "résumé absent ou trop court": 1
+     },
+     "publies": 1
+    },
+    {
+     "flux": "actu-paris",
+     "source": "actu.fr",
+     "url": "https://actu.fr/paris/rss.xml",
+     "octets": 30695,
+     "ms": 265,
+     "articles": 20,
+     "dates": "ok",
+     "plus_recent": "2026-12-30T12:04:29+01:00",
+     "retenus": 13,
+     "ecartes": {
+      "déjà publié": 2,
+      "résumé absent ou trop court": 1,
+      "plus de 30 h": 4
+     },
+     "publies": 1
+    },
+    {
+     "flux": "france3-paris",
+     "source": "France 3 Paris",
+     "url": "https://france3-regions.franceinfo.fr/paris-ile-de-france/rss",
+     "octets": 62928,
+     "ms": 153,
+     "articles": 30,
+     "dates": "ok",
+     "plus_recent": "2026-12-30T12:44:26+01:00",
+     "retenus": 6,
+     "ecartes": {
+      "plus de 30 h": 22,
+      "déjà publié": 2
+     }
+    },
+    {
+     "flux": "20minutes-paris",
+     "source": "20 Minutes",
+     "url": "https://www.20minutes.fr/feeds/rss-paris.xml",
+     "octets": 26318,
+     "ms": 541,
+     "articles": 20,
+     "dates": "ok",
+     "plus_recent": "2026-12-30T09:31:59+00:00",
+     "retenus": 4,
+     "ecartes": {
+      "déjà publié": 1,
+      "plus de 30 h": 15
+     }
+    },
+    {
+     "flux": "leparisien-paris",
+     "source": "Le Parisien",
+     "url": "https://feeds.leparisien.fr/leparisien/rss/paris-75",
+     "octets": 35825,
+     "ms": 601,
+     "articles": 100,
+     "dates": "absentes",
+     "retenus": 15,
+     "ecartes": {
+      "déjà publié": 1,
+      "plus de 30 h": 83,
+      "rubrique écartée (direct, vidéo…)": 1
+     },
+     "publies": 1
+    },
+    {
+     "flux": "qfap",
+     "source": "Que faire à Paris",
+     "url": "https://opendata.paris.fr/api/explore/v2.1/catalog/datasets/que-faire-a-paris-/records",
+     "champs": [
+      "access_link",
+      "access_link_text",
+      "access_type",
+      "address_city",
+      "address_name",
+      "address_street",
+      "address_text",
+      "address_url",
+      "address_url_text",
+      "address_zipcode",
+      "audience",
+      "blind",
+      "childrens",
+      "contact_bandcamp",
+      "contact_deezer",
+      "contact_facebook",
+      "contact_instagram",
+      "contact_linkedin",
+      "contact_mail",
+      "contact_messenger",
+      "contact_organisation_name",
+      "contact_phone",
+      "contact_pinterest",
+      "contact_snapchat",
+      "contact_soundcloud",
+      "contact_spotify",
+      "contact_tiktok",
+      "contact_twitch",
+      "contact_twitter",
+      "contact_url",
+      "contact_url_text",
+      "contact_vimeo",
+      "contact_whatsapp",
+      "contact_youtube",
+      "cover_alt",
+      "cover_credit",
+      "cover_url",
+      "date_description",
+      "date_end",
+      "date_start",
+      "deaf",
+      "description",
+      "event_id",
+      "event_indoor",
+      "event_pets_allowed",
+      "group",
+      "id",
+      "image_couverture",
+      "lat_lon",
+      "lead_text",
+      "locale",
+      "locations",
+      "mental",
+      "occurrences",
+      "pmr",
+      "price_detail",
+      "price_type",
+      "programs",
+      "qfap_tags",
+      "rank",
+      "sign_language",
+      "title",
+      "title_event",
+      "transport",
+      "univers",
+      "universe_tags",
+      "updated_at",
+      "url",
+      "weight"
+     ],
+     "exemple_date": "2026-12-30T10:30:00+00:00",
+     "exemple_tags": "Atelier;Expo;Loisirs",
+     "ms": 2199,
+     "articles": 100,
+     "dates": "agenda",
+     "retenus": 90,
+     "ecartes": {
+      "déjà publié": 10
+     }
+    },
+    {
+     "flux": "sortiraparis",
+     "source": "Sortir à Paris",
+     "url": "https://www.sortiraparis.com/rss/sortir",
+     "octets": 96291,
+     "ms": 526,
+     "articles": 100,
+     "dates": "ok",
+     "plus_recent": "2026-12-30T12:32:11+01:00",
+     "retenus": 27,
+     "ecartes": {
+      "guide ou page permanente": 68,
+      "déjà publié": 2,
+      "plus de 30 h": 3
+     },
+     "publies": 1
+    },
+    {
+     "flux": "lemonde-sciences",
+     "source": "Le Monde",
+     "url": "https://www.lemonde.fr/sciences/rss_full.xml",
+     "octets": 27040,
+     "ms": 51,
+     "articles": 20,
+     "dates": "ok",
+     "plus_recent": "2026-12-30T11:40:40+01:00",
+     "retenus": 1,
+     "ecartes": {
+      "déjà publié": 2,
+      "plus de 30 h": 15,
+      "rubrique écartée (direct, vidéo…)": 2
+     },
+     "publies": 1
+    }
+   ]
+  },
+  {
    "heure": "2026-12-30T10:48+01:00",
    "jour": "2026-12-30",
    "ajoutees": 0,
@@ -4482,422 +4894,6 @@
      "ecartes": {
       "déjà publié": 1,
       "plus de 30 h": 17,
-      "rubrique écartée (direct, vidéo…)": 2
-     }
-    }
-   ]
-  },
-  {
-   "heure": "2026-12-28T11:16+01:00",
-   "jour": "2026-12-28",
-   "ajoutees": 0,
-   "total_du_jour": 22,
-   "flux_lus": "21/21",
-   "flux": [
-    {
-     "flux": "lemonde-politique",
-     "source": "Le Monde",
-     "url": "https://www.lemonde.fr/politique/rss_full.xml",
-     "octets": 28039,
-     "ms": 194,
-     "articles": 20,
-     "dates": "ok",
-     "plus_recent": "2026-12-28T10:00:10+01:00",
-     "retenus": 8,
-     "ecartes": {
-      "déjà publié": 5,
-      "plus de 30 h": 7
-     }
-    },
-    {
-     "flux": "franceinfo-politique",
-     "source": "franceinfo",
-     "url": "https://www.francetvinfo.fr/politique.rss",
-     "octets": 23031,
-     "ms": 361,
-     "articles": 20,
-     "dates": "ok",
-     "plus_recent": "2026-12-28T10:31:45+01:00",
-     "retenus": 1,
-     "ecartes": {
-      "déjà publié": 2,
-      "plus de 30 h": 14,
-      "rubrique écartée (direct, vidéo…)": 3
-     }
-    },
-    {
-     "flux": "f24-france",
-     "source": "France 24",
-     "url": "https://www.france24.com/fr/france/rss",
-     "octets": 37152,
-     "ms": 138,
-     "articles": 30,
-     "dates": "ok",
-     "plus_recent": "2026-12-28T07:59:36+00:00",
-     "retenus": 2,
-     "ecartes": {
-      "déjà publié": 4,
-      "plus de 30 h": 24
-     }
-    },
-    {
-     "flux": "figaro-politique",
-     "source": "Le Figaro",
-     "url": "https://www.lefigaro.fr/rss/figaro_politique.xml",
-     "octets": 33469,
-     "ms": 132,
-     "articles": 20,
-     "dates": "ok",
-     "plus_recent": "2026-12-28T07:30:00+01:00",
-     "retenus": 0,
-     "ecartes": {
-      "déjà publié": 1,
-      "plus de 30 h": 19
-     }
-    },
-    {
-     "flux": "lemonde-international",
-     "source": "Le Monde",
-     "url": "https://www.lemonde.fr/international/rss_full.xml",
-     "octets": 28338,
-     "ms": 47,
-     "articles": 20,
-     "dates": "ok",
-     "plus_recent": "2026-12-28T11:03:16+01:00",
-     "retenus": 16,
-     "ecartes": {
-      "rubrique écartée (direct, vidéo…)": 2,
-      "déjà publié": 2
-     }
-    },
-    {
-     "flux": "lemonde-afrique",
-     "source": "Le Monde",
-     "url": "https://www.lemonde.fr/afrique/rss_full.xml",
-     "octets": 28261,
-     "ms": 41,
-     "articles": 20,
-     "dates": "ok",
-     "plus_recent": "2026-12-28T09:00:04+01:00",
-     "retenus": 2,
-     "ecartes": {
-      "déjà publié": 2,
-      "rubrique écartée (direct, vidéo…)": 2,
-      "plus de 30 h": 14
-     }
-    },
-    {
-     "flux": "lemonde-asie",
-     "source": "Le Monde",
-     "url": "https://www.lemonde.fr/asie-pacifique/rss_full.xml",
-     "octets": 27917,
-     "ms": 43,
-     "articles": 20,
-     "dates": "ok",
-     "plus_recent": "2026-12-28T08:39:37+01:00",
-     "retenus": 0,
-     "ecartes": {
-      "déjà publié": 6,
-      "rubrique écartée (direct, vidéo…)": 1,
-      "plus de 30 h": 13
-     }
-    },
-    {
-     "flux": "lemonde-ameriques",
-     "source": "Le Monde",
-     "url": "https://www.lemonde.fr/ameriques/rss_full.xml",
-     "octets": 28078,
-     "ms": 128,
-     "articles": 20,
-     "dates": "ok",
-     "plus_recent": "2026-12-28T10:42:40+01:00",
-     "retenus": 0,
-     "ecartes": {
-      "déjà publié": 7,
-      "rubrique écartée (direct, vidéo…)": 2,
-      "plus de 30 h": 11
-     }
-    },
-    {
-     "flux": "f24-afrique",
-     "source": "France 24",
-     "url": "https://www.france24.com/fr/afrique/rss",
-     "octets": 33611,
-     "ms": 109,
-     "articles": 30,
-     "dates": "ok",
-     "plus_recent": "2026-12-28T06:32:15+00:00",
-     "retenus": 1,
-     "ecartes": {
-      "déjà publié": 2,
-      "résumé absent ou trop court": 3,
-      "plus de 30 h": 24
-     }
-    },
-    {
-     "flux": "f24-asie",
-     "source": "France 24",
-     "url": "https://www.france24.com/fr/asie-pacifique/rss",
-     "essais": [
-      {
-       "url": "https://www.france24.com/fr/asie-pacifique/rss",
-       "erreur": "HTTPError: HTTP Error 403: Forbidden"
-      }
-     ],
-     "reessai": "ok",
-     "octets": 37167,
-     "ms": 8179,
-     "articles": 30,
-     "dates": "ok",
-     "plus_recent": "2026-12-28T09:58:27+00:00",
-     "retenus": 3,
-     "ecartes": {
-      "déjà publié": 1,
-      "plus de 30 h": 26
-     }
-    },
-    {
-     "flux": "f24-ameriques",
-     "source": "France 24",
-     "url": "https://www.france24.com/fr/ameriques/rss",
-     "essais": [
-      {
-       "url": "https://www.france24.com/fr/ameriques/rss",
-       "erreur": "HTTPError: HTTP Error 403: Forbidden"
-      }
-     ],
-     "reessai": "ok",
-     "octets": 36349,
-     "ms": 8212,
-     "articles": 30,
-     "dates": "ok",
-     "plus_recent": "2026-12-28T09:53:42+00:00",
-     "retenus": 7,
-     "ecartes": {
-      "déjà publié": 1,
-      "plus de 30 h": 20,
-      "résumé absent ou trop court": 2
-     }
-    },
-    {
-     "flux": "franceinfo-monde",
-     "source": "franceinfo",
-     "url": "https://www.francetvinfo.fr/monde.rss",
-     "octets": 22075,
-     "ms": 94,
-     "articles": 20,
-     "dates": "ok",
-     "plus_recent": "2026-12-28T11:13:10+01:00",
-     "retenus": 15,
-     "ecartes": {
-      "déjà publié": 2,
-      "rubrique écartée (direct, vidéo…)": 3
-     }
-    },
-    {
-     "flux": "figaro-international",
-     "source": "Le Figaro",
-     "url": "https://www.lefigaro.fr/rss/figaro_international.xml",
-     "octets": 33630,
-     "ms": 57,
-     "articles": 20,
-     "dates": "ok",
-     "plus_recent": "2026-12-28T10:13:15+01:00",
-     "retenus": 10,
-     "ecartes": {
-      "plus de 30 h": 10
-     }
-    },
-    {
-     "flux": "f24-europe",
-     "source": "France 24",
-     "url": "https://www.france24.com/fr/europe/rss",
-     "octets": 33600,
-     "ms": 85,
-     "articles": 30,
-     "dates": "ok",
-     "plus_recent": "2026-12-27T21:16:33+00:00",
-     "retenus": 6,
-     "ecartes": {
-      "déjà publié": 3,
-      "plus de 30 h": 20,
-      "résumé absent ou trop court": 1
-     }
-    },
-    {
-     "flux": "actu-paris",
-     "source": "actu.fr",
-     "url": "https://actu.fr/paris/rss.xml",
-     "octets": 31815,
-     "ms": 149,
-     "articles": 20,
-     "dates": "ok",
-     "plus_recent": "2026-12-28T10:08:19+01:00",
-     "retenus": 18,
-     "ecartes": {
-      "déjà publié": 2
-     }
-    },
-    {
-     "flux": "france3-paris",
-     "source": "France 3 Paris",
-     "url": "https://france3-regions.franceinfo.fr/paris-ile-de-france/rss",
-     "octets": 67862,
-     "ms": 891,
-     "articles": 30,
-     "dates": "ok",
-     "plus_recent": "2026-12-27T17:59:43+01:00",
-     "retenus": 2,
-     "ecartes": {
-      "plus de 30 h": 26,
-      "déjà publié": 2
-     }
-    },
-    {
-     "flux": "20minutes-paris",
-     "source": "20 Minutes",
-     "url": "https://www.20minutes.fr/feeds/rss-paris.xml",
-     "octets": 26106,
-     "ms": 637,
-     "articles": 20,
-     "dates": "ok",
-     "plus_recent": "2026-12-27T22:41:24+00:00",
-     "retenus": 0,
-     "ecartes": {
-      "déjà publié": 2,
-      "plus de 30 h": 18
-     }
-    },
-    {
-     "flux": "leparisien-paris",
-     "source": "Le Parisien",
-     "url": "https://feeds.leparisien.fr/leparisien/rss/paris-75",
-     "octets": 35963,
-     "ms": 476,
-     "articles": 100,
-     "dates": "absentes",
-     "retenus": 11,
-     "ecartes": {
-      "rubrique écartée (direct, vidéo…)": 1,
-      "déjà publié": 1,
-      "plus de 30 h": 86,
-      "guide ou page permanente": 1
-     }
-    },
-    {
-     "flux": "qfap",
-     "source": "Que faire à Paris",
-     "url": "https://opendata.paris.fr/api/explore/v2.1/catalog/datasets/que-faire-a-paris-/records",
-     "champs": [
-      "access_link",
-      "access_link_text",
-      "access_type",
-      "address_city",
-      "address_name",
-      "address_street",
-      "address_text",
-      "address_url",
-      "address_url_text",
-      "address_zipcode",
-      "audience",
-      "blind",
-      "childrens",
-      "contact_bandcamp",
-      "contact_deezer",
-      "contact_facebook",
-      "contact_instagram",
-      "contact_linkedin",
-      "contact_mail",
-      "contact_messenger",
-      "contact_organisation_name",
-      "contact_phone",
-      "contact_pinterest",
-      "contact_snapchat",
-      "contact_soundcloud",
-      "contact_spotify",
-      "contact_tiktok",
-      "contact_twitch",
-      "contact_twitter",
-      "contact_url",
-      "contact_url_text",
-      "contact_vimeo",
-      "contact_whatsapp",
-      "contact_youtube",
-      "cover_alt",
-      "cover_credit",
-      "cover_url",
-      "date_description",
-      "date_end",
-      "date_start",
-      "deaf",
-      "description",
-      "event_id",
-      "event_indoor",
-      "event_pets_allowed",
-      "group",
-      "id",
-      "image_couverture",
-      "lat_lon",
-      "lead_text",
-      "locale",
-      "locations",
-      "mental",
-      "occurrences",
-      "pmr",
-      "price_detail",
-      "price_type",
-      "programs",
-      "qfap_tags",
-      "rank",
-      "sign_language",
-      "title",
-      "title_event",
-      "transport",
-      "univers",
-      "universe_tags",
-      "updated_at",
-      "url",
-      "weight"
-     ],
-     "exemple_date": "2026-12-28T00:00:00+00:00",
-     "exemple_tags": "Atelier;Loisirs",
-     "ms": 1649,
-     "articles": 80,
-     "dates": "agenda",
-     "retenus": 75,
-     "ecartes": {
-      "déjà publié": 5
-     }
-    },
-    {
-     "flux": "sortiraparis",
-     "source": "Sortir à Paris",
-     "url": "https://www.sortiraparis.com/rss/sortir",
-     "octets": 95344,
-     "ms": 697,
-     "articles": 100,
-     "dates": "ok",
-     "plus_recent": "2026-12-28T10:58:23+01:00",
-     "retenus": 28,
-     "ecartes": {
-      "guide ou page permanente": 58,
-      "déjà publié": 4,
-      "plus de 30 h": 10
-     }
-    },
-    {
-     "flux": "lemonde-sciences",
-     "source": "Le Monde",
-     "url": "https://www.lemonde.fr/sciences/rss_full.xml",
-     "octets": 27279,
-     "ms": 41,
-     "articles": 20,
-     "dates": "ok",
-     "plus_recent": "2026-12-27T17:00:07+01:00",
-     "retenus": 0,
-     "ecartes": {
-      "déjà publié": 2,
-      "plus de 30 h": 16,
       "rubrique écartée (direct, vidéo…)": 2
      }
     }
