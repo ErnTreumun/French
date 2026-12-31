@@ -19,11 +19,13 @@ import xml.etree.ElementTree as ET
 
 QFAP = 'https://opendata.paris.fr/api/explore/v2.1/catalog/datasets/que-faire-a-paris-/records'
 # (clé, rubrique, groupe, source, url, options)
-# rubrique : quota du jour (France, Monde, Paris, Sciences). groupe : les brèves alternent d'abord entre les groupes
+# rubrique : quota du jour (France, Monde, Paris, Sciences, Idées). groupe : les brèves alternent d'abord entre les groupes
 # d'une rubrique (régions du monde ; actualité de Paris / agenda), puis entre les flux d'un même groupe ; c'est aussi
 # l'étiquette affichée dans l'app pour le monde (Afrique, Asie…).
 # options : 'sans_resume' = le flux ne donne pas de résumé (Le Parisien) : on garde le titre seul ;
-#           'agenda' = API « Que faire à Paris ? » au lieu d'un flux RSS.
+#           'agenda' = API « Que faire à Paris ? » au lieu d'un flux RSS ;
+#           'fond' = articles d'universitaires (The Conversation) : jusqu'à 8 jours, et le résumé du flux seulement,
+#           jamais le texte de l'article, même quand le flux le contient.
 FEEDS = [
     ('lemonde-politique', 'France', 'France', 'Le Monde', 'https://www.lemonde.fr/politique/rss_full.xml', ''),
     ('franceinfo-politique', 'France', 'France', 'franceinfo', 'https://www.francetvinfo.fr/politique.rss', ''),
@@ -46,11 +48,13 @@ FEEDS = [
     ('qfap', 'Paris', 'Agenda', 'Que faire à Paris', QFAP, 'agenda'),
     ('sortiraparis', 'Paris', 'Agenda', 'Sortir à Paris', 'https://www.sortiraparis.com/rss/sortir', ''),
     ('lemonde-sciences', 'Sciences', 'Sciences', 'Le Monde', 'https://www.lemonde.fr/sciences/rss_full.xml', ''),
+    ('conversation', 'Idées', 'Idées', 'The Conversation', 'https://theconversation.com/fr/home-page/articles.atom', 'fond'),
 ]
-CATS = ['France', 'Monde', 'Paris', 'Sciences']
-QUOTA = {'France': 7, 'Monde': 9, 'Paris': 6, 'Sciences': 3}   # premiers passages de la journée
-CAP = {'France': 10, 'Monde': 13, 'Paris': 9, 'Sciences': 4}    # maximum par jour, passages de l'après-midi compris
+CATS = ['France', 'Monde', 'Paris', 'Sciences', 'Idées']
+QUOTA = {'France': 7, 'Monde': 9, 'Paris': 6, 'Sciences': 3, 'Idées': 3}   # premiers passages de la journée
+CAP = {'France': 10, 'Monde': 13, 'Paris': 9, 'Sciences': 4, 'Idées': 4}    # maximum par jour, passages de l'après-midi compris
 MAX_AGE_H = 30          # on ignore les articles plus anciens
+MAX_AGE_FOND_H = 8 * 24 # les articles de fond (option 'fond') vieillissent moins vite
 LOOKBACK_DAYS = 21      # pas de doublon avec les brèves encore gardées (21 jours, comme tools/manifest.py)
 AGENDA_DAYS = 7         # l'agenda : événements qui commencent dans les 7 prochains jours
 MIN_LEN, MAX_LEN = 70, 700
@@ -64,6 +68,8 @@ SKIP_MEDIA_URL = re.compile(r'/videos?/|/live/|/en-direct/|/replay', re.I)
 ALT_URLS = {
     # 15-12 : l'adresse accentuée redirige vers elle-même (301 en boucle) ; sans accent, elle marche
     'f24-ameriques': ['https://www.france24.com/fr/am%C3%A9riques/rss'],
+    # 30-12 : adresses non vérifiées depuis le site ; data/flux.json dira laquelle a marché
+    'conversation': ['https://theconversation.com/fr/articles.atom', 'https://theconversation.com/articles.atom?language=fr'],
 }
 UA = 'Mozilla/5.0 (compatible; carnet-breves/1.1; lecteur RSS personnel)'
 NS = {'atom': 'http://www.w3.org/2005/Atom', 'dc': 'http://purl.org/dc/elements/1.1/',
@@ -137,7 +143,7 @@ def parse_feed(data):
             for l in e.findall('atom:link', NS):
                 if l.get('rel', 'alternate') == 'alternate' and l.get('href'):
                     link = l.get('href'); break
-            out.append({'title': text(e, 'atom:title'), 'desc': text(e, 'atom:summary', 'atom:content'),
+            out.append({'title': text(e, 'atom:title'), 'desc': text(e, 'atom:summary', 'atom:content'), 'resume': text(e, 'atom:summary'),
                         'url': link, 'pub': text(e, 'atom:published', 'atom:updated')})
     else:  # RSS 2.0 / RDF
         for e in root.iter():
@@ -410,17 +416,20 @@ def main():
                 why['rubrique écartée (direct, vidéo…)'] += 1; continue
             if SKIP_URL.search(link):
                 why['guide ou page permanente'] += 1; continue
+            if opt == 'fond':
+                desc = clean(x.get('resume') or '')
             if desc.lower().startswith(title.lower()):
                 desc = desc[len(title):].lstrip(' .:–—-')
-            if opt == 'sans_resume':
+            if opt in ('sans_resume', 'fond'):
                 if len(desc) < MIN_LEN:
                     desc = ''
             elif len(desc) < MIN_LEN:
                 why['résumé absent ou trop court'] += 1; continue
             if opt != 'agenda':
                 pub = pub or url_date(link, paris)
-                if pub and (now - pub).total_seconds() > MAX_AGE_H * 3600:
-                    why[f'plus de {MAX_AGE_H} h'] += 1; continue
+                limit = MAX_AGE_FOND_H if opt == 'fond' else MAX_AGE_H
+                if pub and (now - pub).total_seconds() > limit * 3600:
+                    why[f'plus de {limit} h'] += 1; continue
             nu, nt = norm_url(link), norm_title(title)
             if nu in seen_u or nt in seen_t:
                 why['déjà publié'] += 1; continue
