@@ -380,6 +380,27 @@
    "order": 117
   },
   {
+   "id": "b-2026-12-31-8273ef3b",
+   "date": "2026-12-31",
+   "cat": "Sciences",
+   "rub": "Sciences",
+   "grp": "Sciences",
+   "feed": "lemonde-sciences",
+   "kind": "breve",
+   "title": "Deux nouvelles maladies rares seront recherchées lors des dépistages à la naissance en France à partir de septembre 2027",
+   "body": "Le déficit en biotinidase et la galactosémie, deux maladies métaboliques rares, s’ajoutent aux seize autres recherchées par prélèvement sanguin à la naissance en France.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/sante/article/2026/12/31/deux-nouvelles-maladies-rares-seront-recherchees-lors-des-depistages-a-la-naissance-en-france-a-partir-de-septembre-2027_6826999_1651302.html",
+   "pub": "2026-12-31T16:09:04+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/sante/article/2026/12/31/deux-nouvelles-maladies-rares-seront-recherchees-lors-des-depistages-a-la-naissance-en-france-a-partir-de-septembre-2027_6826999_1651302.html"
+    }
+   ],
+   "order": 118
+  },
+  {
    "id": "b-2026-12-31-2cbb96d4",
    "date": "2026-12-31",
    "cat": "Idées",
