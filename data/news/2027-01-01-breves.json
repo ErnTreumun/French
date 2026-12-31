@@ -1,0 +1,299 @@
+{
+ "date": "2027-01-01",
+ "items": [
+  {
+   "id": "b-2027-01-01-350d3a1e",
+   "date": "2027-01-01",
+   "cat": "France",
+   "rub": "France",
+   "grp": "France",
+   "feed": "lemonde-politique",
+   "kind": "breve",
+   "title": "Ce qu’il faut retenir des vœux d’Emmanuel Macron, les derniers de ses deux quinquennats",
+   "body": "Le président a reconnu qu’il n’avait « pas tout réussi », évoquant la réforme des retraites, le redressement des comptes publics et l’indépendance de la France. « Le temps passera, l’histoire jugera » son bilan, a-t-il déclaré.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/politique/article/2026/12/31/ce-qu-il-faut-retenir-des-v-ux-d-emmanuel-macron-les-derniers-de-ses-deux-quinquennats_6827015_823448.html",
+   "pub": "2026-12-31T21:07:09+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/politique/article/2026/12/31/ce-qu-il-faut-retenir-des-v-ux-d-emmanuel-macron-les-derniers-de-ses-deux-quinquennats_6827015_823448.html"
+    }
+   ],
+   "order": 100
+  },
+  {
+   "id": "b-2027-01-01-316a7a74",
+   "date": "2027-01-01",
+   "cat": "Monde",
+   "rub": "Monde",
+   "grp": "Monde",
+   "feed": "lemonde-international",
+   "kind": "breve",
+   "title": "RDC : Kinshasa et le groupe armé antigouvernemental FRN s’accordent sur une trêve d’un mois",
+   "body": "Les deux parties ont annoncé le début, le 31 décembre au soir, d’une « pause humanitaire » prévoyant l’interruption des hostilités « sur tous les fronts actifs ».",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/international/article/2026/12/31/rdc-kinshasa-et-le-groupe-arme-antigouvernemental-frn-s-accordent-sur-une-treve-d-un-mois_6827044_3210.html",
+   "pub": "2026-12-31T23:54:56+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/international/article/2026/12/31/rdc-kinshasa-et-le-groupe-arme-antigouvernemental-frn-s-accordent-sur-une-treve-d-un-mois_6827044_3210.html"
+    }
+   ],
+   "order": 101
+  },
+  {
+   "id": "b-2027-01-01-be936d35",
+   "date": "2027-01-01",
+   "cat": "Paris",
+   "rub": "Paris",
+   "grp": "Paris",
+   "feed": "actu-paris",
+   "kind": "breve",
+   "title": "Un incendie dans un immeuble à Nanterre fait sept blessés, dont un grave",
+   "body": "Le feu est parti du palier d'un immeuble situé avenue Pablo-Picasso à Nanterre, jeudi 31 décembre 2026.",
+   "source": "actu.fr",
+   "url": "https://actu.fr/ile-de-france/nanterre_92050/un-incendie-dans-un-immeuble-a-nanterre-fait-sept-blesses-dont-un-grave_65239443.html",
+   "pub": "2026-12-31T19:02:00+01:00",
+   "sources": [
+    {
+     "name": "actu.fr",
+     "url": "https://actu.fr/ile-de-france/nanterre_92050/un-incendie-dans-un-immeuble-a-nanterre-fait-sept-blesses-dont-un-grave_65239443.html"
+    }
+   ],
+   "order": 102
+  },
+  {
+   "id": "b-2027-01-01-f6262700",
+   "date": "2027-01-01",
+   "cat": "Idées",
+   "rub": "Idées",
+   "grp": "Idées",
+   "feed": "conversation",
+   "kind": "breve",
+   "title": "Suit-on plus volontiers les conseils des personnes plus riches ?",
+   "body": "Selon une expérience, quand quelqu’un dispose de plus d’argent que nous, son conseil peut peser davantage dans nos décisions, même si cet écart n’a rien à voir avec sa compétence.",
+   "source": "The Conversation",
+   "url": "https://theconversation.com/suit-on-plus-volontiers-les-conseils-des-personnes-plus-riches-293999",
+   "pub": "2026-12-30T15:16:02+00:00",
+   "sources": [
+    {
+     "name": "The Conversation",
+     "url": "https://theconversation.com/suit-on-plus-volontiers-les-conseils-des-personnes-plus-riches-293999"
+    }
+   ],
+   "order": 104
+  },
+  {
+   "id": "b-2027-01-01-3bfe7853",
+   "date": "2027-01-01",
+   "cat": "France",
+   "rub": "France",
+   "grp": "France",
+   "feed": "franceinfo-politique",
+   "kind": "breve",
+   "title": "Bilan, appel à l'unité, soutien à l'Ukraine... Ce qu'il faut retenir des derniers vœux du Nouvel An d'Emmanuel Macron",
+   "body": "Lors de ses traditionnels vœux du Nouvel An, Emmanuel Macron a admis n'avoir \"pas tout réussi\" en dix ans à l'Elysée. Avant de quitter le pouvoir, il a lancé un appel à l'unité, à la paix et à \"l'esprit de résistance\".",
+   "source": "franceinfo",
+   "url": "https://www.franceinfo.fr/politique/emmanuel-macron/bilan-appel-a-l-unite-soutien-a-l-ukraine-ce-qu-il-faut-retenir-des-derniers-v-ux-du-nouvel-an-d-emmanuel-macron_8351798.html#xtor=RSS-3-%5Bpolitique%5D",
+   "pub": "2026-12-31T21:07:54+01:00",
+   "sources": [
+    {
+     "name": "franceinfo",
+     "url": "https://www.franceinfo.fr/politique/emmanuel-macron/bilan-appel-a-l-unite-soutien-a-l-ukraine-ce-qu-il-faut-retenir-des-derniers-v-ux-du-nouvel-an-d-emmanuel-macron_8351798.html#xtor=RSS-3-%5Bpolitique%5D"
+    }
+   ],
+   "order": 105
+  },
+  {
+   "id": "b-2027-01-01-293eacc9",
+   "date": "2027-01-01",
+   "cat": "Afrique",
+   "rub": "Monde",
+   "grp": "Afrique",
+   "feed": "lemonde-afrique",
+   "kind": "breve",
+   "title": "Le Soudan et l’Ethiopie entraînés dans la spirale de la guerre",
+   "body": "Les forces armées du Soudan ont frappé pour la première fois le pays voisin le 29 décembre, après une offensive des forces paramilitaires ennemies lancée depuis l’Ethiopie. Les attaques, qui se poursuivent depuis lors le long de la frontière, font craindre une escalade sanglante entre les deux Etats.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/afrique/article/2026/12/31/le-soudan-et-l-ethiopie-entraines-dans-la-spirale-de-la-guerre_6826969_3212.html",
+   "pub": "2026-12-31T11:06:42+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/afrique/article/2026/12/31/le-soudan-et-l-ethiopie-entraines-dans-la-spirale-de-la-guerre_6826969_3212.html"
+    }
+   ],
+   "order": 106
+  },
+  {
+   "id": "b-2027-01-01-41437473",
+   "date": "2027-01-01",
+   "cat": "Agenda",
+   "rub": "Paris",
+   "grp": "Agenda",
+   "feed": "qfap",
+   "kind": "breve",
+   "title": "Les animations de janvier à l'Heure Joyeuse",
+   "body": "Du vendredi 01 janvier 2027 au dimanche 31 janvier 2027 : · Bibliothèque L'Heure joyeuse, Paris 5e · gratuit. Tous les mois, découvrez le programme des animations proposées à la bibliothèque L'Heure Joyeuse.",
+   "source": "Que faire à Paris",
+   "url": "https://www.paris.fr/evenements/les-animations-de-janvier-a-l-heure-joyeuse-129268",
+   "pub": "",
+   "sources": [
+    {
+     "name": "Que faire à Paris",
+     "url": "https://www.paris.fr/evenements/les-animations-de-janvier-a-l-heure-joyeuse-129268"
+    }
+   ],
+   "order": 107
+  },
+  {
+   "id": "b-2027-01-01-bfd8d727",
+   "date": "2027-01-01",
+   "cat": "Idées",
+   "rub": "Idées",
+   "grp": "Idées",
+   "feed": "conversation",
+   "kind": "breve",
+   "title": "Maroc : les stéréotypes sexistes, un obstacle aux droits des femmes à l’heure de la réforme du Code de la famille",
+   "body": "Au Maroc, les avancées législatives ne suffisent pas à garantir l’égalité femmes-hommes, freinée par des stéréotypes sexistes encore très ancrés dans la société.",
+   "source": "The Conversation",
+   "url": "https://theconversation.com/maroc-les-stereotypes-sexistes-un-obstacle-aux-droits-des-femmes-a-lheure-de-la-reforme-du-code-de-la-famille-297861",
+   "pub": "2026-12-30T15:15:34+00:00",
+   "sources": [
+    {
+     "name": "The Conversation",
+     "url": "https://theconversation.com/maroc-les-stereotypes-sexistes-un-obstacle-aux-droits-des-femmes-a-lheure-de-la-reforme-du-code-de-la-famille-297861"
+    }
+   ],
+   "order": 109
+  },
+  {
+   "id": "b-2027-01-01-8deaaa10",
+   "date": "2027-01-01",
+   "cat": "France",
+   "rub": "France",
+   "grp": "France",
+   "feed": "f24-france",
+   "kind": "breve",
+   "title": "Tempête Éric : 63 départements de France en vigilance orange, les transports perturbés",
+   "body": "La tempête Éric avec ses vents violents et ses averses de pluie et de neige abondantes s'apprête à traverser la France vendredi, premier jour de l'année 2027. D’importantes perturbations sont attendues dans les transports.",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/france/20261231-temp%C3%AAte-eric-56-d%C3%A9partements-en-vigilance-orange-les-transports-perturb%C3%A9s",
+   "pub": "2026-12-31T11:40:16+00:00",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/fr/france/20261231-temp%C3%AAte-eric-56-d%C3%A9partements-en-vigilance-orange-les-transports-perturb%C3%A9s"
+    }
+   ],
+   "order": 110
+  },
+  {
+   "id": "b-2027-01-01-92d1479f",
+   "date": "2027-01-01",
+   "cat": "Asie",
+   "rub": "Monde",
+   "grp": "Asie",
+   "feed": "lemonde-asie",
+   "kind": "breve",
+   "title": "A Ulanqab, dans la capitale chinoise des centres de données : « On ne parle plus que d’IA en ce moment »",
+   "body": "Le climat, le prix de l’énergie et la faible distance de la capitale font de cette ville de Mongolie-Intérieure un lieu idéal pour la construction de data centers.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/31/a-ulanqab-dans-la-capitale-chinoise-des-centres-de-donnees-on-ne-parle-plus-que-d-ia-en-ce-moment_6826846_3234.html",
+   "pub": "2026-12-31T06:00:07+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/economie/article/2026/12/31/a-ulanqab-dans-la-capitale-chinoise-des-centres-de-donnees-on-ne-parle-plus-que-d-ia-en-ce-moment_6826846_3234.html"
+    }
+   ],
+   "order": 111
+  },
+  {
+   "id": "b-2027-01-01-04656359",
+   "date": "2027-01-01",
+   "cat": "Paris",
+   "rub": "Paris",
+   "grp": "Paris",
+   "feed": "france3-paris",
+   "kind": "breve",
+   "title": "\"50 auteurs et 50 autrices, beaucoup d'ouvrages féministes\" : \"EnDirect2laBibliothèque\", 100 livres lus en 2026 pour éveiller les jeunes et les hommes",
+   "body": "Paul-Denis Mbenga, alias \"EnDirect2laBibliothèque\" sur les réseaux sociaux, s'est lancé le défi de lire 100 livres en 2026. Objectif : \"s'adresser aux jeunes, aux hommes et leur montrer l'importance d'apprendre\". Invité de votre journal ICI 19/20 Paris Île-de-France, ce mercredi 30 décembre, il compte aller encore plus loin.",
+   "source": "France 3 Paris",
+   "url": "https://france3-regions.franceinfo.fr/paris-ile-de-france/paris/50-auteurs-et-50-autrices-beaucoup-d-ouvrages-feministes-endirect2labibliotheque-100-livres-lus-en-2026-pour-eveiller-les-jeunes-et-les-hommes-3473891.html",
+   "pub": "2026-12-31T18:32:26+01:00",
+   "sources": [
+    {
+     "name": "France 3 Paris",
+     "url": "https://france3-regions.franceinfo.fr/paris-ile-de-france/paris/50-auteurs-et-50-autrices-beaucoup-d-ouvrages-feministes-endirect2labibliotheque-100-livres-lus-en-2026-pour-eveiller-les-jeunes-et-les-hommes-3473891.html"
+    }
+   ],
+   "order": 112
+  },
+  {
+   "id": "b-2027-01-01-b2b0e4c6",
+   "date": "2027-01-01",
+   "cat": "France",
+   "rub": "France",
+   "grp": "France",
+   "feed": "figaro-politique",
+   "kind": "breve",
+   "title": "Pourquoi Sabrina Roubache, macroniste de la première heure, a démissionné du gouvernement",
+   "body": "Fidèle historique du président, la ministre déléguée à l’Enseignement professionnel et à l’Apprentissage a annoncé son départ, officiellement pour retrouver son activité professionnelle.",
+   "source": "Le Figaro",
+   "url": "https://www.lefigaro.fr/marseille/pourquoi-sabrina-roubache-macroniste-de-la-premiere-heure-a-demissionne-du-gouvernement-20261231",
+   "pub": "2026-12-31T16:22:45+01:00",
+   "sources": [
+    {
+     "name": "Le Figaro",
+     "url": "https://www.lefigaro.fr/marseille/pourquoi-sabrina-roubache-macroniste-de-la-premiere-heure-a-demissionne-du-gouvernement-20261231"
+    }
+   ],
+   "order": 115
+  },
+  {
+   "id": "b-2027-01-01-1e772583",
+   "date": "2027-01-01",
+   "cat": "Amériques",
+   "rub": "Monde",
+   "grp": "Amériques",
+   "feed": "lemonde-ameriques",
+   "kind": "breve",
+   "title": "Bases d’espionnage russes et chinoises à Cuba : l’argument peu étayé des frappes américaines",
+   "body": "Washington accuse La Havane d’abriter des bases d’espionnage non loin de la Floride. Si un faisceau d’indices suggère le rôle de Pékin dans l’installation de sites d’écoute, rien ne permet de prouver de façon certaine, à ce stade, l’implication directe de la Chine ou de la Russie dans leur utilisation.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/international/article/2026/12/31/bases-d-espionnage-russes-et-chinoises-a-cuba-l-argument-peu-etaye-des-frappes-americaines_6826953_3210.html",
+   "pub": "2026-12-31T08:06:07+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/international/article/2026/12/31/bases-d-espionnage-russes-et-chinoises-a-cuba-l-argument-peu-etaye-des-frappes-americaines_6826953_3210.html"
+    }
+   ],
+   "order": 116
+  },
+  {
+   "id": "b-2027-01-01-3255d3a9",
+   "date": "2027-01-01",
+   "cat": "Europe",
+   "rub": "Monde",
+   "grp": "Europe",
+   "feed": "f24-europe",
+   "kind": "breve",
+   "title": "Nouvel échange de 350 prisonniers de guerre entre l'Ukraine et la Russie",
+   "body": "Un nouvel échange de 350 prisonniers de guerre de chaque camp a eu lieu entre l'Ukraine et la Russie jeudi, la dernière étape d'un échange de grande ampleur portant sur 3 404 personnes au total et annoncé en novembre.",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/europe/20261231-nouvel-%C3%A9change-350-prisonniers-guerre-entre-ukraine-russie",
+   "pub": "2026-12-31T22:05:03+00:00",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/fr/europe/20261231-nouvel-%C3%A9change-350-prisonniers-guerre-entre-ukraine-russie"
+    }
+   ],
+   "order": 121
+  }
+ ]
+}
