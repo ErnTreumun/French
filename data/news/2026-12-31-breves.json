@@ -485,6 +485,48 @@
    "order": 125
   },
   {
+   "id": "b-2026-12-31-39e89b93",
+   "date": "2026-12-31",
+   "cat": "Paris",
+   "rub": "Paris",
+   "grp": "Paris",
+   "feed": "leparisien-paris",
+   "kind": "breve",
+   "title": "Réveillon du Nouvel An : 10 500 agents mobilisés à Paris et en petite couronne",
+   "body": "",
+   "source": "Le Parisien",
+   "url": "https://www.leparisien.fr/paris-75/reveillon-du-nouvel-an-10-500-agents-mobilises-a-paris-et-en-petite-couronne-31-12-2026-KZO5OQCZMBDXZN6GRDLL2EJZIA.php",
+   "pub": "2026-12-31T12:00:00+01:00",
+   "sources": [
+    {
+     "name": "Le Parisien",
+     "url": "https://www.leparisien.fr/paris-75/reveillon-du-nouvel-an-10-500-agents-mobilises-a-paris-et-en-petite-couronne-31-12-2026-KZO5OQCZMBDXZN6GRDLL2EJZIA.php"
+    }
+   ],
+   "order": 126
+  },
+  {
+   "id": "b-2026-12-31-ed59ada8",
+   "date": "2026-12-31",
+   "cat": "France",
+   "rub": "France",
+   "grp": "France",
+   "feed": "lemonde-politique",
+   "kind": "breve",
+   "title": "Mouvement étudiant : « Le gouvernement opère pour que les universités recourent de manière systématique à la police »",
+   "body": "Un collectif d’universitaires, de représentants syndicaux et d’associations dénonce, dans une tribune au « Monde », la remise en question des franchises universitaires par l’exécutif et met en garde contre ses effets sur la liberté académique.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/idees/article/2026/12/31/mouvement-etudiant-le-gouvernement-opere-pour-que-les-universites-recourent-de-maniere-systematique-a-la-police_6826977_3232.html",
+   "pub": "2026-12-31T12:30:11+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/idees/article/2026/12/31/mouvement-etudiant-le-gouvernement-opere-pour-que-les-universites-recourent-de-maniere-systematique-a-la-police_6826977_3232.html"
+    }
+   ],
+   "order": 128
+  },
+  {
    "id": "b-2026-12-31-c9e1f47f",
    "date": "2026-12-31",
    "cat": "Monde",
@@ -506,6 +548,48 @@
    "order": 129
   },
   {
+   "id": "b-2026-12-31-51f09188",
+   "date": "2026-12-31",
+   "cat": "Agenda",
+   "rub": "Paris",
+   "grp": "Agenda",
+   "feed": "sortiraparis",
+   "kind": "breve",
+   "title": "Une exposition gratuite et une aventure sonore participative dans une ancienne friche ferroviaire à Paris",
+   "body": "Du 7 au 10 janvier 2027, le Shakirail accueille Sortie de route, une exposition collective gratuite dans le 18e arrondissement de Paris. Cinq artistes y dévoilent les créations imaginées lors d’une résidence dans une ancienne caserne militaire. Le dernier jour, le public pourra même décider du destin de l’héroïne d’une aventure sonore participative.",
+   "source": "Sortir à Paris",
+   "url": "https://www.sortiraparis.com/arts-culture/exposition/articles/362721-une-exposition-gratuite-et-une-aventure-sonore-participative-dans-une-ancienne-friche-ferroviaire-a-paris",
+   "pub": "2026-12-31T12:56:39+01:00",
+   "sources": [
+    {
+     "name": "Sortir à Paris",
+     "url": "https://www.sortiraparis.com/arts-culture/exposition/articles/362721-une-exposition-gratuite-et-une-aventure-sonore-participative-dans-une-ancienne-friche-ferroviaire-a-paris"
+    }
+   ],
+   "order": 130
+  },
+  {
+   "id": "b-2026-12-31-921d3bb2",
+   "date": "2026-12-31",
+   "cat": "France",
+   "rub": "France",
+   "grp": "France",
+   "feed": "franceinfo-politique",
+   "kind": "breve",
+   "title": "\"La France est toujours plus forte lorsqu'elle croit en elle-même\" : Emmanuel Macron publie une vidéo rétrospective de l'année 2026",
+   "body": "Iran, Ukraine, visite du pape… Postée sur ses réseaux sociaux, cette vidéo est une opération de communication de l'Elysée en musique.",
+   "source": "franceinfo",
+   "url": "https://www.franceinfo.fr/politique/emmanuel-macron/la-france-est-toujours-plus-forte-lorsqu-elle-croit-en-elle-meme-emmanuel-macron-publie-une-video-retrospective-de-l-annee-2026-sur-ses-reseaux-sociaux_8351234.html#xtor=RSS-3-%5Bpolitique%5D",
+   "pub": "2026-12-31T12:41:51+01:00",
+   "sources": [
+    {
+     "name": "franceinfo",
+     "url": "https://www.franceinfo.fr/politique/emmanuel-macron/la-france-est-toujours-plus-forte-lorsqu-elle-croit-en-elle-meme-emmanuel-macron-publie-une-video-retrospective-de-l-annee-2026-sur-ses-reseaux-sociaux_8351234.html#xtor=RSS-3-%5Bpolitique%5D"
+    }
+   ],
+   "order": 132
+  },
+  {
    "id": "b-2026-12-31-514e67ae",
    "date": "2026-12-31",
    "cat": "Asie",
@@ -525,6 +609,132 @@
     }
    ],
    "order": 133
+  },
+  {
+   "id": "b-2026-12-31-7e745a2e",
+   "date": "2026-12-31",
+   "cat": "Paris",
+   "rub": "Paris",
+   "grp": "Paris",
+   "feed": "actu-paris",
+   "kind": "breve",
+   "title": "Réveillon du Nouvel An 2027 à Paris : découvrez le programme des festivités sur les Champs-Elysées",
+   "body": "Pour accueillir 2027, les Champs-Élysées s'illumineront ce jeudi 31 décembre avec un grand spectacle autour du thème « Paris infini ».",
+   "source": "actu.fr",
+   "url": "https://actu.fr/ile-de-france/paris_75056/reveillon-du-nouvel-an-2027-a-paris-decouvrez-le-programme-des-festivites-sur-les-champs-elysees_65237299.html",
+   "pub": "2026-12-31T12:42:01+01:00",
+   "sources": [
+    {
+     "name": "actu.fr",
+     "url": "https://actu.fr/ile-de-france/paris_75056/reveillon-du-nouvel-an-2027-a-paris-decouvrez-le-programme-des-festivites-sur-les-champs-elysees_65237299.html"
+    }
+   ],
+   "order": 134
+  },
+  {
+   "id": "b-2026-12-31-9100e8de",
+   "date": "2026-12-31",
+   "cat": "France",
+   "rub": "France",
+   "grp": "France",
+   "feed": "f24-france",
+   "kind": "breve",
+   "title": "Cyberattaque : le site de traitement des permis de conduire suspendu préventivement, annonce Nuñez",
+   "body": "Le site de traitement des demandes de permis de conduire a été suspendu mercredi soir préventivement à la suite d'une suspicion de cyberattaque, a annoncé jeudi Laurent Nuñez.",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/france/20261231-cyberattaque-le-site-de-traitement-des-permis-de-conduire-suspendu-pr%C3%A9ventivement-annonce-nu%C3%B1ez",
+   "pub": "2026-12-31T09:00:21+00:00",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/fr/france/20261231-cyberattaque-le-site-de-traitement-des-permis-de-conduire-suspendu-pr%C3%A9ventivement-annonce-nu%C3%B1ez"
+    }
+   ],
+   "order": 136
+  },
+  {
+   "id": "b-2026-12-31-3d452c12",
+   "date": "2026-12-31",
+   "cat": "Europe",
+   "rub": "Monde",
+   "grp": "Europe",
+   "feed": "f24-europe",
+   "kind": "breve",
+   "title": "En Bulgarie, la bataille pour les archives de la police secrète communiste",
+   "body": "En Bulgarie, quelques mois à peine après son élection en avril dernier, le gouvernement a déposé un projet de loi visant à fermer la Comdos, la Commission chargée de conserver les archives et de révéler les liens de citoyens bulgares avec l'ancienne police secrète communiste. Selon les autorités, cette commission n’est plus utile. Mais à Sofia, les cercles pro-européens s’inquiètent de cette décision et d’un possible resserrement du pays. Ils craignent que les crimes d’État soient oubliés et que la mémoire de cette période s’efface.",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/%C3%A9missions/billet-retour/20261231-en-bulgarie-la-bataille-pour-les-archives-de-la-police-secr%C3%A8te-communiste-comdos-radev",
+   "pub": "2026-12-31T10:50:57+00:00",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/fr/%C3%A9missions/billet-retour/20261231-en-bulgarie-la-bataille-pour-les-archives-de-la-police-secr%C3%A8te-communiste-comdos-radev"
+    }
+   ],
+   "order": 137
+  },
+  {
+   "id": "b-2026-12-31-985ec9d8",
+   "date": "2026-12-31",
+   "cat": "Monde",
+   "rub": "Monde",
+   "grp": "Monde",
+   "feed": "figaro-international",
+   "kind": "breve",
+   "title": "Moscou fait la promotion d’une « Russie sans frontières » avec des œuvres pillées pendant l’invasion de l’Ukraine",
+   "body": "Jusqu’à leur vol en 2022, le musée d’art régional de Kherson conservait deux tableaux aujourd’hui employés par le régime pour vanter la « culture artistique russe » dans des brochures.",
+   "source": "Le Figaro",
+   "url": "https://www.lefigaro.fr/culture/patrimoine/moscou-fait-la-promotion-d-une-russie-sans-frontieres-avec-des-oeuvres-pillees-pendant-l-invasion-de-l-ukraine-20261231",
+   "pub": "2026-12-31T11:15:11+01:00",
+   "sources": [
+    {
+     "name": "Le Figaro",
+     "url": "https://www.lefigaro.fr/culture/patrimoine/moscou-fait-la-promotion-d-une-russie-sans-frontieres-avec-des-oeuvres-pillees-pendant-l-invasion-de-l-ukraine-20261231"
+    }
+   ],
+   "order": 141
+  },
+  {
+   "id": "b-2026-12-31-90ba2153",
+   "date": "2026-12-31",
+   "cat": "Afrique",
+   "rub": "Monde",
+   "grp": "Afrique",
+   "feed": "lemonde-afrique",
+   "kind": "breve",
+   "title": "« C’est presque de l’esclavage à rebours » : enquête sur les expulsions de migrants en Afrique par l’administration Trump",
+   "body": "« Afrique, les expulsés de Trump » (1/4). En renvoyant des ressortissants étrangers vers des « pays tiers », Washington fabrique des clandestins d’Etat, privés de droits et dépouillés de leur identité. Objectif : décourager les candidats à l’immigration vers les Etats-Unis.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/afrique/article/2026/12/31/c-est-presque-de-l-esclavage-a-rebours-enquete-sur-les-expulsions-de-migrants-en-afrique-par-l-administration-trump_6826780_3212.html",
+   "pub": "2026-12-31T05:29:52+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/afrique/article/2026/12/31/c-est-presque-de-l-esclavage-a-rebours-enquete-sur-les-expulsions-de-migrants-en-afrique-par-l-administration-trump_6826780_3212.html"
+    }
+   ],
+   "order": 145
+  },
+  {
+   "id": "b-2026-12-31-3589ccd2",
+   "date": "2026-12-31",
+   "cat": "Amériques",
+   "rub": "Monde",
+   "grp": "Amériques",
+   "feed": "lemonde-ameriques",
+   "kind": "breve",
+   "title": "Cuba : tout comprendre à l’attaque américaine",
+   "body": "En bombardant l’île caribéenne, Donald Trump réaffirme sa volonté d’asseoir l’influence des Etats-Unis sur l’Amérique latine. Dans ce podcast, les journalistes du « Monde » Angeline Montoya et Nicolas Chapuis analysent la situation pour mieux comprendre les motivations du président américain.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/podcasts/article/2026/12/31/cuba-tout-comprendre-a-l-attaque-americaine_6826747_5463015.html",
+   "pub": "2026-12-31T05:00:03+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/podcasts/article/2026/12/31/cuba-tout-comprendre-a-l-attaque-americaine_6826747_5463015.html"
+    }
+   ],
+   "order": 149
   }
  ]
 }
