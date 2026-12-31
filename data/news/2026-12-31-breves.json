@@ -233,6 +233,27 @@
    "order": 110
   },
   {
+   "id": "b-2026-12-31-290a26f2",
+   "date": "2026-12-31",
+   "cat": "Sciences",
+   "rub": "Sciences",
+   "grp": "Sciences",
+   "feed": "lemonde-sciences",
+   "kind": "breve",
+   "title": "Le gui, ce pique-assiette avec lequel on fête le Jour de l’an",
+   "body": "« La vie cachée des plantes ». Les boules vertes ornées de perles blanches de ce porte-bonheur pompent la sève des arbres qu’elles parasitent, mais produisent leurs propres sucres, qu’elles ne partagent pas. Un mode de vie aussi fascinant qu’amoral.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/sciences/article/2026/12/31/le-gui-ce-pique-assiette-avec-lequel-on-fete-le-jour-de-l-an_6826958_1650684.html",
+   "pub": "2026-12-31T10:00:07+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/sciences/article/2026/12/31/le-gui-ce-pique-assiette-avec-lequel-on-fete-le-jour-de-l-an_6826958_1650684.html"
+    }
+   ],
+   "order": 111
+  },
+  {
    "id": "b-2026-12-31-35eafe67",
    "date": "2026-12-31",
    "cat": "France",
