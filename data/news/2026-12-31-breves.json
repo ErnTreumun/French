@@ -65,6 +65,27 @@
    "order": 102
   },
   {
+   "id": "b-2026-12-31-0cbc865b",
+   "date": "2026-12-31",
+   "cat": "Sciences",
+   "rub": "Sciences",
+   "grp": "Sciences",
+   "feed": "lemonde-sciences",
+   "kind": "breve",
+   "title": "Les 10 billets du blog « Réalités Biomédicales » les plus lus de 2026",
+   "body": "Dans ce « top 10 » : un parasite de serpent découvert lors d’une opération, une dent retrouvée dans une paupière, un patient parlant une langue étrangère au réveil d’une anesthésie générale, du Coca-Cola pour dissoudre un fécalome géant. Décidément, la médecine n’en finit pas de nous surprendre !",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/realites-biomedicales/article/2026/12/31/les-10-billets-du-blog-realites-biomedicales-les-plus-lus-de-2026_6826950_6579630.html",
+   "pub": "2026-12-31T07:30:10+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/realites-biomedicales/article/2026/12/31/les-10-billets-du-blog-realites-biomedicales-les-plus-lus-de-2026_6826950_6579630.html"
+    }
+   ],
+   "order": 103
+  },
+  {
    "id": "b-2026-12-31-41c67b0a",
    "date": "2026-12-31",
    "cat": "France",
@@ -126,6 +147,27 @@
     }
    ],
    "order": 106
+  },
+  {
+   "id": "b-2026-12-31-286d373a",
+   "date": "2026-12-31",
+   "cat": "Sciences",
+   "rub": "Sciences",
+   "grp": "Sciences",
+   "feed": "lemonde-sciences",
+   "kind": "breve",
+   "title": "« La belle aventure » du bathyscaphe, ce sous-marin qui fut le premier explorateur des abysses, bientôt restauré à Toulon",
+   "body": "Le « FNRS-III », fleuron des missions sous-marines françaises du milieu du XXᵉ siècle, qui rouille aujourd’hui dans la cité du Var, va faire peau neuve d’ici au printemps 2027. Retour sur l’histoire de cette invention qui a permis aux hommes, dont le naturaliste Théodore Monod ou le commandant Cousteau, de découvrir, pour la première fois, la vie à plus de 4 000 mètres de profondeur.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/sciences/article/2026/12/31/la-belle-aventure-du-bathyscaphe-ce-sous-marin-qui-fut-le-premier-explorateur-des-abysses-bientot-restaure-a-toulon_6826945_1650684.html",
+   "pub": "2026-12-31T06:30:04+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/sciences/article/2026/12/31/la-belle-aventure-du-bathyscaphe-ce-sous-marin-qui-fut-le-premier-explorateur-des-abysses-bientot-restaure-a-toulon_6826945_1650684.html"
+    }
+   ],
+   "order": 107
   },
   {
    "id": "b-2026-12-31-3d97dbce",
@@ -233,6 +275,48 @@
    "order": 113
   },
   {
+   "id": "b-2026-12-31-ce899917",
+   "date": "2026-12-31",
+   "cat": "Agenda",
+   "rub": "Paris",
+   "grp": "Agenda",
+   "feed": "sortiraparis",
+   "kind": "breve",
+   "title": "Réveillon du Nouvel An 2027 : les stations de métro fermées aux abords des Champs-Élysées à Paris",
+   "body": "Les Champs-Élysées restent le spot incontournable pour fêter le Nouvel An 2027 à Paris, avec son traditionnel feu d'artifice ! Si certains transports restent ouverts toute la nuit, plusieurs stations ne seront pas desservies ce 31 décembre dans l'après-midi et en soirée, par \"mesures de sécurité\", indique la RATP. Découvrez la liste de ces stations de métro fermées aux abords des Champs-Élysées ce jeudi.",
+   "source": "Sortir à Paris",
+   "url": "https://www.sortiraparis.com/actualites/a-paris/articles/287418-reveillon-du-nouvel-an-2027-les-stations-de-metro-fermees-aux-abords-des-champs-elysees-a-paris",
+   "pub": "2026-12-31T07:01:03+01:00",
+   "sources": [
+    {
+     "name": "Sortir à Paris",
+     "url": "https://www.sortiraparis.com/actualites/a-paris/articles/287418-reveillon-du-nouvel-an-2027-les-stations-de-metro-fermees-aux-abords-des-champs-elysees-a-paris"
+    }
+   ],
+   "order": 114
+  },
+  {
+   "id": "b-2026-12-31-c170a7dd",
+   "date": "2026-12-31",
+   "cat": "France",
+   "rub": "France",
+   "grp": "France",
+   "feed": "lemonde-politique",
+   "kind": "breve",
+   "title": "Le budget 2027 publié au « Journal officiel », au lendemain de la décision du Conseil constitutionnel",
+   "body": "En 2024 et 2025, faute de budget voté à temps, le Parlement avait dû adopter en fin d’année une loi spéciale, et les lois de finances n’avaient été promulguées qu’en février 2025 et 2026.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/politique/article/2026/12/31/le-budget-2027-publie-au-journal-officiel-une-premiere-a-cette-date-depuis-deux-ans_6826951_823448.html",
+   "pub": "2026-12-31T07:31:01+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/politique/article/2026/12/31/le-budget-2027-publie-au-journal-officiel-une-premiere-a-cette-date-depuis-deux-ans_6826951_823448.html"
+    }
+   ],
+   "order": 116
+  },
+  {
    "id": "b-2026-12-31-57685cc0",
    "date": "2026-12-31",
    "cat": "Europe",
@@ -252,6 +336,174 @@
     }
    ],
    "order": 117
+  },
+  {
+   "id": "b-2026-12-31-a909275e",
+   "date": "2026-12-31",
+   "cat": "Paris",
+   "rub": "Paris",
+   "grp": "Paris",
+   "feed": "20minutes-paris",
+   "kind": "breve",
+   "title": "Nouvel An 2027 : Métro et RER gratuits, quelles lignes ouvertes toute la nuit ?",
+   "body": "Même si des fermetures sont mises en place autour des Champs-Élysées afin d’assurer la sécurité des festivités, de nombreuses lignes fonctionneront toute la nuit gratuitement. Faisons le point",
+   "source": "20 Minutes",
+   "url": "https://www.20minutes.fr/paris/4272695-20261230-nouvel-an-2027-metro-rer-gratuits-lignes-ouvertes-toute-nuit?at_medium=display&at_campaign=149",
+   "pub": "2026-12-30T15:11:47+00:00",
+   "sources": [
+    {
+     "name": "20 Minutes",
+     "url": "https://www.20minutes.fr/paris/4272695-20261230-nouvel-an-2027-metro-rer-gratuits-lignes-ouvertes-toute-nuit?at_medium=display&at_campaign=149"
+    }
+   ],
+   "order": 118
+  },
+  {
+   "id": "b-2026-12-31-a48410b6",
+   "date": "2026-12-31",
+   "cat": "France",
+   "rub": "France",
+   "grp": "France",
+   "feed": "franceinfo-politique",
+   "kind": "breve",
+   "title": "\"Dix ans après, on se pose toujours la question de la doctrine\" : le macronisme pourra-t-il survivre au départ d'Emmanuel Macron de l'Elysée ?",
+   "body": "Emmanuel Macron présente pour la dernière fois ses vœux aux Français, jeudi. Dans quelques mois, il devra céder sa place après dix années au pouvoir. Son héritage doctrinal perdurera-t-il ? Sera-t-il incarné par d'autres que lui après son départ ? Rien n'est moins sûr.",
+   "source": "franceinfo",
+   "url": "https://www.franceinfo.fr/politique/emmanuel-macron/dix-ans-apres-on-se-pose-toujours-la-question-de-la-doctrine-le-macronisme-pourra-t-il-survivre-au-depart-d-emmanuel-macron-de-l-elysee_8333166.html#xtor=RSS-3-%5Bpolitique%5D",
+   "pub": "2026-12-31T07:04:48+01:00",
+   "sources": [
+    {
+     "name": "franceinfo",
+     "url": "https://www.franceinfo.fr/politique/emmanuel-macron/dix-ans-apres-on-se-pose-toujours-la-question-de-la-doctrine-le-macronisme-pourra-t-il-survivre-au-depart-d-emmanuel-macron-de-l-elysee_8333166.html#xtor=RSS-3-%5Bpolitique%5D"
+    }
+   ],
+   "order": 120
+  },
+  {
+   "id": "b-2026-12-31-3880375b",
+   "date": "2026-12-31",
+   "cat": "Afrique",
+   "rub": "Monde",
+   "grp": "Afrique",
+   "feed": "f24-afrique",
+   "kind": "breve",
+   "title": "Soudan : une attaque de drones vise Gedaref, un caméraman d'Al Jazeera tué",
+   "body": "Un hôtel de Gedaref, dans l'est du Soudan près de la frontière éthiopienne, a été touché par des frappes de drones jeudi. La chaîne Al Jazeera rapporte qu'un de ses caméramans, Al-Tayeb Hassan, a été tué dans l'attaque.",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/afrique/20261231-soudan-cameraman-al-jazeera-tue-dans-attaque-de-drones-gedaref-ethiopie-guerre-frontiere",
+   "pub": "2026-12-31T01:28:07+00:00",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/fr/afrique/20261231-soudan-cameraman-al-jazeera-tue-dans-attaque-de-drones-gedaref-ethiopie-guerre-frontiere"
+    }
+   ],
+   "order": 121
+  },
+  {
+   "id": "b-2026-12-31-7634d474",
+   "date": "2026-12-31",
+   "cat": "Agenda",
+   "rub": "Paris",
+   "grp": "Agenda",
+   "feed": "qfap",
+   "kind": "breve",
+   "title": "Jocelyn Mienniel & la French Connection",
+   "body": "Le mercredi 06 janvier 2027 · de 21h00 à 00h00 · La Gare, Paris 19e · gratuit. jazz",
+   "source": "Que faire à Paris",
+   "url": "https://www.paris.fr/evenements/jocelyn-mienniel-la-french-connection-130081",
+   "pub": "",
+   "sources": [
+    {
+     "name": "Que faire à Paris",
+     "url": "https://www.paris.fr/evenements/jocelyn-mienniel-la-french-connection-130081"
+    }
+   ],
+   "order": 122
+  },
+  {
+   "id": "b-2026-12-31-d69784e2",
+   "date": "2026-12-31",
+   "cat": "France",
+   "rub": "France",
+   "grp": "France",
+   "feed": "f24-france",
+   "kind": "breve",
+   "title": "Pour ses derniers vœux du Nouvel an, Macron attendu sur les \"grands défis\" à venir",
+   "body": "Emmanuel Macron prononcera jeudi soir ses derniers vœux du Nouvel an avant la fin de son mandat. Selon un proche du président français, il devrait évoquer les \"grands défis\" des années à venir, à quelques mois de la présidentielle, sans préciser le rôle qu'il entend y jouer. Suivez son allocution en direct à 20 h sur France 24.",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/france/20261231-pour-ses-derniers-v%C5%93ux-du-nouvel-an-macron-attendu-sur-les-grands-d%C3%A9fis-%C3%A0-venir",
+   "pub": "2026-12-31T01:20:17+00:00",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/fr/france/20261231-pour-ses-derniers-v%C5%93ux-du-nouvel-an-macron-attendu-sur-les-grands-d%C3%A9fis-%C3%A0-venir"
+    }
+   ],
+   "order": 124
+  },
+  {
+   "id": "b-2026-12-31-dac4e5f0",
+   "date": "2026-12-31",
+   "cat": "Amériques",
+   "rub": "Monde",
+   "grp": "Amériques",
+   "feed": "f24-ameriques",
+   "kind": "breve",
+   "title": "Premiers pas vers une réouverture des vols entre les États-Unis et Cuba",
+   "body": "\"Beaucoup d'incertitudes persistent pour les personnes qui veulent se rendre à Cuba\", constate Pierrick Leurent, correspondant pour France 24 à Miami. Il constate des signes annonciateurs d'une amélioration de la situation aérienne : une reprise des vols charter et les premiers vols américains qui ont survolé la partie ouest de l'espace aérien cubain. \"Mais des milliers de personnes restent coincées à Cuba.\"",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/vid%C3%A9o/20261231-premiers-pas-vers-une-r%C3%A9ouverture-des-vols-entre-les-%C3%A9tats-unis-et-cuba",
+   "pub": "2026-12-31T00:29:31+00:00",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20261231-premiers-pas-vers-une-r%C3%A9ouverture-des-vols-entre-les-%C3%A9tats-unis-et-cuba"
+    }
+   ],
+   "order": 125
+  },
+  {
+   "id": "b-2026-12-31-c9e1f47f",
+   "date": "2026-12-31",
+   "cat": "Monde",
+   "rub": "Monde",
+   "grp": "Monde",
+   "feed": "franceinfo-monde",
+   "kind": "breve",
+   "title": "Un séisme de magnitude 6 s'est produit au large de Java, en Indonésie",
+   "body": "Le tremblement de terre a endommagé plusieurs bureaux gouvernementaux dans les localités les plus proches de l'épicentre mais aucune victime n'a été signalée, a indiqué l'agence locale de gestion des catastrophes.",
+   "source": "franceinfo",
+   "url": "https://www.franceinfo.fr/environnement/catastrophes-naturelles/seismes/un-seisme-de-magnitude-6-s-est-produit-au-large-de-java-en-indonesie_8350994.html#xtor=RSS-3-%5Bmonde%5D",
+   "pub": "2026-12-31T08:37:13+01:00",
+   "sources": [
+    {
+     "name": "franceinfo",
+     "url": "https://www.franceinfo.fr/environnement/catastrophes-naturelles/seismes/un-seisme-de-magnitude-6-s-est-produit-au-large-de-java-en-indonesie_8350994.html#xtor=RSS-3-%5Bmonde%5D"
+    }
+   ],
+   "order": 129
+  },
+  {
+   "id": "b-2026-12-31-514e67ae",
+   "date": "2026-12-31",
+   "cat": "Asie",
+   "rub": "Monde",
+   "grp": "Asie",
+   "feed": "lemonde-asie",
+   "kind": "breve",
+   "title": "Bangladesh : après le retour avorté de l’ancienne dirigeante Sheikh Hasina, Dacca tente de reprendre la main",
+   "body": "La tentative de l’ex-première ministre de franchir la frontière pour rentrer au Bangladesh, soutenue par l’Inde, a provoqué une nouvelle crise diplomatique entre les deux Etats. Alors que le gouvernement de Tarique Rahman dénonce l’ingérence de New Delhi, le premier ministre cherche à rétablir l’ordre dans son pays.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/international/article/2026/12/30/bangladesh-apres-le-retour-avorte-de-l-ancienne-dirigeante-sheikh-hasina-dacca-tente-de-reprendre-la-main_6826618_3210.html",
+   "pub": "2026-12-30T17:46:02+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/international/article/2026/12/30/bangladesh-apres-le-retour-avorte-de-l-ancienne-dirigeante-sheikh-hasina-dacca-tente-de-reprendre-la-main_6826618_3210.html"
+    }
+   ],
+   "order": 133
   }
  ]
 }
