@@ -86,6 +86,27 @@
    "order": 103
   },
   {
+   "id": "b-2026-12-31-df55162c",
+   "date": "2026-12-31",
+   "cat": "Idées",
+   "rub": "Idées",
+   "grp": "Idées",
+   "feed": "conversation",
+   "kind": "breve",
+   "title": "Seconde main, amis, houmous et lettre au député : quatre résolutions réalistes et bonnes pour le climat",
+   "body": "Quatre résolutions climatiques qui peuvent tenir toute l’année, et trois qui échouent presque à coup sûr : le secret n’est pas d’être plus vertueux, mais plus stratégique.",
+   "source": "The Conversation",
+   "url": "https://theconversation.com/seconde-main-amis-houmous-et-lettre-au-depute-quatre-resolutions-realistes-et-bonnes-pour-le-climat-299683",
+   "pub": "2026-12-31T10:20:38+00:00",
+   "sources": [
+    {
+     "name": "The Conversation",
+     "url": "https://theconversation.com/seconde-main-amis-houmous-et-lettre-au-depute-quatre-resolutions-realistes-et-bonnes-pour-le-climat-299683"
+    }
+   ],
+   "order": 104
+  },
+  {
    "id": "b-2026-12-31-41c67b0a",
    "date": "2026-12-31",
    "cat": "France",
@@ -104,7 +125,7 @@
      "url": "https://www.franceinfo.fr/economie/emploi/chomage/la-loi-anti-fraude-concernant-les-allocations-chomage-entre-en-vigueur_8350577.html#xtor=RSS-3-%5Bpolitique%5D"
     }
    ],
-   "order": 104
+   "order": 105
   },
   {
    "id": "b-2026-12-31-f9a5e412",
@@ -125,7 +146,7 @@
      "url": "https://www.lemonde.fr/afrique/article/2026/12/30/en-cote-d-ivoire-la-filiere-cacao-sommee-de-s-adapter-aux-normes-europeennes-contre-la-deforestation_6826571_3212.html"
     }
    ],
-   "order": 105
+   "order": 106
   },
   {
    "id": "b-2026-12-31-9f9144ac",
@@ -146,7 +167,7 @@
      "url": "https://www.paris.fr/evenements/nouveaute-baby-visite-au-musee-bourdelle-35898"
     }
    ],
-   "order": 106
+   "order": 107
   },
   {
    "id": "b-2026-12-31-286d373a",
@@ -167,7 +188,28 @@
      "url": "https://www.lemonde.fr/sciences/article/2026/12/31/la-belle-aventure-du-bathyscaphe-ce-sous-marin-qui-fut-le-premier-explorateur-des-abysses-bientot-restaure-a-toulon_6826945_1650684.html"
     }
    ],
-   "order": 107
+   "order": 108
+  },
+  {
+   "id": "b-2026-12-31-c94ca304",
+   "date": "2026-12-31",
+   "cat": "Idées",
+   "rub": "Idées",
+   "grp": "Idées",
+   "feed": "conversation",
+   "kind": "breve",
+   "title": "Dans les salles de sport, la qualité de l’air n’est pas toujours bonne, mais des solutions existent",
+   "body": "L’Agence de la transition écologique (Ademe) a mené deux études sur la qualité de l’air dans les salles de sport municipales. Elle en tire plusieurs constats et des voies d’amélioration.",
+   "source": "The Conversation",
+   "url": "https://theconversation.com/dans-les-salles-de-sport-la-qualite-de-lair-nest-pas-toujours-bonne-mais-des-solutions-existent-295193",
+   "pub": "2026-12-31T09:13:30+00:00",
+   "sources": [
+    {
+     "name": "The Conversation",
+     "url": "https://theconversation.com/dans-les-salles-de-sport-la-qualite-de-lair-nest-pas-toujours-bonne-mais-des-solutions-existent-295193"
+    }
+   ],
+   "order": 109
   },
   {
    "id": "b-2026-12-31-3d97dbce",
@@ -188,7 +230,7 @@
      "url": "https://www.france24.com/fr/%C3%A9missions/les-cl%C3%A9s-de-l-info/20261230-cyberattaques-la-france-%C3%A0-la-merci-des-pirates"
     }
    ],
-   "order": 108
+   "order": 110
   },
   {
    "id": "b-2026-12-31-5f560ff9",
@@ -209,7 +251,7 @@
      "url": "https://www.lemonde.fr/international/article/2026/12/30/l-armenie-choisit-un-groupe-francais-pour-concevoir-la-trump-route-un-couloir-commercial-prevu-pour-contourner-la-russie-et-l-iran_6826580_3210.html"
     }
    ],
-   "order": 109
+   "order": 111
   },
   {
    "id": "b-2026-12-31-491c5149",
@@ -230,7 +272,7 @@
      "url": "https://france3-regions.franceinfo.fr/paris-ile-de-france/hauts-de-seine/trois-terrains-de-football-qu-on-mettrait-l-un-a-cote-de-l-autre-le-futur-data-center-pour-l-ia-a-meudon-suscite-la-controverse-3473180.html"
     }
    ],
-   "order": 110
+   "order": 112
   },
   {
    "id": "b-2026-12-31-290a26f2",
@@ -251,7 +293,28 @@
      "url": "https://www.lemonde.fr/sciences/article/2026/12/31/le-gui-ce-pique-assiette-avec-lequel-on-fete-le-jour-de-l-an_6826958_1650684.html"
     }
    ],
-   "order": 111
+   "order": 113
+  },
+  {
+   "id": "b-2026-12-31-e0a502bb",
+   "date": "2026-12-31",
+   "cat": "Idées",
+   "rub": "Idées",
+   "grp": "Idées",
+   "feed": "conversation",
+   "kind": "breve",
+   "title": "Les bébés humains apprennent (toujours) mieux le langage que les modèles d’IA",
+   "body": "Un modèle d’IA ordinaire doit entendre 50 000 fois plus de mots pour apprendre une langue qu’un bébé.",
+   "source": "The Conversation",
+   "url": "https://theconversation.com/les-bebes-humains-apprennent-toujours-mieux-le-langage-que-les-modeles-dia-298906",
+   "pub": "2026-12-30T15:18:33+00:00",
+   "sources": [
+    {
+     "name": "The Conversation",
+     "url": "https://theconversation.com/les-bebes-humains-apprennent-toujours-mieux-le-langage-que-les-modeles-dia-298906"
+    }
+   ],
+   "order": 114
   },
   {
    "id": "b-2026-12-31-35eafe67",
@@ -272,7 +335,7 @@
      "url": "https://www.lefigaro.fr/politique/emmanuel-macron-une-decennie-de-voeux-televises-au-rythme-d-une-presidence-chaotique-20261230"
     }
    ],
-   "order": 112
+   "order": 115
   },
   {
    "id": "b-2026-12-31-6a39caf5",
@@ -293,7 +356,7 @@
      "url": "https://www.lemonde.fr/pixels/article/2026/12/30/you-can-see-everything-pourquoi-elizabeth-holmes-a-ete-reconnue-coupable-de-fraudes-avec-theranos_6826568_4408996.html"
     }
    ],
-   "order": 113
+   "order": 116
   },
   {
    "id": "b-2026-12-31-ce899917",
@@ -314,7 +377,28 @@
      "url": "https://www.sortiraparis.com/actualites/a-paris/articles/287418-reveillon-du-nouvel-an-2027-les-stations-de-metro-fermees-aux-abords-des-champs-elysees-a-paris"
     }
    ],
-   "order": 114
+   "order": 117
+  },
+  {
+   "id": "b-2026-12-31-2cbb96d4",
+   "date": "2026-12-31",
+   "cat": "Idées",
+   "rub": "Idées",
+   "grp": "Idées",
+   "feed": "conversation",
+   "kind": "breve",
+   "title": "Les aurores boréales de la planète Mercure… en rayons X",
+   "body": "En cette saison de guirlandes et d’illuminations, Mercure offre un spectacle lumineux d’un genre particulier, invisible à nos yeux.",
+   "source": "The Conversation",
+   "url": "https://theconversation.com/les-aurores-boreales-de-la-planete-mercure-en-rayons-x-298794",
+   "pub": "2026-12-30T15:16:40+00:00",
+   "sources": [
+    {
+     "name": "The Conversation",
+     "url": "https://theconversation.com/les-aurores-boreales-de-la-planete-mercure-en-rayons-x-298794"
+    }
+   ],
+   "order": 119
   },
   {
    "id": "b-2026-12-31-c170a7dd",
@@ -335,7 +419,7 @@
      "url": "https://www.lemonde.fr/politique/article/2026/12/31/le-budget-2027-publie-au-journal-officiel-une-premiere-a-cette-date-depuis-deux-ans_6826951_823448.html"
     }
    ],
-   "order": 116
+   "order": 120
   },
   {
    "id": "b-2026-12-31-57685cc0",
@@ -356,7 +440,7 @@
      "url": "https://www.france24.com/fr/europe/20261230-allemagne-apr%C3%A8s-effondrement-immeuble-mandat-arr%C3%AAt-%C3%A9mis-contre-r%C3%A9sident"
     }
    ],
-   "order": 117
+   "order": 121
   },
   {
    "id": "b-2026-12-31-a909275e",
@@ -377,7 +461,7 @@
      "url": "https://www.20minutes.fr/paris/4272695-20261230-nouvel-an-2027-metro-rer-gratuits-lignes-ouvertes-toute-nuit?at_medium=display&at_campaign=149"
     }
    ],
-   "order": 118
+   "order": 122
   },
   {
    "id": "b-2026-12-31-a48410b6",
@@ -398,7 +482,7 @@
      "url": "https://www.franceinfo.fr/politique/emmanuel-macron/dix-ans-apres-on-se-pose-toujours-la-question-de-la-doctrine-le-macronisme-pourra-t-il-survivre-au-depart-d-emmanuel-macron-de-l-elysee_8333166.html#xtor=RSS-3-%5Bpolitique%5D"
     }
    ],
-   "order": 120
+   "order": 125
   },
   {
    "id": "b-2026-12-31-3880375b",
@@ -419,7 +503,7 @@
      "url": "https://www.france24.com/fr/afrique/20261231-soudan-cameraman-al-jazeera-tue-dans-attaque-de-drones-gedaref-ethiopie-guerre-frontiere"
     }
    ],
-   "order": 121
+   "order": 126
   },
   {
    "id": "b-2026-12-31-7634d474",
@@ -440,7 +524,7 @@
      "url": "https://www.paris.fr/evenements/jocelyn-mienniel-la-french-connection-130081"
     }
    ],
-   "order": 122
+   "order": 127
   },
   {
    "id": "b-2026-12-31-d69784e2",
@@ -461,7 +545,7 @@
      "url": "https://www.france24.com/fr/france/20261231-pour-ses-derniers-v%C5%93ux-du-nouvel-an-macron-attendu-sur-les-grands-d%C3%A9fis-%C3%A0-venir"
     }
    ],
-   "order": 124
+   "order": 130
   },
   {
    "id": "b-2026-12-31-dac4e5f0",
@@ -482,7 +566,7 @@
      "url": "https://www.france24.com/fr/vid%C3%A9o/20261231-premiers-pas-vers-une-r%C3%A9ouverture-des-vols-entre-les-%C3%A9tats-unis-et-cuba"
     }
    ],
-   "order": 125
+   "order": 131
   },
   {
    "id": "b-2026-12-31-39e89b93",
@@ -503,7 +587,7 @@
      "url": "https://www.leparisien.fr/paris-75/reveillon-du-nouvel-an-10-500-agents-mobilises-a-paris-et-en-petite-couronne-31-12-2026-KZO5OQCZMBDXZN6GRDLL2EJZIA.php"
     }
    ],
-   "order": 126
+   "order": 132
   },
   {
    "id": "b-2026-12-31-ed59ada8",
@@ -524,7 +608,7 @@
      "url": "https://www.lemonde.fr/idees/article/2026/12/31/mouvement-etudiant-le-gouvernement-opere-pour-que-les-universites-recourent-de-maniere-systematique-a-la-police_6826977_3232.html"
     }
    ],
-   "order": 128
+   "order": 135
   },
   {
    "id": "b-2026-12-31-c9e1f47f",
@@ -545,7 +629,7 @@
      "url": "https://www.franceinfo.fr/environnement/catastrophes-naturelles/seismes/un-seisme-de-magnitude-6-s-est-produit-au-large-de-java-en-indonesie_8350994.html#xtor=RSS-3-%5Bmonde%5D"
     }
    ],
-   "order": 129
+   "order": 136
   },
   {
    "id": "b-2026-12-31-51f09188",
@@ -566,7 +650,7 @@
      "url": "https://www.sortiraparis.com/arts-culture/exposition/articles/362721-une-exposition-gratuite-et-une-aventure-sonore-participative-dans-une-ancienne-friche-ferroviaire-a-paris"
     }
    ],
-   "order": 130
+   "order": 137
   },
   {
    "id": "b-2026-12-31-921d3bb2",
@@ -587,7 +671,7 @@
      "url": "https://www.franceinfo.fr/politique/emmanuel-macron/la-france-est-toujours-plus-forte-lorsqu-elle-croit-en-elle-meme-emmanuel-macron-publie-une-video-retrospective-de-l-annee-2026-sur-ses-reseaux-sociaux_8351234.html#xtor=RSS-3-%5Bpolitique%5D"
     }
    ],
-   "order": 132
+   "order": 140
   },
   {
    "id": "b-2026-12-31-514e67ae",
@@ -608,7 +692,7 @@
      "url": "https://www.lemonde.fr/international/article/2026/12/30/bangladesh-apres-le-retour-avorte-de-l-ancienne-dirigeante-sheikh-hasina-dacca-tente-de-reprendre-la-main_6826618_3210.html"
     }
    ],
-   "order": 133
+   "order": 141
   },
   {
    "id": "b-2026-12-31-7e745a2e",
@@ -629,7 +713,7 @@
      "url": "https://actu.fr/ile-de-france/paris_75056/reveillon-du-nouvel-an-2027-a-paris-decouvrez-le-programme-des-festivites-sur-les-champs-elysees_65237299.html"
     }
    ],
-   "order": 134
+   "order": 142
   },
   {
    "id": "b-2026-12-31-9100e8de",
@@ -650,7 +734,7 @@
      "url": "https://www.france24.com/fr/france/20261231-cyberattaque-le-site-de-traitement-des-permis-de-conduire-suspendu-pr%C3%A9ventivement-annonce-nu%C3%B1ez"
     }
    ],
-   "order": 136
+   "order": 145
   },
   {
    "id": "b-2026-12-31-3d452c12",
@@ -671,7 +755,7 @@
      "url": "https://www.france24.com/fr/%C3%A9missions/billet-retour/20261231-en-bulgarie-la-bataille-pour-les-archives-de-la-police-secr%C3%A8te-communiste-comdos-radev"
     }
    ],
-   "order": 137
+   "order": 146
   },
   {
    "id": "b-2026-12-31-985ec9d8",
@@ -692,7 +776,7 @@
      "url": "https://www.lefigaro.fr/culture/patrimoine/moscou-fait-la-promotion-d-une-russie-sans-frontieres-avec-des-oeuvres-pillees-pendant-l-invasion-de-l-ukraine-20261231"
     }
    ],
-   "order": 141
+   "order": 151
   },
   {
    "id": "b-2026-12-31-90ba2153",
@@ -713,7 +797,7 @@
      "url": "https://www.lemonde.fr/afrique/article/2026/12/31/c-est-presque-de-l-esclavage-a-rebours-enquete-sur-les-expulsions-de-migrants-en-afrique-par-l-administration-trump_6826780_3212.html"
     }
    ],
-   "order": 145
+   "order": 156
   },
   {
    "id": "b-2026-12-31-3589ccd2",
@@ -734,7 +818,7 @@
      "url": "https://www.lemonde.fr/podcasts/article/2026/12/31/cuba-tout-comprendre-a-l-attaque-americaine_6826747_5463015.html"
     }
    ],
-   "order": 149
+   "order": 161
   }
  ]
 }
