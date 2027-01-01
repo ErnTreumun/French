@@ -233,6 +233,27 @@
    "order": 112
   },
   {
+   "id": "b-2027-01-01-8885198e",
+   "date": "2027-01-01",
+   "cat": "Idées",
+   "rub": "Idées",
+   "grp": "Idées",
+   "feed": "conversation",
+   "kind": "breve",
+   "title": "Vivons-nous vraiment la « Grande accélération » des activités humaines ?",
+   "body": "La période ouverte en 1950 est souvent décrite comme une « Grande Accélération ». Pourtant, dans de nombreux domaines, la croissance a ralenti.",
+   "source": "The Conversation",
+   "url": "https://theconversation.com/vivons-nous-vraiment-la-grande-acceleration-des-activites-humaines-297590",
+   "pub": "2026-12-30T15:14:55+00:00",
+   "sources": [
+    {
+     "name": "The Conversation",
+     "url": "https://theconversation.com/vivons-nous-vraiment-la-grande-acceleration-des-activites-humaines-297590"
+    }
+   ],
+   "order": 114
+  },
+  {
    "id": "b-2027-01-01-b2b0e4c6",
    "date": "2027-01-01",
    "cat": "France",
@@ -275,6 +296,48 @@
    "order": 116
   },
   {
+   "id": "b-2027-01-01-7982cee4",
+   "date": "2027-01-01",
+   "cat": "Agenda",
+   "rub": "Paris",
+   "grp": "Agenda",
+   "feed": "sortiraparis",
+   "kind": "breve",
+   "title": "1er janvier 2027 : quels magasins et centres commerciaux sont ouverts aujourd'hui à Paris et en Île-de-France ?",
+   "body": "Où faire du shopping ce vendredi 1er janvier 2027, jour de l'An ? Si la plupart des commerces gardent rideau baissé aujourd'hui à Paris et en Île-de-France, quelques adresses restent accessibles. Retrouvez la liste des ouvertures, fermetures et horaires de ce jour férié.",
+   "source": "Sortir à Paris",
+   "url": "https://www.sortiraparis.com/actualites/noel-et-fetes/articles/267870-1er-janvier-2027-quels-magasins-et-centres-commerciaux-sont-ouverts-aujourd-hui-a-paris-et-en-ile-de-france",
+   "pub": "2027-01-01T07:55:05+01:00",
+   "sources": [
+    {
+     "name": "Sortir à Paris",
+     "url": "https://www.sortiraparis.com/actualites/noel-et-fetes/articles/267870-1er-janvier-2027-quels-magasins-et-centres-commerciaux-sont-ouverts-aujourd-hui-a-paris-et-en-ile-de-france"
+    }
+   ],
+   "order": 117
+  },
+  {
+   "id": "b-2027-01-01-00923c4e",
+   "date": "2027-01-01",
+   "cat": "France",
+   "rub": "France",
+   "grp": "France",
+   "feed": "lemonde-politique",
+   "kind": "breve",
+   "title": "Pour lutter contre la fraude fiscale, Bercy ouvre sa « cellule de dégrisement » pour les contribuables repentis",
+   "body": "A partir du 1ᵉʳ janvier, un dispositif exceptionnel va permettre aux contribuables en situation irrégulière de déclarer leurs actifs cachés, notamment en cryptomonnaie. Le gouvernement espère récupérer 1 milliard d’euros en un an.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/politique/article/2027/01/01/pour-lutter-contre-la-fraude-fiscale-bercy-ouvre-sa-cellule-de-degrisement-pour-les-contribuables-repentis_6827178_823448.html",
+   "pub": "2027-01-01T05:00:08+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/politique/article/2027/01/01/pour-lutter-contre-la-fraude-fiscale-bercy-ouvre-sa-cellule-de-degrisement-pour-les-contribuables-repentis_6827178_823448.html"
+    }
+   ],
+   "order": 120
+  },
+  {
    "id": "b-2027-01-01-3255d3a9",
    "date": "2027-01-01",
    "cat": "Europe",
@@ -294,6 +357,174 @@
     }
    ],
    "order": 121
+  },
+  {
+   "id": "b-2027-01-01-0e777af6",
+   "date": "2027-01-01",
+   "cat": "Paris",
+   "rub": "Paris",
+   "grp": "Paris",
+   "feed": "20minutes-paris",
+   "kind": "breve",
+   "title": "Ce que l’on sait de la terrible déflagration dans l’Oise lors du Nouvel An",
+   "body": "Plus de vingt personnes ont été blessées, dont six grièvement, au moment où un feu de joie était allumé pour le Nouvel An à Montataire, près de Creil",
+   "source": "20 Minutes",
+   "url": "https://www.20minutes.fr/faits_divers/4273003-20270101-sait-terrible-deflagration-oise-lors-nouvel-an?at_medium=display&at_campaign=149",
+   "pub": "2027-01-01T06:57:38+00:00",
+   "sources": [
+    {
+     "name": "20 Minutes",
+     "url": "https://www.20minutes.fr/faits_divers/4273003-20270101-sait-terrible-deflagration-oise-lors-nouvel-an?at_medium=display&at_campaign=149"
+    }
+   ],
+   "order": 122
+  },
+  {
+   "id": "b-2027-01-01-02e9f33f",
+   "date": "2027-01-01",
+   "cat": "France",
+   "rub": "France",
+   "grp": "France",
+   "feed": "franceinfo-politique",
+   "kind": "breve",
+   "title": "Sébastien Lecornu présidera une cellule interministérielle de crise sur les cyberattaques lundi matin",
+   "body": "Le Premier ministre a également annoncé jeudi avoir demandé à l'Agence nationale de la sécurité des systèmes d'information de réévaluer \"dans les meilleurs délais\", \"son appréciation\" sur la sécurité du vote électronique avant la présidentielle et les législatives.",
+   "source": "franceinfo",
+   "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/sebastien-lecornu-presidera-une-cellule-interministerielle-de-crise-sur-les-cyberattaques-lundi-matin_8352227.html#xtor=RSS-3-%5Bpolitique%5D",
+   "pub": "2027-01-01T07:51:04+01:00",
+   "sources": [
+    {
+     "name": "franceinfo",
+     "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/sebastien-lecornu-presidera-une-cellule-interministerielle-de-crise-sur-les-cyberattaques-lundi-matin_8352227.html#xtor=RSS-3-%5Bpolitique%5D"
+    }
+   ],
+   "order": 125
+  },
+  {
+   "id": "b-2027-01-01-52502b0f",
+   "date": "2027-01-01",
+   "cat": "Afrique",
+   "rub": "Monde",
+   "grp": "Afrique",
+   "feed": "f24-afrique",
+   "kind": "breve",
+   "title": "Rétrospective de 2026 : nos correspondants nous racontent leur évènement marquant de l'année",
+   "body": "A l'occasion du dernier journal de l'Afrique de l'année, nos correspondants nous racontent l'évènement qui les a marqués en 2026. De la visite historique du Pape Léon XIV au Cameroun en passant par la nouvelle épidémie Ebola déclarée en RD Congo sans oublier les Jeux Olympiques de la jeunesse à Dakar, les premiers sur le continent africain.",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261231-r%C3%A9trospective-de-2026-nos-correspondants-nous-racontent-leur-%C3%A9v%C3%A8nement-marquant-de-l-ann%C3%A9e",
+   "pub": "2026-12-31T21:46:37+00:00",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261231-r%C3%A9trospective-de-2026-nos-correspondants-nous-racontent-leur-%C3%A9v%C3%A8nement-marquant-de-l-ann%C3%A9e"
+    }
+   ],
+   "order": 126
+  },
+  {
+   "id": "b-2027-01-01-fa770025",
+   "date": "2027-01-01",
+   "cat": "Agenda",
+   "rub": "Paris",
+   "grp": "Agenda",
+   "feed": "qfap",
+   "kind": "breve",
+   "title": "Club de lectura en español",
+   "body": "Du vendredi 01 janvier 2027 au dimanche 06 juin 2027 : · Bibliothèque Germaine Tillion, Paris 16e · gratuit. Vous aimeriez pratiquer votre espagnol ? La biblioteca te invita a compartir en español tus últimas lecturas o tus libros favoritos en un ambiente acogedor… ¡Únete a nosotros un jueves al mes en la Biblioteca Germaine Tillion!",
+   "source": "Que faire à Paris",
+   "url": "https://www.paris.fr/evenements/club-de-lectura-en-espanol-129193",
+   "pub": "",
+   "sources": [
+    {
+     "name": "Que faire à Paris",
+     "url": "https://www.paris.fr/evenements/club-de-lectura-en-espanol-129193"
+    }
+   ],
+   "order": 127
+  },
+  {
+   "id": "b-2027-01-01-53c4e511",
+   "date": "2027-01-01",
+   "cat": "France",
+   "rub": "France",
+   "grp": "France",
+   "feed": "f24-france",
+   "kind": "breve",
+   "title": "En 2027, une élection présidentielle qui crispe la France et l'Europe",
+   "body": "À l’approche de l’élection présidentielle de 2027, la France semble tentée par un profond changement de cap politique. Entre projets de rupture et rejet des partis traditionnels, le scrutin s’annonce déterminant, bien au-delà des frontières nationales. Car c’est aussi la place de la France en Europe et son rôle sur la scène internationale qui se joueront dans les urnes.",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/france/20270101-en-2027-election-presidentielle-crispe-france-europe-marine-le-pen-jean-luc-melenchon",
+   "pub": "2027-01-01T06:43:15+00:00",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/fr/france/20270101-en-2027-election-presidentielle-crispe-france-europe-marine-le-pen-jean-luc-melenchon"
+    }
+   ],
+   "order": 130
+  },
+  {
+   "id": "b-2027-01-01-7c0d9f53",
+   "date": "2027-01-01",
+   "cat": "Asie",
+   "rub": "Monde",
+   "grp": "Asie",
+   "feed": "f24-asie",
+   "kind": "breve",
+   "title": "2027 ! Les premières festivités en Australie et Nouvelle-Zélande",
+   "body": "Sydney, la ville portuaire du sud-est de l'Australie, autoproclamée \"capitale mondiale du Nouvel An\", sera parmi les premières à accueillir 2027.",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/vid%C3%A9o/20261231-2027-les-premi%C3%A8res-festivit%C3%A9s-en-australie-et-nouvelle-z%C3%A9lande",
+   "pub": "2026-12-31T16:26:57+00:00",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20261231-2027-les-premi%C3%A8res-festivit%C3%A9s-en-australie-et-nouvelle-z%C3%A9lande"
+    }
+   ],
+   "order": 131
+  },
+  {
+   "id": "b-2027-01-01-a16c5431",
+   "date": "2027-01-01",
+   "cat": "Amériques",
+   "rub": "Monde",
+   "grp": "Amériques",
+   "feed": "f24-ameriques",
+   "kind": "breve",
+   "title": "Cuba : un \"dialogue respectueux\" est possible avec les États-Unis, assure le président Diaz-Canel",
+   "body": "Un \"dialogue respectueux\" avec les États-Unis est \"possible\" pour aborder les \"différends\" avec Cuba, a assuré le président Miguel Diaz-Canel jeudi.",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/am%C3%A9riques/20261231-cuba-dialogue-respectueux-possible-%C3%A9tats-unis-assure-pr%C3%A9sident-diaz-canel",
+   "pub": "2026-12-31T21:12:12+00:00",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/fr/am%C3%A9riques/20261231-cuba-dialogue-respectueux-possible-%C3%A9tats-unis-assure-pr%C3%A9sident-diaz-canel"
+    }
+   ],
+   "order": 136
+  },
+  {
+   "id": "b-2027-01-01-aa36437e",
+   "date": "2027-01-01",
+   "cat": "Monde",
+   "rub": "Monde",
+   "grp": "Monde",
+   "feed": "franceinfo-monde",
+   "kind": "breve",
+   "title": "Au moins trois personnes tuées lors de violations par Moscou de la trêve de Nouvel An, selon Kiev",
+   "body": "L'Etat-major ukrainien a cependant précisé que la Russie n'a pas lancé de missiles, de bombes aériennes, ni mené \"d'attaques massives de drones\" durant la trêve.",
+   "source": "franceinfo",
+   "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/au-moins-trois-personnes-tuees-lors-de-violations-par-moscou-de-la-treve-de-nouvel-an-selon-kiev_8352242.html#xtor=RSS-3-%5Bmonde%5D",
+   "pub": "2027-01-01T08:31:28+01:00",
+   "sources": [
+    {
+     "name": "franceinfo",
+     "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/au-moins-trois-personnes-tuees-lors-de-violations-par-moscou-de-la-treve-de-nouvel-an-selon-kiev_8352242.html#xtor=RSS-3-%5Bmonde%5D"
+    }
+   ],
+   "order": 141
   }
  ]
 }
