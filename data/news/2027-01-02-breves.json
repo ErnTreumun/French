@@ -1,0 +1,299 @@
+{
+ "date": "2027-01-02",
+ "items": [
+  {
+   "id": "b-2027-01-02-f664c8bd",
+   "date": "2027-01-02",
+   "cat": "France",
+   "rub": "France",
+   "grp": "France",
+   "feed": "lemonde-politique",
+   "kind": "breve",
+   "title": "Les échecs du double quinquennat d’Emmanuel Macron",
+   "body": "Lors de ses derniers vœux depuis l’Elysée, jeudi, le chef de l’Etat a défendu son bilan. Mais ses réponses volontaristes à la pandémie de Covid-19 et à la guerre en Ukraine ne sauraient masquer ses nombreuses défaites, telles que la dégradation des comptes publics, son renoncement sur l’environnement ou la montée de l’extrême droite.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/idees/article/2027/01/01/les-echecs-du-double-quinquennat-d-emmanuel-macron_6827325_3232.html",
+   "pub": "2027-01-01T17:31:14+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/idees/article/2027/01/01/les-echecs-du-double-quinquennat-d-emmanuel-macron_6827325_3232.html"
+    }
+   ],
+   "order": 100
+  },
+  {
+   "id": "b-2027-01-02-92f1faa7",
+   "date": "2027-01-02",
+   "cat": "Monde",
+   "rub": "Monde",
+   "grp": "Monde",
+   "feed": "lemonde-international",
+   "kind": "breve",
+   "title": "Le Royaume-Uni annonce le retrait de son personnel diplomatique en Iran",
+   "body": "Plusieurs médias américains ont rapporté mercredi que le président américain, Donald Trump, envisagerait de lancer une nouvelle série de frappes sur l’Iran.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/international/article/2027/01/01/le-royaume-uni-annonce-le-retrait-de-son-personnel-diplomatique-en-iran_6827341_3210.html",
+   "pub": "2027-01-01T21:33:00+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/international/article/2027/01/01/le-royaume-uni-annonce-le-retrait-de-son-personnel-diplomatique-en-iran_6827341_3210.html"
+    }
+   ],
+   "order": 101
+  },
+  {
+   "id": "b-2027-01-02-347def5e",
+   "date": "2027-01-02",
+   "cat": "Paris",
+   "rub": "Paris",
+   "grp": "Paris",
+   "feed": "actu-paris",
+   "kind": "breve",
+   "title": "Bouchons, ralentissements… À quoi faut-il s’attendre sur les routes de Paris et d’Île-de-France ce week-end ?",
+   "body": "Alors que les vacances de Noël touchent à leur fin, les automobilistes franciliens vont devoir composer avec une circulation plus dense ce week-end des 2 et 3 janvier.",
+   "source": "actu.fr",
+   "url": "https://actu.fr/societe/bouchons-ralentissements-a-quoi-faut-il-s-attendre-sur-les-routes-de-paris-et-d-ile-de-france-ce-week-end_65240322.html",
+   "pub": "2027-01-01T20:05:31+01:00",
+   "sources": [
+    {
+     "name": "actu.fr",
+     "url": "https://actu.fr/societe/bouchons-ralentissements-a-quoi-faut-il-s-attendre-sur-les-routes-de-paris-et-d-ile-de-france-ce-week-end_65240322.html"
+    }
+   ],
+   "order": 102
+  },
+  {
+   "id": "b-2027-01-02-7f2ae399",
+   "date": "2027-01-02",
+   "cat": "Idées",
+   "rub": "Idées",
+   "grp": "Idées",
+   "feed": "conversation",
+   "kind": "breve",
+   "title": "Un des requins les plus rares du monde redécouvert sur YouTube après 100 ans de mystère",
+   "body": "Les scientifiques n’avaient jamais vu vivant un requin à pointes noires à dents lisses. Jusqu’à ce qu’il apparaisse dans des vidéos filmées par des pêcheurs de loisir et des plongeurs.",
+   "source": "The Conversation",
+   "url": "https://theconversation.com/un-des-requins-les-plus-rares-du-monde-redecouvert-sur-youtube-apres-100-ans-de-mystere-299703",
+   "pub": "2027-01-01T12:40:32+00:00",
+   "sources": [
+    {
+     "name": "The Conversation",
+     "url": "https://theconversation.com/un-des-requins-les-plus-rares-du-monde-redecouvert-sur-youtube-apres-100-ans-de-mystere-299703"
+    }
+   ],
+   "order": 104
+  },
+  {
+   "id": "b-2027-01-02-cb1e6232",
+   "date": "2027-01-02",
+   "cat": "France",
+   "rub": "France",
+   "grp": "France",
+   "feed": "franceinfo-politique",
+   "kind": "breve",
+   "title": "Les derniers vœux d’Emmanuel Macron font réagir la classe politique",
+   "body": "Emmanuel Macron a présenté ses dixièmes et derniers vœux en tant que président de la République, jeudi 31 décembre. Cette allocution, lors de laquelle il fait le bilan de ses deux mandats, a fait réagir ses détracteurs politiques.",
+   "source": "franceinfo",
+   "url": "https://www.franceinfo.fr/politique/emmanuel-macron/les-derniers-v-ux-d-emmanuel-macron-font-reagir-la-classe-politique_8352734.html#xtor=RSS-3-%5Bpolitique%5D",
+   "pub": "2027-01-01T21:00:02+01:00",
+   "sources": [
+    {
+     "name": "franceinfo",
+     "url": "https://www.franceinfo.fr/politique/emmanuel-macron/les-derniers-v-ux-d-emmanuel-macron-font-reagir-la-classe-politique_8352734.html#xtor=RSS-3-%5Bpolitique%5D"
+    }
+   ],
+   "order": 105
+  },
+  {
+   "id": "b-2027-01-02-122b999a",
+   "date": "2027-01-02",
+   "cat": "Amériques",
+   "rub": "Monde",
+   "grp": "Amériques",
+   "feed": "lemonde-ameriques",
+   "kind": "breve",
+   "title": "Cuba peut « surmonter tous les obstacles », affirme Raul Castro dans sa première déclaration depuis l’attaque américaine",
+   "body": "Raul Castro, qui a quitté la présidence en 2018, reste influent dans une île que sa famille a dirigée pendant près de six décennies.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/international/article/2027/01/01/cuba-peut-surmonter-tous-les-obstacles-affirme-raul-castro-dans-sa-premiere-declaration-depuis-l-attaque-americaine_6827288_3210.html",
+   "pub": "2027-01-01T09:58:32+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/international/article/2027/01/01/cuba-peut-surmonter-tous-les-obstacles-affirme-raul-castro-dans-sa-premiere-declaration-depuis-l-attaque-americaine_6827288_3210.html"
+    }
+   ],
+   "order": 106
+  },
+  {
+   "id": "b-2027-01-02-4e2a7519",
+   "date": "2027-01-02",
+   "cat": "Agenda",
+   "rub": "Paris",
+   "grp": "Agenda",
+   "feed": "qfap",
+   "kind": "breve",
+   "title": "À l’œuvre : Erik Gärdefors (Grift)",
+   "body": "Le jeudi 07 janvier 2027 · de 19h00 à 20h00 · Institut Suédois, Paris 3e · gratuit. « À l’œuvre » est une série d’événements à l’Institut suédois, où nous invitons un⸱e artiste à intervenir dans l’exposition en cours. Ici, Erik Gärdefors (Grift) répond en musique à « Soleil et Lune. Andreas Eriksson en dialogue avec Ivan Aguéli ».",
+   "source": "Que faire à Paris",
+   "url": "https://www.paris.fr/evenements/a-l-oeuvre-erik-gardefors-grift-126993",
+   "pub": "",
+   "sources": [
+    {
+     "name": "Que faire à Paris",
+     "url": "https://www.paris.fr/evenements/a-l-oeuvre-erik-gardefors-grift-126993"
+    }
+   ],
+   "order": 107
+  },
+  {
+   "id": "b-2027-01-02-3ba7633b",
+   "date": "2027-01-02",
+   "cat": "Idées",
+   "rub": "Idées",
+   "grp": "Idées",
+   "feed": "conversation",
+   "kind": "breve",
+   "title": "L’histoire méconnue de la guerre bactériologique contre les lapins d’Australie, qui s’est retournée contre la France",
+   "body": "La myxomatose a décimé les lapins sauvages d’Australie. Mais elle a entraîné de nombreuses conséquences imprévues pour la nature et pour les humains.",
+   "source": "The Conversation",
+   "url": "https://theconversation.com/lhistoire-meconnue-de-la-guerre-bacteriologique-contre-les-lapins-daustralie-qui-sest-retournee-contre-la-france-299685",
+   "pub": "2027-01-01T12:39:59+00:00",
+   "sources": [
+    {
+     "name": "The Conversation",
+     "url": "https://theconversation.com/lhistoire-meconnue-de-la-guerre-bacteriologique-contre-les-lapins-daustralie-qui-sest-retournee-contre-la-france-299685"
+    }
+   ],
+   "order": 109
+  },
+  {
+   "id": "b-2027-01-02-ab0788f0",
+   "date": "2027-01-02",
+   "cat": "France",
+   "rub": "France",
+   "grp": "France",
+   "feed": "f24-france",
+   "kind": "breve",
+   "title": "Tempête Éric : 52.000 foyers sont privés d'électricité, selon Enedis",
+   "body": "La France compte 52.000 foyers \"privés d'électricité en raison du passage de la tempête Éric qui traverse le pays avec des vents violents\", essentiellement dans le Nord-Ouest du pays, a annoncé vendredi Enedis.",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/vid%C3%A9o/20270101-temp%C3%AAte-%C3%A9ric-52-000-foyers-sont-priv%C3%A9s-d-%C3%A9lectricit%C3%A9-selon-enedis",
+   "pub": "2027-01-01T13:24:19+00:00",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20270101-temp%C3%AAte-%C3%A9ric-52-000-foyers-sont-priv%C3%A9s-d-%C3%A9lectricit%C3%A9-selon-enedis"
+    }
+   ],
+   "order": 110
+  },
+  {
+   "id": "b-2027-01-02-3dabeb97",
+   "date": "2027-01-02",
+   "cat": "Afrique",
+   "rub": "Monde",
+   "grp": "Afrique",
+   "feed": "f24-afrique",
+   "kind": "breve",
+   "title": "Voyager en Afrique en 2027 : les destinations incontournables de Sandy Abena",
+   "body": "Et si l’Afrique était votre prochaine destination de vacances ? Pour commencer l’année 2027, le Journal de l’Afrique reçoit Sandy Abena, globe-trotteuse guadeloupéenne et fondatrice d’Abenafrica. Après avoir parcouru le continent en solitaire, elle publie Voyage dans l’Afro World, un beau livre qui invite à découvrir l’Afrique autrement. Destinations insolites, rencontres, gastronomies, cultures et conseils de voyage : embarquement immédiat ! Un entretien présenté par Fatimata Wane sur France 24.",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/vid%C3%A9o/20270101-voyager-en-afrique-en-2027-les-destinations-incontournables-de-sandy-abena",
+   "pub": "2027-01-01T22:08:09+00:00",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20270101-voyager-en-afrique-en-2027-les-destinations-incontournables-de-sandy-abena"
+    }
+   ],
+   "order": 111
+  },
+  {
+   "id": "b-2027-01-02-886ea5dc",
+   "date": "2027-01-02",
+   "cat": "Paris",
+   "rub": "Paris",
+   "grp": "Paris",
+   "feed": "france3-paris",
+   "kind": "breve",
+   "title": "RER B : retour à un trafic normal dès le samedi 2 janvier, entre Antony et Le Guichet",
+   "body": "Le RER B circulera de nouveau entre Antony et Le Guichet, à partir de ce samedi 2 janvier. Depuis deux semaines, le trafic était interrompu à la suite d'un incendie survenu à Massy-Palaiseau. Le service sera assuré normalement, affirme la RATP.",
+   "source": "France 3 Paris",
+   "url": "https://france3-regions.franceinfo.fr/paris-ile-de-france/hauts-de-seine/rer-b-retour-a-un-trafic-normal-des-le-samedi-2-janvier-entre-antony-et-le-guichet-3474284.html",
+   "pub": "2027-01-01T18:38:51+01:00",
+   "sources": [
+    {
+     "name": "France 3 Paris",
+     "url": "https://france3-regions.franceinfo.fr/paris-ile-de-france/hauts-de-seine/rer-b-retour-a-un-trafic-normal-des-le-samedi-2-janvier-entre-antony-et-le-guichet-3474284.html"
+    }
+   ],
+   "order": 112
+  },
+  {
+   "id": "b-2027-01-02-541a423c",
+   "date": "2027-01-02",
+   "cat": "France",
+   "rub": "France",
+   "grp": "France",
+   "feed": "lemonde-politique",
+   "kind": "breve",
+   "title": "La France à l’heure du déclassement : le procès en impuissance de l’Etat, un « Gulliver enchaîné » sommé d’agir toujours plus",
+   "body": "« La peur du déclassement français » (8/10). L’impuissance de l’action publique s’est imposée dans le débat public jusqu’à devenir l’un des thèmes centraux de la campagne présidentielle de 2027. Mais si le constat fait consensus, encore faut-il interroger la réalité de cette défaillance supposée de l’Etat.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/politique/article/2027/01/01/la-france-a-l-heure-du-declassement-le-proces-en-impuissance-de-l-etat-un-gulliver-enchaine-somme-d-agir-toujours-plus_6827315_823448.html",
+   "pub": "2027-01-01T16:00:07+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/politique/article/2027/01/01/la-france-a-l-heure-du-declassement-le-proces-en-impuissance-de-l-etat-un-gulliver-enchaine-somme-d-agir-toujours-plus_6827315_823448.html"
+    }
+   ],
+   "order": 115
+  },
+  {
+   "id": "b-2027-01-02-ea9c008a",
+   "date": "2027-01-02",
+   "cat": "Asie",
+   "rub": "Monde",
+   "grp": "Asie",
+   "feed": "f24-asie",
+   "kind": "breve",
+   "title": "Avalanches dans le Cachemire indien : plus de 70 morts et une dizaine de disparus",
+   "body": "Les recherches continuent pour retrouver d'éventuels survivants dans le Cachemire indien, où des chutes de neige historiques ont provoqué des avalanches faisant au moins 72 morts, alors que dix personnes sont toujours portées disparues selon les autorités.",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/asie-pacifique/20270101-avalanches-dans-le-cachemire-indien-plus-de-70-morts-et-une-dizaine-de-disparus",
+   "pub": "2027-01-01T16:36:14+00:00",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/fr/asie-pacifique/20270101-avalanches-dans-le-cachemire-indien-plus-de-70-morts-et-une-dizaine-de-disparus"
+    }
+   ],
+   "order": 116
+  },
+  {
+   "id": "b-2027-01-02-84f66b5b",
+   "date": "2027-01-02",
+   "cat": "Europe",
+   "rub": "Monde",
+   "grp": "Europe",
+   "feed": "f24-europe",
+   "kind": "breve",
+   "title": "Au Royaume-Uni, une loi pionnière entre en vigueur pour une génération sans tabac",
+   "body": "À partir du 1er janvier, les Britanniques nés après 2008 ne pourront plus acheter de tabac. Une mesure pionnière en Europe pour empêcher l'entrée dans le tabagisme de toute une génération.",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/europe/20270101-au-royaume-uni-une-loi-pionni%C3%A8re-entre-en-vigueur-pour-une-g%C3%A9n%C3%A9ration-sans-tabac",
+   "pub": "2027-01-01T20:15:15+00:00",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/fr/europe/20270101-au-royaume-uni-une-loi-pionni%C3%A8re-entre-en-vigueur-pour-une-g%C3%A9n%C3%A9ration-sans-tabac"
+    }
+   ],
+   "order": 121
+  }
+ ]
+}
