@@ -65,6 +65,27 @@
    "order": 102
   },
   {
+   "id": "b-2027-01-01-3f8586e8",
+   "date": "2027-01-01",
+   "cat": "Sciences",
+   "rub": "Sciences",
+   "grp": "Sciences",
+   "feed": "lemonde-sciences",
+   "kind": "breve",
+   "title": "Réduire le tabac en même temps que l’alcool, un duo gagnant",
+   "body": "Le Défi de janvier et le Dry January sont une invitation à faire une pause dans sa consommation d’alcool. Et, pour un plus grand bénéfice encore, l’occasion de réduire le tabac, le mélange des deux produits démultipliant leur nocivité.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/sciences/article/2027/01/01/reduire-le-tabac-en-meme-temps-que-l-alcool-un-duo-gagnant_6827292_1650684.html",
+   "pub": "2027-01-01T10:00:22+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/sciences/article/2027/01/01/reduire-le-tabac-en-meme-temps-que-l-alcool-un-duo-gagnant_6827292_1650684.html"
+    }
+   ],
+   "order": 103
+  },
+  {
    "id": "b-2027-01-01-f6262700",
    "date": "2027-01-01",
    "cat": "Idées",
