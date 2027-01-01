@@ -170,6 +170,27 @@
    "order": 107
   },
   {
+   "id": "b-2027-01-01-98d0fa50",
+   "date": "2027-01-01",
+   "cat": "Sciences",
+   "rub": "Sciences",
+   "grp": "Sciences",
+   "feed": "lemonde-sciences",
+   "kind": "breve",
+   "title": "Les 15 photos de science les plus marquantes de l’année 2026",
+   "body": "La rédaction Science & Médecine du « Monde » a retenu pour vous les clichés marquants qui ont jalonné une année riche dans de nombreux domaines scientifiques.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/sciences/article/2027/01/01/les-15-photos-de-science-les-plus-marquantes-de-l-annee-2026_6827331_1650684.html",
+   "pub": "2027-01-01T18:00:03+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/sciences/article/2027/01/01/les-15-photos-de-science-les-plus-marquantes-de-l-annee-2026_6827331_1650684.html"
+    }
+   ],
+   "order": 108
+  },
+  {
    "id": "b-2027-01-01-bfd8d727",
    "date": "2027-01-01",
    "cat": "Idées",
