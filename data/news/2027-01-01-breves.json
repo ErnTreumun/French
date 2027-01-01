@@ -338,6 +338,27 @@
    "order": 117
   },
   {
+   "id": "b-2027-01-01-ee73f035",
+   "date": "2027-01-01",
+   "cat": "Idées",
+   "rub": "Idées",
+   "grp": "Idées",
+   "feed": "conversation",
+   "kind": "breve",
+   "title": "Il y a 100 000 ans, des humains gagnaient l’Arabie, avant de s’y éteindre",
+   "body": "Une étude révèle qu’il y a environ 110 000 ans, des groupes d’Homo sapiens avaient déjà quitté l’Afrique pour gagner l’Arabie. Mais le changement climatique aurait condamné ces premières populations à disparaître…",
+   "source": "The Conversation",
+   "url": "https://theconversation.com/il-y-a-100-000-ans-des-humains-gagnaient-larabie-avant-de-sy-eteindre-299642",
+   "pub": "2027-01-01T12:38:58+00:00",
+   "sources": [
+    {
+     "name": "The Conversation",
+     "url": "https://theconversation.com/il-y-a-100-000-ans-des-humains-gagnaient-larabie-avant-de-sy-eteindre-299642"
+    }
+   ],
+   "order": 119
+  },
+  {
    "id": "b-2027-01-01-00923c4e",
    "date": "2027-01-01",
    "cat": "France",
@@ -506,6 +527,48 @@
    "order": 131
   },
   {
+   "id": "b-2027-01-01-43f66d11",
+   "date": "2027-01-01",
+   "cat": "Paris",
+   "rub": "Paris",
+   "grp": "Paris",
+   "feed": "leparisien-paris",
+   "kind": "breve",
+   "title": "Trois recrues espérées, une pépite à sécuriser et la drôle de rumeur De Bruyne : les dossiers chauds du mercato du Paris FC",
+   "body": "",
+   "source": "Le Parisien",
+   "url": "https://www.leparisien.fr/sports/football/ligue-1/trois-recrues-esperees-une-pepite-a-securiser-et-la-drole-de-rumeur-de-bruyne-les-dossiers-chauds-du-mercato-du-paris-fc-01-01-2027-L4LPLDTFCNEWRMOIRNJUH4WINI.php",
+   "pub": "2027-01-01T12:00:00+01:00",
+   "sources": [
+    {
+     "name": "Le Parisien",
+     "url": "https://www.leparisien.fr/sports/football/ligue-1/trois-recrues-esperees-une-pepite-a-securiser-et-la-drole-de-rumeur-de-bruyne-les-dossiers-chauds-du-mercato-du-paris-fc-01-01-2027-L4LPLDTFCNEWRMOIRNJUH4WINI.php"
+    }
+   ],
+   "order": 132
+  },
+  {
+   "id": "b-2027-01-01-fad2ba75",
+   "date": "2027-01-01",
+   "cat": "France",
+   "rub": "France",
+   "grp": "France",
+   "feed": "figaro-politique",
+   "kind": "breve",
+   "title": "«On sait ce que l’on perd, pas ce que l’on gagne»: en Guyane, Sébastien Lecornu défend son action",
+   "body": "Le Premier ministre a effectué une visite éclair en Guyane, où il a passé le réveillon du Nouvel An auprès des forces armées engagées dans la lutte contre l’orpaillage illégal.",
+   "source": "Le Figaro",
+   "url": "https://www.lefigaro.fr/politique/on-sait-ce-que-l-on-perd-pas-ce-que-l-on-gagne-en-guyane-sebastien-lecornu-defend-son-action-20270101",
+   "pub": "2027-01-01T12:08:09+01:00",
+   "sources": [
+    {
+     "name": "Le Figaro",
+     "url": "https://www.lefigaro.fr/politique/on-sait-ce-que-l-on-perd-pas-ce-que-l-on-gagne-en-guyane-sebastien-lecornu-defend-son-action-20270101"
+    }
+   ],
+   "order": 135
+  },
+  {
    "id": "b-2027-01-01-a16c5431",
    "date": "2027-01-01",
    "cat": "Amériques",
@@ -527,6 +590,48 @@
    "order": 136
   },
   {
+   "id": "b-2027-01-01-ae36f6c7",
+   "date": "2027-01-01",
+   "cat": "Agenda",
+   "rub": "Paris",
+   "grp": "Agenda",
+   "feed": "sortiraparis",
+   "kind": "breve",
+   "title": "Dune : Troisième Partie dépasse les 400 millions de dollars au box-office mondial",
+   "body": "Le dernier volet de la trilogie de Denis Villeneuve a franchi les 400 millions de dollars de recettes mondiales plus vite que Dune : Deuxième Partie, selon The Hollywood Reporter le 30 décembre 2026.",
+   "source": "Sortir à Paris",
+   "url": "https://www.sortiraparis.com/loisirs/cinema/articles/362773-dune-troisieme-partie-depasse-les-400-millions-de-dollars-au-box-office-mondial",
+   "pub": "2027-01-01T11:49:59+01:00",
+   "sources": [
+    {
+     "name": "Sortir à Paris",
+     "url": "https://www.sortiraparis.com/loisirs/cinema/articles/362773-dune-troisieme-partie-depasse-les-400-millions-de-dollars-au-box-office-mondial"
+    }
+   ],
+   "order": 137
+  },
+  {
+   "id": "b-2027-01-01-4d52228c",
+   "date": "2027-01-01",
+   "cat": "France",
+   "rub": "France",
+   "grp": "France",
+   "feed": "lemonde-politique",
+   "kind": "breve",
+   "title": "A l’occasion de ses derniers vœux, Emmanuel Macron défend son bilan et loue « l’esprit de résistance »",
+   "body": "Le chef de l’Etat a prononcé jeudi soir ses derniers vœux depuis l’Elysée. Il s’est attaché à défendre longuement son action politique, tout en admettant n’avoir « pas tout réussi ». Et a promis fidélité à la France et aux Français.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/politique/article/2027/01/01/a-l-occasion-de-ses-derniers-v-ux-emmanuel-macron-defend-son-bilan-et-loue-l-esprit-de-resistance_6827077_823448.html",
+   "pub": "2027-01-01T00:41:13+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/politique/article/2027/01/01/a-l-occasion-de-ses-derniers-v-ux-emmanuel-macron-defend-son-bilan-et-loue-l-esprit-de-resistance_6827077_823448.html"
+    }
+   ],
+   "order": 140
+  },
+  {
    "id": "b-2027-01-01-aa36437e",
    "date": "2027-01-01",
    "cat": "Monde",
@@ -546,6 +651,132 @@
     }
    ],
    "order": 141
+  },
+  {
+   "id": "b-2027-01-01-800bd1b4",
+   "date": "2027-01-01",
+   "cat": "Paris",
+   "rub": "Paris",
+   "grp": "Paris",
+   "feed": "actu-paris",
+   "kind": "breve",
+   "title": "Au parc Georges-Valbon de La Courneuve, le boulodrome va être remplacé par un projet d’agriculture urbaine",
+   "body": "À La Courneuve, le parc Georges-Valbon va accueillir un projet d’agriculture urbaine. L'appel à candidatures est lancé.",
+   "source": "actu.fr",
+   "url": "https://actu.fr/ile-de-france/la-courneuve_93027/au-parc-georges-valbon-de-la-courneuve-le-boulodrome-va-etre-remplace-par-un-projet-d-agriculture-urbaine_65238191.html",
+   "pub": "2027-01-01T12:34:01+01:00",
+   "sources": [
+    {
+     "name": "actu.fr",
+     "url": "https://actu.fr/ile-de-france/la-courneuve_93027/au-parc-georges-valbon-de-la-courneuve-le-boulodrome-va-etre-remplace-par-un-projet-d-agriculture-urbaine_65238191.html"
+    }
+   ],
+   "order": 142
+  },
+  {
+   "id": "b-2027-01-01-20240692",
+   "date": "2027-01-01",
+   "cat": "France",
+   "rub": "France",
+   "grp": "France",
+   "feed": "franceinfo-politique",
+   "kind": "breve",
+   "title": "Election présidentielle, Coupe du monde de rugby, éclipse solaire... Les vingt-sept événements qui rythmeront l'année 2027",
+   "body": "Politique, justice, sport, culture... Franceinfo a listé les rendez-vous incontournables de l'année à venir, en France et dans le reste du monde.",
+   "source": "franceinfo",
+   "url": "https://www.franceinfo.fr/societe/election-presidentielle-coupe-du-monde-de-rugby-eclipse-solaire-les-vingt-sept-evenements-qui-rythmeront-l-annee-2027_8333631.html#xtor=RSS-3-%5Bpolitique%5D",
+   "pub": "2027-01-01T07:04:13+01:00",
+   "sources": [
+    {
+     "name": "franceinfo",
+     "url": "https://www.franceinfo.fr/societe/election-presidentielle-coupe-du-monde-de-rugby-eclipse-solaire-les-vingt-sept-evenements-qui-rythmeront-l-annee-2027_8333631.html#xtor=RSS-3-%5Bpolitique%5D"
+    }
+   ],
+   "order": 145
+  },
+  {
+   "id": "b-2027-01-01-87bb531e",
+   "date": "2027-01-01",
+   "cat": "Europe",
+   "rub": "Monde",
+   "grp": "Europe",
+   "feed": "f24-europe",
+   "kind": "breve",
+   "title": "Hommages officiels en Suisse un an après l'incendie de Crans-Montana",
+   "body": "Dans la foulée d'une nuit chargée d'émotion à Crans-Montana, où familles et victimes de l'incendie meurtrier du bar Le Constellation se sont rassemblées sous la neige un an après le drame, une cérémonie officielle rend hommage aux victimes vendredi dans une commune voisine de la station de ski suisse.",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/vid%C3%A9o/20270101-hommages-officiels-en-suisse-un-an-apr%C3%A8s-l-incendie-de-crans-montana",
+   "pub": "2027-01-01T10:37:39+00:00",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20270101-hommages-officiels-en-suisse-un-an-apr%C3%A8s-l-incendie-de-crans-montana"
+    }
+   ],
+   "order": 146
+  },
+  {
+   "id": "b-2027-01-01-00330cbe",
+   "date": "2027-01-01",
+   "cat": "Monde",
+   "rub": "Monde",
+   "grp": "Monde",
+   "feed": "figaro-international",
+   "kind": "breve",
+   "title": "Où étudier au Canada ? Notre classement 2027 des meilleures universités filière par filière",
+   "body": "EXCLUSIF – Qualité de la formation, coût de la scolarité et de l’hébergement, rayonnement international... Découvrez les établissements universitaires canadiens les plus accueillants, abordables et réputés pour les étudiants français selon leur filière.",
+   "source": "Le Figaro",
+   "url": "https://www.lefigaro.fr/international/ou-etudier-au-canada-notre-classement-2027-des-meilleures-universites-filiere-par-filiere-20270101",
+   "pub": "2027-01-01T13:16:19+01:00",
+   "sources": [
+    {
+     "name": "Le Figaro",
+     "url": "https://www.lefigaro.fr/international/ou-etudier-au-canada-notre-classement-2027-des-meilleures-universites-filiere-par-filiere-20270101"
+    }
+   ],
+   "order": 151
+  },
+  {
+   "id": "b-2027-01-01-14f53ae7",
+   "date": "2027-01-01",
+   "cat": "Afrique",
+   "rub": "Monde",
+   "grp": "Afrique",
+   "feed": "lemonde-afrique",
+   "kind": "breve",
+   "title": "Au Maroc, la démission de l’archevêque de Rabat assombrit l’image de l’Eglise catholique",
+   "body": "Accusé d’agressions sexuelles par cinq femmes, le cardinal espagnol Cristobal Lopez Romero a présenté sa démission au Vatican, qui l’a acceptée, a fait savoir le Saint-Siège mercredi 30 décembre. C’est la première fois qu’un archevêque du royaume quitte ses fonctions pour ce motif.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/afrique/article/2026/12/31/au-maroc-la-demission-de-l-archeveque-de-rabat-assombrit-l-image-de-l-eglise-catholique_6826971_3212.html",
+   "pub": "2026-12-31T12:00:05+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/afrique/article/2026/12/31/au-maroc-la-demission-de-l-archeveque-de-rabat-assombrit-l-image-de-l-eglise-catholique_6826971_3212.html"
+    }
+   ],
+   "order": 156
+  },
+  {
+   "id": "b-2027-01-01-b105bd31",
+   "date": "2027-01-01",
+   "cat": "Asie",
+   "rub": "Monde",
+   "grp": "Asie",
+   "feed": "lemonde-asie",
+   "kind": "breve",
+   "title": "Après dix ans de tensions avec les Etats-Unis, la Turquie se sépare de ses batteries antiaériennes russes S-400",
+   "body": "Ce dossier empoisonné avait instillé le doute sur la fiabilité d’Ankara comme allié de l’OTAN. En renonçant à ce système sol-air, la Turquie espère acquérir des avions de chasse américains F-35, dont elle avait été privée par les Etats-Unis en 2019. La destination des batteries russes n’a pas été divulguée.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/international/article/2026/12/31/apres-dix-ans-de-tensions-avec-les-etats-unis-la-turquie-se-separe-de-ses-missiles-russes-s-400_6826984_3210.html",
+   "pub": "2026-12-31T14:12:36+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/international/article/2026/12/31/apres-dix-ans-de-tensions-avec-les-etats-unis-la-turquie-se-separe-de-ses-missiles-russes-s-400_6826984_3210.html"
+    }
+   ],
+   "order": 161
   }
  ]
 }
