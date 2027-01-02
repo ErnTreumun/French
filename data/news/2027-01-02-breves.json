@@ -65,6 +65,27 @@
    "order": 102
   },
   {
+   "id": "b-2027-01-02-073ac0ac",
+   "date": "2027-01-02",
+   "cat": "Sciences",
+   "rub": "Sciences",
+   "grp": "Sciences",
+   "feed": "lemonde-sciences",
+   "kind": "breve",
+   "title": "« Avec l’IA, c’est la première fois que la machine élabore elle-même, de façon largement autonome, sa stratégie de recherche »",
+   "body": "Les progrès de l’intelligence artificielle concernent toutes les sciences et interrogent même l’avenir de la connaissance scientifique, estime Thierry Poibeau, directeur de recherche au CNRS, spécialiste du traitement automatique des langues, dans une tribune au « Monde ».",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/idees/article/2027/01/02/avec-l-ia-c-est-la-premiere-fois-que-la-machine-elabore-elle-meme-de-facon-largement-autonome-sa-strategie-de-recherche_6827472_3232.html",
+   "pub": "2027-01-02T11:30:03+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/idees/article/2027/01/02/avec-l-ia-c-est-la-premiere-fois-que-la-machine-elabore-elle-meme-de-facon-largement-autonome-sa-strategie-de-recherche_6827472_3232.html"
+    }
+   ],
+   "order": 103
+  },
+  {
    "id": "b-2027-01-02-7f2ae399",
    "date": "2027-01-02",
    "cat": "Idées",
@@ -317,6 +338,27 @@
    "order": 117
   },
   {
+   "id": "b-2027-01-02-955c1243",
+   "date": "2027-01-02",
+   "cat": "Idées",
+   "rub": "Idées",
+   "grp": "Idées",
+   "feed": "conversation",
+   "kind": "breve",
+   "title": "Quand l’État durcit les règles climatiques, les ONG intensifient leur pression sur les entreprises",
+   "body": "La montée en puissance de la régulation publique rend-elle la vigilance des ONG moins nécessaire ? Ou chaque nouvelle politique climatique s’accompagne-t-elle d’une hausse des campagnes d’ONG ?",
+   "source": "The Conversation",
+   "url": "https://theconversation.com/quand-letat-durcit-les-regles-climatiques-les-ong-intensifient-leur-pression-sur-les-entreprises-298900",
+   "pub": "2026-12-30T15:13:51+00:00",
+   "sources": [
+    {
+     "name": "The Conversation",
+     "url": "https://theconversation.com/quand-letat-durcit-les-regles-climatiques-les-ong-intensifient-leur-pression-sur-les-entreprises-298900"
+    }
+   ],
+   "order": 119
+  },
+  {
    "id": "b-2027-01-02-dc2480e9",
    "date": "2027-01-02",
    "cat": "France",
@@ -485,6 +527,48 @@
    "order": 131
   },
   {
+   "id": "b-2027-01-02-b657be86",
+   "date": "2027-01-02",
+   "cat": "Paris",
+   "rub": "Paris",
+   "grp": "Paris",
+   "feed": "leparisien-paris",
+   "kind": "breve",
+   "title": "Les proxénètes recrutaient et géraient leur réseau de prostitution depuis la prison de Villepinte",
+   "body": "",
+   "source": "Le Parisien",
+   "url": "https://www.leparisien.fr/faits-divers/les-proxenetes-recrutaient-et-geraient-leur-reseau-de-prostitution-depuis-la-prison-de-villepinte-02-01-2027-MJTZ25EGDNDRNABOEJV2I3PLTI.php",
+   "pub": "2027-01-02T12:00:00+01:00",
+   "sources": [
+    {
+     "name": "Le Parisien",
+     "url": "https://www.leparisien.fr/faits-divers/les-proxenetes-recrutaient-et-geraient-leur-reseau-de-prostitution-depuis-la-prison-de-villepinte-02-01-2027-MJTZ25EGDNDRNABOEJV2I3PLTI.php"
+    }
+   ],
+   "order": 132
+  },
+  {
+   "id": "b-2027-01-02-20884f2b",
+   "date": "2027-01-02",
+   "cat": "France",
+   "rub": "France",
+   "grp": "France",
+   "feed": "franceinfo-politique",
+   "kind": "breve",
+   "title": "\"Je m'insurge complètement\" : la veuve de Michel Delpech proteste après l'utilisation par l'Elysée de la célèbre chanson \"Le Chasseur\" dans une vidéo",
+   "body": "Emmanuel Macron a publié mercredi sur les réseaux sociaux sa rétrospective de l'année 2026 avec un extrait de cette chanson.",
+   "source": "franceinfo",
+   "url": "https://www.franceinfo.fr/politique/emmanuel-macron/je-m-insurge-completement-la-veuve-de-michel-delpech-proteste-apres-l-utilisation-par-l-elysee-de-la-celebre-chanson-le-chasseur-dans-une-video_8352779.html#xtor=RSS-3-%5Bpolitique%5D",
+   "pub": "2027-01-01T20:02:05+01:00",
+   "sources": [
+    {
+     "name": "franceinfo",
+     "url": "https://www.franceinfo.fr/politique/emmanuel-macron/je-m-insurge-completement-la-veuve-de-michel-delpech-proteste-apres-l-utilisation-par-l-elysee-de-la-celebre-chanson-le-chasseur-dans-une-video_8352779.html#xtor=RSS-3-%5Bpolitique%5D"
+    }
+   ],
+   "order": 135
+  },
+  {
    "id": "b-2027-01-02-356de146",
    "date": "2027-01-02",
    "cat": "Afrique",
@@ -506,6 +590,48 @@
    "order": 136
   },
   {
+   "id": "b-2027-01-02-aa2fa2a0",
+   "date": "2027-01-02",
+   "cat": "Agenda",
+   "rub": "Paris",
+   "grp": "Agenda",
+   "feed": "sortiraparis",
+   "kind": "breve",
+   "title": "Dry January, le mois sans alcool : comment relever ce challenge sain en janvier 2027 ?",
+   "body": "Après le mois sans tabac, on passe au mois sans alcool ! Mais au fait, quelle est l'origine de ce défi du Dry January, et comment le relever ? On vous explique le phénomène.",
+   "source": "Sortir à Paris",
+   "url": "https://www.sortiraparis.com/actualites/a-paris/articles/239944-dry-january-le-mois-sans-alcool-comment-relever-ce-challenge-sain-en-janvier-2027",
+   "pub": "2027-01-02T11:12:01+01:00",
+   "sources": [
+    {
+     "name": "Sortir à Paris",
+     "url": "https://www.sortiraparis.com/actualites/a-paris/articles/239944-dry-january-le-mois-sans-alcool-comment-relever-ce-challenge-sain-en-janvier-2027"
+    }
+   ],
+   "order": 137
+  },
+  {
+   "id": "b-2027-01-02-0a9c4e15",
+   "date": "2027-01-02",
+   "cat": "France",
+   "rub": "France",
+   "grp": "France",
+   "feed": "f24-france",
+   "kind": "breve",
+   "title": "Tempête Éric : 350 000 foyers toujours privés d'électricité",
+   "body": "La vigilance rouge pluie-inondation dans les Landes et en Gironde, liée au passage de la tempête Éric, a été levée samedi matin par Météo-France, qui maintient encore 13 départements en vigilance orange. Environ 350 000 foyers sont toujours privés d'électricité, essentiellement en Bourgogne-Franche-Comté, selon Enedis.",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/france/20270102-temp%C3%AAte-eric-fin-de-vigilance-rouge-gironde-landes-13-d%C3%A9partements-orange",
+   "pub": "2027-01-02T08:19:51+00:00",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/fr/france/20270102-temp%C3%AAte-eric-fin-de-vigilance-rouge-gironde-landes-13-d%C3%A9partements-orange"
+    }
+   ],
+   "order": 140
+  },
+  {
    "id": "b-2027-01-02-86b237bc",
    "date": "2027-01-02",
    "cat": "Asie",
@@ -525,6 +651,132 @@
     }
    ],
    "order": 141
+  },
+  {
+   "id": "b-2027-01-02-8477e69a",
+   "date": "2027-01-02",
+   "cat": "Paris",
+   "rub": "Paris",
+   "grp": "Paris",
+   "feed": "actu-paris",
+   "kind": "breve",
+   "title": "Paris : un incendie ravage un restaurant et un bar sur la dalle des Olympiades, une personne blessée",
+   "body": "Les pompiers ont été appelés sur place peu avant 8 heures samedi. Une personne a été comptabilisée comme légèrement blessée après avoir été incommodée par les fumées.",
+   "source": "actu.fr",
+   "url": "https://actu.fr/ile-de-france/paris_75056/paris-un-incendie-ravage-un-restaurant-et-un-bar-sur-la-dalle-des-olympiades-une-personne-blessee_65240703.html",
+   "pub": "2027-01-02T11:55:35+01:00",
+   "sources": [
+    {
+     "name": "actu.fr",
+     "url": "https://actu.fr/ile-de-france/paris_75056/paris-un-incendie-ravage-un-restaurant-et-un-bar-sur-la-dalle-des-olympiades-une-personne-blessee_65240703.html"
+    }
+   ],
+   "order": 142
+  },
+  {
+   "id": "b-2027-01-02-81e06c29",
+   "date": "2027-01-02",
+   "cat": "France",
+   "rub": "France",
+   "grp": "France",
+   "feed": "lemonde-politique",
+   "kind": "breve",
+   "title": "Présidentielle 2027 : les sondages prennent-ils trop de place ?",
+   "body": "A quatre mois de l’élection présidentielle, les études d’intentions de vote scandent chaque jour la campagne. Ont-elles déjà occupé une telle place ? Eléments de réponse dans ce podcast vidéo avec Julie Carriat, journaliste au « Monde », et Mathieu Gallard, directeur d’études chez Ipsos.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/podcasts/article/2027/01/02/presidentielle-2027-les-sondages-prennent-ils-trop-de-place_6827443_5463015.html",
+   "pub": "2027-01-02T05:00:20+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/podcasts/article/2027/01/02/presidentielle-2027-les-sondages-prennent-ils-trop-de-place_6827443_5463015.html"
+    }
+   ],
+   "order": 145
+  },
+  {
+   "id": "b-2027-01-02-f34e573b",
+   "date": "2027-01-02",
+   "cat": "Europe",
+   "rub": "Monde",
+   "grp": "Europe",
+   "feed": "f24-europe",
+   "kind": "breve",
+   "title": "UE : entrée en vigueur de l'interdiction d'importer du GNL russe",
+   "body": "L'Union européenne a cessé depuis vendredi de se fournir en gaz naturel liquéfié (GNL) auprès de la Russie, une mesure visant à priver le Kremlin d'une manne financière majeure dans sa guerre contre l'Ukraine.",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/vid%C3%A9o/20270101-ue-entr%C3%A9e-en-vigueur-de-l-interdiction-d-importer-du-gnl-russe",
+   "pub": "2027-01-01T16:28:20+00:00",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20270101-ue-entr%C3%A9e-en-vigueur-de-l-interdiction-d-importer-du-gnl-russe"
+    }
+   ],
+   "order": 146
+  },
+  {
+   "id": "b-2027-01-02-10876d87",
+   "date": "2027-01-02",
+   "cat": "Afrique",
+   "rub": "Monde",
+   "grp": "Afrique",
+   "feed": "lemonde-afrique",
+   "kind": "breve",
+   "title": "Au Zimbabwe, le pari risqué de la transformation locale de lithium",
+   "body": "L’embargo zimbabwéen sur les exportations de concentré de lithium entre en vigueur le 1ᵉʳ janvier. Alors qu’il est destiné à inciter les industriels à produire du sulfate de lithium, davantage valorisé, ces derniers, pour la plupart, n’en ont pas encore les moyens. Pour éviter l’impasse, l’Etat zimbabwéen devrait accorder des dérogations et taxer davantage les exportations.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/afrique/article/2027/01/01/au-zimbabwe-le-pari-risque-de-la-transformation-locale-de-lithium_6827319_3212.html",
+   "pub": "2027-01-01T16:58:04+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/afrique/article/2027/01/01/au-zimbabwe-le-pari-risque-de-la-transformation-locale-de-lithium_6827319_3212.html"
+    }
+   ],
+   "order": 151
+  },
+  {
+   "id": "b-2027-01-02-3a7f7c6f",
+   "date": "2027-01-02",
+   "cat": "Monde",
+   "rub": "Monde",
+   "grp": "Monde",
+   "feed": "figaro-international",
+   "kind": "breve",
+   "title": "Jared Kushner, gendre du président américain et «envoyé spécial pour la paix» et les bonnes affaires",
+   "body": "PORTRAIT - Sans rôle officiel à la Maison Blanche, le mari d’Ivanka Trump s’est pourtant imposé comme l’une des principales figures de l’administration et n’hésite pas à mêler ses intérêts personnels ainsi que ceux de la famille aux affaires des États-Unis.",
+   "source": "Le Figaro",
+   "url": "https://www.lefigaro.fr/international/jared-kushner-gendre-du-president-americain-et-envoye-special-pour-la-paix-et-les-bonnes-affaires-20270102",
+   "pub": "2027-01-02T11:32:36+01:00",
+   "sources": [
+    {
+     "name": "Le Figaro",
+     "url": "https://www.lefigaro.fr/international/jared-kushner-gendre-du-president-americain-et-envoye-special-pour-la-paix-et-les-bonnes-affaires-20270102"
+    }
+   ],
+   "order": 156
+  },
+  {
+   "id": "b-2027-01-02-c551054c",
+   "date": "2027-01-02",
+   "cat": "Amériques",
+   "rub": "Monde",
+   "grp": "Amériques",
+   "feed": "lemonde-ameriques",
+   "kind": "breve",
+   "title": "L’Iran dément toute aide militaire à Cuba, contrairement à ce qu’ont affirmé les Etats-Unis",
+   "body": "Dans son communiqué justifiant l’attaque, la Maison Blanche avait affirmé que Cuba était devenue une base pour les « adversaires étrangers » des Etats-Unis, tout près des côtes américaines.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/international/article/2027/01/01/l-iran-dement-toute-aide-militaire-a-cuba-contrairement-a-ce-qu-ont-affirme-les-etats-unis_6827298_3210.html",
+   "pub": "2027-01-01T11:33:35+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/international/article/2027/01/01/l-iran-dement-toute-aide-militaire-a-cuba-contrairement-a-ce-qu-ont-affirme-les-etats-unis_6827298_3210.html"
+    }
+   ],
+   "order": 161
   }
  ]
 }
