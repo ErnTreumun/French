@@ -233,6 +233,27 @@
    "order": 112
   },
   {
+   "id": "b-2027-01-02-1b0e73e6",
+   "date": "2027-01-02",
+   "cat": "Idées",
+   "rub": "Idées",
+   "grp": "Idées",
+   "feed": "conversation",
+   "kind": "breve",
+   "title": "10 000 mercenaires grecs perdus au cœur de l’Empire perse : le récit de Xénophon cartographié",
+   "body": "L’Anabase de Xénophon est l’un des premiers journaux de guerre jamais écrits, mais, étonnamment, cette histoire épique n’a jamais été portée au grand écran.",
+   "source": "The Conversation",
+   "url": "https://theconversation.com/10-000-mercenaires-grecs-perdus-au-coeur-de-lempire-perse-le-recit-de-xenophon-cartographie-299640",
+   "pub": "2027-01-01T12:39:29+00:00",
+   "sources": [
+    {
+     "name": "The Conversation",
+     "url": "https://theconversation.com/10-000-mercenaires-grecs-perdus-au-coeur-de-lempire-perse-le-recit-de-xenophon-cartographie-299640"
+    }
+   ],
+   "order": 114
+  },
+  {
    "id": "b-2027-01-02-541a423c",
    "date": "2027-01-02",
    "cat": "France",
@@ -275,6 +296,48 @@
    "order": 116
   },
   {
+   "id": "b-2027-01-02-ad7c79b3",
+   "date": "2027-01-02",
+   "cat": "Agenda",
+   "rub": "Paris",
+   "grp": "Agenda",
+   "feed": "sortiraparis",
+   "kind": "breve",
+   "title": "Météo à Paris en Ile-de-France du 4 au 10 janvier, neige et verglas ?",
+   "body": "La météo à Paris et en Île-de-France démarre la semaine de la rentrée dans le froid, avec un risque de neige fondante dimanche soir et de verglas lundi matin, avant un net retour de la douceur et de la pluie à partir du mercredi 6 janvier 2027.",
+   "source": "Sortir à Paris",
+   "url": "https://www.sortiraparis.com/actualites/a-paris/articles/332748-meteo-a-paris-en-ile-de-france-du-4-au-10-janvier-neige-et-verglas",
+   "pub": "2027-01-02T08:36:46+01:00",
+   "sources": [
+    {
+     "name": "Sortir à Paris",
+     "url": "https://www.sortiraparis.com/actualites/a-paris/articles/332748-meteo-a-paris-en-ile-de-france-du-4-au-10-janvier-neige-et-verglas"
+    }
+   ],
+   "order": 117
+  },
+  {
+   "id": "b-2027-01-02-dc2480e9",
+   "date": "2027-01-02",
+   "cat": "France",
+   "rub": "France",
+   "grp": "France",
+   "feed": "franceinfo-politique",
+   "kind": "breve",
+   "title": "Pourquoi un éventuel remaniement du gouvernement attendra la fin du mois de février",
+   "body": "La démission de la ministre Sabrina Agresti-Roubache ne va pas entraîner d'autres départs dans l'immédiat.",
+   "source": "franceinfo",
+   "url": "https://www.franceinfo.fr/politique/gouvernement-de-sebastien-lecornu/pourquoi-un-eventuel-remaniement-du-gouvernement-attendra-la-fin-du-mois-de-fevrier_8353295.html#xtor=RSS-3-%5Bpolitique%5D",
+   "pub": "2027-01-02T08:16:44+01:00",
+   "sources": [
+    {
+     "name": "franceinfo",
+     "url": "https://www.franceinfo.fr/politique/gouvernement-de-sebastien-lecornu/pourquoi-un-eventuel-remaniement-du-gouvernement-attendra-la-fin-du-mois-de-fevrier_8353295.html#xtor=RSS-3-%5Bpolitique%5D"
+    }
+   ],
+   "order": 120
+  },
+  {
    "id": "b-2027-01-02-84f66b5b",
    "date": "2027-01-02",
    "cat": "Europe",
@@ -294,6 +357,174 @@
     }
    ],
    "order": 121
+  },
+  {
+   "id": "b-2027-01-02-4df2d351",
+   "date": "2027-01-02",
+   "cat": "Paris",
+   "rub": "Paris",
+   "grp": "Paris",
+   "feed": "20minutes-paris",
+   "kind": "breve",
+   "title": "Ligue 1 2026/27 : Les affiches de la 15e journée à ne pas manquer ce week-end",
+   "body": "Brest-OM, Monaco-Nice, Le Mans-OL et Lens-PSG sont notamment au programme samedi et dimanche",
+   "source": "20 Minutes",
+   "url": "https://www.20minutes.fr/sport/football/4272977-20270102-ligue-1-2026-27-affiches-15e-journee-manquer-week-end?at_medium=display&at_campaign=149",
+   "pub": "2027-01-02T06:37:37+00:00",
+   "sources": [
+    {
+     "name": "20 Minutes",
+     "url": "https://www.20minutes.fr/sport/football/4272977-20270102-ligue-1-2026-27-affiches-15e-journee-manquer-week-end?at_medium=display&at_campaign=149"
+    }
+   ],
+   "order": 122
+  },
+  {
+   "id": "b-2027-01-02-a33ff80c",
+   "date": "2027-01-02",
+   "cat": "France",
+   "rub": "France",
+   "grp": "France",
+   "feed": "f24-france",
+   "kind": "breve",
+   "title": "Macron clame sa \"fidélité à la France\" dans ses derniers voeux de président",
+   "body": "Emmanuel Macron a clamé jeudi sa \"fidélité à la France\" et aux Français, dans ses derniers voeux pour la nouvelle année avant de quitter l'Elysée en mai, estimant que \"l'histoire jugera\" le bilan de ses dix années de président, aujourd'hui largement décrié.",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/vid%C3%A9o/20270101-macron-clame-sa-fid%C3%A9lit%C3%A9-%C3%A0-la-france-dans-ses-derniers-voeux-de-pr%C3%A9sident",
+   "pub": "2027-01-01T11:38:49+00:00",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20270101-macron-clame-sa-fid%C3%A9lit%C3%A9-%C3%A0-la-france-dans-ses-derniers-voeux-de-pr%C3%A9sident"
+    }
+   ],
+   "order": 125
+  },
+  {
+   "id": "b-2027-01-02-b5654b80",
+   "date": "2027-01-02",
+   "cat": "Amériques",
+   "rub": "Monde",
+   "grp": "Amériques",
+   "feed": "f24-ameriques",
+   "kind": "breve",
+   "title": "Haïti : plus de 300 militaires ivoiriens arrivés pour lutter contre les gangs",
+   "body": "Un premier contingent de plus de 300 militaires ivoiriens est arrivé jeudi en Haïti pour rejoindre la Force de répression des gangs soutenue par l'ONU, a annoncé le Bureau d'appui des Nations unies en Haïti (UNSOH). Roromme Chantal, ancien journaliste haïtien et professeur de sciences politiques à l'Université de Montréal, est notre invité.",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/vid%C3%A9o/20270101-ha%C3%AFti-plus-de-300-militaires-ivoiriens-arriv%C3%A9s-pour-lutter-contre-les-gangs",
+   "pub": "2027-01-01T13:12:54+00:00",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20270101-ha%C3%AFti-plus-de-300-militaires-ivoiriens-arriv%C3%A9s-pour-lutter-contre-les-gangs"
+    }
+   ],
+   "order": 126
+  },
+  {
+   "id": "b-2027-01-02-d96aa4fe",
+   "date": "2027-01-02",
+   "cat": "Agenda",
+   "rub": "Paris",
+   "grp": "Agenda",
+   "feed": "qfap",
+   "kind": "breve",
+   "title": "Histoires à Pic pour les 0-3 ans",
+   "body": "Le samedi 06 février 2027 · de 10h15 à 10h45 · Le samedi 02 janvier 2027 · de 10h15 à 10h45 · Médiathèque Hélène Berr, Paris 12e · gratuit. Les Histoires à Pic', qu'est-ce que c'est ? C'est un temps de lecture, de racontage, de comptines…",
+   "source": "Que faire à Paris",
+   "url": "https://www.paris.fr/evenements/histoires-a-pic-arc-en-ciel-pour-les-4-7-ans-125793",
+   "pub": "",
+   "sources": [
+    {
+     "name": "Que faire à Paris",
+     "url": "https://www.paris.fr/evenements/histoires-a-pic-arc-en-ciel-pour-les-4-7-ans-125793"
+    }
+   ],
+   "order": 127
+  },
+  {
+   "id": "b-2027-01-02-14d98589",
+   "date": "2027-01-02",
+   "cat": "France",
+   "rub": "France",
+   "grp": "France",
+   "feed": "lemonde-politique",
+   "kind": "breve",
+   "title": "Budget 2027 : la France sort de l’impasse budgétaire mais reste dans l’incertitude avant la présidentielle",
+   "body": "Le premier ministre, Sébastien Lecornu, est parvenu à faire passer son budget grâce à un compromis qui repose en partie sur sa rétractibilité, mais qui nuit également à sa crédibilité sur les marchés.",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/politique/article/2027/01/02/budget-2027-la-france-sort-de-l-impasse-budgetaire-mais-reste-dans-l-incertitude-avant-la-presidentielle_6827444_823448.html",
+   "pub": "2027-01-02T05:30:12+01:00",
+   "sources": [
+    {
+     "name": "Le Monde",
+     "url": "https://www.lemonde.fr/politique/article/2027/01/02/budget-2027-la-france-sort-de-l-impasse-budgetaire-mais-reste-dans-l-incertitude-avant-la-presidentielle_6827444_823448.html"
+    }
+   ],
+   "order": 130
+  },
+  {
+   "id": "b-2027-01-02-93cd69fd",
+   "date": "2027-01-02",
+   "cat": "Monde",
+   "rub": "Monde",
+   "grp": "Monde",
+   "feed": "franceinfo-monde",
+   "kind": "breve",
+   "title": "\"C'est de pire en pire\" : après de nouvelles frappes américaines et israéliennes en Iran, les villes d'Israël sous la menace des missiles iraniens",
+   "body": "C'est la plus importante campagne de frappes depuis février 2026. Donald Trump prévient qu'elle durera \"longtemps\" et que les négociations ne sont plus à l'ordre du jour. Téhéran a commencé à riposter en visant Israël et les pays du Golfe.",
+   "source": "franceinfo",
+   "url": "https://www.franceinfo.fr/monde/iran/frappes-americaines-en-iran/c-est-de-pire-en-pire-apres-de-nouvelles-frappes-americaines-et-israeliennes-en-iran-les-villes-d-israel-sous-la-menace-des-missiles-iraniens_7999868.html#xtor=RSS-3-%5Bmonde%5D",
+   "pub": "2027-01-02T08:03:33+01:00",
+   "sources": [
+    {
+     "name": "franceinfo",
+     "url": "https://www.franceinfo.fr/monde/iran/frappes-americaines-en-iran/c-est-de-pire-en-pire-apres-de-nouvelles-frappes-americaines-et-israeliennes-en-iran-les-villes-d-israel-sous-la-menace-des-missiles-iraniens_7999868.html#xtor=RSS-3-%5Bmonde%5D"
+    }
+   ],
+   "order": 131
+  },
+  {
+   "id": "b-2027-01-02-356de146",
+   "date": "2027-01-02",
+   "cat": "Afrique",
+   "rub": "Monde",
+   "grp": "Afrique",
+   "feed": "f24-afrique",
+   "kind": "breve",
+   "title": "RD Congo : trêve d'un mois dans l'est entre les forces gouvernementales et les rebelles du FRN",
+   "body": "Dans l'est de la République démocratique du Congo, les forces gouvernementales et les rebelles du FRN, soutenus par le Rwanda, ont signé un accord de « pause humanitaire » d’un mois renouvelable.. Cet accord a été négocié sous la médiation de plusieurs acteurs, notamment le Qatar et les Etats… Objectif : permettre l'acheminement de l'aide humanitaire dans les zones touchées par le conflit.",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20270101-rd-congo-une-tr%C3%AAve-d-un-mois-dans-l-est-entre",
+   "pub": "2027-01-01T21:57:37+00:00",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20270101-rd-congo-une-tr%C3%AAve-d-un-mois-dans-l-est-entre"
+    }
+   ],
+   "order": 136
+  },
+  {
+   "id": "b-2027-01-02-86b237bc",
+   "date": "2027-01-02",
+   "cat": "Asie",
+   "rub": "Monde",
+   "grp": "Asie",
+   "feed": "f24-asie",
+   "kind": "breve",
+   "title": "Cachemire indien : au moins 60 personnes auraient péri dans une avalanche",
+   "body": "Les secouristes indiens s'activaient vendredi à rechercher des survivants dans un village au Cachemire indien, cinq jours après l'avalanche.",
+   "source": "France 24",
+   "url": "https://www.france24.com/fr/vid%C3%A9o/20270101-cachemire-indien-au-moins-60-personnes-auraient-p%C3%A9ri-dans-une-avalanche",
+   "pub": "2027-01-01T11:30:34+00:00",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20270101-cachemire-indien-au-moins-60-personnes-auraient-p%C3%A9ri-dans-une-avalanche"
+    }
+   ],
+   "order": 141
   }
  ]
 }
